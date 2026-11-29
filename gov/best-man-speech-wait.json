@@ -1,0 +1,15 @@
+{
+ "day": "20260624",
+ "start": 26258.5,
+ "end": 26288.0,
+ "tail": 1.0,
+ "top_text": "Me trying to start my best man speech|while the whole reception keeps talking:",
+ "sfx": [
+  {"at_word": "conversations", "name": "hmm", "delay": 0.3, "gain": 0.8},
+  {"at_word": "not", "name": "recordscratch", "delay": 0.0},
+  {"at_word": "order", "last": true, "name": "laughtrack", "delay": 0.8, "gain": 0.55}
+ ],
+ "hold_end": 2.0,
+ "end_on_word": "order",
+ "end_on_last": true
+}

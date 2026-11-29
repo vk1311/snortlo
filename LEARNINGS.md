@@ -19,48 +19,30 @@ The nightly run ("All channels nightly") **reads this file at the start** of eve
 - Voices, the look of the videos, the AI note, honesty rules, anything about his brands' positioning.
 - Anything that costs money or needs a new account or login.
 
-## Rules of thumb (keep under 30 lines; edit, don't just append; last weekly rewrite Nov 15)
+## Rules of thumb (keep under 30 lines; edit, don't just append; last weekly rewrite Nov 29)
 **Setup and ops**
-- Postiz IDs: copy from integrationList, never retype. ask_postiz fails (no OpenAI key), so brand queues can't be read for the clash check; use the planned 12:00 slot and say so.
-- YouTube Analytics (since Nov 16): at the START of every run, read the Drive Doc "youtube-analytics-token" and pipe its text into `python3 engine/yt_auth.py restore` (strips the "\_" itself), BEFORE metrics.py. Never print or commit it. If metrics.py says "API failed", note it in the report; views still come from the fallback. Brand podcasts, their Shorts and Waypoint explainers are scored in experiments/channels.csv.
-- Kaggle can sit QUEUED 30+ min before RUNNING (Nov 24); that's not 'down'. Keep polling, and write/research everything else meanwhile.
-- Kaggle token: Google Docs shows the underscore as "\_"; remove the backslash. Export KAGGLE_USERNAME in the same shell call that runs nightly.py. If setup.sh fails on a network reset, rerun it.
-- The shell tool's DEFAULT timeout is 2 min: run voices, `nightly.py render` with a story, compile.py, podcasts and shrink.sh in the background with `setsid nohup ... < /dev/null & disown` (plain nohup died with its shell on Nov 20) and poll with `sleep` under 290 s (pass a longer timeout). If the voices process dies while Kaggle is RUNNING, don't push a new run: `python3 engine/kaggle_tts.py collect - /tmp/snortlo-voice` waits for that kernel and fills the cache, then rerun `nightly.py voices`. Never `pkill -f` a pattern matching your own command; kill by PID. To stop a setsid render, kill its whole process group (`kill -- -<PGID>`, from `ps -o pgid= -p <pid>`), or its ffmpeg keeps writing the same mp4 and corrupts the next render (Nov 26).
-- Chatterbox (backup voice) needs the CPU-only torch reinstall and the float32 patches in voice_backend._ensure_chatterbox().
-- ALWAYS read every `"ok"`, `layout_warnings` and the `done ... <seconds>` line in `nightly.py render`; a failed item still leaves a file behind (qc flags it "BROKEN"). Render memes in ONE render call.
-- Late start (Nov 27 fired at 08:05 AST): do web research (Lo Explains, podcast/Waypoint facts) BEFORE the Kaggle voice run so one run covers everything; web search/fetch share an hourly limit that resets on the UTC hour. Move anything whose slot is under ~90 min away (story to noon, meme A to 10:00) and log the hour actually used.
-- Halifax is UTC-4 from Nov 1 (DST ended); recheck the offset in March.
-- Sunday compilation: paste media/compile-<date>.description.html as the Facebook content; never hand-type chapters. Housekeeping goes by the dates in schedule-log.md, not `find -mtime`.
-- Ad-hoc whisper checks: faster_whisper can't decode files with this PyAV; gov.py render already refuses a cut whose caption words aren't in the audio, so trust that + the qc frame.
-**Files and media**
-- Every media file < 99 MB (Postiz pulls from raw.githubusercontent.com). Brand names the voice gets wrong go in voice_backend.SAY.
-- A new YouTube channel must be phone-verified before any video over 15 min (Waypoint episodes can run to 15:30).
-**Podcasts (and Waypoint, same pipeline)**
-- Visual first: full-screen photos every ~7 s, cards, big captions; AI disclosure = one small corner note + description only.
-- Length: 3,900-4,300 spoken words for 20+ min (3,724 = 19.6 min). Plan 6 segments.
-- Photos: 'cheque book', 'postage stamps', 'coins', 'cardboard boxes', 'bank vault', 'government building' pull foreign text, faces or off-topic buildings; prefer 'calculator', 'ledger book', 'padlock'. Plain nouns for places and objects (no mood words, no people; 'reviews stars'/'gold trophy' pull NASA crews; 'nurse station', 'delivery truck', 'front desk' pull people, use 'stethoscope', 'cardboard boxes'). Commons first, Openverse second; ~30-45 s per search, start renders early.
-- Before rendering a podcast/Waypoint JSON run `python3 engine/nightly.py check <json>` (also flags a host saying "I'm <name>" that isn't the on-screen host: Staffkin = Eric, Keegix = Nicole) (also shown as `visuals_warnings` in render output) and swap every flagged search; the list is RISKY_SEARCHES in engine/nightly.py (add to it after each photo review). Blocking alone isn't enough for a bad search: it refills from the same search (ep 5's 'coins' came back as 3 new foreign/logo coins), so swap the search word too.
-- ALWAYS review photos (`nightly.py photos <episode json or timeline>` + engine/photos.png) and `nightly.py block` people (even hands), military/tragedy, politicians, logos, paintings with people, off-topic frames; re-render and review again.
-**Long videos (podcasts and Waypoint explainers)**
-- Re-hook every 60 to 90 s (tease, open question, surprising number; every tease pays off), and start each Short on a re-hook line. Rule in PODCAST_FORMAT.md (Vatsal, Nov 16) and waypoint/WAYPOINT_FORMAT.md. Not for sleep stories. Check it worked in experiments/channels.csv (avg_view_pct of episodes, was 7-11% on Nov 16).
-
-- Sleep stories (Fridays): run `pick.py sleep` first, follow it, and log the upload with log_post.py (LONGFORM_FORMAT.md "Experiments", Vatsal Nov 16). Scored on views_7d; first 6 backfilled.
-
-- Waypoint explainers: brand "waypoint" (solo narrator am_eric, normal speed) in podcast.py; am_eric runs ~2.8 words/s, so 1,835 words = 10.3 min; write 1,950+ to clear 10:00 safely. Research through the web-fetch agent: some official sites (ISED, BDC Academy, Microsoft Learn, facebook.com) can come back blocked; only quote facts a page actually returned.
-- Voiced memes ignore `hold` on spoken beats; lengthen them with `pause` (first-day-back went 8.6 s -> 14.0 s).
+- Start: Kaggle token (remove the "\_" escape) + `export KAGGLE_USERNAME` in the same shell as nightly.py; pipe the Drive Doc "youtube-analytics-token" into `python3 engine/yt_auth.py restore` BEFORE metrics.py. Never print or commit either. Postiz IDs: copy from integrationList. ask_postiz has no key, so brand queues can't be read: use the planned slot and say so.
+- Long jobs (voices, story renders, compile.py, podcasts, shrink.sh): `setsid nohup ... < /dev/null & disown`, poll with `sleep` under 290 s. Kaggle can sit QUEUED 30+ min (Nov 24, Nov 29): not 'down', keep polling and do everything else meanwhile. If voices dies while Kaggle runs, `python3 engine/kaggle_tts.py collect - /tmp/snortlo-voice` then rerun voices. Kill renders by process group (`kill -- -<PGID>`), never `pkill -f`.
+- Read every `"ok"`, `layout_warnings`, `visuals_warnings` and `done ... <seconds>` line of `nightly.py render`; a failed item still leaves a file (qc says BROKEN). Render memes in ONE call.
+- Late start: research first (web search/fetch share an hourly limit, reset on the UTC hour), then one Kaggle run; move any slot under ~90 min away and log the hour used. Halifax = UTC-4 until March.
+- Sunday compilation: Facebook content = media/compile-<date>.description.html (never hand-type chapters). Housekeeping goes by schedule-log.md dates; keep pod-/wp- files until all their posts are published.
+- Chatterbox backup needs the CPU torch reinstall + float32 patches (voice_backend._ensure_chatterbox()). Every media file < 99 MB. New YouTube channels must be phone-verified before videos over 15 min.
+**Podcasts and Waypoint (same pipeline)**
+- Visual first (photo every ~7 s, cards, big captions; AI note = small corner + description). Re-hook every 60-90 s and start each Short on a re-hook line (Vatsal, Nov 16).
+- Length: podcasts 3,900-4,300 words (3,724 = 19.6 min), 6 segments. Waypoint: am_eric ~2.8 words/s, write 1,950+ words to clear 10:00; never pad.
+- Run `nightly.py check <json>` before rendering and swap every flagged search (RISKY_SEARCHES; substring match; also flags host-name mismatch: Staffkin = Eric, Keegix = Nicole). Plain object nouns only, no mood words or people-places ('front desk', 'delivery truck', 'nurse station' pull people). Blocking alone isn't enough: swap the search word too.
+- ALWAYS review photos (`nightly.py photos <json>` + engine/photos.png), `block` people (even hands), logos, foreign text, paintings with people, off-topic frames; re-render and review again. Add each bad search to RISKY_SEARCHES.
+- Research long scripts with one background general-purpose agent while writing Snortlo; some official sites come back blocked, only quote what a page returned.
 **Snortlo writing and look**
-- Winners (REPORT.md Nov 15): am_puck 6.23 (n=22); music on 5.96 (n=37; off retired Nov 15); all_lowercase titles 5.97 (n=25); customers theme 6.56 (n=6), seasonal 5.05 (n=2) and dating 4.98 (n=6) trail. Memes: x_years_later 7.12 (n=16), 8 AM 6.76 (n=19), unvoiced 6.69 (n=34) vs voiced 6.13 (n=16), no deepfry 6.66 (n=28) vs 6.32 (n=22).
-- Story length: am_puck with pauses runs ~3.1-3.2 words/s: 200-215 words = 64-74 s (230 words = 81 s). One combo per video (busted/roast etc.), on the twist.
-- Meme length: the unvoiced render adds ~1.2 s to the sum of holds, so for the long_12_16s arm make holds sum to >= 11.5 s (10.2 s gave 11.4 s on Nov 15).
-- Living-room `tv` text: max ~10 characters per line, characters at x<600, no zoom on them. `cards`: max 5 characters, no cam zoom on that beat, blank sign/whiteboard/board on that beat.
-- Never repeat a joke or premise: `grep -h top_text memes/*.json` for the setup and `ls stories/` before writing.
-- Congress: `python3 engine/gov.py unused` first (find always writes repo gov/ since Nov 16, any cwd); take the newest day with real candidates (Jul 13 still has 6 unused). While something long renders, `gov.py find` the next 3-4 unscanned (None) days in the background so tomorrow has candidates.
-- Congress: `python3 engine/gov.py context <day> <start> <end>` shows the captions around a candidate; always check what comes right after (Nov 17's 'what's the script?' ran straight into a memorial tribute, so the clip ends on 'script').
-- Congress: to stop a clip before the next speaker, use `end_on_word` + `tail`, not a smaller `end` (the source-time window drifts; Nov 28).
-- Congress: Whisper mangles names ('Chaplain Kibben' -> 'chap and kid'); check `media/gov-<slug>.mp4.json` words after the first render, put `end_on_word`/`at_word` on the word Whisper actually heard and fix the caption with caption_fixes.
-- Congress: a word that repeats in the clip ('minute', 'order') needs `"end_on_last": true` (and `"last": true` on its sound), or the cut ends at its first hit.
-- Congress: read the `heard:` line from `gov.py render`; under 60% means part of the moment is off-mic and inaudible (Nov 25), so pick another.
-- Congress: candidate starts often include debate before the moment; move `start` up so the clip opens on it, and check the qc frame's caption words match the moment.
+- Winners (REPORT.md Nov 29): stories question hooks 5.91 (n=20), customers theme 6.24 (n=10), am_puck, music on, 9 AM 5.76 (n=30) > noon 5.62 (n=17); in_media_res retired Nov 29 (5.43, n=10). Memes: x_years_later 6.75 (n=26), bruh 6.69 (n=26), 8 AM 6.46 (n=30).
+- Story length: am_puck ~3.1-3.2 words/s with pauses, so 200-222 words = 64-74 s. Hook + sound in 1.5 s, one combo on the ~30 s twist. Avoid a third "both people secretly did the same thing" twist in a row (gift-wrap, coffee-tab-war).
+- Memes: unvoiced long_12_16s needs holds summing >= 11.5 s; voiced beats ignore `hold`, lengthen with `pause`.
+- Never repeat a joke or premise: `grep -h top_text memes/*.json | grep -i <key words>` for EVERY new meme (Nov 29: 3 of 3 first drafts were repeats) and `ls stories/`.
+- Layout: living-room `tv` max ~10 characters/line, cast at x<600, no zoom there. `cards` max 5 characters, no cam zoom on that beat, blank boards on bubble beats.
+**Congress**
+- `gov.py unused` first; Nov/Oct days are mostly pro forma, Jun 24 still has candidates; pre-scan 3-4 unscanned days in the background while something renders.
+- `gov.py context <day> <a> <b>` to see what follows; stop with `end_on_word` + `tail` (+ `end_on_last` for repeated words like 'order'); read the `heard:` line (under 60% = pick another); Whisper mangles names, so match the word it heard and fix captions with caption_fixes.
+- Vary the joke: 'the House will be in order' has been the moment 5+ times; prefer a member reacting (Nov 29: the member himself says 'the House is not in order').
 
 ## Proposals for Vatsal (Sunday review; each is also a Sit-Down List item)
 - APPROVED Nov 11, 2026: every story 1 part (arms.json parts [1]); am_puck the only story narrator.

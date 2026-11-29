@@ -1,0 +1,115 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "friends",
+ "series": "Lo vs Life #91",
+ "hook": {
+  "pillars": "caption text + ding + note card slow zoom",
+  "formula": "n/a (meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BESTIE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.5,
+   "top_text": "Me and my bestie at 17:",
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "3 hour phone calls",
+     "every single night",
+     "about nothing"
+    ],
+    "bg1": "#E6F4FF",
+    "bg2": "#8CC3F2"
+   },
+   "sfx": "ding",
+   "meme": "slowzoom"
+  },
+  {
+   "text": "",
+   "hold": 1.4,
+   "top_text": "15 years later:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "15 YEARS|LATER",
+    "bg1": "#E8E1F7",
+    "bg2": "#9C8BC4"
+   },
+   "sfx": "phonk"
+  },
+  {
+   "text": "",
+   "hold": 2.2,
+   "top_text": "Her calling me:",
+   "set": "bedroom",
+   "state": {
+    "phone": true
+   },
+   "sfx": "textbuzz",
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ]
+  },
+  {
+   "text": "",
+   "hold": 2.4,
+   "top_text": "Me, letting it ring,|then texting \"what's up?\"",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "MISSED|CALL",
+    "bg1": "#FFE3E3",
+    "bg2": "#D9534F"
+   },
+   "sfx": "recordscratch"
+  },
+  {
+   "text": "",
+   "hold": 3.2,
+   "top_text": "Us, now: trading 9 minute|voice notes, never calling",
+   "set": "bedroom",
+   "state": {
+    "phone": true
+   },
+   "sfx": "bruh",
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "hold": "paper"
+    }
+   ]
+  }
+ ]
+}

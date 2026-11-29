@@ -1,0 +1,469 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "customers",
+ "hook": {
+  "pillars": "headline text CLEAN CAR|WASHED|4 TIMES? + whoosh + slow zoom",
+  "formula": "question (Unexpected Truth-style)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR HUSBAND",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "CLEAN CAR|WASHED|4 TIMES?",
+    "bg1": "#E6F4FF",
+    "bg2": "#3C7DD9"
+   },
+   "text": "Why does a man bring a perfectly clean car to my car wash every single Sunday?",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "text": "I work the booth at a car wash. Every Sunday at one, the same grey minivan rolls up.",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "Already spotless. Cleaner than my kitchen. He pays for the deluxe. Twelve bucks.",
+   "sfx": "cashregister",
+   "cards": [
+    "$12"
+   ],
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "hold": "paper"
+    },
+    {
+     "who": "co1",
+     "x": 120,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 300
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "Then he goes through again. And again. Four times. Forty eight dollars to wash a clean car.",
+   "sfx": "ding",
+   "cards": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "speaker": "me",
+   "text": "Sir. Is everything okay at home?",
+   "sfx": "hmm",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "speaker": "co1",
+   "text": "Shh. Look in the back.",
+   "sfx": "tick",
+   "bubble": {
+    "text": "SHH",
+    "x": 300,
+    "y": 520,
+    "tail": 30
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     },
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "In the car seat. A toddler. Out cold. Snoring like a tiny lawnmower.",
+   "sfx": "busted",
+   "meme": "shake",
+   "slow": true,
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    },
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "speaker": "co1",
+   "text": "The brushes. The noise. The dark. It's the only place he naps. Four rounds buys me one hour.",
+   "sfx": "aww",
+   "bubble": {
+    "text": "ONE HOUR",
+    "x": 300,
+    "y": 520,
+    "tail": 30
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "closed",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "NOT A CAR WASH|A CRIB",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8A33D"
+   },
+   "text": "He wasn't washing a car. He was renting the loudest crib in town.",
+   "sfx": "dundun",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "text": "So I did what any businessman would do.",
+   "sfx": "rizz",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "evil",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SUNDAY|NAP SPECIAL",
+    "bg1": "#E8F7EE",
+    "bg2": "#3C9D6B"
+   },
+   "text": "I made a sign. Sunday nap special. Four washes, one price, free white noise.",
+   "sfx": "pop"
+  },
+  {
+   "set": "street",
+   "text": "Next Sunday, there's a line around the block. Eleven minivans. Every dad has the same tired eyes.",
+   "sfx": "slideup",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 120,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 380,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "Every car seat, a sleeping kid. Nobody honks. Nobody talks. Quietest line I have ever seen.",
+   "sfx": "crickets",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 120,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 380,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "Then the last van pulls up. Just a dad. No kid.",
+   "sfx": "heartbeat",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 120,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "to": 320
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "speaker": "co3",
+   "text": "My kid's at home with grandma. This one's for me.",
+   "sfx": "waitwhat",
+   "bubble": {
+    "text": "FOR ME",
+    "x": 320,
+    "y": 520,
+    "tail": 30
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 320,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "closed",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "He tilted his seat back and was asleep before the first brush hit.",
+   "sfx": "vineboom",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "wavy"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 320,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "closed",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "text": "So now there's a loyalty card. Ten naps, and the eleventh one is free.",
+   "sfx": "ding",
+   "pause": 0.6,
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "smile"
+     }
+    }
+   ]
+  }
+ ]
+}

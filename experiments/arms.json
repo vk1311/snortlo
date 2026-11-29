@@ -11,8 +11,7 @@
    "shock_statement",
    "question",
    "pov",
-   "number_list",
-   "in_media_res"
+   "number_list"
   ],
   "narrator_voice": [
    "am_puck"
