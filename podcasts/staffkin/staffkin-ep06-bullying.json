@@ -35,7 +35,7 @@
    "heading": "Cold open",
    "visuals": [
     "office corridor",
-    "empty office",
+    "office desk",
     "closed door",
     "laptop keyboard"
    ],
@@ -276,9 +276,9 @@
     "library shelves",
     "old books",
     "birch forest",
-    "survey clipboard",
+    "sticky notes",
     "laptop screen",
-    "wifi router",
+    "fern leaf",
     "server room"
    ],
    "lines": [
@@ -836,7 +836,7 @@
    "visuals": [
     "hotel corridor",
     "housekeeping cart",
-    "headset",
+    "computer mouse",
     "break room",
     "commercial kitchen",
     "hotel lobby"
