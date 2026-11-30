@@ -1,0 +1,1220 @@
+{
+ "brand": "staffkin",
+ "episode": 6,
+ "slug": "staffkin-ep06-bullying",
+ "air_date": "2026-12-10",
+ "title": "Workplace Bullying in Canada: What Counts, What the Rules Say, and What a Manager Does First | Staffkin Podcast",
+ "card_title": "Workplace bullying in Canada",
+ "thumb_title": "Bullying or just management?",
+ "guest": {
+  "name": "Grant",
+  "role": "Hotel and call centre manager, 18 years",
+  "voice": "am_adam"
+ },
+ "hook": {
+  "pillars": "bold stat card 'Not the boss' + whoosh on the card's slide-in + slow zoom on office corridor",
+  "formula": "Unexpected Truth"
+ },
+ "description": "Workplace bullying in Canada: what counts and what doesn't, mobbing and group chats, the rules in Nova Scotia and federally, and what a manager should do in the first hour after a complaint.\nThe research: Leymann on mobbing (1990), Einarsen's Negative Acts Questionnaire, a 130,973-person prevalence review, the ILO global survey and the 2026 Western University and CLC survey.\nThe rules: Nova Scotia's harassment regulations, Canada Labour Code Part II and its 2021 regulations, the NS Human Rights Act and CyberScan. In the news: the school support deal and a Federal Court ruling.\nHosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.\nIf you or someone you know is in crisis in Canada, call or text 9-8-8.",
+ "tags": [
+  "workplace bullying",
+  "workplace bullying canada",
+  "what counts as workplace bullying",
+  "workplace harassment nova scotia",
+  "canada labour code harassment",
+  "mobbing at work",
+  "cyberbullying at work",
+  "negative acts questionnaire",
+  "how to handle a bullying complaint",
+  "manager tips",
+  "small business management",
+  "workplace psychology"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "office corridor",
+    "empty office",
+    "closed door",
+    "laptop keyboard"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's something most managers get wrong about bullying at work. Picture the bully. Most people picture a boss. But in a big Canadian survey this summer, coworkers were behind about a third of the harassment people reported. And customers, patients and students were behind even more.",
+     "card": {
+      "type": "stat",
+      "big": "Not the boss",
+      "label": "Coworkers were behind about a third of reported harassment in a 2026 Canadian survey",
+      "source": "Western University and CLC, July 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And here's the part that surprised me. The most common behaviour people reported wasn't yelling. It was persistent criticism of their work. The kind of thing that can look like normal management from the outside."
+    },
+    {
+     "who": "host",
+     "text": "So today, workplace bullying. What actually counts, what the rules say here in Nova Scotia and across Canada, and what a manager should do in the first hour after someone says, I think I'm being bullied."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "office building",
+    "coffee mug",
+    "notebook",
+    "meeting room"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Staffkin Podcast, the show about workplace psychology for people who manage people. I'm Eric. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "Last week we talked about the toxic boss. This week we go wider. Bullying from coworkers, groups that gang up on one person, bullying in the group chat, and the rules that cover all of it.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "What counts as bullying",
+       "Mobbing and group chats",
+       "The rules in Canada",
+       "What a manager does first"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "My guest is Grant. Grant plays a manager who has run hotel and call centre teams for eighteen years. Not a real person, and not a lawyer. Every workplace story today is a made up example. Welcome, Grant."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Eric. I'll say this up front. If you're dealing with bullying right now, it isn't a small thing, and it isn't your fault. I hope today gives you some words for it and a next step."
+    },
+    {
+     "who": "host",
+     "text": "And managers, stay for the part on the first hour after a complaint. There's one mistake in there that almost everyone makes, and it's the one that can make a bad situation much worse."
+    }
+   ]
+  },
+  {
+   "heading": "In the news: a school support deal and a harassment ruling",
+   "visuals": [
+    "Halifax harbour",
+    "school hallway",
+    "school lockers",
+    "chalkboard",
+    "gavel",
+    "law books"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "First, a quick look at the news, as of November thirtieth, twenty twenty six. Last week we mentioned that school support workers here in Nova Scotia had voted down a tentative deal on November sixteenth."
+    },
+    {
+     "who": "host",
+     "text": "Here's what happened next. Over the weekend of November twenty first, the province and the Canadian Union of Public Employees, C U P E, reached a new tentative agreement. And on November twenty seventh, Global News and C T V reported that members had voted to ratify it.",
+     "card": {
+      "type": "stat",
+      "big": "5,500",
+      "label": "Nova Scotia school support workers in the new deal, ratified Nov 27, 2026",
+      "source": "Global News and CTV, Nov 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "That's about fifty five hundred people. Librarians, janitors, bus drivers, teaching assistants, early childhood educators. The union council said members rejected the first offer because they'd have waited four years for a pay increase. The details of the new deal haven't been made public."
+    },
+    {
+     "who": "guest",
+     "text": "What I take from it as a manager is simple. People said no, and within a week the two sides were back at the table with something people would vote for. That's what listening looks like at scale."
+    },
+    {
+     "who": "host",
+     "text": "Second story. On November twenty seventh, the site H R Law Canada reported on a Federal Court decision. A fired airline worker had tried to use a human rights complaint to revive harassment allegations that an arbitration had already examined. The court said she couldn't.",
+     "card": {
+      "type": "point",
+      "text": "Federal Court: no second run at harassment claims an arbitration already examined"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The lesson I'd take is that the first process matters. Whatever your workplace does first when someone raises harassment can end up carrying a lot of weight later. So it has to be done properly. Which is most of today's episode."
+    },
+    {
+     "who": "host",
+     "text": "Links to both stories are in the description. Now, the question everyone asks first. Is this bullying, or is my boss just strict?"
+    }
+   ]
+  },
+  {
+   "heading": "What counts as workplace bullying? Bullying vs normal management",
+   "visuals": [
+    "whiteboard",
+    "clipboard",
+    "office chair",
+    "filing cabinet",
+    "empty chairs",
+    "stopwatch"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So, Grant. What counts as workplace bullying?"
+    },
+    {
+     "who": "guest",
+     "text": "The Canadian Centre for Occupational Health and Safety, C C O H S, has a plain description. Things said or done that could hurt someone psychologically, or isolate them at work. Usually it's a pattern meant to intimidate, offend, degrade or humiliate.",
+     "card": {
+      "type": "point",
+      "text": "Bullying: words or acts that hurt or isolate someone at work"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Their examples are useful because they're so ordinary. Spreading rumours or gossip. Leaving someone out on purpose. Jokes that are obviously offensive, out loud or by email. And setting impossible deadlines that set someone up to fail.",
+     "card": {
+      "type": "list",
+      "title": "What bullying can look like",
+      "items": [
+       "Rumours and gossip",
+       "Leaving someone out",
+       "Offensive jokes",
+       "Deadlines built to fail"
+      ],
+      "source": "CCOHS"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That last one is interesting, because a deadline sounds like management."
+    },
+    {
+     "who": "guest",
+     "text": "That's the tricky one. And it ties back to the cold open. In that national survey, the most common behaviour was persistent criticism of someone's work or effort. So the line between bullying and management really matters."
+    },
+    {
+     "who": "host",
+     "text": "So where's the line between bullying and tough management?"
+    },
+    {
+     "who": "guest",
+     "text": "C C O H S also lists what isn't bullying. Expressing a different opinion. Giving constructive feedback or advice about work. And reasonable management actions, like managing performance or taking disciplinary action.",
+     "card": {
+      "type": "compare",
+      "left_title": "Management",
+      "left": "Feedback, performance plans, fair discipline",
+      "right_title": "Bullying",
+      "right": "Rumours, exclusion, ridicule, set up to fail"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Nova Scotia's harassment rules say something similar. Their definition leaves out actions an employer or supervisor takes to manage and direct employees."
+    },
+    {
+     "who": "host",
+     "text": "So a performance plan isn't bullying."
+    },
+    {
+     "who": "guest",
+     "text": "A fair one isn't. The question I ask is, is this about the work, and would I do the same thing for anyone else on the team? If the deadline is impossible only for one person, or the criticism only ever happens in public and only to one person, that's a different thing."
+    },
+    {
+     "who": "host",
+     "text": "How often does it have to happen?"
+    },
+    {
+     "who": "guest",
+     "text": "Researchers usually talk about a pattern. O S H wiki, a European safety encyclopedia, describes the research definition from a Norwegian psychologist named Einarsen and his colleagues. Behaviour that happens repeatedly and regularly, for example weekly, over a period of time, for example about six months.",
+     "card": {
+      "type": "point",
+      "text": "Research definition: repeated, regular, over months"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And there's a power piece. The same source says the feeling of being defenceless shows the imbalance of power. That doesn't have to be the boss. It can be a whole group against one person, or the person who's been there twenty years against the new hire."
+    },
+    {
+     "who": "host",
+     "text": "But one incident can count too, right? We said that last week."
+    },
+    {
+     "who": "guest",
+     "text": "We did. C C O H S says it may be one incident, especially one with a lasting effect. And Nova Scotia's rules cover a single significant occurrence or a course of repeated ones. So a pattern is common, but it isn't required.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "Harassment: one significant occurrence or repeated conduct, intended or not",
+      "source": "NS Workplace Health and Safety Regulations, Part 27",
+      "as_of": "Nov 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And whether someone meant it doesn't matter?"
+    },
+    {
+     "who": "guest",
+     "text": "Under the Nova Scotia definition, it's conduct that degrades, intimidates or threatens, whether it was intended or not. So, I was only joking, isn't a free pass."
+    },
+    {
+     "who": "host",
+     "text": "Okay. So far we've mostly talked about one person bullying another. But there's a word I want to get into. Mobbing. Because that's when it gets really ugly."
+    }
+   ]
+  },
+  {
+   "heading": "Mobbing, peer bullying and group chats: what the research found",
+   "visuals": [
+    "library shelves",
+    "old books",
+    "birch forest",
+    "survey clipboard",
+    "laptop screen",
+    "wifi router",
+    "server room"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Mobbing comes from a Swedish psychologist and professor named Heinz Leymann. He pioneered research on it in Sweden in the nineteen eighties."
+    },
+    {
+     "who": "guest",
+     "text": "In nineteen ninety he published a paper called Mobbing and psychological terror at workplaces. He described employees ganging up on one coworker and harassing them psychologically, with serious harm to that person's health and working life.",
+     "card": {
+      "type": "history",
+      "year": "1990",
+      "text": "Leymann publishes Mobbing and Psychological Terror at Workplaces"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Ganging up. So it's a group."
+    },
+    {
+     "who": "guest",
+     "text": "Usually. And he described it in phases. It often starts with a conflict over work. Then come actions meant to punish the person. Damage to their reputation, cutting them out of conversations, picking at their work."
+    },
+    {
+     "who": "guest",
+     "text": "Then management steps in, and here's the uncomfortable part. In his description, the supervisor often takes on the group's view of the target. And the last phase is expulsion. The person is pushed out of the workplace.",
+     "card": {
+      "type": "list",
+      "title": "Leymann's four phases",
+      "items": [
+       "A conflict over work",
+       "Mobbing and stigma",
+       "Management steps in",
+       "The person is pushed out"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the manager becomes part of it without realizing."
+    },
+    {
+     "who": "guest",
+     "text": "That's what stuck with me. By the time it reaches you, everyone's story is about how difficult the target is. If you only hear the group's version, you can end up finishing the job for them."
+    },
+    {
+     "who": "host",
+     "text": "That's a hard thing to hear as a manager."
+    },
+    {
+     "who": "guest",
+     "text": "It is. And it's why the first hour matters so much. We'll get there."
+    },
+    {
+     "who": "host",
+     "text": "How do researchers actually measure bullying? You can't just ask people, are you bullied?"
+    },
+    {
+     "who": "guest",
+     "text": "You can, but people answer differently. So that Norwegian team, led by Einarsen at the University of Bergen, built something called the Negative Acts Questionnaire. The first version dates to nineteen ninety four.",
+     "card": {
+      "type": "history",
+      "year": "1994",
+      "text": "Einarsen's team builds the Negative Acts Questionnaire to measure bullying"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The clever part is that the items never use the word bullying. They describe behaviours. The revised version has twenty two items, grouped into personal bullying, work related bullying, and physically intimidating behaviour.",
+     "card": {
+      "type": "stat",
+      "big": "22",
+      "label": "behaviours in the revised Negative Acts Questionnaire, none using the word bullying",
+      "source": "Bergen Bullying Research Group"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Why does it matter how you ask?"
+    },
+    {
+     "who": "guest",
+     "text": "Because the way you ask changes the answer. A big review in twenty ten pulled together eighty six samples, almost one hundred and thirty one thousand people. On average, about fourteen point six percent reported being bullied.",
+     "card": {
+      "type": "stat",
+      "big": "14.6%",
+      "label": "average bullying rate across 86 samples and 130,973 people",
+      "source": "Nielsen, Matthiesen and Einarsen, 2010"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "But when people were given a definition and asked if they fit it, it was eleven point three percent. When they were asked with no definition, it was eighteen point one. So any single bullying number you see should come with a question. How did they ask?",
+     "card": {
+      "type": "compare",
+      "left_title": "Given a definition",
+      "left": "11.3% said they were bullied",
+      "right_title": "No definition",
+      "right": "18.1% said they were bullied"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And worldwide?"
+    },
+    {
+     "who": "guest",
+     "text": "The International Labour Organization ran the first global survey on this, with Lloyd's Register Foundation and Gallup. Almost seventy five thousand working people in one hundred and twenty one countries and territories. Seventeen point nine percent said they'd experienced psychological violence and harassment in their working life.",
+     "card": {
+      "type": "stat",
+      "big": "17.9%",
+      "label": "of workers worldwide reported psychological violence and harassment at work",
+      "source": "ILO, 2022"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And here's the number I'd want every manager to hear. Only about half of the people affected had ever told anyone."
+    },
+    {
+     "who": "host",
+     "text": "So a manager might never hear about it at all."
+    },
+    {
+     "who": "guest",
+     "text": "Right. Which is why the signs matter as much as the complaints. Quiet exclusion, one person always getting the worst tasks, a new hire who suddenly stops asking questions."
+    },
+    {
+     "who": "host",
+     "text": "What does bullying actually do to people?"
+    },
+    {
+     "who": "guest",
+     "text": "A twenty twelve review by Nielsen and Einarsen looked at sixty six samples, more than seventy seven thousand people. Bullying was linked with mental and physical health problems, symptoms of post traumatic stress, burnout, more intentions to quit, and lower job satisfaction.",
+     "card": {
+      "type": "list",
+      "title": "Linked with bullying",
+      "items": [
+       "Mental health problems",
+       "Physical health problems",
+       "Burnout",
+       "Wanting to quit"
+      ],
+      "source": "Nielsen and Einarsen, 2012"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The longer term studies found bullying predicted later mental health problems. And it also worked the other way. People already struggling were more likely to report bullying later. To me that means someone who's already having a hard time needs more protection, not less."
+    },
+    {
+     "who": "host",
+     "text": "And the people who just watch it?"
+    },
+    {
+     "who": "guest",
+     "text": "A twenty twenty four review gathered twenty four studies on witnesses. Witnessing bullying was linked with worse mental health, less job satisfaction, and more thoughts of leaving. The authors are careful. They call it complex and want more research. But it lines up with what we said last week about bystanders.",
+     "card": {
+      "type": "point",
+      "text": "Witnesses are affected too: worse mental health, more thoughts of leaving"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now the group chat. Because I think that's where a lot of this lives now."
+    },
+    {
+     "who": "guest",
+     "text": "C C O H S describes internet harassment as using the internet to bully, harass, threaten or maliciously embarrass someone. Abusive messages, harassing someone in a live chat, spreading rumours, posting things that show the person in a bad light."
+    },
+    {
+     "who": "guest",
+     "text": "In a workplace, that's often the team group chat. Or worse, the second group chat. The one the target isn't in.",
+     "card": {
+      "type": "point",
+      "text": "Watch for the second group chat, the one the target isn't in"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Does the federal guidance mention it?"
+    },
+    {
+     "who": "guest",
+     "text": "It does. The federal Labour Program lists cyberbullying as an example of harassment. Threatening, spreading rumours, or talking negatively to or about someone online or on social media. And it says an employee's workplace follows them wherever they're doing work for their employer."
+    },
+    {
+     "who": "host",
+     "text": "How common is it in that Canadian survey?"
+    },
+    {
+     "who": "guest",
+     "text": "About nineteen percent reported work related online harassment in the past two years. That was actually down from twenty twenty two, possibly because more people are back in person.",
+     "card": {
+      "type": "stat",
+      "big": "19.1%",
+      "label": "of Canadian workers reported work related online harassment in two years",
+      "source": "Western University and CLC, July 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "One more thing C C O H S says that people forget. You might be able to remove a post, but you can't remove the copies other people already made. So if you're the one being targeted, save everything. Screenshots, dates, a simple log."
+    },
+    {
+     "who": "host",
+     "text": "Okay. We know what it is and what it does. Next, what the rules actually say. And one of them has a deadline a lot of people miss."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "notebook",
+    "desk lamp",
+    "pen and paper",
+    "laptop"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick word from the show. Staffkin is the people tool behind this podcast. It helps small teams keep a simple record of check ins, feedback and follow ups, so when a manager needs to see a pattern, the notes are already in one place instead of scattered across texts and memory."
+    },
+    {
+     "who": "host",
+     "text": "You can try it free at staffkin dot com. Okay, the rules."
+    }
+   ]
+  },
+  {
+   "heading": "Workplace bullying laws in Nova Scotia and Canada",
+   "visuals": [
+    "law books",
+    "binder",
+    "safety sign",
+    "filing cabinet",
+    "Nova Scotia lighthouse",
+    "railway tracks"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "This next part is general information, as of November twenty twenty six. Rules vary by province and by type of workplace, so check what applies to yours."
+    },
+    {
+     "who": "guest",
+     "text": "There are three sets of rules most people in Nova Scotia should know about. The provincial safety rules, the federal rules for federally regulated workplaces, and human rights law.",
+     "card": {
+      "type": "list",
+      "title": "Three sets of rules",
+      "items": [
+       "NS safety regulations",
+       "Canada Labour Code, Part II",
+       "NS Human Rights Act"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "We covered the first one last week, so here's the short version. Since September first, twenty twenty five, provincially regulated workplaces in Nova Scotia need a written harassment prevention policy, and bullying is included in the definition of harassment."
+    },
+    {
+     "who": "host",
+     "text": "What does the policy have to say?"
+    },
+    {
+     "who": "guest",
+     "text": "A lot of it is about what happens after a complaint. How to report. A way to complain to someone other than the employer or supervisor. How complaints get investigated. Telling both people the result or the corrective action. Confidentiality. And a statement that there's no reprimand or reprisal against someone who complains in good faith.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "Policy must cover reporting, investigation, confidentiality and no reprisal for good faith complaints",
+      "source": "NS Workplace Health and Safety Regulations, Part 27",
+      "as_of": "Nov 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The employer also has to commit to investigating all complaints and taking appropriate corrective action. Employees have to be trained on the policy, and it has to be reviewed at least once every three years."
+    },
+    {
+     "who": "host",
+     "text": "Investigate all complaints. Not just the serious sounding ones."
+    },
+    {
+     "who": "guest",
+     "text": "All of them. That's the commitment the regulation asks for."
+    },
+    {
+     "who": "host",
+     "text": "Now federal workplaces. Who's covered?"
+    },
+    {
+     "who": "guest",
+     "text": "If you work for a bank, an airline, a railway or a trucking company that crosses provincial borders, a telecom company, or postal and courier services, you're likely federally regulated. That's the Canada Labour Code, Part Two, and the Work Place Harassment and Violence Prevention Regulations, in force since January first, twenty twenty one.",
+     "card": {
+      "type": "history",
+      "year": "2021",
+      "text": "Federal harassment and violence prevention rules take effect on January 1"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The federal definition covers any action, conduct or comment that could reasonably be expected to offend, humiliate, or cause physical or psychological harm. And the federal guidance says a single action or comment can be enough.",
+     "card": {
+      "type": "rule",
+      "title": "Federal workplaces",
+      "text": "Any action, conduct or comment reasonably expected to offend, humiliate or cause harm",
+      "source": "Canada Labour Code, Part II",
+      "as_of": "Nov 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the federal process has deadlines?"
+    },
+    {
+     "who": "guest",
+     "text": "Real ones. After someone gives notice, the employer has to contact them within seven days. Start trying to resolve it within forty five days. Give both people monthly updates. And finish the whole resolution process within one year.",
+     "card": {
+      "type": "list",
+      "title": "Federal timelines",
+      "items": [
+       "Contact within 7 days",
+       "Start resolving within 45 days",
+       "Monthly status updates",
+       "Finish within 1 year"
+      ],
+      "source": "SOR/2020-130"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "If it goes to an investigation, the investigator has to be trained, has to confirm there's no conflict of interest, and the report can't reveal who was involved. Employers also have to share information about medical, psychological or other support services in the area."
+    },
+    {
+     "who": "host",
+     "text": "Monthly updates. That alone would change a lot of workplaces."
+    },
+    {
+     "who": "guest",
+     "text": "It would. In my experience, the worst part of most complaints is the silence afterwards. People hear nothing for weeks and assume nothing is happening."
+    },
+    {
+     "who": "host",
+     "text": "Now the third one. Human rights."
+    },
+    {
+     "who": "guest",
+     "text": "Nova Scotia's Human Rights Act says no person shall harass an individual or group with respect to a prohibited ground of discrimination. Those include things like age, race, religion, sex, sexual orientation, gender identity, disability, family status, and more. And there's a separate ban on sexual harassment.",
+     "card": {
+      "type": "rule",
+      "title": "NS Human Rights Act",
+      "text": "No harassment based on a protected ground, like race, sex, disability or age",
+      "source": "NS Human Rights Act, s. 5",
+      "as_of": "Nov 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So bullying that targets who someone is, not just what they do, brings in another set of rules."
+    },
+    {
+     "who": "guest",
+     "text": "It does. The act describes harassment as a pattern of vexatious conduct or comments that the person knows, or should reasonably know, is unwelcome."
+    },
+    {
+     "who": "host",
+     "text": "And the deadline you teased?"
+    },
+    {
+     "who": "guest",
+     "text": "Complaints under the Human Rights Act generally have to be made within twelve months of the conduct, or within twelve months of the last incident if it's ongoing. There's a possible extension in exceptional circumstances. But people wait, hoping it'll stop, and twelve months goes fast.",
+     "card": {
+      "type": "stat",
+      "big": "12 months",
+      "label": "to file a Nova Scotia human rights complaint, from the last incident if ongoing",
+      "source": "NS Human Rights Act, s. 29"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The act also bans retaliating against someone because they complained, or because they gave evidence or helped with a complaint."
+    },
+    {
+     "who": "host",
+     "text": "And for the group chat situation, Nova Scotia has something a lot of provinces don't."
+    },
+    {
+     "who": "guest",
+     "text": "Right. The Intimate Images and Cyber protection Act. The province's CyberScan unit can help people dealing with cyberbullying, through advice, negotiation, mediation or restorative practices. Those services are voluntary. And people can also apply to the Supreme Court of Nova Scotia for a cyber protection order.",
+     "card": {
+      "type": "point",
+      "text": "NS CyberScan unit: help with cyberbullying, plus court protection orders"
+     }
+    },
+    {
+     "who": "host",
+     "text": "All of those pages are linked in the description. Rules vary, so check what applies to your workplace. This isn't legal advice."
+    }
+   ]
+  },
+  {
+   "heading": "What a manager should do first when someone reports bullying",
+   "visuals": [
+    "closed door",
+    "notebook and pen",
+    "two coffee mugs",
+    "meeting room",
+    "checklist",
+    "open door"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So, Grant. Someone closes your office door and says, I think I'm being bullied. What do you do first?"
+    },
+    {
+     "who": "guest",
+     "text": "First, you listen. Not fix, not defend, not explain why the other person is actually great once you get to know them. C C O H S says to treat all reports seriously, and deal with them promptly and confidentially.",
+     "card": {
+      "type": "list",
+      "title": "The first hour",
+      "items": [
+       "Listen, don't defend",
+       "Write down the facts",
+       "Make it safe now",
+       "Open the policy"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "I'd say something like, thank you for telling me. I know that wasn't easy. I'm going to take this seriously, and here's what happens next."
+    },
+    {
+     "who": "host",
+     "text": "Do you promise it'll be fixed?"
+    },
+    {
+     "who": "guest",
+     "text": "No. You promise a process, not an outcome. You can't promise what an investigation will find. You can promise it'll be looked at fairly, that it'll be kept as private as possible, and that they won't be punished for raising it."
+    },
+    {
+     "who": "host",
+     "text": "Second?"
+    },
+    {
+     "who": "guest",
+     "text": "Write it down. Facts. Dates, times, places, what was said or done, who saw it, any messages. Ask if they've kept their own notes or screenshots. And try not to make them tell the whole story five times to five different people.",
+     "card": {
+      "type": "list",
+      "title": "What to write down",
+      "items": [
+       "Date, time and place",
+       "What was said or done",
+       "Who saw it",
+       "Messages and screenshots"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Third?"
+    },
+    {
+     "who": "guest",
+     "text": "Make it safe right now, if it needs to be. Maybe that means changing who works which shift while you look into it. But this is where the mistake I mentioned at the top comes in."
+    },
+    {
+     "who": "host",
+     "text": "So what's the mistake almost every manager makes after a bullying complaint?"
+    },
+    {
+     "who": "guest",
+     "text": "They move the person who complained. They change her shift, take her off the good project, send her to another location. Because she's the one in your office, and she's the one who seems upset. It feels like the easy fix.",
+     "card": {
+      "type": "point",
+      "text": "Don't move the person who complained. It can look like punishment."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "But think about what the team sees. Somebody spoke up and lost their shifts. Nova Scotia's policy rules require a commitment of no reprimand or reprisal for a good faith complaint. The Human Rights Act bans retaliation. And the federal guidance treats retaliation as harassment in itself."
+    },
+    {
+     "who": "host",
+     "text": "So if you have to separate people?"
+    },
+    {
+     "who": "guest",
+     "text": "Ask the person who complained what would help, and try hard not to make them pay for it. If someone's schedule has to change while you look into it, think carefully about whose."
+    },
+    {
+     "who": "host",
+     "text": "Fourth?"
+    },
+    {
+     "who": "guest",
+     "text": "Open the policy and follow it, every step. If you're in Nova Scotia, your policy should already say how complaints get investigated and who else people can go to. If you don't have one, that's a problem to fix this week, not after the next complaint."
+    },
+    {
+     "who": "host",
+     "text": "And then the investigation."
+    },
+    {
+     "who": "guest",
+     "text": "Fairly. The person being accused deserves to be heard too, and to know what they're accused of. Talk to witnesses. Look at the messages. If you're too close to it, if you're friends with one of them, or if you're the one being complained about, get someone impartial. C C O H S mentions using an impartial third party if needed."
+    },
+    {
+     "who": "guest",
+     "text": "And remember Leymann's third phase, where management takes on the group's view of the target. Before you decide anything, ask yourself one question. Have I only heard one side, the louder one?",
+     "card": {
+      "type": "point",
+      "text": "Before deciding, ask: have I only heard the louder side?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Confidentiality. How much do you tell the team?"
+    },
+    {
+     "who": "guest",
+     "text": "As little as you can. Nova Scotia's rules say information about a complaint isn't disclosed, except where the law requires it, or it's needed to investigate or take corrective action. So no hallway updates. And definitely no hints in the group chat."
+    },
+    {
+     "who": "host",
+     "text": "And after it's done?"
+    },
+    {
+     "who": "guest",
+     "text": "Close the loop. Tell both people the result or the corrective action, the way your policy says. Then check in. A week later, a month later. Bullying that stops in front of you can carry on in quieter ways."
+    },
+    {
+     "who": "guest",
+     "text": "And support. Point people to your employee assistance program if you have one, their doctor, or someone they trust. Federal employers have to share information about support services nearby. Honestly, every employer should."
+    },
+    {
+     "who": "guest",
+     "text": "And if it ever feels like too much, in Canada you can call or text nine eight eight, any time of day or night.",
+     "card": {
+      "type": "point",
+      "text": "In Canada, call or text 9-8-8, any time"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. That's the playbook. Let's test it on some situations. And the third one is the one I think most managers would get wrong."
+    }
+   ]
+  },
+  {
+   "heading": "Four workplace bullying situations, and what a manager does",
+   "visuals": [
+    "hotel corridor",
+    "housekeeping cart",
+    "headset",
+    "break room",
+    "commercial kitchen",
+    "hotel lobby"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Grant, made up situations. Give me the first one."
+    },
+    {
+     "who": "guest",
+     "text": "Situation one. A hotel housekeeping team. Two senior room attendants decide the new hire is slow. They stop sharing carts, they leave her the worst rooms, and they talk about her in a language they know she doesn't speak. Nobody yells. Ever."
+    },
+    {
+     "who": "host",
+     "text": "That's peer bullying."
+    },
+    {
+     "who": "guest",
+     "text": "It is. And it's the kind managers miss, because the complaint you hear is that she's slow. The sign is a pattern of exclusion. So you check. Who's getting which rooms? Who's sharing supplies? You fix the system first, like assigning rooms fairly, and then you talk to the two seniors about the behaviour, privately and specifically.",
+     "card": {
+      "type": "list",
+      "title": "Peer bullying signs",
+      "items": [
+       "Worst tasks go to one person",
+       "Left out of help",
+       "Talked about, not to",
+       "A new hire stops asking"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Situation two."
+    },
+    {
+     "who": "guest",
+     "text": "A call centre. Someone made a mistake on a big account, and the team decided she's the reason their bonus got smaller. Now nobody sits with her at lunch. There are eye rolls when she speaks. Someone keeps a list of her errors and shares it around. And the team lead has started agreeing with them."
+    },
+    {
+     "who": "host",
+     "text": "That's mobbing."
+    },
+    {
+     "who": "guest",
+     "text": "That's Leymann's pattern almost exactly. A conflict over work, then punishment, then management takes on the group's view. The manager's job is to step out of that third phase. Separate the work problem from the treatment. Deal with the account mistake with her directly and fairly. And deal with the treatment as its own problem, under the policy.",
+     "card": {
+      "type": "point",
+      "text": "Fix the work problem. Treat the bullying as its own problem."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Situation three. The group chat, and the one you said most managers get wrong."
+    },
+    {
+     "who": "guest",
+     "text": "A restaurant kitchen has a group chat for shift swaps. Then someone starts a second chat without the dishwasher in it, and it's all memes about him. He finds out when someone shows him a screenshot."
+    },
+    {
+     "who": "host",
+     "text": "And the manager says, that's outside work, not my problem."
+    },
+    {
+     "who": "guest",
+     "text": "That's the mistake. If it's about a coworker, by coworkers, and it's spilling into how people treat him on shift, it's a work problem. The federal guidance lists cyberbullying as harassment. Nova Scotia's rules cover conduct, comments and actions in the workplace. Exactly where the line sits for an after hours chat depends on the facts and on your policy. But you can't just ignore it.",
+     "card": {
+      "type": "point",
+      "text": "Outside work isn't an answer when it's about a coworker"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "So you use the same playbook. Listen to him. Keep the screenshots he already has. Don't ask everyone to forward you the chat in a way that spreads it further. And follow the policy."
+    },
+    {
+     "who": "host",
+     "text": "Situation four."
+    },
+    {
+     "who": "guest",
+     "text": "The one that hurts. A manager realizes the complaint is about someone they like. Their best supervisor, the one who gets results. An employee says this supervisor criticizes her work in every meeting, only hers, in front of everyone, and gives her deadlines nobody else gets."
+    },
+    {
+     "who": "host",
+     "text": "Back to the cold open. Persistent criticism."
+    },
+    {
+     "who": "guest",
+     "text": "Right. And the supervisor will say, I'm just managing performance. Maybe that's partly true. So you use the test. Is this about the work, and would the same thing happen to anyone else? Is the feedback private and specific, or public and constant? Are her deadlines the same as everyone's? If it's only her, and it's only in public, that's not performance management anymore.",
+     "card": {
+      "type": "compare",
+      "left_title": "Managing performance",
+      "left": "Private, specific, same rules for all",
+      "right_title": "Possible bullying",
+      "right": "Public, constant, only one person"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And because you like the supervisor, this is exactly the case where you bring in someone impartial. You're not the right person to judge it."
+    },
+    {
+     "who": "host",
+     "text": "Is there a fifth? There always seems to be a fifth."
+    },
+    {
+     "who": "guest",
+     "text": "A short one. The customer. That survey this summer found harassment from customers, patients and students went up, to about thirty six percent of what people reported. It's still a workplace problem, and your job is to back your staff.",
+     "card": {
+      "type": "stat",
+      "big": "36.2%",
+      "label": "of harassment came from customers, patients or students in 2026, up from 30.7%",
+      "source": "Western University and CLC, July 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "In a hotel, that's the guest who picks on the same clerk every single visit. You don't make your clerk keep serving him with a smile. You step in, and you deal with the guest yourself."
+    },
+    {
+     "who": "host",
+     "text": "So in all five, the first moves are the same."
+    },
+    {
+     "who": "guest",
+     "text": "Listen, write it down, make it safe without punishing the person who spoke up, follow the policy, and investigate fairly. The situations change. The first hour doesn't."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five things to remember about workplace bullying",
+   "visuals": [
+    "notebook",
+    "sticky notes",
+    "checklist",
+    "sunrise"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's recap. Grant, five things."
+    },
+    {
+     "who": "guest",
+     "text": "One. Bullying is words or actions that hurt or isolate someone at work, usually as a pattern. Fair feedback and reasonable management aren't bullying. Two. It doesn't need a boss. Coworkers, groups, customers and the group chat all count.",
+     "card": {
+      "type": "list",
+      "title": "Remember",
+      "items": [
+       "A pattern, not fair feedback",
+       "Peers and groups count",
+       "Know your three rule sets",
+       "Never punish the reporter"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Three. In Nova Scotia, know your workplace harassment policy, the federal rules if you're federally regulated, and the Human Rights Act if it's about who someone is. Human rights complaints generally have a twelve month window."
+    },
+    {
+     "who": "guest",
+     "text": "Four. In the first hour, listen, write it down, and make it safe without moving the person who complained. Five. Investigate fairly, and watch for Leymann's trap, where management takes on the group's view."
+    },
+    {
+     "who": "host",
+     "text": "And if you're the one being bullied?"
+    },
+    {
+     "who": "guest",
+     "text": "Keep a factual record. Save the messages. Report it to the person your policy names, which in Nova Scotia includes someone other than your boss. And please talk to someone. You don't have to carry it alone."
+    },
+    {
+     "who": "host",
+     "text": "Great list. Thanks, Grant."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks for having me, Eric."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "sunset",
+    "city lights night",
+    "ocean horizon",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's the Staffkin Podcast for this week. Every study and rule we mentioned is linked in the description."
+    },
+    {
+     "who": "host",
+     "text": "Next week, work stress. Where it comes from, the early signs, and what actually helps. If this episode helped, share it with someone who manages people. Try Staffkin free at staffkin dot com. See you next week."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Western News (July 14, 2026): national survey on harassment and violence at work, with the Canadian Labour Congress",
+   "url": "https://news.westernu.ca/2026/07/harassment-violence-work-survey/"
+  },
+  {
+   "label": "CCOHS: Bullying in the workplace",
+   "url": "https://www.ccohs.ca/oshanswers/psychosocial/bullying.html"
+  },
+  {
+   "label": "CCOHS: Internet harassment or cyberbullying",
+   "url": "https://www.ccohs.ca/oshanswers/psychosocial/cyberbullying.html"
+  },
+  {
+   "label": "Nova Scotia Workplace Health and Safety Regulations, Part 27: Harassment in the Workplace",
+   "url": "https://novascotia.ca/just/regulations/regs/ohsworkplace.htm"
+  },
+  {
+   "label": "Government of Nova Scotia (Aug 12, 2025): New workplace harassment regulations effective Sept 1",
+   "url": "https://news.novascotia.ca/en/2025/08/12/new-workplace-harassment-regulations-effective-september-1"
+  },
+  {
+   "label": "Work Place Harassment and Violence Prevention Regulations (SOR/2020-130)",
+   "url": "https://laws.justice.gc.ca/eng/regulations/SOR-2020-130/FullText.html"
+  },
+  {
+   "label": "Government of Canada: Requirements to prevent harassment and violence in federally regulated workplaces",
+   "url": "https://www.canada.ca/en/employment-social-development/programs/workplace-health-safety/harassment-violence-prevention.html"
+  },
+  {
+   "label": "Labour Program interpretation IPG-104: Work place harassment and violence prevention",
+   "url": "https://www.canada.ca/en/employment-social-development/programs/laws-regulations/labour/interpretations-policies/104-harassment-violence-prevention.html"
+  },
+  {
+   "label": "Government of Canada: List of federally regulated industries and workplaces",
+   "url": "https://www.canada.ca/en/services/jobs/workplace/federally-regulated-industries.html"
+  },
+  {
+   "label": "Nova Scotia Human Rights Act (ss. 3, 5, 11, 29)",
+   "url": "https://www.nslegislature.ca/sites/default/files/legc/statutes%20HTML/human%20rights.htm"
+  },
+  {
+   "label": "Nova Scotia Human Rights Commission: For employers",
+   "url": "https://humanrights.novascotia.ca/node/2234"
+  },
+  {
+   "label": "Government of Nova Scotia: CyberScan, intimate images and cyber-protection",
+   "url": "https://novascotia.ca/cyberscan/"
+  },
+  {
+   "label": "Leymann (1990), Mobbing and psychological terror at workplaces, Violence and Victims (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2278952/"
+  },
+  {
+   "label": "Leymann (1990) abstract, phases of mobbing (NCJRS)",
+   "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/mobbing-and-psychological-terror-workplaces"
+  },
+  {
+   "label": "Heinz Leymann (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Heinz_Leymann"
+  },
+  {
+   "label": "OSHwiki (EU-OSHA): Harassment at work, definitions and Einarsen's criteria",
+   "url": "https://oshwiki.osha.europa.eu/lt/themes/harassment-work"
+  },
+  {
+   "label": "Bergen Bullying Research Group: Negative Acts Questionnaire",
+   "url": "https://www.uib.no/en/rg/bbrg/44045/naq"
+  },
+  {
+   "label": "Bergen Bullying Research Group: NAQ-R validated (Einarsen, Hoel and Notelaers, Work & Stress)",
+   "url": "https://www.uib.no/en/rg/bbrg/44806/naq-validated-new-paper"
+  },
+  {
+   "label": "Nielsen, Matthiesen and Einarsen (2010), prevalence of workplace bullying meta-analysis, JOOP 83(4)",
+   "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_923943841"
+  },
+  {
+   "label": "Nielsen and Einarsen (2012), Outcomes of exposure to workplace bullying, Work & Stress",
+   "url": "https://stami.no/publikasjon/outcomes-of-exposure-to-workplace-bullying-a-meta-analytical-review/"
+  },
+  {
+   "label": "Nielsen et al. (2024), Witnessing workplace bullying, Aggression and Violent Behavior",
+   "url": "https://stami.no/publikasjon/witnessing-workplace-bullying-a-systematic-review-and-meta-analysis-of-individual-health-and-well-being-outcomes/"
+  },
+  {
+   "label": "ILO (2022): first global survey on violence and harassment at work",
+   "url": "https://www.ilo.org/resource/news/violence-and-harassment-work-has-affected-more-one-five-people"
+  },
+  {
+   "label": "Global News (Nov 23, 2026): N.S. reaches new tentative deal with school support workers",
+   "url": "https://globalnews.ca/news/12162244/nova-scotia-cupe-new-tentative-deal-school-support-workers/"
+  },
+  {
+   "label": "Global News (Nov 27, 2026): Nova Scotia school support workers ratify new deal",
+   "url": "https://globalnews.ca/news/12168644/nova-scotia-school-support-workers-ratify-new-deal/"
+  },
+  {
+   "label": "CTV News Atlantic (Nov 27, 2026): school support workers ratify new tentative agreement",
+   "url": "https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotia-school-support-workers-ratify-new-tentative-agreement/"
+  },
+  {
+   "label": "HR Law Canada (Nov 27, 2026): ruling blocks fired airline worker's human rights complaint",
+   "url": "https://hrlawcanada.com/2026/11/arbitration-ruling-blocks-fired-air-canada-workers-human-rights-complaint/"
+  },
+  {
+   "label": "9-8-8 Suicide Crisis Helpline: About",
+   "url": "https://988.ca/about"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The workplace bully usually isn't the boss",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    2
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "In a 2026 Canadian survey, coworkers were behind about a third of reported harassment. Customers, even more.\n#workplacebullying #management #workplace"
+  },
+  {
+   "title": "Bullying or tough management? The real line",
+   "from": [
+    3,
+    5
+   ],
+   "to": [
+    3,
+    9
+   ],
+   "hook": "You vs Problem",
+   "caption": "Is it about the work, and would it happen to anyone else on the team?\n#workplacebullying #manager #leadership"
+  },
+  {
+   "title": "Someone says they're bullied. Do this first.",
+   "from": [
+    7,
+    0
+   ],
+   "to": [
+    7,
+    4
+   ],
+   "hook": "Fast Reward",
+   "caption": "Listen first. Promise a fair process, not an outcome.\n#workplacebullying #managertips #smallbusiness"
+  },
+  {
+   "title": "The mistake managers make after a complaint",
+   "from": [
+    7,
+    9
+   ],
+   "to": [
+    7,
+    13
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "Moving the person who complained can look like punishment to the whole team.\n#workplacebullying #hr #management"
+  },
+  {
+   "title": "The second group chat problem",
+   "from": [
+    8,
+    8
+   ],
+   "to": [
+    8,
+    11
+   ],
+   "hook": "You vs Problem",
+   "caption": "Outside work isn't an answer when the chat is about a coworker.\n#cyberbullying #workplace #manager"
+  }
+ ]
+}

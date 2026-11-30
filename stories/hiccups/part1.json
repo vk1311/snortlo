@@ -1,0 +1,229 @@
+{
+ "channel": "Snortlo",
+ "series": "Lo Explains #15",
+ "format": "concept",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "hook": {
+  "pillars": "headline text NOT YOUR|THROAT + recordscratch + shake",
+  "formula": "Unexpected Truth"
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/003068.htm",
+  "https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups",
+  "https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BESTIE",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "NOT YOUR|THROAT",
+    "bg1": "#FFE9E6",
+    "bg2": "#D9534F"
+   },
+   "text": "Most people think a hiccup comes from your throat. It doesn't. It starts way lower.",
+   "sfx": "recordscratch",
+   "meme": "shake"
+  },
+  {
+   "set": "kitchen",
+   "text": "I just finished a giant bowl of spicy noodles. Life is good. And then. Hic.",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "eat",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   }
+  },
+  {
+   "set": "kitchen",
+   "text": "Here's what's going on. Under your lungs sits a big flat muscle called the diaphragm.",
+   "sfx": "whoosh",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "flat",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "cards": [
+    "LUNGS"
+   ]
+  },
+  {
+   "set": "kitchen",
+   "text": "Every breath, it pulls down nice and smooth, and air flows in.",
+   "sfx": "tick",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "closed",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "text": "A hiccup is that muscle twitching on its own. A tiny spasm nobody asked for.",
+   "sfx": "slidedown",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "meme": "shake"
+  },
+  {
+   "set": "kitchen",
+   "text": "Right after, your vocal cords snap shut. That snap is the hic.",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "wavy"
+     }
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "text": "So the sound isn't the hiccup. It's your vocal cords slamming the door on it.",
+   "sfx": "ding",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "68 YEARS|OF HICCUPS",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8A33D"
+   },
+   "text": "Now the wild part. In nineteen twenty two, a farmer named Charles Osborne started hiccuping.",
+   "sfx": "busted",
+   "meme": "slowzoom",
+   "slow": true
+  },
+  {
+   "set": "kitchen",
+   "text": "He was lifting a hog. He fell over. And he hiccuped. Until nineteen ninety.",
+   "sfx": "gasp",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "20 TO 40|EVERY MINUTE",
+    "bg1": "#E6F4FF",
+    "bg2": "#3C7DD9"
+   },
+   "text": "Sixty eight years. Twenty to forty hiccups a minute. About four hundred thirty million in total.",
+   "sfx": "vineboom"
+  },
+  {
+   "set": "kitchen",
+   "text": "Then one morning, they just stopped. Nobody knows why.",
+   "sfx": "crickets",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "text": "My hiccups lasted four minutes. I'm telling everyone it was nearly a record.",
+   "sfx": "bruh",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "pause": 0.7,
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   }
+  }
+ ]
+}

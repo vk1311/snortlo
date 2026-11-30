@@ -1,0 +1,218 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "friends",
+ "series": "Lo vs Life #92",
+ "hook": {
+  "pillars": "caption text + voiced line + pop + Lo bouncing in",
+  "formula": "n/a (meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BOYS",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Concert on Friday! Who's in?",
+   "speaker": "me",
+   "pause": 0.6,
+   "top_text": "Me and the boys at 20:",
+   "set": "street",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "co1",
+     "x": 620,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 860,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Let's go!",
+   "speaker": "co1",
+   "voice": "am_adam",
+   "pause": 0.5,
+   "top_text": "The boys, instantly:",
+   "set": "street",
+   "sfx": "airhorn",
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 620,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "co2",
+     "x": 860,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "12 YEARS|LATER",
+    "bg1": "#E8E1F7",
+    "bg2": "#9C8BC4"
+   },
+   "text": "",
+   "hold": 1.4,
+   "top_text": "12 years later:",
+   "sfx": "phonk"
+  },
+  {
+   "text": "Concert on Friday?",
+   "speaker": "me",
+   "pause": 0.5,
+   "top_text": "Me, same group chat, age 32:",
+   "set": "bedroom",
+   "state": {
+    "phone": true
+   },
+   "sfx": "textbuzz",
+   "cast": [
+    {
+     "who": "me",
+     "x": 500,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "smile"
+     },
+     "hold": "paper"
+    }
+   ]
+  },
+  {
+   "text": "Is it seated?",
+   "speaker": "co1",
+   "voice": "am_adam",
+   "pause": 0.4,
+   "top_text": "The boys:",
+   "set": "living",
+   "sfx": "hmm",
+   "cast": [
+    {
+     "who": "co1",
+     "x": 200,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "co2",
+     "x": 470,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ]
+  },
+  {
+   "text": "What time does it end? Is there parking?",
+   "speaker": "co2",
+   "voice": "bm_daniel",
+   "pause": 0.5,
+   "top_text": "",
+   "set": "living",
+   "sfx": "tick",
+   "cast": [
+    {
+     "who": "co1",
+     "x": 200,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 470,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "WE WATCHED|THE LIVESTREAM",
+    "bg1": "#FFE3E3",
+    "bg2": "#D9534F"
+   },
+   "text": "",
+   "hold": 2.2,
+   "top_text": "Friday night:",
+   "sfx": "bruh",
+   "meme": "slowzoom"
+  }
+ ]
+}

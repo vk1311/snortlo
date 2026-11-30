@@ -1,0 +1,14 @@
+{
+ "day": "20260520",
+ "start": 13981.5,
+ "end": 13998.0,
+ "tail": 0.8,
+ "top_text": "My family finally agreeing to vote on|who's hosting Christmas this year:",
+ "sfx": [
+  {"at_word": "rise", "name": "hmm", "delay": 0.3, "gain": 0.8},
+  {"at_word": "risen", "name": "ding", "delay": 0.1, "gain": 0.8},
+  {"at_word": "postponed", "name": "sadtrombone", "delay": 0.4}
+ ],
+ "hold_end": 2.0,
+ "end_on_word": "postponed"
+}
