@@ -665,3 +665,15 @@ YouTube uploads today (Snortlo): 5 (Lo Explains, meme B, story, Congress, meme A
 | Dec 8-10 12:00 | Waypoint ep 5 Shorts 1-3 (39/37/39 s; hooks: payding + Unexpected Truth, pop + Unexpected Truth, riser + You vs Problem) | wp-wp05-ns-short-term-rental-squeeze-short1..3.mp4 | Waypoint Software YouTube | cmx4bejrm0098o26r34p4km8n, cmx4bejs40099o26reo6xulug, cmx4bejso009ao26r1r29tf9g |
 
 YouTube uploads today (Snortlo): 5 (meme A, story, Congress, meme B, meme C). Instagram: 3 (meme A, story, meme B). TikTok skipped (no TIKTOK_APPROVED). Tuesday: Waypoint ep 5 made and scheduled; no podcast, no Lo Explains, no deferred episodes. Waypoint YouTube Dec 7 = ep 5 (10:00) + ep 4 Short 3 (12:00) = 2; Dec 8-10 = 1/day. Voices: Kaggle OK first try (203 lines, 618 s). Photo review: 3 renders, 11 blocked; a 4th render fixed number cards that ran off the edge. Housekeeping: nothing older than 8 days by schedule-log dates (no Nov 22 run). Sit-Down List: nothing tonight.
+
+## Tue 2026-12-01 (chat: Vatsal approved two Nov 29 proposals)
+- Experiments now score on views AND % watched (engine/pick.py: log(1+views) x sqrt(% watched/100), % capped at 150). Effect on picks: story titles now favour emoji_end (4.24 vs all_lowercase 3.86), short memes lead long (6.89 vs 5.93), teacher_class edges x_years_later.
+- Waypoint explainer Shorts also go to the Waypoint Facebook page (cmtwylfww0001mk7rtvmsaclc):
+| Date (12:00 AST unless noted) | Short | Postiz ID |
+|---|---|---|
+| Dec 1-3 | ep 3 shorts 1-3 | cmx4nry1x009fo26rdyar0d5i, cmx4nry2d009go26ri5wfw490, cmx4nry2v009ho26r4nmaa2ab |
+| Dec 4 15:00 | ep 2 short 1 (backfill; 12:00 has the approved Berwick post) | cmx4nry3s009io26runc76usq |
+| Dec 5-7 | ep 4 shorts 1-3 | cmx4nry49009jo26r6v2qiwie, cmx4nry4n009ko26rowilbo2i, cmx4nry4z009lo26rvdzr7vto |
+| Dec 8-10 | ep 5 shorts 1-3 | cmx4nry59009mo26ryw0dprty, cmx4nry5l009no26rrcx1302r, cmx4nry5w009oo26ru7qr6k1k |
+| Dec 11-12 | ep 2 shorts 2-3 (backfill) | cmx4nry68009po26rhx8n52m9, cmx4nry6u009qo26r2pvvs4e3 |
+Ep 1 Shorts not posted to Facebook: their files were already deleted by housekeeping.
