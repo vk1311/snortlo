@@ -27,13 +27,20 @@ def overrides(series, day=None):
 def metric(series): return ARMS.get("metric_by_series", {}).get(series, ARMS["metric"])
 
 def scored_rows(series):
+    """Score per video = log(1 + views) x sqrt(% watched / 100) (Vatsal approved Dec 1, 2026: judge on views AND
+    how much people watch). % watched is capped at 150 (short memes loop past 100%) and the square root keeps
+    retention from swamping views. Videos with no retention yet get the series' average, so they're neither
+    punished nor boosted."""
     if not os.path.exists(LOG): return []
-    out = []
+    raw = []
     for r in csv.DictReader(open(LOG)):
         v = r.get(metric(series)) or ""
         if r["series"] == series and v.strip():
-            out.append((json.loads(r["variants"] or "{}"), math.log1p(float(v))))
-    return out
+            pct = (r.get("avg_view_pct") or "").strip()
+            raw.append((json.loads(r["variants"] or "{}"), float(v), min(float(pct), 150.0) if pct else None))
+    known = [p for _, _, p in raw if p is not None]
+    avg = sum(known) / len(known) if known else 100.0
+    return [(var, math.log1p(v) * math.sqrt((p if p is not None else avg) / 100.0)) for var, v, p in raw]
 
 def stats(series):
     rows = scored_rows(series); table = {}
@@ -45,7 +52,7 @@ def stats(series):
     return table
 
 def retention_stats(series):
-    """Report only (does NOT drive picks): average % of each video watched per arm, from YouTube Analytics."""
+    """Report column: average % of each video watched per arm, from YouTube Analytics."""
     if not os.path.exists(LOG): return {}
     rows = [(json.loads(r["variants"] or "{}"), float(r["avg_view_pct"])) for r in csv.DictReader(open(LOG))
             if r["series"] == series and (r.get("avg_view_pct") or "").strip()]
@@ -70,8 +77,8 @@ def pick(series, day=None):
     return choice
 
 def report():
-    lines = [f"# Snortlo experiment scoreboard", f"_updated {dt.date.today()} · score = average log(1 + {ARMS['metric']}) on YouTube, higher is better_",
-             "_ret = average % of the video watched (YouTube Analytics, lifetime). Shown for information only: picks still use the score above._", ""]
+    lines = [f"# Snortlo experiment scoreboard", f"_updated {dt.date.today()} · score = average of log(1 + {ARMS['metric']}) x sqrt(% watched / 100) on YouTube (views AND watching, since Dec 1, 2026), higher is better_",
+             "_ret = average % of the video watched (YouTube Analytics, lifetime; capped at 150% in the score). Videos without retention yet use the series average._", ""]
     names = {"story": "stories", "meme": "memes", "sleep": f"sleep stories (Fridays; score uses {metric('sleep')})"}
     for series in [x for x in names if x in ARMS]:
         lines += [f"## {names[series]}", ""]

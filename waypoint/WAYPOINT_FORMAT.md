@@ -1,12 +1,15 @@
 # Waypoint YouTube explainers: format
 
 Approved by Vatsal on Nov 12, 2026. Made on Tuesday and Thursday nights by the "All channels nightly" run, posted on
-the **Waypoint Software YouTube channel only**, Mondays and Fridays at 10:00 Halifax. Topics: waypoint/TOPICS.md.
+the **Waypoint Software YouTube channel only**, Mondays and Fridays at 10:00 Halifax. **Since Dec 1, 2026 (Vatsal approved) the 3 Shorts of each
+episode ALSO go to the Waypoint Facebook page** (cmtwylfww0001mk7rtvmsaclc, post_type post), same day and slot as the YouTube Short (12:00; 15:00 if 12:00 is taken),
+same caption + "Full video on our YouTube channel: Waypoint Software". Full episodes stay YouTube only; Waypoint Instagram/Threads still need his OK. Topics: waypoint/TOPICS.md.
 
 ## Feedback from Vatsal
 (Chat sessions write his feedback on aired episodes here, newest first. It wins over everything below.)
 
-- (none yet; episode 1 airs Mon Nov 23, 2026)
+- Dec 1, 2026: post the explainer Shorts to Waypoint's Facebook page too (the first 5 got 0 YouTube views in their first days).
+- (episode 1 aired Mon Nov 23, 2026)
 
 ## What it is
 - Waypoint Software's channel: conventional founder content about business basics and how to start a business. The
