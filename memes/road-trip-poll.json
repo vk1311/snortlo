@@ -1,0 +1,102 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "friends",
+ "series": "Lo vs Life #94",
+ "hook": {
+  "pillars": "caption text + whoosh + Lo and friend running in",
+  "formula": "n/a (meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR GROUP CHAT",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.0,
+   "top_text": "Me and my friends at 19:|\"Road trip! Leaving in 10 minutes!\"",
+   "set": "street",
+   "sfx": "whoosh",
+   "cast": [
+    {
+     "who": "me",
+     "x": 120,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "wide",
+      "mouth": "grin"
+     },
+     "to": 520,
+     "act": "bounce"
+    },
+    {
+     "who": "co1",
+     "x": 0,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "to": 300,
+     "act": "bounce"
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "12 YEARS|LATER",
+    "bg1": "#E8E1F7",
+    "bg2": "#9C8BC4"
+   },
+   "text": "",
+   "hold": 1.2,
+   "top_text": "12 years later, same friends:",
+   "sfx": "phonk"
+  },
+  {
+   "text": "",
+   "hold": 1.8,
+   "top_text": "Planning one road trip:|a poll, 41 messages, 3 months",
+   "set": "bedroom",
+   "state": {
+    "phone": true
+   },
+   "sfx": "textbuzz",
+   "cast": [
+    {
+     "who": "me",
+     "x": 500,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "hold": "paper"
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "EARLIEST DATE|EVERYONE'S FREE:|AUGUST 2029",
+    "bg1": "#FFE3E3",
+    "bg2": "#D9534F"
+   },
+   "text": "",
+   "hold": 2.4,
+   "top_text": "The poll results:",
+   "sfx": "bruh",
+   "meme": "slowzoom"
+  }
+ ]
+}

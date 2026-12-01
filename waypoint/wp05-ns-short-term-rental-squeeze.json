@@ -1,0 +1,673 @@
+{
+ "brand": "waypoint",
+ "format": "waypoint-explainer",
+ "episode": 5,
+ "slug": "wp05-ns-short-term-rental-squeeze",
+ "air_date": "2026-12-07",
+ "topic": 5,
+ "title": "The Squeeze on Nova Scotia's Airbnb Hosts (It's Not the Fines)",
+ "card_title": "The squeeze on Nova Scotia's Airbnb hosts",
+ "thumb_title": "THE HOST SQUEEZE",
+ "hook": {
+  "pillars": "headline card 'Same rental. Same money. Three times the taxable profit.' + tick on the opening photo zoom + slow zoom",
+  "formula": "Unexpected Truth ('Two hosts can earn the exact same money from the exact same condo, and one of them can end up paying tax on almost three times the profit')"
+ },
+ "hook_sfx": "tick",
+ "description": "Nova Scotia's short-term rental hosts are being squeezed from three sides: the provincial registry, municipal zoning like Halifax's primary-residence rule, and a federal tax rule that denies expense deductions for non-compliant rentals. We look at why governments want these homes back (Statistics Canada and CMHC numbers), what the rules actually require as of December 2026, the CRA's own example of how taxable profit can nearly triple, who's staying and who's leaving, the non-resident deed transfer tax, and five things careful hosts do now.\nGeneral information as of December 2026. This isn't legal or tax advice.\nwaypointns.ca",
+ "tags": [
+  "nova scotia short term rental rules",
+  "airbnb nova scotia",
+  "halifax airbnb rules",
+  "short term rental tax deduction canada",
+  "non-compliant short term rental cra",
+  "short-term rentals registration act",
+  "nova scotia housing",
+  "deed transfer tax nova scotia",
+  "airbnb host canada",
+  "small business canada",
+  "waypoint software"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open: same rental, triple the profit",
+   "visuals": [
+    "lighthouse",
+    "cottage porch",
+    "harbour",
+    "calculator",
+    "front door",
+    "made bed"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's an unexpected truth about short term rentals. Two hosts can earn the exact same money from the exact same condo, and one of them can end up paying tax on almost three times the profit.",
+     "card": {
+      "type": "point",
+      "text": "Same rental. Same money. Three times the taxable profit."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's not a scare story. It's the Canada Revenue Agency's own example, and the only difference between the two hosts is whether the rental follows the local rules.",
+     "card": {
+      "type": "stat",
+      "big": "$15,000 vs $44,753",
+      "label": "Taxable profit: compliant all year vs non-compliant for about half the year (CRA example)",
+      "source": "Canada Revenue Agency, Jan 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Over the last few years, Nova Scotia's short term rental hosts got squeezed from three directions at once. The province, the municipality, and Ottawa each added a layer. Most hosts know about one of them. The one that hits hardest is usually the one people notice last."
+    },
+    {
+     "who": "host",
+     "text": "By the end, you'll know how the real math changes, who's quietly leaving the business, and what careful hosts are doing now."
+    },
+    {
+     "who": "host",
+     "text": "Quick note. This is general information as of December twenty twenty six. This isn't legal or tax advice. Rules change, so check with your municipality and an accountant."
+    }
+   ]
+  },
+  {
+   "heading": "What actually changed, and when?",
+   "visuals": [
+    "padlock",
+    "front door",
+    "brick row houses",
+    "harbour buoy",
+    "apartment building",
+    "ledger book"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So what changed? Picture three locks on the same door. The province holds one. Your municipality holds one. And the federal government holds the third.",
+     "card": {
+      "type": "list",
+      "title": "Three layers of rules",
+      "items": [
+       "Province: register every year",
+       "Municipality: is it allowed here?",
+       "Ottawa: your tax deductions"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "The provincial lock came first. Nova Scotia's registry started in April twenty twenty. In April twenty twenty three, hosts renting out their own primary residence had to register too.",
+     "card": {
+      "type": "history",
+      "year": "2023",
+      "text": "Primary residences added to Nova Scotia's registry; tougher fees and fines proposed"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That fall, the province announced higher fees and bigger fines. The housing minister at the time, John Lohr, said, \"We want more of these properties used for the long term housing our communities desperately need.\""
+    },
+    {
+     "who": "host",
+     "text": "By September twenty twenty four, the old Tourist Accommodations Registration Act had become the Short term Rentals Registration Act, run by the housing side of government instead of tourism."
+    },
+    {
+     "who": "host",
+     "text": "The municipal lock is about location. In Halifax, since September twenty twenty three, you can only rent out a whole home in a residential zone if it's your primary residence. In commercial and mixed use zones, that rule doesn't apply.",
+     "card": {
+      "type": "rule",
+      "title": "Halifax",
+      "text": "Residential zones: whole-home short-term rentals only in the host's primary residence",
+      "source": "Halifax Regional Municipality",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the federal lock is the sneaky one. Since January twenty twenty four, if your rental breaks the provincial or municipal rules, you can lose your income tax deductions. Not a fine. Your deductions."
+    },
+    {
+     "who": "host",
+     "text": "We'll get to exactly how that works, because it's the part school never prepares you for. But first, why is everyone squeezing at the same time?"
+    }
+   ]
+  },
+  {
+   "heading": "Why governments want these homes back",
+   "visuals": [
+    "apartment building",
+    "construction crane",
+    "row houses",
+    "Halifax skyline",
+    "empty bedroom",
+    "porch light"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Start with the housing side, because it's the reason behind all three locks.",
+     "card": {
+      "type": "point",
+      "text": "Why is everyone squeezing at once?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Statistics Canada counted ten thousand eight hundred seventy five short term rentals in Nova Scotia in twenty twenty three. About two thousand nine hundred eighty seven of them were what it calls potential long term dwellings. Whole units, rented often enough that they could be someone's year round home.",
+     "card": {
+      "type": "stat",
+      "big": "2,987",
+      "label": "Nova Scotia short-term rentals that could be long-term homes, 2023",
+      "source": "Statistics Canada, Jul 2024"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Meanwhile, C M H C says Halifax's rental vacancy rate is about two point seven percent. For units renting at one thousand three hundred forty nine dollars or less, it's zero point seven percent. Almost nothing open at the cheap end.",
+     "card": {
+      "type": "stat",
+      "big": "0.7%",
+      "label": "Halifax vacancy rate for units at $1,349 or less",
+      "source": "CMHC via Global News, Jun 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So Ottawa put money behind it. The federal government set aside fifty million dollars over three years for a Short Term Rental Enforcement Fund. To even qualify, a community had to already limit short term rentals to people's primary residences.",
+     "card": {
+      "type": "stat",
+      "big": "$50 million",
+      "label": "Federal Short-Term Rental Enforcement Fund, over 3 years",
+      "source": "Housing, Infrastructure and Communities Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Halifax qualified. In twenty twenty five, the city got three hundred thousand dollars from that fund toward a two year team of seven people working only on short term rentals. Before that, three bylaw officers covered the whole municipality, and a program manager told C B C that enforcement wasn't effective."
+    },
+    {
+     "who": "host",
+     "text": "Now the other side, because it matters. Those two thousand nine hundred eighty seven homes are about zero point six seven percent of the province's housing. A study for the province projected a shortfall of forty one thousand two hundred homes by twenty twenty seven. The Coast worked out that converting every single one of those rentals would cover a little over seven percent of that gap.",
+     "card": {
+      "type": "compare",
+      "left_title": "Rentals that could be homes (2023)",
+      "left": "2,987",
+      "right_title": "Projected NS housing shortfall by 2027",
+      "right": "41,200"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Even the minister was careful about it. When the new fees were announced, he said, \"We recognize that it won't be many, but I will say every unit counts.\""
+    },
+    {
+     "who": "host",
+     "text": "So it's real pressure, and a partial fix. Both things are true. Here's what that pressure looks like when it lands on a host."
+    }
+   ]
+  },
+  {
+   "heading": "What a host has to do now",
+   "visuals": [
+    "binder",
+    "rubber stamp",
+    "file folder",
+    "beach cottage",
+    "rocking chair",
+    "condo building"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In school, regulation is a line on a graph. A rule raises the cost of doing business, and some sellers drop out. On the ground in Nova Scotia, it's a checklist.",
+     "card": {
+      "type": "point",
+      "text": "What school teaches: rules raise costs, and some sellers drop out"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Every short term rental of twenty eight days or less has to be registered with the province before it operates, and renewed by April first every year. Each civic address gets its own number, and you need that number to advertise on platforms like Airbnb.",
+     "card": {
+      "type": "list",
+      "title": "Nova Scotia registry",
+      "items": [
+       "28 days or less: register",
+       "Renew by April 1",
+       "One number per address",
+       "Needed to list on platforms"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "The yearly registration tax depends on what you are. A primary residence is fifty dollars. A commercial rental in Halifax, Dartmouth, Bedford and a few nearby communities is two thousand dollars. Most other places are five hundred, and five small towns are two hundred forty.",
+     "card": {
+      "type": "list",
+      "title": "Registration tax, per year",
+      "items": [
+       "Primary residence: $50",
+       "Commercial, HRM core: $2,000",
+       "Commercial, most areas: $500",
+       "Commercial, 5 small towns: $240"
+      ],
+      "source": "NS Short-term Rentals Registration Regulations"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Not registering can bring a fine of one thousand up to one hundred thousand dollars. And since December twenty twenty five, the province can also issue administrative penalties. Two thousand dollars the first time, four thousand the second, eight thousand after that.",
+     "card": {
+      "type": "stat",
+      "big": "$2,000 / $4,000 / $8,000",
+      "label": "NS administrative penalties: 1st, 2nd, 3rd+ offence (since Dec 1, 2025)",
+      "source": "N.S. Reg. 269/2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That December change did two other quiet things. You now pay the full yearly tax even if you only operate for part of the year. And a commercial host has to own the unit, or it has to be a condo unit with written consent from the condo board. Renting an ordinary apartment just to run it as a nightly rental gets much harder."
+    },
+    {
+     "who": "host",
+     "text": "There's a limit for the cottage crowd too. A personal vacation home can only be rented a total of one hundred fifty days a year, and the rules expect it to be the owner's only home of that kind."
+    },
+    {
+     "who": "host",
+     "text": "Halifax's rural areas got their own version in June twenty twenty five. In places like the Eastern Shore, Lawrencetown and Fall River, each lot can have one short term rental where the owner doesn't live."
+    },
+    {
+     "who": "host",
+     "text": "So did the rules actually work? In Halifax, the listings tell part of the story. The data firm AirDNA counted two thousand four hundred eighteen active Airbnb listings in Halifax in September twenty twenty three.",
+     "card": {
+      "type": "stat",
+      "big": "2,418 to 1,218",
+      "label": "Active Airbnb listings in Halifax, Sep 2023 vs May 2025 (AirDNA)",
+      "source": "CBC News, May 28, 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "By late May twenty twenty five, it counted one thousand two hundred eighteen. Roughly half gone in under two years."
+    },
+    {
+     "who": "host",
+     "text": "But a city planner told C B C it was still too early to say whether any of those became long term homes. Fewer listings doesn't automatically mean more apartments. That's the honest answer, and it's why both sides keep arguing about it."
+    },
+    {
+     "who": "host",
+     "text": "And here's the thing. For a lot of hosts, the fine isn't what changes the business. The tax return is. There's one formula on a C R A page that can turn a decent year into a bad one."
+    }
+   ]
+  },
+  {
+   "heading": "A quick word from Waypoint (that's us)",
+   "promo": true,
+   "visuals": [
+    "apple orchard",
+    "closed laptop",
+    "spiral notebook",
+    "coffee mug"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick break before that formula. This channel is made by Waypoint Software, in Kentville, Nova Scotia. We build websites for small service businesses across Atlantic Canada, along with the booking, quoting and invoicing tools behind them.",
+     "card": {
+      "type": "point",
+      "text": "A quick word from Waypoint (that's us)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "We start from how your week already runs, then build the software to match, so the calendar, the quote and the bill stop being three separate chores. If that sounds like your business, have a look at waypointns dot ca. Right. Back to that formula."
+    }
+   ]
+  },
+  {
+   "heading": "The tax math school doesn't teach",
+   "visuals": [
+    "calculator",
+    "ledger book",
+    "pencil",
+    "magnifying glass",
+    "filing cabinet",
+    "desk lamp"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In school, profit is simple. Revenue minus expenses. You pay tax on what's left, and the gap between the two is your margin.",
+     "card": {
+      "type": "point",
+      "text": "What school teaches: profit = revenue minus expenses"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's what school doesn't teach. For a short term rental that breaks the local rules, the C R A says some or all of those expenses simply stop counting."
+    },
+    {
+     "who": "host",
+     "text": "The federal rule covers residential property rented for less than ninety days in a row. It's non compliant if the province or municipality doesn't allow short term rentals at that spot, or if you haven't met every registration, licensing and permit requirement.",
+     "card": {
+      "type": "rule",
+      "title": "Federal income tax rule",
+      "text": "Rentals under 90 days that break local rules lose expense deductions for those days",
+      "source": "Canada Revenue Agency",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's how much that can cost, using the C R A's own example. A condo earns seventy five thousand dollars, from three hundred nights at two hundred fifty each. Expenses are sixty thousand. If it's compliant all year, taxable profit is fifteen thousand.",
+     "card": {
+      "type": "list",
+      "title": "CRA example, 2025",
+      "items": [
+       "Revenue: $75,000",
+       "Expenses: $60,000",
+       "Compliant all year: $15,000 profit"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now say it wasn't compliant for the first one hundred eighty one days of the year. The expenses get cut in proportion to those days. About twenty nine thousand eight hundred dollars of them are gone. Taxable profit jumps to about forty four thousand eight hundred.",
+     "card": {
+      "type": "stat",
+      "big": "$15,000 to $44,753",
+      "label": "Taxable profit when non-compliant for 181 of 365 days",
+      "source": "Canada Revenue Agency, Jan 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Same guests. Same bills. Almost three times the profit on paper, and tax owed on all of it."
+    },
+    {
+     "who": "host",
+     "text": "In Halifax, this connects straight to zoning. Rent out a whole house in a residential zone when it isn't your primary residence, and the city doesn't permit it. That's exactly the kind of location the federal rule is pointing at. Every day it runs that way is a day of expenses that don't count."
+    },
+    {
+     "who": "host",
+     "text": "For scale, AirDNA put the median Halifax short term rental's yearly revenue at about twenty three thousand eight hundred dollars in twenty twenty four. On that kind of money, losing your deductions doesn't shave the margin. It can wipe it out.",
+     "card": {
+      "type": "stat",
+      "big": "$23,800",
+      "label": "Median yearly revenue, HRM short-term rental (AirDNA, 2024)",
+      "source": "The Coast, Sep 2024"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Two details people miss. There was a grace rule for twenty twenty four. If you were compliant by December thirty first of that year, the whole year counted as compliant. That door is closed now."
+    },
+    {
+     "who": "host",
+     "text": "And the C R A expects proof. Keep records showing the place is allowed where it is, and that it met every registration and permit requirement. If your return is reviewed, that's what they'll ask for."
+    },
+    {
+     "who": "host",
+     "text": "Now notice the two different clocks. The province treats a short term rental as twenty eight days or less. The federal tax rule uses less than ninety. So a thirty day stay can fall outside one rule and inside the other. That's a question for your accountant, not a loophole to guess at.",
+     "card": {
+      "type": "compare",
+      "left_title": "Nova Scotia registry",
+      "left": "28 days or less",
+      "right_title": "Federal tax rule",
+      "right": "Under 90 days"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So who does all of this push out, and who does it quietly leave alone?"
+    }
+   ]
+  },
+  {
+   "heading": "Who's staying, and who's leaving",
+   "visuals": [
+    "summer cottage",
+    "bed and breakfast",
+    "wooden boathouse",
+    "wooden dock",
+    "lobster traps",
+    "hotel hallway"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In textbook terms, compliance costs work like a filter. Fixed costs and paperwork fall hardest on the people at the edge of the business.",
+     "card": {
+      "type": "point",
+      "text": "What school teaches: compliance costs filter who stays"
+     }
+    },
+    {
+     "who": "host",
+     "text": "But in Nova Scotia, the rules don't hit everyone the same way. Someone renting a spare room in the home they live in pays fifty dollars a year, and in Halifax that's allowed in residential zones as long as the host is home while guests stay. That host barely notices."
+    },
+    {
+     "who": "host",
+     "text": "A commercial operator in a zone that allows hotels pays the higher tax, but is allowed to be there. For them, it's a cost of doing business."
+    },
+    {
+     "who": "host",
+     "text": "The squeeze lands in the middle. The investor with a whole house in a residential neighbourhood. The person renting apartments to run as nightly rentals. The owner with more than one cottage. Those are the setups the rules were written around."
+    },
+    {
+     "who": "host",
+     "text": "Here's a squeeze most people outside the province never hear about. Nova Scotia already charged non residents a deed transfer tax of five percent when they bought a home here. In April twenty twenty five, it doubled to ten percent of the price or the assessed value, whichever is higher.",
+     "card": {
+      "type": "stat",
+      "big": "5% to 10%",
+      "label": "NS non-resident deed transfer tax, from April 1, 2025",
+      "source": "NS Finance and Treasury Board"
+     }
+    },
+    {
+     "who": "host",
+     "text": "It covers homes with three units or less. Buyers who plan to move here can avoid it if they prove residency in time, and since August this year, they get twelve months to do that instead of six."
+    },
+    {
+     "who": "host",
+     "text": "There was also a plan for a yearly property tax on non resident owners. The province scrapped it completely in May twenty twenty two. The deed transfer tax stayed."
+    },
+    {
+     "who": "host",
+     "text": "Here's the part nobody tells you. When rules push some sellers out and demand stays put, the textbook says the ones who remain can often charge more. The compliant host, the inn, the hotel. We didn't find solid Nova Scotia data showing that's happened yet, so treat it as a question to watch, not a fact."
+    },
+    {
+     "who": "host",
+     "text": "So the business isn't disappearing. It's being sorted. And which side of that sort you land on mostly comes down to a few checks you can do this week."
+    }
+   ]
+  },
+  {
+   "heading": "What a careful host actually does now",
+   "visuals": [
+    "binder",
+    "file folders",
+    "front porch",
+    "mailbox",
+    "pencil",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "If you host, or you're thinking about it, here's what careful hosts do now.",
+     "card": {
+      "type": "list",
+      "title": "Before your next booking",
+      "items": [
+       "Confirm the zoning in writing",
+       "Register, renew by April 1",
+       "Keep a compliance file",
+       "Run your numbers twice"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Confirm the location is allowed, in writing. In Halifax, a whole home needs a zoning confirmation letter, and renting bedrooms needs a development permit. If you're not sure, call three one one. Outside Halifax, ask your own municipality what its land use bylaw says."
+    },
+    {
+     "who": "host",
+     "text": "Two. Register with the province before you take a booking, and renew by April first. Each address needs its own number, and a registration doesn't pass to a new owner when the property is sold."
+    },
+    {
+     "who": "host",
+     "text": "Three. Keep a compliance file. Your registration, your zoning letter, any condo board consent, and the dates each one covers. The C R A says that's the kind of proof it can ask for."
+    },
+    {
+     "who": "host",
+     "text": "Four. Run your numbers twice. Once with your expenses, and once as if none of them counted. If the second version would sink you, the paperwork isn't optional. It is the business."
+    },
+    {
+     "who": "host",
+     "text": "Five. If the location simply won't allow it, look at the other options honestly. A long term tenant. A room in the home you live in. Or selling. With Halifax's vacancy rate under three percent, the demand for long term rentals is there."
+    },
+    {
+     "who": "host",
+     "text": "And talk to an accountant before tax time, especially if you take stays longer than twenty eight nights but shorter than ninety."
+    },
+    {
+     "who": "host",
+     "text": "This is Waypoint Software, at waypointns dot ca."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Canada Revenue Agency, Changes to rules for eligible deductions from short-term rental income (Jan 2025)",
+   "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html"
+  },
+  {
+   "label": "CPA Canada, Feds slap punitive tax measure on non-compliant short-term rentals (2023 Fall Economic Statement)",
+   "url": "https://cpacanada.ca/news/canada/short-term-rentals"
+  },
+  {
+   "label": "Lexpert, Income Tax Act now denies deductions for non-compliant short-term rentals (Bill C-69, s. 67.7)",
+   "url": "https://www.lexpert.ca/news/legal-insights/income-tax-act-now-denies-deductions-for-non-compliant-short-term-rentals/392854"
+  },
+  {
+   "label": "Government of Nova Scotia, Register your short-term accommodation",
+   "url": "https://www.novascotia.ca/register-your-short-term-accommodation"
+  },
+  {
+   "label": "Nova Scotia, Short-term Rentals Registration Regulations (as amended to N.S. Reg. 269/2025)",
+   "url": "https://novascotia.ca/JUST/regulations/regs/strentals.htm"
+  },
+  {
+   "label": "Nova Scotia, N.S. Reg. 269/2025 amending the Short-term Rentals Registration Regulations (effective Dec 1, 2025)",
+   "url": "https://novascotia.ca/JUST/REGULATIONS/regs/2025-269.pdf"
+  },
+  {
+   "label": "Nova Scotia Legislature, Short-term Rentals Registration Act",
+   "url": "https://www.nslegislature.ca/sites/default/files/legc/statutes HTML/short-term rentals registration.htm"
+  },
+  {
+   "label": "Nova Scotia news release, Stronger rules for short-term rentals can relieve housing crisis (Oct 5, 2023)",
+   "url": "https://news.novascotia.ca/en/2023/10/05/stronger-rules-short-term-rentals-can-relieve-housing-crisis"
+  },
+  {
+   "label": "Nova Scotia, Short-term rentals compliance approach",
+   "url": "https://www.novascotia.ca/sites/default/files/documents/1-3887/short-term-rentals-compliance-approach-en.pdf"
+  },
+  {
+   "label": "Halifax Regional Municipality, Short-term rentals",
+   "url": "https://www.halifax.ca/about-halifax/regional-community-planning/short-term-rentals"
+  },
+  {
+   "label": "CBC News, Halifax creating enforcement team for short-term rentals (May 28, 2025)",
+   "url": "https://www.cbc.ca/lite/story/1.7545296"
+  },
+  {
+   "label": "CBC News, Nova Scotia to hike taxes, fines for short-term rental operators (2023)",
+   "url": "https://amp.cbc.ca/lite/story/1.6987819"
+  },
+  {
+   "label": "Statistics Canada, Short-term rentals in the Canadian housing market (Jul 30, 2024)",
+   "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024010-eng.htm"
+  },
+  {
+   "label": "The Coast, Will short-term rental regulations increase Nova Scotia's housing supply? (Sep 2024)",
+   "url": "https://www.thecoast.ca/news-opinion/will-short-term-rental-regulations-increase-nova-scotias-housing-supply-33568419/"
+  },
+  {
+   "label": "Global News, CMHC Halifax mid-year rental market update (Jun 2026)",
+   "url": "https://globalnews.ca/news/11906519/cmhc-halifax-mid-year-rental-market-update/"
+  },
+  {
+   "label": "Housing, Infrastructure and Communities Canada, Short-Term Rental Enforcement Fund",
+   "url": "https://housing-infrastructure.canada.ca/housing-logement/stref-farlcd/index-eng.html"
+  },
+  {
+   "label": "Department of Finance Canada, cracking down on short-term rentals (Dec 3, 2024)",
+   "url": "https://www.canada.ca/en/department-finance/news/2024/12/government-delivering-a-tax-break-for-all-canadians-and-cracking-down-on-short-term-rentals.html"
+  },
+  {
+   "label": "Government of Nova Scotia, Non-resident Provincial Deed Transfer Tax",
+   "url": "https://www.novascotia.ca/non-resident-provincial-deed-transfer-tax"
+  },
+  {
+   "label": "NS Finance and Treasury Board, Non-Resident Deed Transfer Tax increase, Budget 2025",
+   "url": "https://notices.novascotia.ca/files/ftb-taxation/ftb-tn-non-resident-deed-transfer-tax-increase-budget-2025-2025-04-04.pdf"
+  },
+  {
+   "label": "Nova Scotia, Non-resident Deed Transfer Tax Regulations (Aug 6, 2026)",
+   "url": "https://novascotia.ca/Just/regulations/regs/2026-185.pdf"
+  },
+  {
+   "label": "Nova Scotia news release, Non-resident property tax removed, deed transfer tax remains (May 5, 2022)",
+   "url": "https://news.novascotia.ca/en/2022/05/05/non-resident-property-tax-removed-deed-transfer-tax-remains"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Same rental, three times the taxable profit",
+   "from": [
+    5,
+    3
+   ],
+   "to": [
+    5,
+    5
+   ],
+   "sfx": "payding",
+   "hook": "text + payding + photo zoom; Unexpected Truth",
+   "caption": "Break the local short-term rental rules and the CRA can deny your expenses. Its own example: taxable profit goes from $15,000 to $44,753. Not tax advice. #airbnb #novascotia #canada"
+  },
+  {
+   "title": "Halifax lost half its Airbnb listings",
+   "from": [
+    3,
+    7
+   ],
+   "to": [
+    3,
+    9
+   ],
+   "sfx": "pop",
+   "hook": "text + pop + photo zoom; Unexpected Truth",
+   "caption": "Active Airbnb listings in Halifax went from 2,418 to 1,218 in under two years (AirDNA via CBC). Did they become homes? Nobody knows yet. #halifax #housing #airbnb"
+  },
+  {
+   "title": "Nova Scotia doubled this tax on buyers",
+   "from": [
+    6,
+    4
+   ],
+   "to": [
+    6,
+    6
+   ],
+   "sfx": "riser",
+   "hook": "text + riser + photo zoom; You vs Problem",
+   "caption": "Nova Scotia's non-resident deed transfer tax went from 5% to 10% in April 2025, and buyers who move here now get 12 months to prove it. Not tax advice. #novascotia #realestate #canada"
+  }
+ ]
+}

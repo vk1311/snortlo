@@ -1,0 +1,587 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "customers",
+ "hook": {
+  "pillars": "headline text 1 NAIL|EVERY DAY + ding + slow zoom",
+  "formula": "question (Unexpected Truth-style)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR DAD",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "1 NAIL|EVERY DAY",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8A33D"
+   },
+   "text": "Why does this man buy exactly one nail from my hardware store every single morning?",
+   "sfx": "ding",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "I work the till. December first, seven a.m. sharp, a guy named Doug walks in.",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 80,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 260
+    }
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "He buys one nail. Two inch. Pays with a twenty and says keep the change.",
+   "sfx": "cashregister",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "hold": "paper"
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "text": "December second. One nail. December third. One nail.",
+   "sfx": "tick",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "cards": [
+    "DEC 1",
+    "DEC 2",
+    "DEC 3"
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "Day four, he asks how my weekend was. Day five, he brings me a muffin.",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "hold": "sandwich"
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    }
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "text": "By day six, I'm saving the nicest nail for him. Polished. On a little napkin.",
+   "sfx": "sparkle",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "hold": "paper"
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "So I finally ask. Doug. Buddy. What are you building?",
+   "sfx": "hmm",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "me"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "text": "Nothing. My wife banned me from this store.",
+   "sfx": "busted",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    }
+   ],
+   "speaker": "co1",
+   "bubble": {
+    "text": "SHE BANNED|ME",
+    "x": 260,
+    "y": 520,
+    "tail": 30
+   },
+   "meme": "shake",
+   "slow": true
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "CAME FOR A BULB|LEFT: HOT TUB",
+    "bg1": "#E6F4FF",
+    "bg2": "#3C7DD9"
+   },
+   "text": "Last spring he came in for a light bulb and left with a hot tub. And a canoe.",
+   "sfx": "waitwhat",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "So they made a deal. December only. One thing a day. Her exact words. One thing.",
+   "sfx": "tick",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    }
+   ],
+   "speaker": "co1"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "text": "It's my advent calendar.",
+   "sfx": "aww",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    }
+   ],
+   "speaker": "co1",
+   "bubble": {
+    "text": "MY ADVENT|CALENDAR",
+    "x": 260,
+    "y": 520,
+    "tail": 30
+   }
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "Honestly? Best part of my morning. My manager started calling him our most loyal customer.",
+   "sfx": "ding",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "text": "Then comes December twenty fourth. Seven a.m. The doors slide open.",
+   "sfx": "heartbeat",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 80,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 200
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "DAY 24|ONE CART",
+    "bg1": "#FFE6E6",
+    "bg2": "#D94C3C"
+   },
+   "text": "Doug walks in pushing a shopping cart. Lumber. A drill. Two sleds. A snowblower.",
+   "sfx": "airhorn",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "Doug. That is not one thing.",
+   "sfx": "huh",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "me"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "text": "It's one cart.",
+   "sfx": "vineboom",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "wavy"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "talk"
+    }
+   ],
+   "speaker": "co1",
+   "bubble": {
+    "text": "IT'S ONE|CART",
+    "x": 260,
+    "y": 520,
+    "tail": 30
+   }
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "Ten minutes later, his wife calls the store. She says the cart does not count.",
+   "sfx": "ohno",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "hold": "paper"
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ]
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "HARDWARE|TILL 2",
+    "cooler": false
+   },
+   "text": "So Doug bought the cart. He is not allowed back until March.",
+   "sfx": "laughtrack",
+   "cast": [
+    {
+     "who": "me",
+     "x": 640,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "laugh",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "laugh"
+    }
+   ],
+   "pause": 0.8,
+   "cam": {
+    "zoom": 1.3,
+    "on": "co1"
+   }
+  }
+ ]
+}

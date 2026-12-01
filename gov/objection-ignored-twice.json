@@ -1,0 +1,14 @@
+{
+ "day": "20261130",
+ "start": 18303.0,
+ "end": 18334.0,
+ "tail": 0.8,
+ "top_text": "Me objecting to the family's dinner pick,|and nobody hearing me the first time:",
+ "sfx": [
+  {"at_word": "opposed", "name": "pop", "delay": 0.1, "gain": 0.8},
+  {"at_word": "suspended", "name": "recordscratch", "delay": 0.2, "gain": 0.9},
+  {"at_word": "postponed", "name": "sadtrombone", "delay": 0.4}
+ ],
+ "hold_end": 2.0,
+ "end_on_word": "postponed"
+}
