@@ -52,7 +52,7 @@
      "text": "That's not a scare story. It's the Canada Revenue Agency's own example, and the only difference between the two hosts is whether the rental follows the local rules.",
      "card": {
       "type": "stat",
-      "big": "$15,000 vs $44,753",
+      "big": "$15K vs $44.8K",
       "label": "Taxable profit: compliant all year vs non-compliant for about half the year (CRA example)",
       "source": "Canada Revenue Agency, Jan 2025"
      }
@@ -260,7 +260,7 @@
      "text": "Not registering can bring a fine of one thousand up to one hundred thousand dollars. And since December twenty twenty five, the province can also issue administrative penalties. Two thousand dollars the first time, four thousand the second, eight thousand after that.",
      "card": {
       "type": "stat",
-      "big": "$2,000 / $4,000 / $8,000",
+      "big": "$2K / $4K / $8K",
       "label": "NS administrative penalties: 1st, 2nd, 3rd+ offence (since Dec 1, 2025)",
       "source": "N.S. Reg. 269/2025"
      }
@@ -377,7 +377,7 @@
      "text": "Now say it wasn't compliant for the first one hundred eighty one days of the year. The expenses get cut in proportion to those days. About twenty nine thousand eight hundred dollars of them are gone. Taxable profit jumps to about forty four thousand eight hundred.",
      "card": {
       "type": "stat",
-      "big": "$15,000 to $44,753",
+      "big": "$15K to $44.8K",
       "label": "Taxable profit when non-compliant for 181 of 365 days",
       "source": "Canada Revenue Agency, Jan 2025"
      }
@@ -488,7 +488,7 @@
    "heading": "What a careful host actually does now",
    "visuals": [
     "binder",
-    "file folders",
+    "filing cabinet",
     "front porch",
     "mailbox",
     "pencil",

@@ -1,0 +1,4951 @@
+{
+"slug": "wp05-ns-short-term-rental-squeeze",
+"brand": "waypoint",
+"duration": 753.2200833333343,
+"res": [
+1280,
+720
+],
+"shots": [
+{
+"start": 0.0,
+"end": 13.362708333333334,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 13.362708333333334,
+"end": 22.185416666666665,
+"img": "/home/claude/snortlo/waypoint/assets/d136225601-1.jpg",
+"credit": {
+"title": "Porch of cottage, August 27, 1901 (SEATTLE 4615)",
+"creator": "Viretta Chambers Denny",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Porch_of_cottage,_August_27,_1901_(SEATTLE_4615).jpg",
+"via": "Wikimedia Commons",
+"query": "cottage porch"
+},
+"motion": 1,
+"seg": 0
+},
+{
+"start": 22.185416666666665,
+"end": 31.420166666666663,
+"img": "/home/claude/snortlo/waypoint/assets/d136225601-2.jpg",
+"credit": {
+"title": "Porch - Jack London's Cottage - DSC03892",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Porch_-_Jack_London%27s_Cottage_-_DSC03892.JPG",
+"via": "Wikimedia Commons",
+"query": "cottage porch"
+},
+"motion": 2,
+"seg": 0
+},
+{
+"start": 31.420166666666663,
+"end": 44.56262499999999,
+"img": "/home/claude/snortlo/waypoint/assets/1f0dcd4247-0.jpg",
+"credit": {
+"title": "Front Door, South Side, 2019-10-07, 01",
+"creator": "Cbaile19",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_Door,_South_Side,_2019-10-07,_01.jpg",
+"via": "Wikimedia Commons",
+"query": "front door"
+},
+"motion": 3,
+"seg": 0
+},
+{
+"start": 44.56262499999999,
+"end": 55.309875000000005,
+"img": "/home/claude/snortlo/waypoint/assets/4f44d35402-1.jpg",
+"credit": {
+"title": "Ming Canopy Bed",
+"creator": "Gary Todd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ming_Canopy_Bed.jpg",
+"via": "Wikimedia Commons",
+"query": "made bed"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 55.309875000000005,
+"end": 62.67925000000002,
+"img": "/home/claude/snortlo/waypoint/assets/b42072eeef-0.jpg",
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 62.67925000000002,
+"end": 70.03762500000002,
+"img": "/home/claude/snortlo/waypoint/assets/b42072eeef-1.jpg",
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 70.03762500000002,
+"end": 79.25637500000002,
+"img": "/home/claude/snortlo/waypoint/assets/b42072eeef-2.jpg",
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 79.25637500000002,
+"end": 86.90270833333335,
+"img": "/home/claude/snortlo/waypoint/assets/591044f585-0.jpg",
+"credit": {
+"title": "VIEW OF BRICK ROW, LOOKING NORTHWEST (Houses along Brick Row at right of photograph, Building -400 at left) - Governors Island, Brick Row, New York Harbor, Clayton and Hay Roads, HABS NY,31-GOVI,12-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_BRICK_ROW,_LOOKING_NORTHWEST_(Houses_along_Brick_Row_at_right_of_photograph,_Building_-400_at_left)_-_Governors_Island,_Brick_Row,_New_York_Harbor,_Clayton_and_Hay_Roads,_HABS_NY,31-GOVI,12-1.tif",
+"via": "Wikimedia Commons",
+"query": "brick row houses"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 86.90270833333335,
+"end": 96.93275000000001,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-0.jpg",
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 96.93275000000001,
+"end": 106.59170833333334,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-1.jpg",
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 106.59170833333334,
+"end": 119.75691666666668,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-2.jpg",
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 119.75691666666668,
+"end": 130.63629166666666,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 130.63629166666666,
+"end": 142.66808333333333,
+"img": "/home/claude/snortlo/waypoint/assets/89fe7396b8-0.jpg",
+"credit": {
+"title": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image",
+"creator": "Fons Heijnsbroek",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 142.66808333333333,
+"end": 152.65670833333334,
+"img": "/home/claude/snortlo/waypoint/assets/89fe7396b8-1.jpg",
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 152.65670833333334,
+"end": 165.36999999999998,
+"img": "/home/claude/snortlo/waypoint/assets/6487838158-1.jpg",
+"credit": {
+"title": "Moyer row houses (Omaha) from SE 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_SE_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 165.36999999999998,
+"end": 175.92874999999998,
+"img": "/home/claude/snortlo/waypoint/assets/6487838158-2.jpg",
+"credit": {
+"title": "Moyer row houses (Omaha) from S 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_S_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 175.92874999999998,
+"end": 183.63795833333333,
+"img": "/home/claude/snortlo/waypoint/assets/96f156cb81-0.jpg",
+"credit": {
+"title": "Day 4 - Halifax, Nova Scotia (48746022388)",
+"creator": "Dennis Sylvester Hurd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Day_4_-_Halifax,_Nova_Scotia_(48746022388).jpg",
+"via": "Wikimedia Commons",
+"query": "Halifax skyline"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 183.63795833333333,
+"end": 191.190375,
+"img": "/home/claude/snortlo/waypoint/assets/8458ae6329-0.jpg",
+"credit": {
+"title": "Belgien lost Place",
+"creator": "Wendelin Jacober",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Belgien_lost_Place.jpg",
+"via": "Wikimedia Commons",
+"query": "empty bedroom"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 191.190375,
+"end": 199.04575,
+"img": "/home/claude/snortlo/waypoint/assets/f0fe026eab-0.jpg",
+"credit": {
+"title": "VIEW OF WAREHOUSE FROM SOUTHEAST. GABLED PORCH ROOF SHELTERS LIGHT TRAVELING CRANE FOR UNLOADING TRAM CARS. THE TRAM LINE PARALLELED THE PORCH AND RAN TO THE RIGHT OF THE ROAD. HAER SD,41-LEAD.V,1-109",
+"creator": "Elliot, Joseph E.B., creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_WAREHOUSE_FROM_SOUTHEAST._GABLED_PORCH_ROOF_SHELTERS_LIGHT_TRAVELING_CRANE_FOR_UNLOADING_TRAM_CARS._THE_TRAM_LINE_PARALLELED_THE_PORCH_AND_RAN_TO_THE_RIGHT_OF_THE_ROAD._HAER_SD,41-LEAD.V,1-109.tif",
+"via": "Wikimedia Commons",
+"query": "porch light"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 199.04575,
+"end": 208.19424999999998,
+"img": "/home/claude/snortlo/waypoint/assets/f0fe026eab-1.jpg",
+"credit": {
+"title": "Munising Range Light front porch (a3f2911f-c78c-426c-b51a-84d68c9c4438)",
+"creator": "NPS",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Munising_Range_Light_front_porch_(a3f2911f-c78c-426c-b51a-84d68c9c4438).JPG",
+"via": "Wikimedia Commons",
+"query": "porch light"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 208.19424999999998,
+"end": 220.73074999999997,
+"img": "/home/claude/snortlo/waypoint/assets/f0fe026eab-2.jpg",
+"credit": {
+"title": "Wash room, bunkhouse, first floor interior. This room is a screened porch with the original sinks extant. Light and ventilation was borrowed from the wash room into the toilets HABS CAL,56-FILM,1A-24",
+"creator": "Gohlich, Edward",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Wash_room,_bunkhouse,_first_floor_interior._This_room_is_a_screened_porch_with_the_original_sinks_extant._Light_and_ventilation_was_borrowed_from_the_wash_room_into_the_toilets_HABS_CAL,56-FILM,1A-24.tif",
+"via": "Wikimedia Commons",
+"query": "porch light"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 220.73074999999997,
+"end": 229.2027083333333,
+"img": "/home/claude/snortlo/waypoint/assets/89fe7396b8-0.jpg",
+"credit": {
+"title": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image",
+"creator": "Fons Heijnsbroek",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 229.2027083333333,
+"end": 237.0030416666666,
+"img": "/home/claude/snortlo/waypoint/assets/89fe7396b8-1.jpg",
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 237.0030416666666,
+"end": 244.90570833333322,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 244.90570833333322,
+"end": 255.7788749999999,
+"img": "/home/claude/snortlo/waypoint/assets/1173bf11c7-0.jpg",
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 255.7788749999999,
+"end": 265.4364583333333,
+"img": "/home/claude/snortlo/waypoint/assets/1173bf11c7-1.jpg",
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 265.4364583333333,
+"end": 274.68816666666663,
+"img": "/home/claude/snortlo/waypoint/assets/c95c301269-0.jpg",
+"credit": {
+"title": "Very large rocking chair",
+"creator": "Topher",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/77161faa4d/",
+"via": "Openverse / wordpress",
+"query": "rocking chair"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 274.68816666666663,
+"end": 284.32008333333334,
+"img": "/home/claude/snortlo/waypoint/assets/32a894901e-0.jpg",
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 284.32008333333334,
+"end": 294.30608333333333,
+"img": "/home/claude/snortlo/waypoint/assets/32a894901e-1.jpg",
+"credit": {
+"title": "Condo Towers Bayview Village",
+"creator": "GTD Aquitaine",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Condo_Towers_Bayview_Village.jpg",
+"via": "Wikimedia Commons",
+"query": "condo building"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 294.30608333333333,
+"end": 301.83070833333335,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 301.83070833333335,
+"end": 312.73675000000003,
+"img": "/home/claude/snortlo/waypoint/assets/1173bf11c7-0.jpg",
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 312.73675000000003,
+"end": 323.8765833333334,
+"img": "/home/claude/snortlo/waypoint/assets/1173bf11c7-1.jpg",
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 323.8765833333334,
+"end": 336.29808333333335,
+"img": "/home/claude/snortlo/waypoint/assets/c95c301269-0.jpg",
+"credit": {
+"title": "Very large rocking chair",
+"creator": "Topher",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/77161faa4d/",
+"via": "Openverse / wordpress",
+"query": "rocking chair"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 336.29808333333335,
+"end": 350.03937500000006,
+"img": "/home/claude/snortlo/waypoint/assets/32a894901e-0.jpg",
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 350.03937500000006,
+"end": 357.3040833333334,
+"img": "/home/claude/snortlo/waypoint/assets/32a894901e-1.jpg",
+"credit": {
+"title": "Condo Towers Bayview Village",
+"creator": "GTD Aquitaine",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Condo_Towers_Bayview_Village.jpg",
+"via": "Wikimedia Commons",
+"query": "condo building"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 357.3040833333334,
+"end": 366.5602083333333,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 366.5602083333333,
+"end": 375.66295833333334,
+"img": "/home/claude/snortlo/waypoint/assets/1173bf11c7-0.jpg",
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 375.66295833333334,
+"end": 382.5317083333333,
+"img": "/home/claude/snortlo/waypoint/assets/1173bf11c7-1.jpg",
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 382.5317083333333,
+"end": 389.62399999999997,
+"img": "/home/claude/snortlo/waypoint/assets/7273483f86-0.jpg",
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 389.62399999999997,
+"end": 397.5659583333333,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-0.jpg",
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 397.5659583333333,
+"end": 406.00037499999996,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-2.jpg",
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 406.00037499999996,
+"end": 412.3427499999999,
+"img": "/home/claude/snortlo/waypoint/assets/41de24a5e1-0.jpg",
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 412.3427499999999,
+"end": 421.08562499999994,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 421.08562499999994,
+"end": 430.9552916666666,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 430.9552916666666,
+"end": 444.50724999999994,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 444.50724999999994,
+"end": 454.11462499999993,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 454.11462499999993,
+"end": 464.2511249999999,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-1.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 464.2511249999999,
+"end": 474.34216666666657,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-2.jpg",
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 474.34216666666657,
+"end": 483.9979166666665,
+"img": "/home/claude/snortlo/waypoint/assets/786e5fd6f2-0.jpg",
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 483.9979166666665,
+"end": 493.90962499999983,
+"img": "/home/claude/snortlo/waypoint/assets/786e5fd6f2-1.jpg",
+"credit": {
+"title": "Babcock Theatre Building, Corner Apartment Light, Billings MT, 2026",
+"creator": "Chevsapher",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Babcock_Theatre_Building,_Corner_Apartment_Light,_Billings_MT,_2026.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 493.90962499999983,
+"end": 507.60458333333315,
+"img": "/home/claude/snortlo/waypoint/assets/786e5fd6f2-2.jpg",
+"credit": {
+"title": "Staircase of the BGK Building (26620981474)",
+"creator": "Bart Lumber",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_of_the_BGK_Building_(26620981474).jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 507.60458333333315,
+"end": 514.8593333333331,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 514.8593333333331,
+"end": 522.4276666666666,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 522.4276666666666,
+"end": 532.5655,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 532.5655,
+"end": 541.8945416666668,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 541.8945416666668,
+"end": 549.3514583333335,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-1.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 549.3514583333335,
+"end": 557.5100416666668,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-2.jpg",
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 557.5100416666668,
+"end": 565.8860000000001,
+"img": "/home/claude/snortlo/waypoint/assets/775b38ad81-0.jpg",
+"credit": {
+"title": "Bed of Roses Bed and Breakfast, Montford, Asheville, NC (31800534757)",
+"creator": "Warren LeMay from Cincinnati, OH, United States",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bed_of_Roses_Bed_and_Breakfast,_Montford,_Asheville,_NC_(31800534757).jpg",
+"via": "Wikimedia Commons",
+"query": "bed and breakfast"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 565.8860000000001,
+"end": 578.2326666666669,
+"img": "/home/claude/snortlo/waypoint/assets/f087022855-0.jpg",
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 578.2326666666669,
+"end": 585.5027500000002,
+"img": "/home/claude/snortlo/waypoint/assets/b016faf324-0.jpg",
+"credit": {
+"title": "Floating dry dock Java 1877-1878",
+"creator": "AnonymousUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Floating_dry_dock_Java_1877-1878.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 585.5027500000002,
+"end": 593.3744583333336,
+"img": "/home/claude/snortlo/waypoint/assets/b016faf324-1.jpg",
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 593.3744583333336,
+"end": 602.3015416666669,
+"img": "/home/claude/snortlo/waypoint/assets/a9d7c4ed60-0.jpg",
+"credit": {
+"title": "Stacks of lobster traps in Norra Grundsund 7",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stacks_of_lobster_traps_in_Norra_Grundsund_7.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 602.3015416666669,
+"end": 612.029041666667,
+"img": "/home/claude/snortlo/waypoint/assets/a9d7c4ed60-2.jpg",
+"credit": {
+"title": "Casiers \u00e0 hoamards \u00e0 Cancale",
+"creator": "Renhour48",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Casiers_%C3%A0_hoamards_%C3%A0_Cancale.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 612.029041666667,
+"end": 621.0547083333337,
+"img": "/home/claude/snortlo/waypoint/assets/1210d6621a-1.jpg",
+"credit": {
+"title": "Hallway in Wangjiang Hotel - Chengdu, China - DSC02672",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hallway_in_Wangjiang_Hotel_-_Chengdu,_China_-_DSC02672.JPG",
+"via": "Wikimedia Commons",
+"query": "hotel hallway"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 621.0547083333337,
+"end": 629.9747500000003,
+"img": "/home/claude/snortlo/waypoint/assets/1210d6621a-2.jpg",
+"credit": {
+"title": "1965 - Americus Hotel - Entrance Hallway - Allentown PA",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1965_-_Americus_Hotel_-_Entrance_Hallway_-_Allentown_PA.jpg",
+"via": "Wikimedia Commons",
+"query": "hotel hallway"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 629.9747500000003,
+"end": 637.2903333333337,
+"img": "/home/claude/snortlo/waypoint/assets/775b38ad81-0.jpg",
+"credit": {
+"title": "Bed of Roses Bed and Breakfast, Montford, Asheville, NC (31800534757)",
+"creator": "Warren LeMay from Cincinnati, OH, United States",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bed_of_Roses_Bed_and_Breakfast,_Montford,_Asheville,_NC_(31800534757).jpg",
+"via": "Wikimedia Commons",
+"query": "bed and breakfast"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 637.2903333333337,
+"end": 647.9883750000005,
+"img": "/home/claude/snortlo/waypoint/assets/f087022855-0.jpg",
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 647.9883750000005,
+"end": 657.9307083333338,
+"img": "/home/claude/snortlo/waypoint/assets/b016faf324-0.jpg",
+"credit": {
+"title": "Floating dry dock Java 1877-1878",
+"creator": "AnonymousUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Floating_dry_dock_Java_1877-1878.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 657.9307083333338,
+"end": 666.6222916666673,
+"img": "/home/claude/snortlo/waypoint/assets/b016faf324-1.jpg",
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 666.6222916666673,
+"end": 675.306083333334,
+"img": "/home/claude/snortlo/waypoint/assets/07b1d825d2-0.jpg",
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+},
+"motion": 2,
+"seg": 7
+},
+{
+"start": 675.306083333334,
+"end": 684.3751250000007,
+"img": "/home/claude/snortlo/waypoint/assets/07b1d825d2-1.jpg",
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+},
+"motion": 3,
+"seg": 7
+},
+{
+"start": 684.3751250000007,
+"end": 694.1602083333341,
+"img": "/home/claude/snortlo/waypoint/assets/07b1d825d2-2.jpg",
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 694.1602083333341,
+"end": 702.4055833333342,
+"img": "/home/claude/snortlo/waypoint/assets/dd4c40e589-0.jpg",
+"credit": {
+"title": "NZ letter box 416",
+"creator": "sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_416.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+},
+"motion": 1,
+"seg": 7
+},
+{
+"start": 702.4055833333342,
+"end": 711.4057083333341,
+"img": "/home/claude/snortlo/waypoint/assets/dd4c40e589-1.jpg",
+"credit": {
+"title": "NZ letter box 27b",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_27b.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+},
+"motion": 2,
+"seg": 7
+},
+{
+"start": 711.4057083333341,
+"end": 721.2303333333343,
+"img": "/home/claude/snortlo/waypoint/assets/dd4c40e589-2.jpg",
+"credit": {
+"title": "NZ letter box 63a",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_63a.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+},
+"motion": 3,
+"seg": 7
+},
+{
+"start": 721.2303333333343,
+"end": 729.1054583333344,
+"img": "/home/claude/snortlo/waypoint/assets/07b1d825d2-0.jpg",
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 729.1054583333344,
+"end": 737.2570833333343,
+"img": "/home/claude/snortlo/waypoint/assets/07b1d825d2-1.jpg",
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+},
+"motion": 1,
+"seg": 7
+},
+{
+"start": 737.2570833333343,
+"end": 753.2200833333343,
+"img": "/home/claude/snortlo/waypoint/assets/07b1d825d2-2.jpg",
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+},
+"motion": 2,
+"seg": 7
+}
+],
+"events": [
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Here's an unexpected truth about short term rentals.",
+"card": {
+"type": "point",
+"text": "Same rental. Same money. Three times the taxable profit."
+},
+"start": 2.6,
+"end": 5.495375,
+"shot": 0,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Two hosts can earn the exact same money from the exact same condo, and one of them can end up paying tax on almost three times the profit.",
+"card": {
+"type": "point",
+"text": "Same rental. Same money. Three times the taxable profit."
+},
+"start": 5.695375,
+"end": 13.062708333333333,
+"shot": 0,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "That's not a scare story.",
+"card": {
+"type": "stat",
+"big": "$15K vs $44.8K",
+"label": "Taxable profit: compliant all year vs non-compliant for about half the year (CRA example)",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 13.362708333333334,
+"end": 14.678791666666667,
+"shot": 1,
+"credit": {
+"title": "Porch of cottage, August 27, 1901 (SEATTLE 4615)",
+"creator": "Viretta Chambers Denny",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Porch_of_cottage,_August_27,_1901_(SEATTLE_4615).jpg",
+"via": "Wikimedia Commons",
+"query": "cottage porch"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "It's the Canada Revenue Agency's own example, and the only difference between the two hosts is whether the rental follows the local rules.",
+"card": {
+"type": "stat",
+"big": "$15K vs $44.8K",
+"label": "Taxable profit: compliant all year vs non-compliant for about half the year (CRA example)",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 14.878791666666666,
+"end": 21.885416666666664,
+"shot": 1,
+"credit": {
+"title": "Porch of cottage, August 27, 1901 (SEATTLE 4615)",
+"creator": "Viretta Chambers Denny",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Porch_of_cottage,_August_27,_1901_(SEATTLE_4615).jpg",
+"via": "Wikimedia Commons",
+"query": "cottage porch"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "Over the last few years, Nova Scotia's short term rental hosts got squeezed from three directions at once.",
+"card": {
+"type": "stat",
+"big": "$15K vs $44.8K",
+"label": "Taxable profit: compliant all year vs non-compliant for about half the year (CRA example)",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 22.185416666666665,
+"end": 27.632875,
+"shot": 2,
+"credit": {
+"title": "Porch - Jack London's Cottage - DSC03892",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Porch_-_Jack_London%27s_Cottage_-_DSC03892.JPG",
+"via": "Wikimedia Commons",
+"query": "cottage porch"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "The province, the municipality, and Ottawa each added a layer.",
+"card": null,
+"start": 27.832874999999998,
+"end": 31.220166666666664,
+"shot": 2,
+"credit": {
+"title": "Porch - Jack London's Cottage - DSC03892",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Porch_-_Jack_London%27s_Cottage_-_DSC03892.JPG",
+"via": "Wikimedia Commons",
+"query": "cottage porch"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "Most hosts know about one of them.",
+"card": null,
+"start": 31.420166666666663,
+"end": 33.36495833333333,
+"shot": 3,
+"credit": {
+"title": "Front Door, South Side, 2019-10-07, 01",
+"creator": "Cbaile19",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_Door,_South_Side,_2019-10-07,_01.jpg",
+"via": "Wikimedia Commons",
+"query": "front door"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "The one that hits hardest is usually the one people notice last.",
+"card": null,
+"start": 33.56495833333333,
+"end": 37.03120833333333,
+"shot": 3,
+"credit": {
+"title": "Front Door, South Side, 2019-10-07, 01",
+"creator": "Cbaile19",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_Door,_South_Side,_2019-10-07,_01.jpg",
+"via": "Wikimedia Commons",
+"query": "front door"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "By the end, you'll know how the real math changes, who's quietly leaving the business, and what careful hosts are doing now.",
+"card": null,
+"start": 37.33120833333333,
+"end": 44.26262499999999,
+"shot": 3,
+"credit": {
+"title": "Front Door, South Side, 2019-10-07, 01",
+"creator": "Cbaile19",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_Door,_South_Side,_2019-10-07,_01.jpg",
+"via": "Wikimedia Commons",
+"query": "front door"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "Quick note.",
+"card": null,
+"start": 44.56262499999999,
+"end": 45.207291666666656,
+"shot": 4,
+"credit": {
+"title": "Ming Canopy Bed",
+"creator": "Gary Todd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ming_Canopy_Bed.jpg",
+"via": "Wikimedia Commons",
+"query": "made bed"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "This is general information as of December twenty twenty six.",
+"card": null,
+"start": 45.40729166666666,
+"end": 48.70104166666666,
+"shot": 4,
+"credit": {
+"title": "Ming Canopy Bed",
+"creator": "Gary Todd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ming_Canopy_Bed.jpg",
+"via": "Wikimedia Commons",
+"query": "made bed"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "This isn't legal or tax advice.",
+"card": null,
+"start": 48.901041666666664,
+"end": 50.649208333333334,
+"shot": 4,
+"credit": {
+"title": "Ming Canopy Bed",
+"creator": "Gary Todd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ming_Canopy_Bed.jpg",
+"via": "Wikimedia Commons",
+"query": "made bed"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "Rules change, so check with your municipality and an accountant.",
+"card": null,
+"start": 50.84920833333334,
+"end": 54.809875000000005,
+"shot": 4,
+"credit": {
+"title": "Ming Canopy Bed",
+"creator": "Gary Todd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ming_Canopy_Bed.jpg",
+"via": "Wikimedia Commons",
+"query": "made bed"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "So what changed?",
+"card": {
+"type": "list",
+"title": "Three layers of rules",
+"items": [
+"Province: register every year",
+"Municipality: is it allowed here?",
+"Ottawa: your tax deductions"
+]
+},
+"start": 56.059875000000005,
+"end": 57.000041666666675,
+"shot": 5,
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Picture three locks on the same door.",
+"card": {
+"type": "list",
+"title": "Three layers of rules",
+"items": [
+"Province: register every year",
+"Municipality: is it allowed here?",
+"Ottawa: your tax deductions"
+]
+},
+"start": 57.20004166666668,
+"end": 59.23604166666668,
+"shot": 5,
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "The province holds one.",
+"card": {
+"type": "list",
+"title": "Three layers of rules",
+"items": [
+"Province: register every year",
+"Municipality: is it allowed here?",
+"Ottawa: your tax deductions"
+]
+},
+"start": 59.43604166666668,
+"end": 60.63016666666668,
+"shot": 5,
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Your municipality holds one.",
+"card": {
+"type": "list",
+"title": "Three layers of rules",
+"items": [
+"Province: register every year",
+"Municipality: is it allowed here?",
+"Ottawa: your tax deductions"
+]
+},
+"start": 60.830166666666685,
+"end": 62.479250000000015,
+"shot": 5,
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "And the federal government holds the third.",
+"card": {
+"type": "list",
+"title": "Three layers of rules",
+"items": [
+"Province: register every year",
+"Municipality: is it allowed here?",
+"Ottawa: your tax deductions"
+]
+},
+"start": 62.67925000000002,
+"end": 64.66808333333336,
+"shot": 6,
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "The provincial lock came first.",
+"card": {
+"type": "history",
+"year": "2023",
+"text": "Primary residences added to Nova Scotia's registry; tougher fees and fines proposed"
+},
+"start": 64.96808333333335,
+"end": 66.68020833333335,
+"shot": 6,
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "Nova Scotia's registry started in April twenty twenty.",
+"card": {
+"type": "history",
+"year": "2023",
+"text": "Primary residences added to Nova Scotia's registry; tougher fees and fines proposed"
+},
+"start": 66.88020833333336,
+"end": 69.83762500000002,
+"shot": 6,
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "In April twenty twenty three, hosts renting out their own primary residence had to register too.",
+"card": {
+"type": "history",
+"year": "2023",
+"text": "Primary residences added to Nova Scotia's registry; tougher fees and fines proposed"
+},
+"start": 70.03762500000002,
+"end": 75.23012500000002,
+"shot": 7,
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "That fall, the province announced higher fees and bigger fines.",
+"card": {
+"type": "history",
+"year": "2023",
+"text": "Primary residences added to Nova Scotia's registry; tougher fees and fines proposed"
+},
+"start": 75.53012500000001,
+"end": 79.05637500000002,
+"shot": 7,
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The housing minister at the time, John Lohr, said, \"We want more of these properties used for the long term housing our communities desperately need.\"",
+"card": null,
+"start": 79.25637500000002,
+"end": 86.60270833333335,
+"shot": 8,
+"credit": {
+"title": "VIEW OF BRICK ROW, LOOKING NORTHWEST (Houses along Brick Row at right of photograph, Building -400 at left) - Governors Island, Brick Row, New York Harbor, Clayton and Hay Roads, HABS NY,31-GOVI,12-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_BRICK_ROW,_LOOKING_NORTHWEST_(Houses_along_Brick_Row_at_right_of_photograph,_Building_-400_at_left)_-_Governors_Island,_Brick_Row,_New_York_Harbor,_Clayton_and_Hay_Roads,_HABS_NY,31-GOVI,12-1.tif",
+"via": "Wikimedia Commons",
+"query": "brick row houses"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "By September twenty twenty four, the old Tourist Accommodations Registration Act had become the Short term Rentals Registration Act, run by the housing side of government instead of tourism.",
+"card": null,
+"start": 86.90270833333335,
+"end": 96.63275000000002,
+"shot": 9,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "The municipal lock is about location.",
+"card": {
+"type": "rule",
+"title": "Halifax",
+"text": "Residential zones: whole-home short-term rentals only in the host's primary residence",
+"source": "Halifax Regional Municipality",
+"as_of": "Dec 2026"
+},
+"start": 96.93275000000001,
+"end": 99.08870833333334,
+"shot": 10,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "In Halifax, since September twenty twenty three, you can only rent out a whole home in a residential zone if it's your primary residence.",
+"card": {
+"type": "rule",
+"title": "Halifax",
+"text": "Residential zones: whole-home short-term rentals only in the host's primary residence",
+"source": "Halifax Regional Municipality",
+"as_of": "Dec 2026"
+},
+"start": 99.28870833333335,
+"end": 106.39170833333334,
+"shot": 10,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "In commercial and mixed use zones, that rule doesn't apply.",
+"card": {
+"type": "rule",
+"title": "Halifax",
+"text": "Residential zones: whole-home short-term rentals only in the host's primary residence",
+"source": "Halifax Regional Municipality",
+"as_of": "Dec 2026"
+},
+"start": 106.59170833333334,
+"end": 109.90650000000001,
+"shot": 11,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "And the federal lock is the sneaky one.",
+"card": null,
+"start": 110.2065,
+"end": 112.31979166666667,
+"shot": 11,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Since January twenty twenty four, if your rental breaks the provincial or municipal rules, you can lose your income tax deductions.",
+"card": null,
+"start": 112.51979166666668,
+"end": 119.55691666666668,
+"shot": 11,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Not a fine.",
+"card": null,
+"start": 119.75691666666668,
+"end": 120.58000000000001,
+"shot": 12,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Your deductions.",
+"card": null,
+"start": 120.78000000000002,
+"end": 121.71966666666668,
+"shot": 12,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "We'll get to exactly how that works, because it's the part school never prepares you for.",
+"card": null,
+"start": 122.01966666666668,
+"end": 126.53791666666667,
+"shot": 12,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "But first, why is everyone squeezing at the same time?",
+"card": null,
+"start": 126.73791666666668,
+"end": 130.13629166666666,
+"shot": 12,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "Start with the housing side, because it's the reason behind all three locks.",
+"card": {
+"type": "point",
+"text": "Why is everyone squeezing at once?"
+},
+"start": 131.38629166666666,
+"end": 135.30175,
+"shot": 13,
+"credit": {
+"title": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image",
+"creator": "Fons Heijnsbroek",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Statistics Canada counted ten thousand eight hundred seventy five short term rentals in Nova Scotia in twenty twenty three.",
+"card": {
+"type": "stat",
+"big": "2,987",
+"label": "Nova Scotia short-term rentals that could be long-term homes, 2023",
+"source": "Statistics Canada, Jul 2024"
+},
+"start": 135.60175,
+"end": 142.46808333333334,
+"shot": 13,
+"credit": {
+"title": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image",
+"creator": "Fons Heijnsbroek",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "About two thousand nine hundred eighty seven of them were what it calls potential long term dwellings.",
+"card": {
+"type": "stat",
+"big": "2,987",
+"label": "Nova Scotia short-term rentals that could be long-term homes, 2023",
+"source": "Statistics Canada, Jul 2024"
+},
+"start": 142.66808333333333,
+"end": 148.13591666666667,
+"shot": 14,
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Whole units, rented often enough that they could be someone's year round home.",
+"card": null,
+"start": 148.33591666666666,
+"end": 152.35670833333333,
+"shot": 14,
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Meanwhile, C M H C says Halifax's rental vacancy rate is about two point seven percent.",
+"card": {
+"type": "stat",
+"big": "0.7%",
+"label": "Halifax vacancy rate for units at $1,349 or less",
+"source": "CMHC via Global News, Jun 2026"
+},
+"start": 152.65670833333334,
+"end": 159.26370833333334,
+"shot": 15,
+"credit": {
+"title": "Moyer row houses (Omaha) from SE 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_SE_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "For units renting at one thousand three hundred forty nine dollars or less, it's zero point seven percent.",
+"card": {
+"type": "stat",
+"big": "0.7%",
+"label": "Halifax vacancy rate for units at $1,349 or less",
+"source": "CMHC via Global News, Jun 2026"
+},
+"start": 159.46370833333333,
+"end": 165.17,
+"shot": 15,
+"credit": {
+"title": "Moyer row houses (Omaha) from SE 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_SE_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Almost nothing open at the cheap end.",
+"card": null,
+"start": 165.36999999999998,
+"end": 167.26804166666665,
+"shot": 16,
+"credit": {
+"title": "Moyer row houses (Omaha) from S 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_S_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "So Ottawa put money behind it.",
+"card": {
+"type": "stat",
+"big": "$50 million",
+"label": "Federal Short-Term Rental Enforcement Fund, over 3 years",
+"source": "Housing, Infrastructure and Communities Canada"
+},
+"start": 167.56804166666666,
+"end": 169.394375,
+"shot": 16,
+"credit": {
+"title": "Moyer row houses (Omaha) from S 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_S_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "The federal government set aside fifty million dollars over three years for a Short Term Rental Enforcement Fund.",
+"card": {
+"type": "stat",
+"big": "$50 million",
+"label": "Federal Short-Term Rental Enforcement Fund, over 3 years",
+"source": "Housing, Infrastructure and Communities Canada"
+},
+"start": 169.59437499999999,
+"end": 175.72875,
+"shot": 16,
+"credit": {
+"title": "Moyer row houses (Omaha) from S 1",
+"creator": "Ammodramus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Moyer_row_houses_(Omaha)_from_S_1.JPG",
+"via": "Wikimedia Commons",
+"query": "row houses"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "To even qualify, a community had to already limit short term rentals to people's primary residences.",
+"card": {
+"type": "stat",
+"big": "$50 million",
+"label": "Federal Short-Term Rental Enforcement Fund, over 3 years",
+"source": "Housing, Infrastructure and Communities Canada"
+},
+"start": 175.92874999999998,
+"end": 181.75579166666665,
+"shot": 17,
+"credit": {
+"title": "Day 4 - Halifax, Nova Scotia (48746022388)",
+"creator": "Dennis Sylvester Hurd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Day_4_-_Halifax,_Nova_Scotia_(48746022388).jpg",
+"via": "Wikimedia Commons",
+"query": "Halifax skyline"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Halifax qualified.",
+"card": null,
+"start": 182.05579166666666,
+"end": 183.43795833333334,
+"shot": 17,
+"credit": {
+"title": "Day 4 - Halifax, Nova Scotia (48746022388)",
+"creator": "Dennis Sylvester Hurd",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Day_4_-_Halifax,_Nova_Scotia_(48746022388).jpg",
+"via": "Wikimedia Commons",
+"query": "Halifax skyline"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "In twenty twenty five, the city got three hundred thousand dollars from that fund toward a two year team of seven people working only on short term rentals.",
+"card": null,
+"start": 183.63795833333333,
+"end": 190.990375,
+"shot": 18,
+"credit": {
+"title": "Belgien lost Place",
+"creator": "Wendelin Jacober",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Belgien_lost_Place.jpg",
+"via": "Wikimedia Commons",
+"query": "empty bedroom"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Before that, three bylaw officers covered the whole municipality, and a program manager told C B C that enforcement wasn't effective.",
+"card": null,
+"start": 191.190375,
+"end": 198.74575,
+"shot": 19,
+"credit": {
+"title": "VIEW OF WAREHOUSE FROM SOUTHEAST. GABLED PORCH ROOF SHELTERS LIGHT TRAVELING CRANE FOR UNLOADING TRAM CARS. THE TRAM LINE PARALLELED THE PORCH AND RAN TO THE RIGHT OF THE ROAD. HAER SD,41-LEAD.V,1-109",
+"creator": "Elliot, Joseph E.B., creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_WAREHOUSE_FROM_SOUTHEAST._GABLED_PORCH_ROOF_SHELTERS_LIGHT_TRAVELING_CRANE_FOR_UNLOADING_TRAM_CARS._THE_TRAM_LINE_PARALLELED_THE_PORCH_AND_RAN_TO_THE_RIGHT_OF_THE_ROAD._HAER_SD,41-LEAD.V,1-109.tif",
+"via": "Wikimedia Commons",
+"query": "porch light"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Now the other side, because it matters.",
+"card": {
+"type": "compare",
+"left_title": "Rentals that could be homes (2023)",
+"left": "2,987",
+"right_title": "Projected NS housing shortfall by 2027",
+"right": "41,200"
+},
+"start": 199.04575,
+"end": 201.04195833333333,
+"shot": 20,
+"credit": {
+"title": "Munising Range Light front porch (a3f2911f-c78c-426c-b51a-84d68c9c4438)",
+"creator": "NPS",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Munising_Range_Light_front_porch_(a3f2911f-c78c-426c-b51a-84d68c9c4438).JPG",
+"via": "Wikimedia Commons",
+"query": "porch light"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Those two thousand nine hundred eighty seven homes are about zero point six seven percent of the province's housing.",
+"card": {
+"type": "compare",
+"left_title": "Rentals that could be homes (2023)",
+"left": "2,987",
+"right_title": "Projected NS housing shortfall by 2027",
+"right": "41,200"
+},
+"start": 201.24195833333332,
+"end": 207.99425,
+"shot": 20,
+"credit": {
+"title": "Munising Range Light front porch (a3f2911f-c78c-426c-b51a-84d68c9c4438)",
+"creator": "NPS",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Munising_Range_Light_front_porch_(a3f2911f-c78c-426c-b51a-84d68c9c4438).JPG",
+"via": "Wikimedia Commons",
+"query": "porch light"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "A study for the province projected a shortfall of forty one thousand two hundred homes by twenty twenty seven.",
+"card": {
+"type": "compare",
+"left_title": "Rentals that could be homes (2023)",
+"left": "2,987",
+"right_title": "Projected NS housing shortfall by 2027",
+"right": "41,200"
+},
+"start": 208.19424999999998,
+"end": 214.15979166666665,
+"shot": 21,
+"credit": {
+"title": "Wash room, bunkhouse, first floor interior. This room is a screened porch with the original sinks extant. Light and ventilation was borrowed from the wash room into the toilets HABS CAL,56-FILM,1A-24",
+"creator": "Gohlich, Edward",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Wash_room,_bunkhouse,_first_floor_interior._This_room_is_a_screened_porch_with_the_original_sinks_extant._Light_and_ventilation_was_borrowed_from_the_wash_room_into_the_toilets_HABS_CAL,56-FILM,1A-24.tif",
+"via": "Wikimedia Commons",
+"query": "porch light"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "The Coast worked out that converting every single one of those rentals would cover a little over seven percent of that gap.",
+"card": null,
+"start": 214.35979166666664,
+"end": 220.43074999999996,
+"shot": 21,
+"credit": {
+"title": "Wash room, bunkhouse, first floor interior. This room is a screened porch with the original sinks extant. Light and ventilation was borrowed from the wash room into the toilets HABS CAL,56-FILM,1A-24",
+"creator": "Gohlich, Edward",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Wash_room,_bunkhouse,_first_floor_interior._This_room_is_a_screened_porch_with_the_original_sinks_extant._Light_and_ventilation_was_borrowed_from_the_wash_room_into_the_toilets_HABS_CAL,56-FILM,1A-24.tif",
+"via": "Wikimedia Commons",
+"query": "porch light"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "Even the minister was careful about it.",
+"card": null,
+"start": 220.73074999999997,
+"end": 222.80874999999997,
+"shot": 22,
+"credit": {
+"title": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image",
+"creator": "Fons Heijnsbroek",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "When the new fees were announced, he said, \"We recognize that it won't be many, but I will say every unit counts.\"",
+"card": null,
+"start": 223.00874999999996,
+"end": 228.9027083333333,
+"shot": 22,
+"credit": {
+"title": "Amsterdam photo of construction cranes 2016, free download; view on the construction sites of the future Pontsteiger and residential area Houthavens. Fons Heijnsbroek, street photography of The Netherlands in high resolution; free image",
+"creator": "Fons Heijnsbroek",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_of_construction_cranes_2016,_free_download;_view_on_the_construction_sites_of_the_future_Pontsteiger_and_residential_area_Houthavens._Fons_Heijnsbroek,_street_photography_of_The_Netherlands_in_high_resolution;_free_image.tif",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "So it's real pressure, and a partial fix.",
+"card": null,
+"start": 229.2027083333333,
+"end": 231.9974583333333,
+"shot": 23,
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "Both things are true.",
+"card": null,
+"start": 232.1974583333333,
+"end": 233.39962499999996,
+"shot": 23,
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "Here's what that pressure looks like when it lands on a host.",
+"card": null,
+"start": 233.59962499999995,
+"end": 236.5030416666666,
+"shot": 23,
+"credit": {
+"title": "Ring crane wind turbine shoreline assembly",
+"creator": "Wikideas1",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ring_crane_wind_turbine_shoreline_assembly.webp",
+"via": "Wikimedia Commons",
+"query": "construction crane"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "In school, regulation is a line on a graph.",
+"card": {
+"type": "point",
+"text": "What school teaches: rules raise costs, and some sellers drop out"
+},
+"start": 237.7530416666666,
+"end": 240.54845833333326,
+"shot": 24,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "A rule raises the cost of doing business, and some sellers drop out.",
+"card": {
+"type": "point",
+"text": "What school teaches: rules raise costs, and some sellers drop out"
+},
+"start": 240.74845833333325,
+"end": 244.70570833333323,
+"shot": 24,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "On the ground in Nova Scotia, it's a checklist.",
+"card": {
+"type": "point",
+"text": "What school teaches: rules raise costs, and some sellers drop out"
+},
+"start": 244.90570833333322,
+"end": 247.46295833333323,
+"shot": 25,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Every short term rental of twenty eight days or less has to be registered with the province before it operates, and renewed by April first every year.",
+"card": {
+"type": "list",
+"title": "Nova Scotia registry",
+"items": [
+"28 days or less: register",
+"Renew by April 1",
+"One number per address",
+"Needed to list on platforms"
+]
+},
+"start": 247.76295833333324,
+"end": 255.57887499999993,
+"shot": 25,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Each civic address gets its own number, and you need that number to advertise on platforms like Airbnb.",
+"card": {
+"type": "list",
+"title": "Nova Scotia registry",
+"items": [
+"28 days or less: register",
+"Renew by April 1",
+"One number per address",
+"Needed to list on platforms"
+]
+},
+"start": 255.7788749999999,
+"end": 261.9011666666666,
+"shot": 26,
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "The yearly registration tax depends on what you are.",
+"card": {
+"type": "list",
+"title": "Registration tax, per year",
+"items": [
+"Primary residence: $50",
+"Commercial, HRM core: $2,000",
+"Commercial, most areas: $500",
+"Commercial, 5 small towns: $240"
+],
+"source": "NS Short-term Rentals Registration Regulations"
+},
+"start": 262.2011666666666,
+"end": 265.2364583333333,
+"shot": 26,
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "A primary residence is fifty dollars.",
+"card": {
+"type": "list",
+"title": "Registration tax, per year",
+"items": [
+"Primary residence: $50",
+"Commercial, HRM core: $2,000",
+"Commercial, most areas: $500",
+"Commercial, 5 small towns: $240"
+],
+"source": "NS Short-term Rentals Registration Regulations"
+},
+"start": 265.4364583333333,
+"end": 267.942125,
+"shot": 27,
+"credit": {
+"title": "Very large rocking chair",
+"creator": "Topher",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/77161faa4d/",
+"via": "Openverse / wordpress",
+"query": "rocking chair"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "A commercial rental in Halifax, Dartmouth, Bedford and a few nearby communities is two thousand dollars.",
+"card": {
+"type": "list",
+"title": "Registration tax, per year",
+"items": [
+"Primary residence: $50",
+"Commercial, HRM core: $2,000",
+"Commercial, most areas: $500",
+"Commercial, 5 small towns: $240"
+],
+"source": "NS Short-term Rentals Registration Regulations"
+},
+"start": 268.14212499999996,
+"end": 274.48816666666664,
+"shot": 27,
+"credit": {
+"title": "Very large rocking chair",
+"creator": "Topher",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/77161faa4d/",
+"via": "Openverse / wordpress",
+"query": "rocking chair"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "Most other places are five hundred, and five small towns are two hundred forty.",
+"card": null,
+"start": 274.68816666666663,
+"end": 279.2443333333333,
+"shot": 28,
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "Not registering can bring a fine of one thousand up to one hundred thousand dollars.",
+"card": {
+"type": "stat",
+"big": "$2K / $4K / $8K",
+"label": "NS administrative penalties: 1st, 2nd, 3rd+ offence (since Dec 1, 2025)",
+"source": "N.S. Reg. 269/2025"
+},
+"start": 279.5443333333333,
+"end": 284.12008333333335,
+"shot": 28,
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "And since December twenty twenty five, the province can also issue administrative penalties.",
+"card": {
+"type": "stat",
+"big": "$2K / $4K / $8K",
+"label": "NS administrative penalties: 1st, 2nd, 3rd+ offence (since Dec 1, 2025)",
+"source": "N.S. Reg. 269/2025"
+},
+"start": 284.32008333333334,
+"end": 289.12604166666665,
+"shot": 29,
+"credit": {
+"title": "Condo Towers Bayview Village",
+"creator": "GTD Aquitaine",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Condo_Towers_Bayview_Village.jpg",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "Two thousand dollars the first time, four thousand the second, eight thousand after that.",
+"card": {
+"type": "stat",
+"big": "$2K / $4K / $8K",
+"label": "NS administrative penalties: 1st, 2nd, 3rd+ offence (since Dec 1, 2025)",
+"source": "N.S. Reg. 269/2025"
+},
+"start": 289.32604166666664,
+"end": 294.0060833333333,
+"shot": 29,
+"credit": {
+"title": "Condo Towers Bayview Village",
+"creator": "GTD Aquitaine",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Condo_Towers_Bayview_Village.jpg",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "That December change did two other quiet things.",
+"card": null,
+"start": 294.30608333333333,
+"end": 297.108625,
+"shot": 30,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "You now pay the full yearly tax even if you only operate for part of the year.",
+"card": null,
+"start": 297.308625,
+"end": 301.63070833333336,
+"shot": 30,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "And a commercial host has to own the unit, or it has to be a condo unit with written consent from the condo board.",
+"card": null,
+"start": 301.83070833333335,
+"end": 308.23787500000003,
+"shot": 31,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "Renting an ordinary apartment just to run it as a nightly rental gets much harder.",
+"card": null,
+"start": 308.437875,
+"end": 312.43675,
+"shot": 31,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "There's a limit for the cottage crowd too.",
+"card": null,
+"start": 312.73675000000003,
+"end": 315.18395833333335,
+"shot": 32,
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "A personal vacation home can only be rented a total of one hundred fifty days a year, and the rules expect it to be the owner's only home of that kind.",
+"card": null,
+"start": 315.38395833333334,
+"end": 323.57658333333336,
+"shot": 32,
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "Halifax's rural areas got their own version in June twenty twenty five.",
+"card": null,
+"start": 323.8765833333334,
+"end": 328.4702916666667,
+"shot": 33,
+"credit": {
+"title": "Very large rocking chair",
+"creator": "Topher",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/77161faa4d/",
+"via": "Openverse / wordpress",
+"query": "rocking chair"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "In places like the Eastern Shore, Lawrencetown and Fall River, each lot can have one short term rental where the owner doesn't live.",
+"card": null,
+"start": 328.6702916666667,
+"end": 335.99808333333334,
+"shot": 33,
+"credit": {
+"title": "Very large rocking chair",
+"creator": "Topher",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/77161faa4d/",
+"via": "Openverse / wordpress",
+"query": "rocking chair"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "So did the rules actually work?",
+"card": {
+"type": "stat",
+"big": "2,418 to 1,218",
+"label": "Active Airbnb listings in Halifax, Sep 2023 vs May 2025 (AirDNA)",
+"source": "CBC News, May 28, 2025"
+},
+"start": 336.29808333333335,
+"end": 338.0744166666667,
+"shot": 34,
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "In Halifax, the listings tell part of the story.",
+"card": {
+"type": "stat",
+"big": "2,418 to 1,218",
+"label": "Active Airbnb listings in Halifax, Sep 2023 vs May 2025 (AirDNA)",
+"source": "CBC News, May 28, 2025"
+},
+"start": 338.2744166666667,
+"end": 341.2084166666667,
+"shot": 34,
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "The data firm AirDNA counted two thousand four hundred eighteen active Airbnb listings in Halifax in September twenty twenty three.",
+"card": {
+"type": "stat",
+"big": "2,418 to 1,218",
+"label": "Active Airbnb listings in Halifax, Sep 2023 vs May 2025 (AirDNA)",
+"source": "CBC News, May 28, 2025"
+},
+"start": 341.4084166666667,
+"end": 349.73937500000005,
+"shot": 34,
+"credit": {
+"title": "The Avenue condo building on Portage Avenue in Winnipeg, Manitoba",
+"creator": "Ccyyrree",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_Avenue_condo_building_on_Portage_Avenue_in_Winnipeg,_Manitoba.JPG",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "By late May twenty twenty five, it counted one thousand two hundred eighteen.",
+"card": null,
+"start": 350.03937500000006,
+"end": 354.53216666666674,
+"shot": 35,
+"credit": {
+"title": "Condo Towers Bayview Village",
+"creator": "GTD Aquitaine",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Condo_Towers_Bayview_Village.jpg",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "Roughly half gone in under two years.",
+"card": null,
+"start": 354.7321666666667,
+"end": 357.00408333333337,
+"shot": 35,
+"credit": {
+"title": "Condo Towers Bayview Village",
+"creator": "GTD Aquitaine",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Condo_Towers_Bayview_Village.jpg",
+"via": "Wikimedia Commons",
+"query": "condo building"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "But a city planner told C B C it was still too early to say whether any of those became long term homes.",
+"card": null,
+"start": 357.3040833333334,
+"end": 363.1820416666667,
+"shot": 36,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "Fewer listings doesn't automatically mean more apartments.",
+"card": null,
+"start": 363.3820416666667,
+"end": 366.36020833333333,
+"shot": 36,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "That's the honest answer, and it's why both sides keep arguing about it.",
+"card": null,
+"start": 366.5602083333333,
+"end": 370.51875,
+"shot": 37,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 10,
+"who": "host",
+"text": "And here's the thing.",
+"card": null,
+"start": 370.81875,
+"end": 371.65995833333335,
+"shot": 37,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 10,
+"who": "host",
+"text": "For a lot of hosts, the fine isn't what changes the business.",
+"card": null,
+"start": 371.85995833333334,
+"end": 375.46295833333335,
+"shot": 37,
+"credit": {
+"title": "European style folders dossiers",
+"creator": "unspecified",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:European_style_folders_dossiers.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 10,
+"who": "host",
+"text": "The tax return is.",
+"card": null,
+"start": 375.66295833333334,
+"end": 377.190875,
+"shot": 38,
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 3,
+"line": 10,
+"who": "host",
+"text": "There's one formula on a C R A page that can turn a decent year into a bad one.",
+"card": null,
+"start": 377.390875,
+"end": 382.0317083333333,
+"shot": 38,
+"credit": {
+"title": "Opened clear file holder",
+"creator": "\u65b0\u4e16\u7d00\u306e\u30a6\u30a3\u30ad\u307a\u30c7\u30a3\u30a2",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Opened_clear_file_holder.jpg",
+"via": "Wikimedia Commons",
+"query": "file folder"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "Quick break before that formula.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 383.2817083333333,
+"end": 384.90566666666666,
+"shot": 39,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "This channel is made by Waypoint Software, in Kentville, Nova Scotia.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 385.10566666666665,
+"end": 389.424,
+"shot": 39,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "We build websites for small service businesses across Atlantic Canada, along with the booking, quoting and invoicing tools behind them.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 389.62399999999997,
+"end": 397.2659583333333,
+"shot": 40,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "We start from how your week already runs, then build the software to match, so the calendar, the quote and the bill stop being three separate chores.",
+"card": null,
+"start": 397.5659583333333,
+"end": 405.800375,
+"shot": 41,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "If that sounds like your business, have a look at waypointns dot ca.",
+"card": null,
+"start": 406.00037499999996,
+"end": 409.97074999999995,
+"shot": 42,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "Right.",
+"card": null,
+"start": 410.17074999999994,
+"end": 410.60037499999993,
+"shot": 42,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "Back to that formula.",
+"card": null,
+"start": 410.8003749999999,
+"end": 411.8427499999999,
+"shot": 42,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "In school, profit is simple.",
+"card": {
+"type": "point",
+"text": "What school teaches: profit = revenue minus expenses"
+},
+"start": 413.0927499999999,
+"end": 414.90787499999993,
+"shot": 43,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "Revenue minus expenses.",
+"card": {
+"type": "point",
+"text": "What school teaches: profit = revenue minus expenses"
+},
+"start": 415.1078749999999,
+"end": 416.9926249999999,
+"shot": 43,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "You pay tax on what's left, and the gap between the two is your margin.",
+"card": {
+"type": "point",
+"text": "What school teaches: profit = revenue minus expenses"
+},
+"start": 417.1926249999999,
+"end": 420.7856249999999,
+"shot": 43,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Here's what school doesn't teach.",
+"card": {
+"type": "point",
+"text": "What school teaches: profit = revenue minus expenses"
+},
+"start": 421.08562499999994,
+"end": 422.8475416666666,
+"shot": 44,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "For a short term rental that breaks the local rules, the C R A says some or all of those expenses simply stop counting.",
+"card": {
+"type": "point",
+"text": "What school teaches: profit = revenue minus expenses"
+},
+"start": 423.0475416666666,
+"end": 430.6552916666666,
+"shot": 44,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "The federal rule covers residential property rented for less than ninety days in a row.",
+"card": {
+"type": "rule",
+"title": "Federal income tax rule",
+"text": "Rentals under 90 days that break local rules lose expense deductions for those days",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 430.9552916666666,
+"end": 435.0908749999999,
+"shot": 45,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "It's non compliant if the province or municipality doesn't allow short term rentals at that spot, or if you haven't met every registration, licensing and permit requirement.",
+"card": {
+"type": "rule",
+"title": "Federal income tax rule",
+"text": "Rentals under 90 days that break local rules lose expense deductions for those days",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 435.2908749999999,
+"end": 444.20724999999993,
+"shot": 45,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Here's how much that can cost, using the C R A's own example.",
+"card": {
+"type": "list",
+"title": "CRA example, 2025",
+"items": [
+"Revenue: $75,000",
+"Expenses: $60,000",
+"Compliant all year: $15,000 profit"
+]
+},
+"start": 444.50724999999994,
+"end": 448.4828333333333,
+"shot": 46,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "A condo earns seventy five thousand dollars, from three hundred nights at two hundred fifty each.",
+"card": {
+"type": "list",
+"title": "CRA example, 2025",
+"items": [
+"Revenue: $75,000",
+"Expenses: $60,000",
+"Compliant all year: $15,000 profit"
+]
+},
+"start": 448.6828333333333,
+"end": 453.91462499999994,
+"shot": 46,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Expenses are sixty thousand.",
+"card": {
+"type": "list",
+"title": "CRA example, 2025",
+"items": [
+"Revenue: $75,000",
+"Expenses: $60,000",
+"Compliant all year: $15,000 profit"
+]
+},
+"start": 454.11462499999993,
+"end": 455.92895833333324,
+"shot": 47,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "If it's compliant all year, taxable profit is fifteen thousand.",
+"card": {
+"type": "list",
+"title": "CRA example, 2025",
+"items": [
+"Revenue: $75,000",
+"Expenses: $60,000",
+"Compliant all year: $15,000 profit"
+]
+},
+"start": 456.12895833333323,
+"end": 459.78516666666656,
+"shot": 47,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Now say it wasn't compliant for the first one hundred eighty one days of the year.",
+"card": {
+"type": "stat",
+"big": "$15K to $44.8K",
+"label": "Taxable profit when non-compliant for 181 of 365 days",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 460.08516666666657,
+"end": 464.0511249999999,
+"shot": 47,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "The expenses get cut in proportion to those days.",
+"card": {
+"type": "stat",
+"big": "$15K to $44.8K",
+"label": "Taxable profit when non-compliant for 181 of 365 days",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 464.2511249999999,
+"end": 466.9195833333332,
+"shot": 48,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "About twenty nine thousand eight hundred dollars of them are gone.",
+"card": {
+"type": "stat",
+"big": "$15K to $44.8K",
+"label": "Taxable profit when non-compliant for 181 of 365 days",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 467.1195833333332,
+"end": 470.24666666666656,
+"shot": 48,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Taxable profit jumps to about forty four thousand eight hundred.",
+"card": {
+"type": "stat",
+"big": "$15K to $44.8K",
+"label": "Taxable profit when non-compliant for 181 of 365 days",
+"source": "Canada Revenue Agency, Jan 2025"
+},
+"start": 470.44666666666654,
+"end": 474.04216666666656,
+"shot": 48,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Same guests.",
+"card": null,
+"start": 474.34216666666657,
+"end": 475.4593749999999,
+"shot": 49,
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Same bills.",
+"card": null,
+"start": 475.6593749999999,
+"end": 476.59245833333324,
+"shot": 49,
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Almost three times the profit on paper, and tax owed on all of it.",
+"card": null,
+"start": 476.79245833333323,
+"end": 480.6757083333332,
+"shot": 49,
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "In Halifax, this connects straight to zoning.",
+"card": null,
+"start": 480.9757083333332,
+"end": 483.79791666666654,
+"shot": 49,
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "Rent out a whole house in a residential zone when it isn't your primary residence, and the city doesn't permit it.",
+"card": null,
+"start": 483.9979166666665,
+"end": 490.00762499999985,
+"shot": 50,
+"credit": {
+"title": "Babcock Theatre Building, Corner Apartment Light, Billings MT, 2026",
+"creator": "Chevsapher",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Babcock_Theatre_Building,_Corner_Apartment_Light,_Billings_MT,_2026.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "That's exactly the kind of location the federal rule is pointing at.",
+"card": null,
+"start": 490.20762499999984,
+"end": 493.70962499999985,
+"shot": 50,
+"credit": {
+"title": "Babcock Theatre Building, Corner Apartment Light, Billings MT, 2026",
+"creator": "Chevsapher",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Babcock_Theatre_Building,_Corner_Apartment_Light,_Billings_MT,_2026.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "Every day it runs that way is a day of expenses that don't count.",
+"card": null,
+"start": 493.90962499999983,
+"end": 497.6950833333332,
+"shot": 51,
+"credit": {
+"title": "Staircase of the BGK Building (26620981474)",
+"creator": "Bart Lumber",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_of_the_BGK_Building_(26620981474).jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "For scale, AirDNA put the median Halifax short term rental's yearly revenue at about twenty three thousand eight hundred dollars in twenty twenty four.",
+"card": {
+"type": "stat",
+"big": "$23,800",
+"label": "Median yearly revenue, HRM short-term rental (AirDNA, 2024)",
+"source": "The Coast, Sep 2024"
+},
+"start": 497.9950833333332,
+"end": 507.40458333333316,
+"shot": 51,
+"credit": {
+"title": "Staircase of the BGK Building (26620981474)",
+"creator": "Bart Lumber",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_of_the_BGK_Building_(26620981474).jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "On that kind of money, losing your deductions doesn't shave the margin.",
+"card": {
+"type": "stat",
+"big": "$23,800",
+"label": "Median yearly revenue, HRM short-term rental (AirDNA, 2024)",
+"source": "The Coast, Sep 2024"
+},
+"start": 507.60458333333315,
+"end": 511.5447499999998,
+"shot": 52,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "It can wipe it out.",
+"card": null,
+"start": 511.7447499999998,
+"end": 512.8547499999997,
+"shot": 52,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "Two details people miss.",
+"card": null,
+"start": 513.1547499999997,
+"end": 514.659333333333,
+"shot": 52,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "There was a grace rule for twenty twenty four.",
+"card": null,
+"start": 514.8593333333331,
+"end": 516.9677916666665,
+"shot": 53,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "If you were compliant by December thirty first of that year, the whole year counted as compliant.",
+"card": null,
+"start": 517.1677916666665,
+"end": 522.2276666666666,
+"shot": 53,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "That door is closed now.",
+"card": null,
+"start": 522.4276666666666,
+"end": 523.7580833333333,
+"shot": 54,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "And the C R A expects proof.",
+"card": null,
+"start": 524.0580833333332,
+"end": 525.9030833333333,
+"shot": 54,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "Keep records showing the place is allowed where it is, and that it met every registration and permit requirement.",
+"card": null,
+"start": 526.1030833333333,
+"end": 532.3655,
+"shot": 54,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "If your return is reviewed, that's what they'll ask for.",
+"card": null,
+"start": 532.5655,
+"end": 535.7274583333334,
+"shot": 55,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "Now notice the two different clocks.",
+"card": {
+"type": "compare",
+"left_title": "Nova Scotia registry",
+"left": "28 days or less",
+"right_title": "Federal tax rule",
+"right": "Under 90 days"
+},
+"start": 536.0274583333334,
+"end": 537.8585833333334,
+"shot": 55,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "The province treats a short term rental as twenty eight days or less.",
+"card": {
+"type": "compare",
+"left_title": "Nova Scotia registry",
+"left": "28 days or less",
+"right_title": "Federal tax rule",
+"right": "Under 90 days"
+},
+"start": 538.0585833333334,
+"end": 541.6945416666667,
+"shot": 55,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "The federal tax rule uses less than ninety.",
+"card": {
+"type": "compare",
+"left_title": "Nova Scotia registry",
+"left": "28 days or less",
+"right_title": "Federal tax rule",
+"right": "Under 90 days"
+},
+"start": 541.8945416666668,
+"end": 544.4678333333335,
+"shot": 56,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "So a thirty day stay can fall outside one rule and inside the other.",
+"card": {
+"type": "compare",
+"left_title": "Nova Scotia registry",
+"left": "28 days or less",
+"right_title": "Federal tax rule",
+"right": "Under 90 days"
+},
+"start": 544.6678333333335,
+"end": 549.1514583333335,
+"shot": 56,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "That's a question for your accountant, not a loophole to guess at.",
+"card": null,
+"start": 549.3514583333335,
+"end": 552.6694166666668,
+"shot": 57,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 11,
+"who": "host",
+"text": "So who does all of this push out, and who does it quietly leave alone?",
+"card": null,
+"start": 552.9694166666668,
+"end": 557.0100416666668,
+"shot": 57,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "In textbook terms, compliance costs work like a filter.",
+"card": {
+"type": "point",
+"text": "What school teaches: compliance costs filter who stays"
+},
+"start": 558.2600416666668,
+"end": 561.3565416666668,
+"shot": 58,
+"credit": {
+"title": "Bed of Roses Bed and Breakfast, Montford, Asheville, NC (31800534757)",
+"creator": "Warren LeMay from Cincinnati, OH, United States",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bed_of_Roses_Bed_and_Breakfast,_Montford,_Asheville,_NC_(31800534757).jpg",
+"via": "Wikimedia Commons",
+"query": "bed and breakfast"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "Fixed costs and paperwork fall hardest on the people at the edge of the business.",
+"card": {
+"type": "point",
+"text": "What school teaches: compliance costs filter who stays"
+},
+"start": 561.5565416666668,
+"end": 565.5860000000001,
+"shot": 58,
+"credit": {
+"title": "Bed of Roses Bed and Breakfast, Montford, Asheville, NC (31800534757)",
+"creator": "Warren LeMay from Cincinnati, OH, United States",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bed_of_Roses_Bed_and_Breakfast,_Montford,_Asheville,_NC_(31800534757).jpg",
+"via": "Wikimedia Commons",
+"query": "bed and breakfast"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "But in Nova Scotia, the rules don't hit everyone the same way.",
+"card": {
+"type": "point",
+"text": "What school teaches: compliance costs filter who stays"
+},
+"start": 565.8860000000001,
+"end": 569.2724166666668,
+"shot": 59,
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Someone renting a spare room in the home they live in pays fifty dollars a year, and in Halifax that's allowed in residential zones as long as the host is home while guests stay.",
+"card": {
+"type": "point",
+"text": "What school teaches: compliance costs filter who stays"
+},
+"start": 569.4724166666668,
+"end": 578.0326666666668,
+"shot": 59,
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "That host barely notices.",
+"card": null,
+"start": 578.2326666666669,
+"end": 579.8014583333336,
+"shot": 60,
+"credit": {
+"title": "Floating dry dock Java 1877-1878",
+"creator": "AnonymousUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Floating_dry_dock_Java_1877-1878.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "A commercial operator in a zone that allows hotels pays the higher tax, but is allowed to be there.",
+"card": null,
+"start": 580.1014583333335,
+"end": 585.3027500000002,
+"shot": 60,
+"credit": {
+"title": "Floating dry dock Java 1877-1878",
+"creator": "AnonymousUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Floating_dry_dock_Java_1877-1878.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "For them, it's a cost of doing business.",
+"card": null,
+"start": 585.5027500000002,
+"end": 587.6186666666669,
+"shot": 61,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "The squeeze lands in the middle.",
+"card": null,
+"start": 587.9186666666668,
+"end": 589.6278750000001,
+"shot": 61,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "The investor with a whole house in a residential neighbourhood.",
+"card": null,
+"start": 589.8278750000002,
+"end": 593.1744583333335,
+"shot": 61,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "The person renting apartments to run as nightly rentals.",
+"card": null,
+"start": 593.3744583333336,
+"end": 596.6765000000003,
+"shot": 62,
+"credit": {
+"title": "Stacks of lobster traps in Norra Grundsund 7",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stacks_of_lobster_traps_in_Norra_Grundsund_7.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "The owner with more than one cottage.",
+"card": null,
+"start": 596.8765000000003,
+"end": 598.930541666667,
+"shot": 62,
+"credit": {
+"title": "Stacks of lobster traps in Norra Grundsund 7",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stacks_of_lobster_traps_in_Norra_Grundsund_7.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Those are the setups the rules were written around.",
+"card": null,
+"start": 599.130541666667,
+"end": 602.001541666667,
+"shot": 62,
+"credit": {
+"title": "Stacks of lobster traps in Norra Grundsund 7",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stacks_of_lobster_traps_in_Norra_Grundsund_7.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Here's a squeeze most people outside the province never hear about.",
+"card": {
+"type": "stat",
+"big": "5% to 10%",
+"label": "NS non-resident deed transfer tax, from April 1, 2025",
+"source": "NS Finance and Treasury Board"
+},
+"start": 602.3015416666669,
+"end": 605.5792083333336,
+"shot": 63,
+"credit": {
+"title": "Casiers \u00e0 hoamards \u00e0 Cancale",
+"creator": "Renhour48",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Casiers_%C3%A0_hoamards_%C3%A0_Cancale.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Nova Scotia already charged non residents a deed transfer tax of five percent when they bought a home here.",
+"card": {
+"type": "stat",
+"big": "5% to 10%",
+"label": "NS non-resident deed transfer tax, from April 1, 2025",
+"source": "NS Finance and Treasury Board"
+},
+"start": 605.7792083333336,
+"end": 611.829041666667,
+"shot": 63,
+"credit": {
+"title": "Casiers \u00e0 hoamards \u00e0 Cancale",
+"creator": "Renhour48",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Casiers_%C3%A0_hoamards_%C3%A0_Cancale.jpg",
+"via": "Wikimedia Commons",
+"query": "lobster traps"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "In April twenty twenty five, it doubled to ten percent of the price or the assessed value, whichever is higher.",
+"card": {
+"type": "stat",
+"big": "5% to 10%",
+"label": "NS non-resident deed transfer tax, from April 1, 2025",
+"source": "NS Finance and Treasury Board"
+},
+"start": 612.029041666667,
+"end": 618.2430000000004,
+"shot": 64,
+"credit": {
+"title": "Hallway in Wangjiang Hotel - Chengdu, China - DSC02672",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hallway_in_Wangjiang_Hotel_-_Chengdu,_China_-_DSC02672.JPG",
+"via": "Wikimedia Commons",
+"query": "hotel hallway"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "It covers homes with three units or less.",
+"card": null,
+"start": 618.5430000000003,
+"end": 620.8547083333336,
+"shot": 64,
+"credit": {
+"title": "Hallway in Wangjiang Hotel - Chengdu, China - DSC02672",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hallway_in_Wangjiang_Hotel_-_Chengdu,_China_-_DSC02672.JPG",
+"via": "Wikimedia Commons",
+"query": "hotel hallway"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Buyers who plan to move here can avoid it if they prove residency in time, and since August this year, they get twelve months to do that instead of six.",
+"card": null,
+"start": 621.0547083333337,
+"end": 629.6747500000004,
+"shot": 65,
+"credit": {
+"title": "1965 - Americus Hotel - Entrance Hallway - Allentown PA",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1965_-_Americus_Hotel_-_Entrance_Hallway_-_Allentown_PA.jpg",
+"via": "Wikimedia Commons",
+"query": "hotel hallway"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "There was also a plan for a yearly property tax on non resident owners.",
+"card": null,
+"start": 629.9747500000003,
+"end": 633.9652083333336,
+"shot": 66,
+"credit": {
+"title": "Bed of Roses Bed and Breakfast, Montford, Asheville, NC (31800534757)",
+"creator": "Warren LeMay from Cincinnati, OH, United States",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bed_of_Roses_Bed_and_Breakfast,_Montford,_Asheville,_NC_(31800534757).jpg",
+"via": "Wikimedia Commons",
+"query": "bed and breakfast"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "The province scrapped it completely in May twenty twenty two.",
+"card": null,
+"start": 634.1652083333337,
+"end": 637.0903333333337,
+"shot": 66,
+"credit": {
+"title": "Bed of Roses Bed and Breakfast, Montford, Asheville, NC (31800534757)",
+"creator": "Warren LeMay from Cincinnati, OH, United States",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bed_of_Roses_Bed_and_Breakfast,_Montford,_Asheville,_NC_(31800534757).jpg",
+"via": "Wikimedia Commons",
+"query": "bed and breakfast"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "The deed transfer tax stayed.",
+"card": null,
+"start": 637.2903333333337,
+"end": 638.9373750000004,
+"shot": 67,
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Here's the part nobody tells you.",
+"card": null,
+"start": 639.2373750000004,
+"end": 640.8377083333337,
+"shot": 67,
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "When rules push some sellers out and demand stays put, the textbook says the ones who remain can often charge more.",
+"card": null,
+"start": 641.0377083333337,
+"end": 647.7883750000004,
+"shot": 67,
+"credit": {
+"title": "Acadia All American Road - Boathouse on Jordan Pond - NARA - 7716804",
+"creator": "Unknown authorUnknown author or not provided",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acadia_All_American_Road_-_Boathouse_on_Jordan_Pond_-_NARA_-_7716804.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden boathouse"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "The compliant host, the inn, the hotel.",
+"card": null,
+"start": 647.9883750000005,
+"end": 650.8070416666671,
+"shot": 68,
+"credit": {
+"title": "Floating dry dock Java 1877-1878",
+"creator": "AnonymousUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Floating_dry_dock_Java_1877-1878.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "We didn't find solid Nova Scotia data showing that's happened yet, so treat it as a question to watch, not a fact.",
+"card": null,
+"start": 651.0070416666672,
+"end": 657.6307083333338,
+"shot": 68,
+"credit": {
+"title": "Floating dry dock Java 1877-1878",
+"creator": "AnonymousUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Floating_dry_dock_Java_1877-1878.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "So the business isn't disappearing.",
+"card": null,
+"start": 657.9307083333338,
+"end": 659.8195000000004,
+"shot": 69,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "It's being sorted.",
+"card": null,
+"start": 660.0195000000004,
+"end": 660.9929583333338,
+"shot": 69,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "And which side of that sort you land on mostly comes down to a few checks you can do this week.",
+"card": null,
+"start": 661.1929583333339,
+"end": 666.1222916666673,
+"shot": 69,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "If you host, or you're thinking about it, here's what careful hosts do now.",
+"card": {
+"type": "list",
+"title": "Before your next booking",
+"items": [
+"Confirm the zoning in writing",
+"Register, renew by April 1",
+"Keep a compliance file",
+"Run your numbers twice"
+]
+},
+"start": 667.3722916666673,
+"end": 671.787708333334,
+"shot": 70,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "One.",
+"card": {
+"type": "list",
+"title": "Before your next booking",
+"items": [
+"Confirm the zoning in writing",
+"Register, renew by April 1",
+"Keep a compliance file",
+"Run your numbers twice"
+]
+},
+"start": 672.0877083333339,
+"end": 672.5574583333339,
+"shot": 70,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "Confirm the location is allowed, in writing.",
+"card": {
+"type": "list",
+"title": "Before your next booking",
+"items": [
+"Confirm the zoning in writing",
+"Register, renew by April 1",
+"Keep a compliance file",
+"Run your numbers twice"
+]
+},
+"start": 672.757458333334,
+"end": 675.1060833333339,
+"shot": 70,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "In Halifax, a whole home needs a zoning confirmation letter, and renting bedrooms needs a development permit.",
+"card": {
+"type": "list",
+"title": "Before your next booking",
+"items": [
+"Confirm the zoning in writing",
+"Register, renew by April 1",
+"Keep a compliance file",
+"Run your numbers twice"
+]
+},
+"start": 675.306083333334,
+"end": 681.998583333334,
+"shot": 71,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "If you're not sure, call three one one.",
+"card": null,
+"start": 682.198583333334,
+"end": 684.1751250000007,
+"shot": 71,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "Outside Halifax, ask your own municipality what its land use bylaw says.",
+"card": null,
+"start": 684.3751250000007,
+"end": 688.7787916666674,
+"shot": 72,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Two.",
+"card": null,
+"start": 689.0787916666674,
+"end": 689.474333333334,
+"shot": 72,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Register with the province before you take a booking, and renew by April first.",
+"card": null,
+"start": 689.6743333333341,
+"end": 693.9602083333341,
+"shot": 72,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Each address needs its own number, and a registration doesn't pass to a new owner when the property is sold.",
+"card": null,
+"start": 694.1602083333341,
+"end": 699.7430000000008,
+"shot": 73,
+"credit": {
+"title": "NZ letter box 416",
+"creator": "sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_416.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Three.",
+"card": null,
+"start": 700.0430000000008,
+"end": 700.6285416666675,
+"shot": 73,
+"credit": {
+"title": "NZ letter box 416",
+"creator": "sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_416.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Keep a compliance file.",
+"card": null,
+"start": 700.8285416666675,
+"end": 702.2055833333342,
+"shot": 73,
+"credit": {
+"title": "NZ letter box 416",
+"creator": "sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_416.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Your registration, your zoning letter, any condo board consent, and the dates each one covers.",
+"card": null,
+"start": 702.4055833333342,
+"end": 707.8372916666675,
+"shot": 74,
+"credit": {
+"title": "NZ letter box 27b",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_27b.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "The C R A says that's the kind of proof it can ask for.",
+"card": null,
+"start": 708.0372916666676,
+"end": 711.1057083333342,
+"shot": 74,
+"credit": {
+"title": "NZ letter box 27b",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_27b.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Four.",
+"card": null,
+"start": 711.4057083333341,
+"end": 711.9941250000008,
+"shot": 75,
+"credit": {
+"title": "NZ letter box 63a",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_63a.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Run your numbers twice.",
+"card": null,
+"start": 712.1941250000009,
+"end": 713.5987500000009,
+"shot": 75,
+"credit": {
+"title": "NZ letter box 63a",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_63a.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Once with your expenses, and once as if none of them counted.",
+"card": null,
+"start": 713.798750000001,
+"end": 717.296000000001,
+"shot": 75,
+"credit": {
+"title": "NZ letter box 63a",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_63a.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "If the second version would sink you, the paperwork isn't optional.",
+"card": null,
+"start": 717.496000000001,
+"end": 721.0303333333343,
+"shot": 75,
+"credit": {
+"title": "NZ letter box 63a",
+"creator": "Sarang",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NZ_letter_box_63a.jpg",
+"via": "Wikimedia Commons",
+"query": "mailbox"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "It is the business.",
+"card": null,
+"start": 721.2303333333343,
+"end": 722.2641666666676,
+"shot": 76,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Five.",
+"card": null,
+"start": 722.5641666666676,
+"end": 723.2296250000009,
+"shot": 76,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "If the location simply won't allow it, look at the other options honestly.",
+"card": null,
+"start": 723.4296250000009,
+"end": 727.3932500000009,
+"shot": 76,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "A long term tenant.",
+"card": null,
+"start": 727.5932500000009,
+"end": 728.9054583333343,
+"shot": 76,
+"credit": {
+"title": "Front porch of Kinnear house, just before razing",
+"creator": "Unknown authorUnknown author",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Front_porch_of_Kinnear_house,_just_before_razing.png",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "A room in the home you live in.",
+"card": null,
+"start": 729.1054583333344,
+"end": 730.7197083333343,
+"shot": 77,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Or selling.",
+"card": null,
+"start": 730.9197083333344,
+"end": 731.631000000001,
+"shot": 77,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "With Halifax's vacancy rate under three percent, the demand for long term rentals is there.",
+"card": null,
+"start": 731.831000000001,
+"end": 736.9570833333344,
+"shot": 77,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING NORTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-8",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_NORTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-8.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "And talk to an accountant before tax time, especially if you take stays longer than twenty eight nights but shorter than ninety.",
+"card": null,
+"start": 737.2570833333343,
+"end": 743.0260416666677,
+"shot": 78,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "This is Waypoint Software, at waypointns dot ca.",
+"card": null,
+"start": 743.3260416666676,
+"end": 747.3200833333343,
+"shot": 78,
+"credit": {
+"title": "VIEW OF FERRETTO HOUSE FRONT PORCH LOOKING SOUTH. - Peter Dalton Ranch, Ferretto House, 9005 South Virginia Street, Reno, Washoe County, NV HABS NEV,16-RENO,2B-7",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_FERRETTO_HOUSE_FRONT_PORCH_LOOKING_SOUTH._-_Peter_Dalton_Ranch,_Ferretto_House,_9005_South_Virginia_Street,_Reno,_Washoe_County,_NV_HABS_NEV,16-RENO,2B-7.tif",
+"via": "Wikimedia Commons",
+"query": "front porch"
+}
+}
+]
+}
