@@ -19,4 +19,4 @@ Use from the nightly run (this branch is not part of main, so normal clones stay
 
 ## How the nightly run uses pc-memes (Dec 2, 2026)
 - `pc-memes/meme templates/` joins the meme template pool (same rules as meme-templates-hd: original image, our own new joke).
-- Everything else in `pc-memes/` is finished memes. Don't post them as-is until Vatsal decides how he wants them used; this file will be updated when he does.
+- Everything else in `pc-memes/` is finished memes. Dec 3–16, 2026 they replace the drawn memes as a test (posted as they are); rules in LEARNINGS.md on main, "Active tests".
