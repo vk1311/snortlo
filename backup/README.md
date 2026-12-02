@@ -16,3 +16,7 @@ Shrunk to fit GitHub: images over 2160 px resized to 2160 px, WAV files turned i
 Use from the nightly run (this branch is not part of main, so normal clones stay small):
     git -C <repo> fetch --depth 1 origin assets-backup
     git -C <repo> worktree add /home/claude/snortlo-assets origin/assets-backup
+
+## How the nightly run uses pc-memes (Dec 2, 2026)
+- `pc-memes/meme templates/` joins the meme template pool (same rules as meme-templates-hd: original image, our own new joke).
+- Everything else in `pc-memes/` is finished memes. Don't post them as-is until Vatsal decides how he wants them used; this file will be updated when he does.
