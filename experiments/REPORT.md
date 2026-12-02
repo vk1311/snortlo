@@ -22,6 +22,7 @@ _ret = average % of the video watched (YouTube Analytics, lifetime; capped at 15
 - deepfry: **False** 6.18 (n=58), ret 99% (n=61) · **True** 6.16 (n=27), ret 98% (n=27)
 - post_hour: **8** 6.27 (n=31), ret 94% (n=32) · **20** 6.22 (n=22), ret 109% (n=23) · **13** 6.03 (n=10), ret 103% (n=10)
 - theme: **sleep** 6.86 (n=14), ret 124% (n=14) · **food** 6.34 (n=11), ret 94% (n=11) · **friends** 6.33 (n=6), ret 90% (n=9) · **phone** 6.31 (n=5), ret 93% (n=5) · **family** 6.25 (n=7), ret 100% (n=7) · **school** 6.13 (n=9), ret 99% (n=9) · **money** 6.11 (n=20), ret 94% (n=20) · **election_aftermath** 5.52 (n=7), ret 94% (n=7) · **work** 4.95 (n=6), ret 81% (n=6)
+- template: **True** – (n=0) · **False** – (n=0)
 
 ## sleep stories (Fridays; score uses views_7d)
 

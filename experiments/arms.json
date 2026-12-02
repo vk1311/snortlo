@@ -92,6 +92,10 @@
    "money",
    "friends",
    "election_aftermath"
+  ],
+  "template": [
+   true,
+   false
   ]
  },
  "_retired": [
