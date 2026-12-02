@@ -7,6 +7,7 @@ This branch is now the only source for these assets.
 - `backup/meme-templates-hd/`: from Drive folder "Memes templates -HD-" (1UXKquhbrh_aC48FeqY60TW6YXls9gAMD), subfolders included
 - `backup/templates-2/`: from Drive folder "Templates" (1Z4PSi2XmZ6x8I891xZSg5Cl4oNEOIRhh)
 - `backup/relhy-pack/`: from Drive folder "relhy pack" (1Qg-gVNJXI0doWTu_q06DNtdXqICK9yPm): Laughs, MLG / Gaming sound effects, Background Music, Meme Videos, Green Screen, Images & Png, Photoshop Templates
+- `backup/pc-memes/`: Vatsal's own meme collection from his PC (Drive folder 1R04OJLuL1GmgItNs_R-b-4RxZqAurPwk, added Dec 2, 2026): finished memes sorted by topic, plus a "meme templates" subfolder. Left out: the nazi, suicidal, war, conspiracy, news and pandemic folders.
 - `backup/INDEX.tsv`: original path, Drive file id, backup path
 
 Left out on purpose: adult/sexual files, the "political compas" images, slur names, and one PSD over 95 MB.
