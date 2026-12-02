@@ -1,0 +1,14 @@
+{
+ "day": "20261201",
+ "start": 25646.5,
+ "end": 25661.8,
+ "tail": 0.6,
+ "top_text": "Me: 'Can I get ONE minute to talk?'|Mom, to the whole family: 'He's right.'",
+ "sfx": [
+  {"at_word": "minute", "name": "pop", "delay": 0.05, "gain": 0.8},
+  {"at_word": "correct", "name": "recordscratch", "delay": 0.1, "gain": 0.9},
+  {"at_word": "floor", "name": "vineboom", "delay": 0.3}
+ ],
+ "hold_end": 1.8,
+ "end_on_word": "floor"
+}

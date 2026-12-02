@@ -299,6 +299,13 @@ PUNCH = {"vineboom", "bruh", "rimshot", "sadtrombone", "airhorn", "crickets", "d
          "bonecrack", "clownhorn", "phonk", "aura", "reveal", "toot", "ayo", "ohno", "wow", "hmm", *COMBOS}
 NO_RANDOM = {"toot", "snort"}  # only when a script asks for it by name
 
+# ---------- approved meme sound packs (Dec 2, 2026; Snortlo only): engine/sounds/pack/punch_<name>.wav or accent_<name>.wav
+# become "pk_<name>". Used as-is (trimmed), never picked at random, so each use is chosen and logged on purpose.
+for _p in sorted(glob.glob(os.path.join(HERE, "sounds", "pack", "*.wav"))):
+    _kind, _, _nm = os.path.splitext(os.path.basename(_p))[0].partition("_")
+    BANK["pk_" + _nm] = _load(_p); NO_RANDOM.add("pk_" + _nm)
+    if _kind == "punch": PUNCH.add("pk_" + _nm)
+
 def get(name, rng=None):
     """Sound by name, with a little random pitch/speed so repeats never sound identical.
     name may be 'random:punch' or 'random:accent' to let the engine pick."""

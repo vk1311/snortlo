@@ -1,0 +1,233 @@
+{
+ "channel": "Snortlo",
+ "series": "Lo Explains #16",
+ "format": "concept",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "theme": "ancient",
+ "hook": {
+  "pillars": "headline text FAST FOOD|79 AD + recordscratch + shake",
+  "formula": "Unexpected Truth"
+ },
+ "sources": [
+  "https://www.npr.org/2020/12/27/950645473/whats-on-the-menu-in-ancient-pompeii-duck-goat-snail-researchers-say",
+  "https://archaeology.org/news/2020/12/28/201229-pompeii-snack-bar/",
+  "https://daily.jstor.org/everyone-in-pompeii-got-takeout-too"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR FOODIE FRIEND",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "FAST FOOD|79 AD",
+    "bg1": "#FFF4D6",
+    "bg2": "#C8553D"
+   },
+   "text": "Most people think fast food was invented in America. Ancient Romans were grabbing takeout two thousand years ago.",
+   "sfx": "recordscratch",
+   "meme": "shake"
+  },
+  {
+   "set": "street",
+   "text": "Picture me, a Roman, late for work and starving.",
+   "sfx": "whoosh",
+   "cast": [
+    {
+     "who": "me",
+     "x": 200,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "to": 560
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "text": "Problem. My tiny apartment has no real kitchen. Cooking up there was basically a fire hazard.",
+   "sfx": "alarm",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   }
+  },
+  {
+   "set": "street",
+   "text": "So I go downstairs to the snack bar. The Romans had a word for it.",
+   "sfx": "pop",
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "THERMO|POLIUM",
+    "bg1": "#E9F7EF",
+    "bg2": "#2E8B57"
+   },
+   "text": "Thermopolium. Basically a hot food counter.",
+   "sfx": "ding"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "TODAY|HOT POTS",
+    "cooler": false
+   },
+   "text": "A stone counter with big clay pots sunk right into it. Hot food, scooped straight out, to go.",
+   "sfx": "slideup",
+   "cast": [
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "stir",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "stir"
+    },
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "eat",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "POMPEII|79 AD",
+    "bg1": "#FCE8E6",
+    "bg2": "#8E3B2E"
+   },
+   "text": "How do we know? In Pompeii, volcanic ash buried one of these counters in the year seventy nine.",
+   "sfx": "riser",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "DUG OUT|IN 2020",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8A33D"
+   },
+   "text": "In twenty twenty, archaeologists dug it out. The paint was still bright.",
+   "sfx": "sparkle"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "DUCK GOAT|SNAILS",
+    "bg1": "#F3E8FF",
+    "bg2": "#7B3FC4"
+   },
+   "text": "And the menu? Bits of duck, pig, goat, fish and snails in the pots. Sometimes in the same dish.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "DUCKS|ROOSTER",
+    "cooler": false
+   },
+   "text": "The counter even had ducks and a rooster painted on it. Experts think that might have been the menu.",
+   "sfx": "chicken",
+   "cast": [
+    {
+     "who": "me",
+     "x": 560,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ]
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "80 SNACK|BARS",
+    "bg1": "#E8F4FF",
+    "bg2": "#3D7FE8"
+   },
+   "text": "And that is just one town. Researchers have found about eighty of these snack bars in Pompeii.",
+   "sfx": "pk_mlgwow"
+  },
+  {
+   "set": "desk",
+   "text": "So next time someone judges your drive thru lunch, tell them you're not lazy. You're classical.",
+   "sfx": "vineboom",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     },
+     "hold": "sandwich"
+    }
+   ],
+   "cam": {
+    "zoom": 1.4,
+    "on": "me"
+   }
+  }
+ ],
+ "pack_sounds": [
+  "relhy MLG Sound Effects/WOW -> pk_mlgwow"
+ ]
+}

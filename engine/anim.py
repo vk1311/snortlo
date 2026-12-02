@@ -546,6 +546,56 @@ def set_living(c, t, st):
     rrect(c, 760, 880, 210, 300, 8); fill_stroke(c, "#9B7B5B", INKC, 8)
     if st.get("dark"): _dark(c, (865, 770, 520))
 
+# ---------------------------------------------------------------- template image set (Dec 2, 2026)
+# Approved meme template images used AS THEY ARE (never redrawn). state:
+#   "image": path (relative to the repo root or absolute), "crop": [x0, y0, x1, y1] fractions of the image
+#   (show one panel), "zoom_speed": slow push-in per second (default 0.025), "dim": 0-1 darken,
+#   "labels": [{"text": "LINE|LINE", "x": 0-1, "y": 0-1 (fractions of the shown area), "size": px, "color": "#FFFFFF"}]
+#   (white text with black outline, our own new caption on top of the template).
+#   "align": "top" pins the image to the top of the scene (comic panels revealed one by one: crop [0,0,1,y]).
+_IMG_CACHE = {}
+def _load_img(path):
+    import os
+    if path not in _IMG_CACHE:
+        full = path if os.path.isabs(path) else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", path)
+        if not full.lower().endswith(".png"):
+            from PIL import Image
+            import io
+            im = Image.open(full).convert("RGBA"); buf = io.BytesIO(); im.save(buf, "PNG"); buf.seek(0)
+            _IMG_CACHE[path] = cairo.ImageSurface.create_from_png(buf)
+        else:
+            try: _IMG_CACHE[path] = cairo.ImageSurface.create_from_png(full)
+            except Exception:
+                from PIL import Image
+                import io
+                im = Image.open(full).convert("RGBA"); buf = io.BytesIO(); im.save(buf, "PNG"); buf.seek(0)
+                _IMG_CACHE[path] = cairo.ImageSurface.create_from_png(buf)
+    return _IMG_CACHE[path]
+
+IMG_BOX = (0, 0, 1080, 1420)   # world area the template fills (captions sit below it)
+def set_image(c, t, st):
+    c.set_source_rgb(.06, .06, .07); c.paint()
+    img = _load_img(st["image"]); iw, ih = img.get_width(), img.get_height()
+    x0, y0, x1, y1 = st.get("crop", [0, 0, 1, 1]); cw, ch = (x1 - x0) * iw, (y1 - y0) * ih
+    bx, by, bw, bh = IMG_BOX
+    if st.get("align") == "top":  # comic reveal: same scale for every panel, image starts below the meme caption band
+        by = st.get("box_top", 230); bh = 1400 - by; sc = min(bw / iw, bh / ih)
+    else: sc = min(bw / cw, bh / ch)
+    el = max(0.0, t - st.get("t0", 0)); sc *= 1 + st.get("zoom_speed", 0.025) * el
+    dw, dh = cw * sc, ch * sc; ox = bx + (bw - dw) / 2
+    oy = by if st.get("align") == "top" else by + (bh - dh) / 2
+    c.save(); c.rectangle(bx, by, bw, bh); c.clip()
+    c.translate(ox, oy); c.scale(sc, sc); c.translate(-x0 * iw, -y0 * ih)
+    c.set_source_surface(img, 0, 0); c.get_source().set_filter(cairo.FILTER_GOOD)
+    c.rectangle(x0 * iw, y0 * ih, cw, ch); c.fill(); c.restore()
+    if st.get("dim"): c.set_source_rgba(0, 0, 0, st["dim"]); c.paint()
+    vis_w, vis_h = dw, dh; vx, vy = ox, oy  # labels follow the image (incl. its slow push-in)
+    for lb in st.get("labels", []):
+        size = lb.get("size", 64); lines = lb["text"].split("|")
+        for i, l in enumerate(lines):
+            text(c, l, vx + lb.get("x", .5) * vis_w, vy + lb.get("y", .1) * vis_h + (i - (len(lines) - 1) / 2) * size * 1.12,
+                 size, hexc(lb.get("color", "#FFFFFF")), outline=(0, 0, 0) if lb.get("outline", True) else None)
+
 SETS = {"kitchen": set_kitchen, "night": lambda c, t, st: set_kitchen(c, t, st, dark=True),
         "office": set_office, "desk": set_desk, "closeup": set_closeup,
-        "bedroom": set_bedroom, "classroom": set_classroom, "street": set_street, "living": set_living}
+        "bedroom": set_bedroom, "classroom": set_classroom, "street": set_street, "living": set_living, "image": set_image}

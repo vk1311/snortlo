@@ -32,3 +32,4 @@
 20260624 best-man-speech-wait ?
 20260520 christmas-host-postponed ?
 20261130 objection-ignored-twice ?
+20261201 he-is-right-one-minute ?
