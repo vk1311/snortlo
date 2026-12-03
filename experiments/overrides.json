@@ -24,6 +24,26 @@
      ]
     }
    }
+  },
+  {
+   "name": "finished-meme test",
+   "from": "2026-12-03",
+   "until": "2026-12-16",
+   "approved": "Vatsal, Dec 2, 2026: 'use those instead of the made up ones for some time as a test' (LEARNINGS.md Active tests)",
+   "meme": {
+    "meme_source": "finished",
+    "template": false,
+    "voiced": false,
+    "deepfry": false,
+    "length": "short_6_9s"
+   },
+   "window_only": {
+    "meme": {
+     "meme_source": [
+      "finished"
+     ]
+    }
+   }
   }
  ]
 }

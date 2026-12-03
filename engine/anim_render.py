@@ -14,7 +14,8 @@ DUR = max(timing["duration"] + 0.4, story.get("min_seconds", 0))
 N = int(DUR * FPS)
 PUNCH = sfx.PUNCH
 MEME = story.get("format") == "meme"
-YOFF = 300 if MEME else 0  # memes: scene sits lower, classic white caption band on top
+BAND = MEME and story.get("band", True)  # "band": false = finished meme shown as it is, no caption band (Dec 3, 2026)
+YOFF = (300 if BAND else 250) if MEME else 0  # memes: scene sits lower, classic white caption band on top
 import zlib
 SEED = zlib.crc32((os.path.basename(STORY) + json.dumps(story.get("beats", [])[:1])).encode())
 rng_fx = np.random.default_rng(SEED)
@@ -123,7 +124,7 @@ def frame(n, surf):
             A.text(c, txt, 0, 30, 80); c.restore()
     c.restore()
     # ---- overlay: header, captions, progress
-    if MEME: draw_band(c, b.get("top_text", ""), bt)
+    if BAND: draw_band(c, b.get("top_text", ""), bt)
     elif b.get("top_text"): draw_top_text(c, b["top_text"], bt)
     draw_header(c, b)
     draw_captions(c, t)

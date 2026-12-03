@@ -1,0 +1,430 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "work",
+ "hook": {
+  "pillars": "headline text 1 DONUT|900 PEOPLE + whoosh + slow zoom",
+  "formula": "question (Unexpected Truth-style: one email shut down a company)"
+ },
+ "pack_sounds": [
+  "pk_mlgwow"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR COWORKER",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "1 DONUT|900 PEOPLE",
+    "bg1": "#FFF4E0",
+    "bg2": "#E8833D"
+   },
+   "text": "How did one email about a donut shut down my entire company?",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "desk",
+   "state": {
+    "desk": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 540,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    }
+   ],
+   "speaker": "co1",
+   "text": "Monday morning, Kyle the new intern wanted to ask his team who wanted the last donut in the break room.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "TO: EVERYONE",
+     "Last donut?",
+     "Anyone?"
+    ]
+   },
+   "text": "But instead of his team, he sent it to everyone. All nine hundred of us.",
+   "sfx": "textbuzz"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "INBOX|1",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Within a minute, someone in Toronto replied all. Please remove me from this list.",
+   "sfx": "ding"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "INBOX|2",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "Then someone else replied all to say, me too, please remove me.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "REPLY|ALL",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 300,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "o"
+     },
+     "act": "talk",
+     "fx": {
+      "red": 0.6
+     }
+    },
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "Then a guy in sales replied all, in big angry letters. Stop replying all.",
+   "sfx": "airhorn"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "REPLY|ALL",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Which, of course, was also a reply all.",
+   "sfx": "metalpipe"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "CEO",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 300,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "frown"
+     },
+     "act": "talk",
+     "fx": {
+      "steam": true
+     }
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "worried",
+      "mouth": "wavy"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "text": "Then the CEO jumped in. Whoever keeps replying all, come see me in my office. Right now.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "HE HIT|REPLY ALL",
+    "bg1": "#FFE8E8",
+    "bg2": "#E0453A"
+   },
+   "text": "He replied all.",
+   "sfx": "caught",
+   "meme": "shake"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "IS IT|ME?",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 220,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 860,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "So three hundred people replied all asking, is it me? Do you mean me?",
+   "sfx": "pk_mlgwow"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "SERVER|DOWN",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "By eleven, the email server gave up. Just a gray screen and a sad little spinning wheel.",
+   "sfx": "sadtrombone"
+  },
+  {
+   "set": "desk",
+   "state": {
+    "desk": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "I T shut down email for the whole day.",
+   "sfx": "buzzer"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "NO|EMAIL",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 240,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 520,
+     "facing": -1,
+     "pose": "laugh",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "laugh"
+    },
+    {
+     "who": "co3",
+     "x": 820,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "Then something strange happened. People walked over and talked to each other. We finished projects. Someone finally cleaned the fridge.",
+   "sfx": "angelchoir"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "BEST|DAY",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 400,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "text": "Friday, the CEO sent a memo. Best day of work in company history.",
+   "sfx": "fanfare"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "NEW POLICY:",
+     "Email is off",
+     "every Friday"
+    ]
+   },
+   "text": "New policy. Email is off every Friday.",
+   "sfx": "ding"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "KYLE|FAN CLUB",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 540,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ],
+   "text": "Kyle is now the most loved man in the building.",
+   "sfx": "aww"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "THE|DONUT?",
+    "bg1": "#FFF4E0",
+    "bg2": "#E8833D"
+   },
+   "text": "And the donut? Nobody ever answered him. So Kyle ate it.",
+   "sfx": "vineboom",
+   "meme": "shake"
+  }
+ ]
+}

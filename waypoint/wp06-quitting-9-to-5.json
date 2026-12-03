@@ -1,0 +1,613 @@
+{
+ "brand": "waypoint",
+ "format": "waypoint-explainer",
+ "episode": 6,
+ "slug": "wp06-quitting-9-to-5",
+ "air_date": "2026-12-11",
+ "topic": 6,
+ "title": "Everyone's Quitting the 9-5. Most Will Fail.",
+ "card_title": "Everyone's quitting the 9-5. Most will fail.",
+ "thumb_title": "MOST WILL FAIL?",
+ "hook": {
+  "pillars": "headline card 'Fewer Canadians work for themselves than in 1998' + ding on the opening photo zoom + slow zoom",
+  "formula": "Unexpected Truth ('For all the videos telling you to quit your nine to five, a smaller share of Canadians work for themselves today than back in 1998')"
+ },
+ "hook_sfx": "ding",
+ "description": "What actually happens when Canadians quit a job to start a business: how many new businesses really survive (ISED and Statistics Canada numbers, including the Atlantic picture), why it's usually cash and not the idea (break-even vs runway, with BDC's own examples), the three things your paycheque quietly covered (both halves of CPP, EI, and tax instalments and the $30,000 GST/HST line), what the research says about starting on the side first, Nova Scotia's Self-Employment program, and six steps to take before you hand in notice.\nGeneral information as of December 2026. This isn't legal or tax advice.\nwaypointns.ca",
+ "tags": [
+  "quit your job to start a business",
+  "quitting 9 to 5",
+  "small business survival rate canada",
+  "why small businesses fail",
+  "starting a business canada",
+  "self employed canada",
+  "ei for self employed",
+  "cpp self employed",
+  "business runway",
+  "break even point",
+  "nova scotia small business",
+  "waypoint software"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open: the quitting myth",
+   "visuals": [
+    "office chair",
+    "city skyline",
+    "lighthouse",
+    "harbour",
+    "open road",
+    "storefront window"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's an unexpected truth. For all the videos telling you to quit your nine to five, a smaller share of Canadians work for themselves today than back in nineteen ninety eight.",
+     "card": {
+      "type": "point",
+      "text": "Fewer Canadians work for themselves than in 1998"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Statistics Canada says self employment peaked at seventeen point two percent of workers in nineteen ninety eight. By twenty twenty three, it was thirteen point two percent. That's still about two point six five million people.",
+     "card": {
+      "type": "stat",
+      "big": "13.2%",
+      "label": "Share of Canadian workers self-employed in 2023 (peak: 17.2% in 1998)",
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So not everyone is quitting. But plenty still try. A B D C study counted about seventy thousand new self employed workers in twenty twenty four alone. And the second half of that title, most will fail, deserves a straight answer, because the real number is less dramatic than the internet's version, and a lot more useful."
+    },
+    {
+     "who": "host",
+     "text": "By the end, you'll know what actually sinks new businesses, what your job was quietly paying for, and the order to quit in so the odds tilt your way."
+    },
+    {
+     "who": "host",
+     "text": "Quick note. This is general information as of December twenty twenty six. This isn't legal or tax advice."
+    }
+   ]
+  },
+  {
+   "heading": "Do most new businesses really fail?",
+   "visuals": [
+    "storefront window",
+    "shop shutters",
+    "main street",
+    "brick building",
+    "for lease",
+    "seedling"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "You've probably heard that most new businesses fail in their first year or two. So where does that number come from, and is it true in Canada?",
+     "card": {
+      "type": "point",
+      "text": "Do most new businesses really fail?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What school teaches is that businesses open and close all the time, and that's normal. Between twenty eighteen and twenty twenty two, Canada created about one hundred and five thousand small businesses a year. About ninety three thousand exited.",
+     "card": {
+      "type": "stat",
+      "big": "105,001",
+      "label": "Small businesses created per year in Canada, 2018-2022 average (93,240 exited)",
+      "source": "ISED Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The scary version comes partly from an older Statistics Canada study. Looking at firms from nineteen eighty four to nineteen ninety four, it found at least half of new companies closed before their third anniversary, and only one in five lasted a decade.",
+     "card": {
+      "type": "history",
+      "year": "2000",
+      "text": "StatCan study of 1984-94 firms: half closed before year 3"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The same study found something more hopeful. Older companies that had built up business experience were about twelve percent less likely to fail than young ones. The researchers called it a learning by doing effect. Hold on to that, because it comes back later."
+    },
+    {
+     "who": "host",
+     "text": "And here's a detail for us out east. In that study, about thirty five percent of new companies in the Atlantic provinces failed in their first year, compared with twenty to twenty five percent in Ontario, British Columbia, Quebec and Alberta.",
+     "card": {
+      "type": "compare",
+      "left_title": "Atlantic, first-year failure",
+      "left": "about 35%",
+      "right_title": "ON, BC, QC, AB",
+      "right": "20-25%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So do most new businesses really fail today? Innovation, Science and Economic Development Canada tracks small businesses with one to ninety nine employees. Almost ninety five percent survive their first year. Eighty seven percent make it to year two. Sixty eight percent reach year five.",
+     "card": {
+      "type": "list",
+      "title": "New small businesses still open",
+      "items": [
+       "After 1 year: 94.8%",
+       "After 2 years: 86.9%",
+       "After 5 years: 68.0%",
+       "After 10 years: 48.2%"
+      ],
+      "source": "ISED Key Small Business Statistics 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And at ten years, it's forty eight point two percent. So the honest answer is yes, most do close. Just not in year one. It takes about a decade for the majority to be gone."
+    },
+    {
+     "who": "host",
+     "text": "Two caveats. The newer numbers leave out businesses with no employees, which means a lot of one person operations aren't counted. And the data counts exits, not reasons. A closed business isn't always a failed one."
+    },
+    {
+     "who": "host",
+     "text": "And people keep doing it anyway. Nova Scotia alone has about twenty four thousand nine hundred small employer businesses, the most in Atlantic Canada.",
+     "card": {
+      "type": "stat",
+      "big": "24,903",
+      "label": "Small employer businesses in Nova Scotia, Dec 2024",
+      "source": "ISED Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the odds aren't hopeless. They're a slow leak. And what usually causes the leak isn't a bad idea. It's something school teaches in week one and then never mentions again."
+    }
+   ]
+  },
+  {
+   "heading": "Why it's cash, not the idea",
+   "visuals": [
+    "calculator",
+    "ledger book",
+    "piggy bank",
+    "pencil",
+    "spiral notebook",
+    "desk lamp",
+    "calendar page"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In school, the key number is break even. The Business Development Bank of Canada defines it as the level of sales where total revenue equals total expenses.",
+     "card": {
+      "type": "point",
+      "text": "What school teaches: break-even is where revenue equals expenses"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's B D C's own example. A company has twenty five thousand dollars of indirect costs and a gross margin of sixty five percent. Divide the costs by the margin, and it breaks even at thirty eight thousand four hundred and sixty one dollars in sales.",
+     "card": {
+      "type": "list",
+      "title": "BDC break-even example",
+      "items": [
+       "Indirect costs: $25,000",
+       "Gross margin: 65%",
+       "Break-even: $38,461 in sales"
+      ],
+      "source": "BDC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's what school doesn't teach about break even. It tells you when you stop losing money on paper. It doesn't tell you whether there's money in the account on the day the rent is due.",
+     "card": {
+      "type": "point",
+      "text": "Profit happens on paper. Cash pays the rent."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Say you finish a big job in March and the customer pays in May. On paper, March looks great. In April, your account is empty and your own bills are still due. Nothing was wrong with the idea. The timing was wrong."
+    },
+    {
+     "who": "host",
+     "text": "B D C keeps a list of the mistakes it sees most when people start a business, and several are about cash, not ideas. Founders lowball how much capital they'll need to get going. Then a cash squeeze hits just as the business is finding its feet."
+    },
+    {
+     "who": "host",
+     "text": "Another one is using operating cash to pay for long term assets. Buy the equipment, the vehicle or the renovation out of the same money that pays this month's bills, and a good month can still leave you short."
+    },
+    {
+     "who": "host",
+     "text": "Even growth can do it. In another B D C article, one of its restructuring directors says rapid sales growth comes with cash flow challenges, because you may need to build up stock before the sales arrive."
+    },
+    {
+     "who": "host",
+     "text": "You can see it in how self employed people describe their own problems. In a B D C study published in February twenty twenty six, the top challenges included finding clients and managing cash flow. And among those expecting trouble getting financing, forty six percent said the reason was not enough sales or cash flow.",
+     "card": {
+      "type": "stat",
+      "big": "46%",
+      "label": "Self-employed expecting financing trouble who cite low sales or cash flow",
+      "source": "BDC, Feb 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's why the number that matters before you quit isn't break even. It's runway. How many months you can keep going while the business is still below break even. B D C says to project your first twelve months. Your runway has to cover the gap in that projection, with room for it to be wrong.",
+     "card": {
+      "type": "point",
+      "text": "Runway: how many months you can last below break-even"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The simple version. List every monthly cost, personal and business. Subtract what the business can realistically bring in each month. The shortfall, month by month, is what your savings have to cover until the business catches up."
+    },
+    {
+     "who": "host",
+     "text": "And here's the part nobody tells you. The day you quit, that gap gets bigger, because three things your employer was quietly covering become your problem. One of them is a safety net most people don't realize they just gave up."
+    }
+   ]
+  },
+  {
+   "heading": "A quick word from Waypoint (that's us)",
+   "promo": true,
+   "visuals": [
+    "apple orchard",
+    "closed laptop",
+    "coffee mug",
+    "spiral notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Before those three, a quick word. Waypoint Software makes this channel. We're in Kentville, Nova Scotia, and we build websites for small service businesses in Atlantic Canada, along with the booking, quoting and invoicing tools that sit behind them.",
+     "card": {
+      "type": "point",
+      "text": "A quick word from Waypoint (that's us)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "When you're starting out, every hour spent chasing a quote or an unpaid invoice is an hour of runway gone. We build the software around how you already work, so that part takes less of your week. That's waypointns dot ca. Now, those three."
+    }
+   ]
+  },
+  {
+   "heading": "What your paycheque was quietly covering",
+   "visuals": [
+    "pay envelope",
+    "umbrella",
+    "life ring",
+    "piggy bank",
+    "calendar page",
+    "filing cabinet"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The first is your pension. At a job, your employer pays half your C P P. When you work for yourself, you pay both halves. For twenty twenty six, that's the full eleven point nine percent on earnings between three thousand five hundred and seventy four thousand six hundred dollars, up to a maximum of eight thousand four hundred and sixty dollars and ninety cents.",
+     "card": {
+      "type": "rule",
+      "title": "CPP when you're self-employed",
+      "text": "You pay both halves: 11.9% on 2026 earnings from $3,500 to $74,600, max $8,460.90",
+      "source": "Government of Canada",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "We covered that one in our side hustle episode. The difference here is scale. On a side income it's a surprise in April. On your whole income, it's a line in the budget from month one."
+    },
+    {
+     "who": "host",
+     "text": "Here's the cost most people miss when they quit, because it isn't a bill at all. It's the safety net. Service Canada says that if you quit your job without just cause, you can't receive regular E I benefits.",
+     "card": {
+      "type": "point",
+      "text": "Quit without just cause: no regular EI"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And once you're self employed, the regular job loss kind of E I generally isn't there either. Insurable employment is usually work as an employee."
+    },
+    {
+     "who": "host",
+     "text": "What does exist is opt in. Self employed people can register for E I special benefits. There are six: maternity, parental, sickness, two kinds of family caregiver benefits, and compassionate care. In twenty twenty six they pay up to fifty five percent of your earnings, to a maximum of seven hundred and twenty nine dollars a week.",
+     "card": {
+      "type": "list",
+      "title": "EI for the self-employed",
+      "items": [
+       "Opt in: you must register",
+       "6 special benefits only",
+       "12-month wait to claim",
+       "Claim once, pay premiums for good"
+      ],
+      "source": "Service Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "But the timing is the catch. You have to wait twelve months from your confirmed registration before you can apply. You get sixty days to cancel. And once you've claimed, you pay premiums for as long as you stay self employed."
+    },
+    {
+     "who": "host",
+     "text": "So if a baby, a surgery or a sick parent could be in your next year or two, the time to decide is before you quit, not when you need it.",
+     "card": {
+      "type": "point",
+      "text": "Decide on EI special benefits before you need them"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The third one is a bill that now arrives four times a year. At a job, tax comes off every cheque. On your own, nobody does that for you. If your net tax owing is more than three thousand dollars this year, and it was also more than that in either of the last two years, the C R A expects instalments in March, June, September and December.",
+     "card": {
+      "type": "rule",
+      "title": "CRA instalments",
+      "text": "Net tax owing over $3,000 this year and in either of the last 2 years: pay quarterly",
+      "source": "Canada Revenue Agency",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And once your taxable sales pass thirty thousand dollars, over four calendar quarters in a row or in a single quarter, you're no longer a small supplier, and you have to register for G S T or H S T. You can also register earlier by choice.",
+     "card": {
+      "type": "stat",
+      "big": "$30K",
+      "label": "GST/HST small supplier limit, single quarter or four quarters in a row",
+      "source": "Canada Revenue Agency"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Again, that's general information as of December twenty twenty six, and it isn't legal or tax advice. But add those three up, and you can see how a business that breaks even on paper still runs out of cash. So how do the people who make it actually make the jump?"
+    }
+   ]
+  },
+  {
+   "heading": "How to quit smart",
+   "visuals": [
+    "stepping stones",
+    "footbridge",
+    "staircase",
+    "rope bridge",
+    "seedling",
+    "garden path"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In school, entrepreneurship is a leap. Quit, commit, no plan B. The research on that is less romantic.",
+     "card": {
+      "type": "point",
+      "text": "What school teaches: take the leap"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Researchers at the University of Wisconsin followed Americans in a national survey from nineteen ninety four to two thousand eight. Some went straight from a job into full time self employment. Others started the business while still employed, and quit later."
+    },
+    {
+     "who": "host",
+     "text": "The ones who started on the side first had a risk of closing that was about a third lower at any given time. The Globe and Mail summed it up as a third less likely to fail.",
+     "card": {
+      "type": "stat",
+      "big": "1/3 lower",
+      "label": "Exit risk for founders who started while employed, then quit (US study, 2014)",
+      "source": "Raffiee and Feng, Academy of Management Journal"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Two honest caveats. It's American data, and the people who chose the slower route tended to be more cautious to begin with. So the side start isn't magic. It's learning by doing, bought cheaply, while a paycheque still covers your rent."
+    },
+    {
+     "who": "host",
+     "text": "And the main thing to learn is whether people will pay. Remember that B D C study. Finding clients was one of the biggest challenges for the self employed. A first customer who pays full price tells you something no spreadsheet can."
+    },
+    {
+     "who": "host",
+     "text": "Here's the Nova Scotia twist. If you're unemployed, the province runs a forty week Self Employment program through employment service providers like Nova Scotia Works. It includes coaching and business training, and some people also get a weekly living allowance or keep receiving their E I."
+    },
+    {
+     "who": "host",
+     "text": "The catch is that your business idea can't already be started. So if that program is part of your plan, check with them before you launch on the side, not after.",
+     "card": {
+      "type": "rule",
+      "title": "NS Self-Employment program",
+      "text": "40 weeks of coaching and training; the business can't already be started",
+      "source": "Government of Nova Scotia",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the smart order looks like this. Prove it on the side, build the runway, sort out the safety net, then quit. Here's what that looks like as a to do list."
+    }
+   ]
+  },
+  {
+   "heading": "What to actually do before you quit",
+   "visuals": [
+    "sticky notes",
+    "spiral notebook",
+    "calculator",
+    "piggy bank",
+    "lighthouse",
+    "sunrise harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Six steps. None of them need a business degree.",
+     "card": {
+      "type": "list",
+      "title": "Before you hand in notice",
+      "items": [
+       "Know your break-even",
+       "Count your runway",
+       "Land paying customers",
+       "Set up EI and tax early"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Work out your break even with B D C's formula. Your fixed costs, divided by your gross margin. Use your monthly costs, and you get the monthly sales you need. That's your first target."
+    },
+    {
+     "who": "host",
+     "text": "Two. Count your runway the way we did earlier, but this time add both halves of C P P and a share for income tax to the monthly costs. Then see how many months your savings actually cover."
+    },
+    {
+     "who": "host",
+     "text": "Three. Land paying customers while you're still employed. Not likes, not friends saying they'd buy it. People who paid. If you can't find them on evenings and weekends, quitting gives you more time, but not more customers."
+    },
+    {
+     "who": "host",
+     "text": "Four. Decide on E I special benefits early. With a twelve month wait, the best time to register is a year before you think you'll need it."
+    },
+    {
+     "who": "host",
+     "text": "Five. Set up the tax side from the first sale. A separate account, a pot for tax and C P P every time you're paid, and an eye on that thirty thousand dollar line."
+    },
+    {
+     "who": "host",
+     "text": "Six. If you're out of work in Nova Scotia, talk to Nova Scotia Works before you start anything, so you don't rule yourself out of the Self Employment program."
+    },
+    {
+     "who": "host",
+     "text": "Most new businesses don't make it to ten years. But the ones that last usually didn't start with a dramatic resignation. They started with a paying customer, a cushion, and a plan for the boring bills.",
+     "card": {
+      "type": "point",
+      "text": "A customer, a cushion, a plan for the boring bills"
+     }
+    },
+    {
+     "who": "host",
+     "text": "This is Waypoint Software, at waypointns dot ca."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "ISED Canada: Key Small Business Statistics 2025 (survival rates, births and exits, Nova Scotia counts)",
+   "url": "https://ised-isde.canada.ca/site/sme-research-statistics/en/node/439"
+  },
+  {
+   "label": "Statistics Canada: Labour Statistics at a Glance, self-employment (71-222-X)",
+   "url": "https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2024001-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, The Daily, Feb 16 2000: Failure rates for new Canadian firms",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/000216/dq000216b-eng.htm"
+  },
+  {
+   "label": "BDC glossary: break-even point (formula and example)",
+   "url": "https://bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/glossary/break-even-point"
+  },
+  {
+   "label": "BDC: 9 common mistakes to avoid when starting a new business",
+   "url": "https://www.bdc.ca/en/articles-tools/start-buy-business/start-business/9-common-mistakes-avoid-when-starting-new-business"
+  },
+  {
+   "label": "BDC: 10 warning signs you could be heading for financial trouble",
+   "url": "https://bdc.ca/en/articles-tools/money-finance/manage-finances/warning-signs-you-could-heading-financial-trouble"
+  },
+  {
+   "label": "BDC: Entrepreneurial spark, Canada's self-employed study (Feb 2026)",
+   "url": "https://www.bdc.ca/globalassets/digizuite/58784-entrepreneurial-spark-canada-self-employed-study.pdf"
+  },
+  {
+   "label": "Government of Canada: Contributions to the Canada Pension Plan (2026 rates)",
+   "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html"
+  },
+  {
+   "label": "Service Canada: Employment Insurance and quitting your job",
+   "url": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/quit-job.html"
+  },
+  {
+   "label": "ESDC: EI benefits and independent workers and professionals",
+   "url": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/independent-workers.html"
+  },
+  {
+   "label": "Service Canada: EI benefits for self-employed people (six special benefits, 2026 maximum)",
+   "url": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers"
+  },
+  {
+   "label": "ESDC: EI special benefits for self-employed people (registration, 12-month wait, 60 days to cancel, premiums after a claim)",
+   "url": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/self-employed-special-benefits.html"
+  },
+  {
+   "label": "Service Canada: EI for self-employed people, who can qualify",
+   "url": "https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html"
+  },
+  {
+   "label": "CRA: who has to pay income tax instalments",
+   "url": "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/who-pays-instalments.html"
+  },
+  {
+   "label": "CRA: when to register for and start charging the GST/HST (small supplier, $30,000)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge"
+  },
+  {
+   "label": "Raffiee and Feng (2014), Should I quit my day job? Academy of Management Journal",
+   "url": "https://msbfile03.usc.edu/digitalmeasures/joe.raffiee/intellcont/Raffiee_Feng_2014_AMJ-1.pdF"
+  },
+  {
+   "label": "The Globe and Mail: It's better to start a business while you're still employed elsewhere",
+   "url": "https://www.theglobeandmail.com/amp/report-on-business/small-business/sb-money/its-better-to-start-a-business-while-youre-still-employed-elsewhere-study/article20799736/"
+  },
+  {
+   "label": "Government of Nova Scotia: Self-Employment program (Employment Nova Scotia)",
+   "url": "https://novascotia.ca/employmentnovascotia/programs/self-employment.asp"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "How many new businesses really survive",
+   "from": [
+    1,
+    5
+   ],
+   "to": [
+    1,
+    7
+   ],
+   "sfx": "whoosh",
+   "hook": "text + whoosh + photo zoom; Unexpected Truth",
+   "caption": "Most new Canadian businesses do close, just not in year one. ISED: 68% of new small businesses reach year 5, 48.2% reach year 10. #smallbusiness #canada #entrepreneur"
+  },
+  {
+   "title": "Profitable on paper, broke in April",
+   "from": [
+    2,
+    2
+   ],
+   "to": [
+    2,
+    4
+   ],
+   "sfx": "payding",
+   "hook": "text + payding + photo zoom; You vs Problem",
+   "caption": "Break-even tells you when you stop losing money on paper. It doesn't tell you if the rent clears. BDC's most common startup mistakes are mostly about cash. #smallbusiness #cashflow #canada"
+  },
+  {
+   "title": "Don't quit first. Here's why.",
+   "from": [
+    5,
+    0
+   ],
+   "to": [
+    5,
+    3
+   ],
+   "sfx": "pop",
+   "hook": "text + pop + photo zoom; Unexpected Truth",
+   "caption": "A US study found founders who started on the side and quit later had about a third lower risk of closing. Not magic, just cheaper learning. #entrepreneur #quityourjob #smallbusiness"
+  }
+ ]
+}

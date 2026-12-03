@@ -1,0 +1,60 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #101",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "animals",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/eaa135b.jpg",
+ "hook": {
+  "pillars": "rule text + record scratch + push-in, then the squirrel reveal + laugh + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BESTIE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.4,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/squirrel-switchblade.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.25
+    ],
+    "align": "top",
+    "box_top": 160,
+    "zoom_speed": 0.02
+   },
+   "sfx": "recordscratch"
+  },
+  {
+   "text": "",
+   "hold": 5.4,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/squirrel-switchblade.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 160,
+    "zoom_speed": 0.02
+   },
+   "sfx": "pk_patricklaugh",
+   "meme": "shake"
+  }
+ ]
+}

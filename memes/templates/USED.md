@@ -6,3 +6,6 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | date | backup path | meme |
 |---|---|---|
 | 2026-12-02 | backup/meme-templates-hd/Boardroom Suggestion Empty Template - Original - Meeting office bureaux réunion avis immeuble.png (copied as memes/templates/boardroom-suggestion.png) | monday-start-at-ten |
+| 2026-12-03 | backup/pc-memes/81ae762.png (finished meme, copied as memes/templates/finished/seatbelt-mobius.png) | seatbelt-mobius (finished) |
+| 2026-12-03 | backup/pc-memes/e466549.jpg (finished meme, copied as memes/templates/finished/my-name-is-rich.jpg) | my-name-is-rich (finished) |
+| 2026-12-03 | backup/pc-memes/eaa135b.jpg (finished meme, copied as memes/templates/finished/squirrel-switchblade.jpg) | squirrel-switchblade (finished) |

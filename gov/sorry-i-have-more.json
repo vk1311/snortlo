@@ -1,0 +1,14 @@
+{
+ "day": "20261202",
+ "start": 4800.4,
+ "end": 4816.0,
+ "tail": 0.6,
+ "top_text": "Me after saying 'that's everything'|in the meeting:",
+ "sfx": [
+  {"at_word": "yields", "name": "ding", "delay": 0.05, "gain": 0.7},
+  {"at_word": "more", "name": "recordscratch", "delay": 0.1, "gain": 0.9},
+  {"at_word": "apologize", "name": "vineboom", "delay": 0.3}
+ ],
+ "hold_end": 1.8,
+ "end_on_word": "apologize"
+}
