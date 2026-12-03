@@ -16,7 +16,7 @@ unapproved topic.
 | 3 | Mon 2026-11-30 | Your Side Hustle Isn't a Business (probably) | made 2026-11-24, scheduled |
 | 4 | Fri 2026-12-04 | If Nobody Can Afford Rent, Who's Opening Shops? | made 2026-11-26, scheduled |
 | 5 | Mon 2026-12-07 | The Squeeze on Nova Scotia's Airbnb Hosts | made 2026-12-01, scheduled |
-| 6 | Fri 2026-12-11 | Everyone's Quitting the 9-5. Most Will Fail. | to do |
+| 6 | Fri 2026-12-11 | Everyone's Quitting the 9-5. Most Will Fail. | made 2026-12-03, scheduled |
 | 7 | Mon 2026-12-14 | How Big Companies Legally Pay Less Tax Than You | to do |
 | 8 | Fri 2026-12-18 | "Nobody Wants to Work": The Owner's Side | to do |
 | 9 | Mon 2026-12-21 | Why Franchises Are Quietly Struggling | to do |

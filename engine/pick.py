@@ -24,6 +24,12 @@ def overrides(series, day=None):
                 blocked.setdefault(var, []).extend(arms)
     return forced, blocked
 
+def _fill(series, var):
+    """Older meme rows predate the meme_source arm (Dec 3, 2026): drawn unless template was true."""
+    if series == "meme" and "meme_source" not in var:
+        var = dict(var, meme_source="template" if var.get("template") else "drawn")
+    return var
+
 def metric(series): return ARMS.get("metric_by_series", {}).get(series, ARMS["metric"])
 
 def scored_rows(series):
@@ -37,7 +43,7 @@ def scored_rows(series):
         v = r.get(metric(series)) or ""
         if r["series"] == series and v.strip():
             pct = (r.get("avg_view_pct") or "").strip()
-            raw.append((json.loads(r["variants"] or "{}"), float(v), min(float(pct), 150.0) if pct else None))
+            raw.append((_fill(series, json.loads(r["variants"] or "{}")), float(v), min(float(pct), 150.0) if pct else None))
     known = [p for _, _, p in raw if p is not None]
     avg = sum(known) / len(known) if known else 100.0
     return [(var, math.log1p(v) * math.sqrt((p if p is not None else avg) / 100.0)) for var, v, p in raw]
@@ -54,7 +60,7 @@ def stats(series):
 def retention_stats(series):
     """Report column: average % of each video watched per arm, from YouTube Analytics."""
     if not os.path.exists(LOG): return {}
-    rows = [(json.loads(r["variants"] or "{}"), float(r["avg_view_pct"])) for r in csv.DictReader(open(LOG))
+    rows = [(_fill(series, json.loads(r["variants"] or "{}")), float(r["avg_view_pct"])) for r in csv.DictReader(open(LOG))
             if r["series"] == series and (r.get("avg_view_pct") or "").strip()]
     out = {}
     for var, arms in ARMS[series].items():

@@ -1,0 +1,4565 @@
+{
+"slug": "wp06-quitting-9-to-5",
+"brand": "waypoint",
+"duration": 684.5714583333338,
+"res": [
+1280,
+720
+],
+"shots": [
+{
+"start": 0.0,
+"end": 11.857083333333335,
+"img": "/home/claude/snortlo/waypoint/assets/b300d1942a-0.jpg",
+"credit": {
+"title": "Desk chair (fauteuil de bureau) MET 5021",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Desk_chair_(fauteuil_de_bureau)_MET_5021.jpg",
+"via": "Wikimedia Commons",
+"query": "office chair"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 11.857083333333335,
+"end": 21.807125000000003,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 1,
+"seg": 0
+},
+{
+"start": 21.807125000000003,
+"end": 33.99879166666667,
+"img": "/home/claude/snortlo/waypoint/assets/461411f799-0.jpg",
+"credit": {
+"title": "Open Road (53772155661)",
+"creator": "BLM Nevada",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Open_Road_(53772155661).jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+},
+"motion": 2,
+"seg": 0
+},
+{
+"start": 33.99879166666667,
+"end": 42.665708333333335,
+"img": "/home/claude/snortlo/waypoint/assets/461411f799-1.jpg",
+"credit": {
+"title": "Patrick Nasmyth - An Open Road - B2001.2.1025 - Yale Center for British Art",
+"creator": "Patrick Nasmyth",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Patrick_Nasmyth_-_An_Open_Road_-_B2001.2.1025_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+},
+"motion": 3,
+"seg": 0
+},
+{
+"start": 42.665708333333335,
+"end": 50.96391666666666,
+"img": "/home/claude/snortlo/waypoint/assets/b300d1942a-0.jpg",
+"credit": {
+"title": "Desk chair (fauteuil de bureau) MET 5021",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Desk_chair_(fauteuil_de_bureau)_MET_5021.jpg",
+"via": "Wikimedia Commons",
+"query": "office chair"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 50.96391666666666,
+"end": 57.60041666666667,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 1,
+"seg": 0
+},
+{
+"start": 57.60041666666667,
+"end": 65.68583333333333,
+"img": "/home/claude/snortlo/waypoint/assets/df99dab1a3-0.jpg",
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 65.68583333333333,
+"end": 77.42670833333334,
+"img": "/home/claude/snortlo/waypoint/assets/df99dab1a3-1.jpg",
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 77.42670833333334,
+"end": 93.32391666666668,
+"img": "/home/claude/snortlo/waypoint/assets/df99dab1a3-2.jpg",
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 93.32391666666668,
+"end": 101.96495833333334,
+"img": "/home/claude/snortlo/waypoint/assets/25aeda9370-0.jpg",
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 101.96495833333334,
+"end": 109.72683333333335,
+"img": "/home/claude/snortlo/waypoint/assets/25aeda9370-1.jpg",
+"credit": {
+"title": "Red-brick buildings on \u304f\u3059\u306e\u6728\u901a\u308a",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red-brick_buildings_on_%E3%81%8F%E3%81%99%E3%81%AE%E6%9C%A8%E9%80%9A%E3%82%8A.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 109.72683333333335,
+"end": 120.18858333333334,
+"img": "/home/claude/snortlo/waypoint/assets/25aeda9370-2.jpg",
+"credit": {
+"title": "Brick",
+"creator": "Andrewlister",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Brick.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 120.18858333333334,
+"end": 129.56704166666668,
+"img": "/home/claude/snortlo/waypoint/assets/b42072eeef-0.jpg",
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 129.56704166666668,
+"end": 137.39608333333334,
+"img": "/home/claude/snortlo/waypoint/assets/b42072eeef-1.jpg",
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 137.39608333333334,
+"end": 145.83195833333332,
+"img": "/home/claude/snortlo/waypoint/assets/b42072eeef-2.jpg",
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 145.83195833333332,
+"end": 156.63599999999997,
+"img": "/home/claude/snortlo/waypoint/assets/df99dab1a3-0.jpg",
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 156.63599999999997,
+"end": 163.9730833333333,
+"img": "/home/claude/snortlo/waypoint/assets/df99dab1a3-1.jpg",
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 163.9730833333333,
+"end": 173.13612499999996,
+"img": "/home/claude/snortlo/waypoint/assets/df99dab1a3-2.jpg",
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 173.13612499999996,
+"end": 181.6890416666666,
+"img": "/home/claude/snortlo/waypoint/assets/25aeda9370-0.jpg",
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 181.6890416666666,
+"end": 191.49095833333328,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 191.49095833333328,
+"end": 200.09545833333326,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 200.09545833333326,
+"end": 209.5483749999999,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 209.5483749999999,
+"end": 219.83312499999988,
+"img": "/home/claude/snortlo/waypoint/assets/4d5eea90dc-1.jpg",
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 219.83312499999988,
+"end": 227.94729166666653,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 227.94729166666653,
+"end": 236.63012499999985,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 236.63012499999985,
+"end": 243.6392916666665,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 243.6392916666665,
+"end": 255.18724999999984,
+"img": "/home/claude/snortlo/waypoint/assets/41de24a5e1-0.jpg",
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 255.18724999999984,
+"end": 265.8804999999998,
+"img": "/home/claude/snortlo/waypoint/assets/786e5fd6f2-0.jpg",
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 265.8804999999998,
+"end": 277.6498749999998,
+"img": "/home/claude/snortlo/waypoint/assets/786e5fd6f2-1.jpg",
+"credit": {
+"title": "Babcock Theatre Building, Corner Apartment Light, Billings MT, 2026",
+"creator": "Chevsapher",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Babcock_Theatre_Building,_Corner_Apartment_Light,_Billings_MT,_2026.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 277.6498749999998,
+"end": 288.5112499999998,
+"img": "/home/claude/snortlo/waypoint/assets/786e5fd6f2-2.jpg",
+"credit": {
+"title": "Staircase of the BGK Building (26620981474)",
+"creator": "Bart Lumber",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_of_the_BGK_Building_(26620981474).jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 288.5112499999998,
+"end": 297.0694999999998,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 297.0694999999998,
+"end": 306.5553333333331,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 306.5553333333331,
+"end": 315.8810833333331,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 315.8810833333331,
+"end": 324.2716249999997,
+"img": "/home/claude/snortlo/waypoint/assets/4d5eea90dc-1.jpg",
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 324.2716249999997,
+"end": 328.683958333333,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 328.683958333333,
+"end": 344.043708333333,
+"img": "/home/claude/snortlo/waypoint/assets/7273483f86-0.jpg",
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 344.043708333333,
+"end": 355.8377916666663,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-0.jpg",
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 355.8377916666663,
+"end": 359.8962499999996,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-2.jpg",
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 359.8962499999996,
+"end": 368.26741666666624,
+"img": "/home/claude/snortlo/waypoint/assets/66c1880250-0.jpg",
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 368.26741666666624,
+"end": 380.5999583333329,
+"img": "/home/claude/snortlo/waypoint/assets/66c1880250-1.jpg",
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 380.5999583333329,
+"end": 387.7928749999996,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 387.7928749999996,
+"end": 395.8308749999996,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-1.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 395.8308749999996,
+"end": 403.24204166666624,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-2.jpg",
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 403.24204166666624,
+"end": 411.8988749999996,
+"img": "/home/claude/snortlo/waypoint/assets/66c1880250-0.jpg",
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 411.8988749999996,
+"end": 425.7897083333329,
+"img": "/home/claude/snortlo/waypoint/assets/66c1880250-1.jpg",
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 425.7897083333329,
+"end": 432.9214999999996,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 432.9214999999996,
+"end": 440.90649999999954,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-1.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 440.90649999999954,
+"end": 452.9278333333329,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-2.jpg",
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 452.9278333333329,
+"end": 461.32070833333285,
+"img": "/home/claude/snortlo/waypoint/assets/66c1880250-0.jpg",
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 461.32070833333285,
+"end": 471.72558333333285,
+"img": "/home/claude/snortlo/waypoint/assets/66c1880250-1.jpg",
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 471.72558333333285,
+"end": 482.5345833333328,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 482.5345833333328,
+"end": 491.94058333333277,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-1.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 491.94058333333277,
+"end": 501.10674999999947,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-2.jpg",
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 501.10674999999947,
+"end": 509.4862083333328,
+"img": "/home/claude/snortlo/waypoint/assets/4430fe0df0-0.jpg",
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 509.4862083333328,
+"end": 519.9349583333329,
+"img": "/home/claude/snortlo/waypoint/assets/4430fe0df0-2.jpg",
+"credit": {
+"title": "Stepping stones in Kamo River, Kyoto",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Kamo_River,_Kyoto.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 519.9349583333329,
+"end": 529.3038749999996,
+"img": "/home/claude/snortlo/waypoint/assets/80a7f68061-0.jpg",
+"credit": {
+"title": "Half-demolished pedestrian bridge in Shibuya",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-demolished_pedestrian_bridge_in_Shibuya.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 529.3038749999996,
+"end": 540.3970416666663,
+"img": "/home/claude/snortlo/waypoint/assets/80a7f68061-1.jpg",
+"credit": {
+"title": "Footbridge at Boothbay Harbor Maine",
+"creator": "Bigmacthealmanac",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Boothbay_Harbor_Maine.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 540.3970416666663,
+"end": 547.6496666666662,
+"img": "/home/claude/snortlo/waypoint/assets/80a7f68061-2.jpg",
+"credit": {
+"title": "35th Street pedestrian bridge, Chicago, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:35th_Street_pedestrian_bridge,_Chicago,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 547.6496666666662,
+"end": 555.6939999999996,
+"img": "/home/claude/snortlo/waypoint/assets/472d50e4ed-0.jpg",
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 555.6939999999996,
+"end": 568.880083333333,
+"img": "/home/claude/snortlo/waypoint/assets/472d50e4ed-1.jpg",
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 568.880083333333,
+"end": 579.2509999999997,
+"img": "/home/claude/snortlo/waypoint/assets/472d50e4ed-2.jpg",
+"credit": {
+"title": "The main staircase at the Royal Palace of Brussels",
+"creator": "KingBaudoin",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_main_staircase_at_the_Royal_Palace_of_Brussels.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 579.2509999999997,
+"end": 587.4452916666664,
+"img": "/home/claude/snortlo/waypoint/assets/2384843567-0.jpg",
+"credit": {
+"title": "Garden path - Tivoli Gardens (Copenhagen) - DSC08390",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Garden_path_-_Tivoli_Gardens_(Copenhagen)_-_DSC08390.JPG",
+"via": "Wikimedia Commons",
+"query": "garden path"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 587.4452916666664,
+"end": 594.9373333333332,
+"img": "/home/claude/snortlo/waypoint/assets/4430fe0df0-0.jpg",
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 594.9373333333332,
+"end": 602.5702916666667,
+"img": "/home/claude/snortlo/waypoint/assets/6f981fbaba-0.jpg",
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 602.5702916666667,
+"end": 610.7781250000002,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 610.7781250000002,
+"end": 619.117666666667,
+"img": "/home/claude/snortlo/waypoint/assets/6f981fbaba-0.jpg",
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 619.117666666667,
+"end": 629.399041666667,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 629.399041666667,
+"end": 636.574166666667,
+"img": "/home/claude/snortlo/waypoint/assets/6f981fbaba-0.jpg",
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 636.574166666667,
+"end": 644.6123333333337,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 644.6123333333337,
+"end": 655.1728333333338,
+"img": "/home/claude/snortlo/waypoint/assets/6f981fbaba-0.jpg",
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 655.1728333333338,
+"end": 663.9652500000004,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 663.9652500000004,
+"end": 674.9494583333338,
+"img": "/home/claude/snortlo/waypoint/assets/6f981fbaba-0.jpg",
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 674.9494583333338,
+"end": 684.5714583333338,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 0,
+"seg": 6
+}
+],
+"events": [
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Here's an unexpected truth.",
+"card": {
+"type": "point",
+"text": "Fewer Canadians work for themselves than in 1998"
+},
+"start": 2.6,
+"end": 4.302208333333334,
+"shot": 0,
+"credit": {
+"title": "Desk chair (fauteuil de bureau) MET 5021",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Desk_chair_(fauteuil_de_bureau)_MET_5021.jpg",
+"via": "Wikimedia Commons",
+"query": "office chair"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "For all the videos telling you to quit your nine to five, a smaller share of Canadians work for themselves today than back in nineteen ninety eight.",
+"card": {
+"type": "point",
+"text": "Fewer Canadians work for themselves than in 1998"
+},
+"start": 4.502208333333334,
+"end": 11.557083333333335,
+"shot": 0,
+"credit": {
+"title": "Desk chair (fauteuil de bureau) MET 5021",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Desk_chair_(fauteuil_de_bureau)_MET_5021.jpg",
+"via": "Wikimedia Commons",
+"query": "office chair"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "Statistics Canada says self employment peaked at seventeen point two percent of workers in nineteen ninety eight.",
+"card": {
+"type": "stat",
+"big": "13.2%",
+"label": "Share of Canadian workers self-employed in 2023 (peak: 17.2% in 1998)",
+"source": "Statistics Canada"
+},
+"start": 11.857083333333335,
+"end": 18.022375000000004,
+"shot": 1,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "By twenty twenty three, it was thirteen point two percent.",
+"card": {
+"type": "stat",
+"big": "13.2%",
+"label": "Share of Canadian workers self-employed in 2023 (peak: 17.2% in 1998)",
+"source": "Statistics Canada"
+},
+"start": 18.222375000000003,
+"end": 21.607125000000003,
+"shot": 1,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "That's still about two point six five million people.",
+"card": {
+"type": "stat",
+"big": "13.2%",
+"label": "Share of Canadian workers self-employed in 2023 (peak: 17.2% in 1998)",
+"source": "Statistics Canada"
+},
+"start": 21.807125000000003,
+"end": 24.60454166666667,
+"shot": 2,
+"credit": {
+"title": "Open Road (53772155661)",
+"creator": "BLM Nevada",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Open_Road_(53772155661).jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "So not everyone is quitting.",
+"card": null,
+"start": 24.90454166666667,
+"end": 26.44129166666667,
+"shot": 2,
+"credit": {
+"title": "Open Road (53772155661)",
+"creator": "BLM Nevada",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Open_Road_(53772155661).jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "But plenty still try.",
+"card": null,
+"start": 26.64129166666667,
+"end": 28.02041666666667,
+"shot": 2,
+"credit": {
+"title": "Open Road (53772155661)",
+"creator": "BLM Nevada",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Open_Road_(53772155661).jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "A B D C study counted about seventy thousand new self employed workers in twenty twenty four alone.",
+"card": null,
+"start": 28.22041666666667,
+"end": 33.798791666666666,
+"shot": 2,
+"credit": {
+"title": "Open Road (53772155661)",
+"creator": "BLM Nevada",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Open_Road_(53772155661).jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "And the second half of that title, most will fail, deserves a straight answer, because the real number is less dramatic than the internet's version, and a lot more useful.",
+"card": null,
+"start": 33.99879166666667,
+"end": 42.36570833333334,
+"shot": 3,
+"credit": {
+"title": "Patrick Nasmyth - An Open Road - B2001.2.1025 - Yale Center for British Art",
+"creator": "Patrick Nasmyth",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Patrick_Nasmyth_-_An_Open_Road_-_B2001.2.1025_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "open road"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "By the end, you'll know what actually sinks new businesses, what your job was quietly paying for, and the order to quit in so the odds tilt your way.",
+"card": null,
+"start": 42.665708333333335,
+"end": 50.663916666666665,
+"shot": 4,
+"credit": {
+"title": "Desk chair (fauteuil de bureau) MET 5021",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Desk_chair_(fauteuil_de_bureau)_MET_5021.jpg",
+"via": "Wikimedia Commons",
+"query": "office chair"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "Quick note.",
+"card": null,
+"start": 50.96391666666666,
+"end": 51.71645833333333,
+"shot": 5,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "This is general information as of December twenty twenty six.",
+"card": null,
+"start": 51.91645833333333,
+"end": 55.1535,
+"shot": 5,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "This isn't legal or tax advice.",
+"card": null,
+"start": 55.353500000000004,
+"end": 57.10041666666667,
+"shot": 5,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "You've probably heard that most new businesses fail in their first year or two.",
+"card": {
+"type": "point",
+"text": "Do most new businesses really fail?"
+},
+"start": 58.35041666666667,
+"end": 62.16195833333333,
+"shot": 6,
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "So where does that number come from, and is it true in Canada?",
+"card": {
+"type": "point",
+"text": "Do most new businesses really fail?"
+},
+"start": 62.361958333333334,
+"end": 65.38583333333334,
+"shot": 6,
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "What school teaches is that businesses open and close all the time, and that's normal.",
+"card": {
+"type": "stat",
+"big": "105,001",
+"label": "Small businesses created per year in Canada, 2018-2022 average (93,240 exited)",
+"source": "ISED Canada"
+},
+"start": 65.68583333333333,
+"end": 70.50845833333334,
+"shot": 7,
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "Between twenty eighteen and twenty twenty two, Canada created about one hundred and five thousand small businesses a year.",
+"card": {
+"type": "stat",
+"big": "105,001",
+"label": "Small businesses created per year in Canada, 2018-2022 average (93,240 exited)",
+"source": "ISED Canada"
+},
+"start": 70.70845833333334,
+"end": 77.22670833333333,
+"shot": 7,
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "About ninety three thousand exited.",
+"card": {
+"type": "stat",
+"big": "105,001",
+"label": "Small businesses created per year in Canada, 2018-2022 average (93,240 exited)",
+"source": "ISED Canada"
+},
+"start": 77.42670833333334,
+"end": 79.38900000000001,
+"shot": 8,
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The scary version comes partly from an older Statistics Canada study.",
+"card": {
+"type": "history",
+"year": "2000",
+"text": "StatCan study of 1984-94 firms: half closed before year 3"
+},
+"start": 79.68900000000001,
+"end": 83.49941666666668,
+"shot": 8,
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "Looking at firms from nineteen eighty four to nineteen ninety four, it found at least half of new companies closed before their third anniversary, and only one in five lasted a decade.",
+"card": {
+"type": "history",
+"year": "2000",
+"text": "StatCan study of 1984-94 firms: half closed before year 3"
+},
+"start": 83.69941666666668,
+"end": 93.02391666666668,
+"shot": 8,
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "The same study found something more hopeful.",
+"card": null,
+"start": 93.32391666666668,
+"end": 95.49633333333334,
+"shot": 9,
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "Older companies that had built up business experience were about twelve percent less likely to fail than young ones.",
+"card": null,
+"start": 95.69633333333334,
+"end": 101.76495833333334,
+"shot": 9,
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "The researchers called it a learning by doing effect.",
+"card": null,
+"start": 101.96495833333334,
+"end": 104.48833333333334,
+"shot": 10,
+"credit": {
+"title": "Red-brick buildings on \u304f\u3059\u306e\u6728\u901a\u308a",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red-brick_buildings_on_%E3%81%8F%E3%81%99%E3%81%AE%E6%9C%A8%E9%80%9A%E3%82%8A.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "Hold on to that, because it comes back later.",
+"card": null,
+"start": 104.68833333333335,
+"end": 107.33658333333335,
+"shot": 10,
+"credit": {
+"title": "Red-brick buildings on \u304f\u3059\u306e\u6728\u901a\u308a",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red-brick_buildings_on_%E3%81%8F%E3%81%99%E3%81%AE%E6%9C%A8%E9%80%9A%E3%82%8A.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "And here's a detail for us out east.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic, first-year failure",
+"left": "about 35%",
+"right_title": "ON, BC, QC, AB",
+"right": "20-25%"
+},
+"start": 107.63658333333335,
+"end": 109.52683333333334,
+"shot": 10,
+"credit": {
+"title": "Red-brick buildings on \u304f\u3059\u306e\u6728\u901a\u308a",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red-brick_buildings_on_%E3%81%8F%E3%81%99%E3%81%AE%E6%9C%A8%E9%80%9A%E3%82%8A.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "In that study, about thirty five percent of new companies in the Atlantic provinces failed in their first year, compared with twenty to twenty five percent in Ontario, British Columbia, Quebec and Alberta.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic, first-year failure",
+"left": "about 35%",
+"right_title": "ON, BC, QC, AB",
+"right": "20-25%"
+},
+"start": 109.72683333333335,
+"end": 119.88858333333334,
+"shot": 11,
+"credit": {
+"title": "Brick",
+"creator": "Andrewlister",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Brick.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "So do most new businesses really fail today?",
+"card": {
+"type": "list",
+"title": "New small businesses still open",
+"items": [
+"After 1 year: 94.8%",
+"After 2 years: 86.9%",
+"After 5 years: 68.0%",
+"After 10 years: 48.2%"
+],
+"source": "ISED Key Small Business Statistics 2025"
+},
+"start": 120.18858333333334,
+"end": 122.95966666666668,
+"shot": 12,
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Innovation, Science and Economic Development Canada tracks small businesses with one to ninety nine employees.",
+"card": {
+"type": "list",
+"title": "New small businesses still open",
+"items": [
+"After 1 year: 94.8%",
+"After 2 years: 86.9%",
+"After 5 years: 68.0%",
+"After 10 years: 48.2%"
+],
+"source": "ISED Key Small Business Statistics 2025"
+},
+"start": 123.15966666666668,
+"end": 129.3670416666667,
+"shot": 12,
+"credit": {
+"title": "Padlock Valimokatu Oulu 20250307 02",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_Valimokatu_Oulu_20250307_02.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Almost ninety five percent survive their first year.",
+"card": {
+"type": "list",
+"title": "New small businesses still open",
+"items": [
+"After 1 year: 94.8%",
+"After 2 years: 86.9%",
+"After 5 years: 68.0%",
+"After 10 years: 48.2%"
+],
+"source": "ISED Key Small Business Statistics 2025"
+},
+"start": 129.56704166666668,
+"end": 132.2879166666667,
+"shot": 13,
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Eighty seven percent make it to year two.",
+"card": null,
+"start": 132.48791666666668,
+"end": 134.764125,
+"shot": 13,
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Sixty eight percent reach year five.",
+"card": null,
+"start": 134.964125,
+"end": 137.09608333333333,
+"shot": 13,
+"credit": {
+"title": "Padlock and key - 17c - Ryazan Kremlin Museum",
+"creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Padlock_and_key_-_17c_-_Ryazan_Kremlin_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "And at ten years, it's forty eight point two percent.",
+"card": null,
+"start": 137.39608333333334,
+"end": 140.52570833333334,
+"shot": 14,
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "So the honest answer is yes, most do close.",
+"card": null,
+"start": 140.72570833333333,
+"end": 144.175125,
+"shot": 14,
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "Just not in year one.",
+"card": null,
+"start": 144.375125,
+"end": 145.63195833333333,
+"shot": 14,
+"credit": {
+"title": "Love padlocks Paris pont archev\u00each\u00e9",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Love_padlocks_Paris_pont_archev%C3%AAch%C3%A9.jpg",
+"via": "Wikimedia Commons",
+"query": "padlock"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "It takes about a decade for the majority to be gone.",
+"card": null,
+"start": 145.83195833333332,
+"end": 148.5245833333333,
+"shot": 15,
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 7,
+"who": "host",
+"text": "Two caveats.",
+"card": null,
+"start": 148.82458333333332,
+"end": 149.9862083333333,
+"shot": 15,
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 7,
+"who": "host",
+"text": "The newer numbers leave out businesses with no employees, which means a lot of one person operations aren't counted.",
+"card": null,
+"start": 150.1862083333333,
+"end": 156.43599999999998,
+"shot": 15,
+"credit": {
+"title": "LaCenterra Clock Tower Side View 2024",
+"creator": "Codelongandpros",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:LaCenterra_Clock_Tower_Side_View_2024.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 7,
+"who": "host",
+"text": "And the data counts exits, not reasons.",
+"card": null,
+"start": 156.63599999999997,
+"end": 159.3507083333333,
+"shot": 16,
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 7,
+"who": "host",
+"text": "A closed business isn't always a failed one.",
+"card": null,
+"start": 159.5507083333333,
+"end": 161.8422083333333,
+"shot": 16,
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "And people keep doing it anyway.",
+"card": {
+"type": "stat",
+"big": "24,903",
+"label": "Small employer businesses in Nova Scotia, Dec 2024",
+"source": "ISED Canada"
+},
+"start": 162.14220833333331,
+"end": 163.77308333333332,
+"shot": 16,
+"credit": {
+"title": "Clock Tower in Cobh",
+"creator": "Podstawko",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_in_Cobh.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "Nova Scotia alone has about twenty four thousand nine hundred small employer businesses, the most in Atlantic Canada.",
+"card": {
+"type": "stat",
+"big": "24,903",
+"label": "Small employer businesses in Nova Scotia, Dec 2024",
+"source": "ISED Canada"
+},
+"start": 163.9730833333333,
+"end": 170.6623333333333,
+"shot": 17,
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 9,
+"who": "host",
+"text": "So the odds aren't hopeless.",
+"card": {
+"type": "stat",
+"big": "24,903",
+"label": "Small employer businesses in Nova Scotia, Dec 2024",
+"source": "ISED Canada"
+},
+"start": 170.9623333333333,
+"end": 172.93612499999998,
+"shot": 17,
+"credit": {
+"title": "Clock Tower - Miramar",
+"creator": "Carlos Jordi, Habana (publisher)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_-_Miramar.jpg",
+"via": "Wikimedia Commons",
+"query": "clock tower"
+}
+},
+{
+"seg": 1,
+"line": 9,
+"who": "host",
+"text": "They're a slow leak.",
+"card": {
+"type": "stat",
+"big": "24,903",
+"label": "Small employer businesses in Nova Scotia, Dec 2024",
+"source": "ISED Canada"
+},
+"start": 173.13612499999996,
+"end": 174.3795833333333,
+"shot": 18,
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 9,
+"who": "host",
+"text": "And what usually causes the leak isn't a bad idea.",
+"card": null,
+"start": 174.5795833333333,
+"end": 177.40012499999995,
+"shot": 18,
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 1,
+"line": 9,
+"who": "host",
+"text": "It's something school teaches in week one and then never mentions again.",
+"card": null,
+"start": 177.60012499999993,
+"end": 181.1890416666666,
+"shot": 18,
+"credit": {
+"title": "Brick Wall Building",
+"creator": "Bango Textures",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Brick_Wall_Building.jpg",
+"via": "Wikimedia Commons",
+"query": "brick building"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "In school, the key number is break even.",
+"card": {
+"type": "point",
+"text": "What school teaches: break-even is where revenue equals expenses"
+},
+"start": 182.4390416666666,
+"end": 184.7590416666666,
+"shot": 19,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "The Business Development Bank of Canada defines it as the level of sales where total revenue equals total expenses.",
+"card": {
+"type": "point",
+"text": "What school teaches: break-even is where revenue equals expenses"
+},
+"start": 184.9590416666666,
+"end": 191.19095833333327,
+"shot": 19,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Here's B D C's own example.",
+"card": {
+"type": "list",
+"title": "BDC break-even example",
+"items": [
+"Indirect costs: $25,000",
+"Gross margin: 65%",
+"Break-even: $38,461 in sales"
+],
+"source": "BDC"
+},
+"start": 191.49095833333328,
+"end": 193.68141666666662,
+"shot": 20,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "A company has twenty five thousand dollars of indirect costs and a gross margin of sixty five percent.",
+"card": {
+"type": "list",
+"title": "BDC break-even example",
+"items": [
+"Indirect costs: $25,000",
+"Gross margin: 65%",
+"Break-even: $38,461 in sales"
+],
+"source": "BDC"
+},
+"start": 193.8814166666666,
+"end": 199.89545833333327,
+"shot": 20,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Divide the costs by the margin, and it breaks even at thirty eight thousand four hundred and sixty one dollars in sales.",
+"card": {
+"type": "list",
+"title": "BDC break-even example",
+"items": [
+"Indirect costs: $25,000",
+"Gross margin: 65%",
+"Break-even: $38,461 in sales"
+],
+"source": "BDC"
+},
+"start": 200.09545833333326,
+"end": 206.61620833333325,
+"shot": 21,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Here's what school doesn't teach about break even.",
+"card": {
+"type": "point",
+"text": "Profit happens on paper. Cash pays the rent."
+},
+"start": 206.91620833333326,
+"end": 209.34837499999992,
+"shot": 21,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "It tells you when you stop losing money on paper.",
+"card": {
+"type": "point",
+"text": "Profit happens on paper. Cash pays the rent."
+},
+"start": 209.5483749999999,
+"end": 211.97566666666657,
+"shot": 22,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "It doesn't tell you whether there's money in the account on the day the rent is due.",
+"card": {
+"type": "point",
+"text": "Profit happens on paper. Cash pays the rent."
+},
+"start": 212.17566666666656,
+"end": 215.7496249999999,
+"shot": 22,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Say you finish a big job in March and the customer pays in May.",
+"card": {
+"type": "point",
+"text": "Profit happens on paper. Cash pays the rent."
+},
+"start": 216.0496249999999,
+"end": 219.6331249999999,
+"shot": 22,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "On paper, March looks great.",
+"card": null,
+"start": 219.83312499999988,
+"end": 221.44416666666655,
+"shot": 23,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "In April, your account is empty and your own bills are still due.",
+"card": null,
+"start": 221.64416666666654,
+"end": 225.61349999999987,
+"shot": 23,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Nothing was wrong with the idea.",
+"card": null,
+"start": 225.81349999999986,
+"end": 227.74729166666654,
+"shot": 23,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "The timing was wrong.",
+"card": null,
+"start": 227.94729166666653,
+"end": 229.08437499999985,
+"shot": 24,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "B D C keeps a list of the mistakes it sees most when people start a business, and several are about cash, not ideas.",
+"card": null,
+"start": 229.38437499999986,
+"end": 236.43012499999986,
+"shot": 24,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Founders lowball how much capital they'll need to get going.",
+"card": null,
+"start": 236.63012499999985,
+"end": 239.85174999999984,
+"shot": 25,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Then a cash squeeze hits just as the business is finding its feet.",
+"card": null,
+"start": 240.05174999999983,
+"end": 243.3392916666665,
+"shot": 25,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Another one is using operating cash to pay for long term assets.",
+"card": null,
+"start": 243.6392916666665,
+"end": 247.35183333333316,
+"shot": 26,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Buy the equipment, the vehicle or the renovation out of the same money that pays this month's bills, and a good month can still leave you short.",
+"card": null,
+"start": 247.55183333333315,
+"end": 254.88724999999982,
+"shot": 26,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "Even growth can do it.",
+"card": null,
+"start": 255.18724999999984,
+"end": 256.3342499999998,
+"shot": 27,
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "In another B D C article, one of its restructuring directors says rapid sales growth comes with cash flow challenges, because you may need to build up stock before the sales arrive.",
+"card": null,
+"start": 256.5342499999998,
+"end": 265.5804999999998,
+"shot": 27,
+"credit": {
+"title": "Retro desk lamp",
+"creator": "WANGYIFAN2024",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "You can see it in how self employed people describe their own problems.",
+"card": {
+"type": "stat",
+"big": "46%",
+"label": "Self-employed expecting financing trouble who cite low sales or cash flow",
+"source": "BDC, Feb 2026"
+},
+"start": 265.8804999999998,
+"end": 269.5674166666665,
+"shot": 28,
+"credit": {
+"title": "Babcock Theatre Building, Corner Apartment Light, Billings MT, 2026",
+"creator": "Chevsapher",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Babcock_Theatre_Building,_Corner_Apartment_Light,_Billings_MT,_2026.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "In a B D C study published in February twenty twenty six, the top challenges included finding clients and managing cash flow.",
+"card": {
+"type": "stat",
+"big": "46%",
+"label": "Self-employed expecting financing trouble who cite low sales or cash flow",
+"source": "BDC, Feb 2026"
+},
+"start": 269.76741666666646,
+"end": 277.4498749999998,
+"shot": 28,
+"credit": {
+"title": "Babcock Theatre Building, Corner Apartment Light, Billings MT, 2026",
+"creator": "Chevsapher",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Babcock_Theatre_Building,_Corner_Apartment_Light,_Billings_MT,_2026.jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "And among those expecting trouble getting financing, forty six percent said the reason was not enough sales or cash flow.",
+"card": {
+"type": "stat",
+"big": "46%",
+"label": "Self-employed expecting financing trouble who cite low sales or cash flow",
+"source": "BDC, Feb 2026"
+},
+"start": 277.6498749999998,
+"end": 284.25191666666643,
+"shot": 29,
+"credit": {
+"title": "Staircase of the BGK Building (26620981474)",
+"creator": "Bart Lumber",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_of_the_BGK_Building_(26620981474).jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "That's why the number that matters before you quit isn't break even.",
+"card": {
+"type": "point",
+"text": "Runway: how many months you can last below break-even"
+},
+"start": 284.55191666666644,
+"end": 288.3112499999998,
+"shot": 29,
+"credit": {
+"title": "Staircase of the BGK Building (26620981474)",
+"creator": "Bart Lumber",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_of_the_BGK_Building_(26620981474).jpg",
+"via": "Wikimedia Commons",
+"query": "desk lamp"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "It's runway.",
+"card": {
+"type": "point",
+"text": "Runway: how many months you can last below break-even"
+},
+"start": 288.5112499999998,
+"end": 289.39608333333314,
+"shot": 30,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "How many months you can keep going while the business is still below break even.",
+"card": {
+"type": "point",
+"text": "Runway: how many months you can last below break-even"
+},
+"start": 289.5960833333331,
+"end": 293.73420833333313,
+"shot": 30,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "B D C says to project your first twelve months.",
+"card": {
+"type": "point",
+"text": "Runway: how many months you can last below break-even"
+},
+"start": 293.9342083333331,
+"end": 296.8694999999998,
+"shot": 30,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "Your runway has to cover the gap in that projection, with room for it to be wrong.",
+"card": null,
+"start": 297.0694999999998,
+"end": 301.4699583333331,
+"shot": 31,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "The simple version.",
+"card": null,
+"start": 301.76995833333314,
+"end": 302.8368749999998,
+"shot": 31,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "List every monthly cost, personal and business.",
+"card": null,
+"start": 303.0368749999998,
+"end": 306.35533333333314,
+"shot": 31,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "Subtract what the business can realistically bring in each month.",
+"card": null,
+"start": 306.5553333333331,
+"end": 310.4084583333331,
+"shot": 32,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "The shortfall, month by month, is what your savings have to cover until the business catches up.",
+"card": null,
+"start": 310.6084583333331,
+"end": 315.5810833333331,
+"shot": 32,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 10,
+"who": "host",
+"text": "And here's the part nobody tells you.",
+"card": null,
+"start": 315.8810833333331,
+"end": 317.95908333333307,
+"shot": 33,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 2,
+"line": 10,
+"who": "host",
+"text": "The day you quit, that gap gets bigger, because three things your employer was quietly covering become your problem.",
+"card": null,
+"start": 318.15908333333306,
+"end": 324.0716249999997,
+"shot": 33,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 2,
+"line": 10,
+"who": "host",
+"text": "One of them is a safety net most people don't realize they just gave up.",
+"card": null,
+"start": 324.2716249999997,
+"end": 328.183958333333,
+"shot": 34,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "Before those three, a quick word.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 329.433958333333,
+"end": 331.32854166666635,
+"shot": 35,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "Waypoint Software makes this channel.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 331.52854166666634,
+"end": 333.51229166666633,
+"shot": 35,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "We're in Kentville, Nova Scotia, and we build websites for small service businesses in Atlantic Canada, along with the booking, quoting and invoicing tools that sit behind them.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 333.7122916666663,
+"end": 343.74370833333296,
+"shot": 35,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "When you're starting out, every hour spent chasing a quote or an unpaid invoice is an hour of runway gone.",
+"card": null,
+"start": 344.043708333333,
+"end": 350.38045833333297,
+"shot": 36,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "We build the software around how you already work, so that part takes less of your week.",
+"card": null,
+"start": 350.58045833333296,
+"end": 355.6377916666663,
+"shot": 36,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "That's waypointns dot ca.",
+"card": null,
+"start": 355.8377916666663,
+"end": 358.0748749999996,
+"shot": 37,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Now, those three.",
+"card": null,
+"start": 358.2748749999996,
+"end": 359.3962499999996,
+"shot": 37,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "The first is your pension.",
+"card": {
+"type": "rule",
+"title": "CPP when you're self-employed",
+"text": "You pay both halves: 11.9% on 2026 earnings from $3,500 to $74,600, max $8,460.90",
+"source": "Government of Canada",
+"as_of": "Dec 2026"
+},
+"start": 360.6462499999996,
+"end": 362.03833333333296,
+"shot": 38,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "At a job, your employer pays half your C P P.",
+"card": {
+"type": "rule",
+"title": "CPP when you're self-employed",
+"text": "You pay both halves: 11.9% on 2026 earnings from $3,500 to $74,600, max $8,460.90",
+"source": "Government of Canada",
+"as_of": "Dec 2026"
+},
+"start": 362.23833333333295,
+"end": 365.2384999999996,
+"shot": 38,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "When you work for yourself, you pay both halves.",
+"card": {
+"type": "rule",
+"title": "CPP when you're self-employed",
+"text": "You pay both halves: 11.9% on 2026 earnings from $3,500 to $74,600, max $8,460.90",
+"source": "Government of Canada",
+"as_of": "Dec 2026"
+},
+"start": 365.4384999999996,
+"end": 368.06741666666625,
+"shot": 38,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "For twenty twenty six, that's the full eleven point nine percent on earnings between three thousand five hundred and seventy four thousand six hundred dollars, up to a maximum of eight thousand four hundred and sixty dollars and ninety cents.",
+"card": {
+"type": "rule",
+"title": "CPP when you're self-employed",
+"text": "You pay both halves: 11.9% on 2026 earnings from $3,500 to $74,600, max $8,460.90",
+"source": "Government of Canada",
+"as_of": "Dec 2026"
+},
+"start": 368.26741666666624,
+"end": 380.2999583333329,
+"shot": 39,
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "We covered that one in our side hustle episode.",
+"card": null,
+"start": 380.5999583333329,
+"end": 382.87016666666625,
+"shot": 40,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "The difference here is scale.",
+"card": null,
+"start": 383.07016666666624,
+"end": 384.6352499999996,
+"shot": 40,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "On a side income it's a surprise in April.",
+"card": null,
+"start": 384.8352499999996,
+"end": 387.5928749999996,
+"shot": 40,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "On your whole income, it's a line in the budget from month one.",
+"card": null,
+"start": 387.7928749999996,
+"end": 390.90929166666626,
+"shot": 41,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "Here's the cost most people miss when they quit, because it isn't a bill at all.",
+"card": {
+"type": "point",
+"text": "Quit without just cause: no regular EI"
+},
+"start": 391.2092916666663,
+"end": 395.6308749999996,
+"shot": 41,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "It's the safety net.",
+"card": {
+"type": "point",
+"text": "Quit without just cause: no regular EI"
+},
+"start": 395.8308749999996,
+"end": 396.9429583333329,
+"shot": 42,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "Service Canada says that if you quit your job without just cause, you can't receive regular E I benefits.",
+"card": {
+"type": "point",
+"text": "Quit without just cause: no regular EI"
+},
+"start": 397.1429583333329,
+"end": 402.9420416666662,
+"shot": 42,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "And once you're self employed, the regular job loss kind of E I generally isn't there either.",
+"card": null,
+"start": 403.24204166666624,
+"end": 407.9647083333329,
+"shot": 43,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "Insurable employment is usually work as an employee.",
+"card": null,
+"start": 408.1647083333329,
+"end": 411.59887499999957,
+"shot": 43,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "What does exist is opt in.",
+"card": {
+"type": "list",
+"title": "EI for the self-employed",
+"items": [
+"Opt in: you must register",
+"6 special benefits only",
+"12-month wait to claim",
+"Claim once, pay premiums for good"
+],
+"source": "Service Canada"
+},
+"start": 411.8988749999996,
+"end": 413.65066666666627,
+"shot": 44,
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "Self employed people can register for E I special benefits.",
+"card": {
+"type": "list",
+"title": "EI for the self-employed",
+"items": [
+"Opt in: you must register",
+"6 special benefits only",
+"12-month wait to claim",
+"Claim once, pay premiums for good"
+],
+"source": "Service Canada"
+},
+"start": 413.85066666666626,
+"end": 417.43787499999956,
+"shot": 44,
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "There are six: maternity, parental, sickness, two kinds of family caregiver benefits, and compassionate care.",
+"card": {
+"type": "list",
+"title": "EI for the self-employed",
+"items": [
+"Opt in: you must register",
+"6 special benefits only",
+"12-month wait to claim",
+"Claim once, pay premiums for good"
+],
+"source": "Service Canada"
+},
+"start": 417.63787499999955,
+"end": 425.5897083333329,
+"shot": 44,
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "In twenty twenty six they pay up to fifty five percent of your earnings, to a maximum of seven hundred and twenty nine dollars a week.",
+"card": null,
+"start": 425.7897083333329,
+"end": 432.62149999999957,
+"shot": 45,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "But the timing is the catch.",
+"card": null,
+"start": 432.9214999999996,
+"end": 434.5541249999996,
+"shot": 46,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "You have to wait twelve months from your confirmed registration before you can apply.",
+"card": null,
+"start": 434.7541249999996,
+"end": 438.7722083333329,
+"shot": 46,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "You get sixty days to cancel.",
+"card": null,
+"start": 438.9722083333329,
+"end": 440.70649999999955,
+"shot": 46,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "And once you've claimed, you pay premiums for as long as you stay self employed.",
+"card": null,
+"start": 440.90649999999954,
+"end": 444.90374999999955,
+"shot": 47,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 6,
+"who": "host",
+"text": "So if a baby, a surgery or a sick parent could be in your next year or two, the time to decide is before you quit, not when you need it.",
+"card": {
+"type": "point",
+"text": "Decide on EI special benefits before you need them"
+},
+"start": 445.20374999999956,
+"end": 452.6278333333329,
+"shot": 47,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "The third one is a bill that now arrives four times a year.",
+"card": {
+"type": "rule",
+"title": "CRA instalments",
+"text": "Net tax owing over $3,000 this year and in either of the last 2 years: pay quarterly",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 452.9278333333329,
+"end": 456.0993333333329,
+"shot": 48,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "At a job, tax comes off every cheque.",
+"card": {
+"type": "rule",
+"title": "CRA instalments",
+"text": "Net tax owing over $3,000 this year and in either of the last 2 years: pay quarterly",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 456.29933333333287,
+"end": 458.5915833333329,
+"shot": 48,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "On your own, nobody does that for you.",
+"card": {
+"type": "rule",
+"title": "CRA instalments",
+"text": "Net tax owing over $3,000 this year and in either of the last 2 years: pay quarterly",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 458.7915833333329,
+"end": 461.12070833333286,
+"shot": 48,
+"credit": {
+"title": "Lifebuoy provided by the Jiangsu Red Cross",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Lifebuoy_provided_by_the_Jiangsu_Red_Cross.jpg",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "If your net tax owing is more than three thousand dollars this year, and it was also more than that in either of the last two years, the C R A expects instalments in March, June, September and December.",
+"card": {
+"type": "rule",
+"title": "CRA instalments",
+"text": "Net tax owing over $3,000 this year and in either of the last 2 years: pay quarterly",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 461.32070833333285,
+"end": 471.42558333333284,
+"shot": 49,
+"credit": {
+"title": "Orange life ring buoy at Sun Pier, Chatham, Medway",
+"creator": "Sunolafjagtenben-hur",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Orange_life_ring_buoy_at_Sun_Pier,_Chatham,_Medway.png",
+"via": "Wikimedia Commons",
+"query": "life ring"
+}
+},
+{
+"seg": 4,
+"line": 8,
+"who": "host",
+"text": "And once your taxable sales pass thirty thousand dollars, over four calendar quarters in a row or in a single quarter, you're no longer a small supplier, and you have to register for G S T or H S T.",
+"card": {
+"type": "stat",
+"big": "$30K",
+"label": "GST/HST small supplier limit, single quarter or four quarters in a row",
+"source": "Canada Revenue Agency"
+},
+"start": 471.72558333333285,
+"end": 482.33458333333283,
+"shot": 50,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 8,
+"who": "host",
+"text": "You can also register earlier by choice.",
+"card": {
+"type": "stat",
+"big": "$30K",
+"label": "GST/HST small supplier limit, single quarter or four quarters in a row",
+"source": "Canada Revenue Agency"
+},
+"start": 482.5345833333328,
+"end": 484.74149999999946,
+"shot": 51,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 9,
+"who": "host",
+"text": "Again, that's general information as of December twenty twenty six, and it isn't legal or tax advice.",
+"card": null,
+"start": 485.0414999999995,
+"end": 491.7405833333328,
+"shot": 51,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 9,
+"who": "host",
+"text": "But add those three up, and you can see how a business that breaks even on paper still runs out of cash.",
+"card": null,
+"start": 491.94058333333277,
+"end": 497.5157083333328,
+"shot": 52,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 4,
+"line": 9,
+"who": "host",
+"text": "So how do the people who make it actually make the jump?",
+"card": null,
+"start": 497.71570833333277,
+"end": 500.60674999999947,
+"shot": 52,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "In school, entrepreneurship is a leap.",
+"card": {
+"type": "point",
+"text": "What school teaches: take the leap"
+},
+"start": 501.85674999999947,
+"end": 504.1965833333328,
+"shot": 53,
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "Quit, commit, no plan B.",
+"card": {
+"type": "point",
+"text": "What school teaches: take the leap"
+},
+"start": 504.3965833333328,
+"end": 506.77458333333277,
+"shot": 53,
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "The research on that is less romantic.",
+"card": {
+"type": "point",
+"text": "What school teaches: take the leap"
+},
+"start": 506.97458333333276,
+"end": 509.1862083333328,
+"shot": 53,
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Researchers at the University of Wisconsin followed Americans in a national survey from nineteen ninety four to two thousand eight.",
+"card": {
+"type": "point",
+"text": "What school teaches: take the leap"
+},
+"start": 509.4862083333328,
+"end": 516.2222916666661,
+"shot": 54,
+"credit": {
+"title": "Stepping stones in Kamo River, Kyoto",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Kamo_River,_Kyoto.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Some went straight from a job into full time self employment.",
+"card": null,
+"start": 516.4222916666662,
+"end": 519.7349583333329,
+"shot": 54,
+"credit": {
+"title": "Stepping stones in Kamo River, Kyoto",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Kamo_River,_Kyoto.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Others started the business while still employed, and quit later.",
+"card": null,
+"start": 519.9349583333329,
+"end": 523.3941249999996,
+"shot": 55,
+"credit": {
+"title": "Half-demolished pedestrian bridge in Shibuya",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-demolished_pedestrian_bridge_in_Shibuya.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "The ones who started on the side first had a risk of closing that was about a third lower at any given time.",
+"card": {
+"type": "stat",
+"big": "1/3 lower",
+"label": "Exit risk for founders who started while employed, then quit (US study, 2014)",
+"source": "Raffiee and Feng, Academy of Management Journal"
+},
+"start": 523.6941249999995,
+"end": 529.1038749999996,
+"shot": 55,
+"credit": {
+"title": "Half-demolished pedestrian bridge in Shibuya",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-demolished_pedestrian_bridge_in_Shibuya.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "The Globe and Mail summed it up as a third less likely to fail.",
+"card": {
+"type": "stat",
+"big": "1/3 lower",
+"label": "Exit risk for founders who started while employed, then quit (US study, 2014)",
+"source": "Raffiee and Feng, Academy of Management Journal"
+},
+"start": 529.3038749999996,
+"end": 532.541083333333,
+"shot": 56,
+"credit": {
+"title": "Footbridge at Boothbay Harbor Maine",
+"creator": "Bigmacthealmanac",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Boothbay_Harbor_Maine.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Two honest caveats.",
+"card": {
+"type": "stat",
+"big": "1/3 lower",
+"label": "Exit risk for founders who started while employed, then quit (US study, 2014)",
+"source": "Raffiee and Feng, Academy of Management Journal"
+},
+"start": 532.8410833333329,
+"end": 534.2349583333329,
+"shot": 56,
+"credit": {
+"title": "Footbridge at Boothbay Harbor Maine",
+"creator": "Bigmacthealmanac",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Boothbay_Harbor_Maine.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "It's American data, and the people who chose the slower route tended to be more cautious to begin with.",
+"card": {
+"type": "stat",
+"big": "1/3 lower",
+"label": "Exit risk for founders who started while employed, then quit (US study, 2014)",
+"source": "Raffiee and Feng, Academy of Management Journal"
+},
+"start": 534.4349583333329,
+"end": 540.1970416666662,
+"shot": 56,
+"credit": {
+"title": "Footbridge at Boothbay Harbor Maine",
+"creator": "Bigmacthealmanac",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Footbridge_at_Boothbay_Harbor_Maine.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "So the side start isn't magic.",
+"card": null,
+"start": 540.3970416666663,
+"end": 542.2807083333329,
+"shot": 57,
+"credit": {
+"title": "35th Street pedestrian bridge, Chicago, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:35th_Street_pedestrian_bridge,_Chicago,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "It's learning by doing, bought cheaply, while a paycheque still covers your rent.",
+"card": null,
+"start": 542.4807083333329,
+"end": 547.3496666666663,
+"shot": 57,
+"credit": {
+"title": "35th Street pedestrian bridge, Chicago, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:35th_Street_pedestrian_bridge,_Chicago,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "footbridge"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "And the main thing to learn is whether people will pay.",
+"card": null,
+"start": 547.6496666666662,
+"end": 550.2840416666662,
+"shot": 58,
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Remember that B D C study.",
+"card": null,
+"start": 550.4840416666663,
+"end": 551.9949583333329,
+"shot": 58,
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Finding clients was one of the biggest challenges for the self employed.",
+"card": null,
+"start": 552.1949583333329,
+"end": 555.4939999999996,
+"shot": 58,
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "A first customer who pays full price tells you something no spreadsheet can.",
+"card": null,
+"start": 555.6939999999996,
+"end": 559.3385416666663,
+"shot": 59,
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Here's the Nova Scotia twist.",
+"card": null,
+"start": 559.6385416666662,
+"end": 561.3678749999996,
+"shot": 59,
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "If you're unemployed, the province runs a forty week Self Employment program through employment service providers like Nova Scotia Works.",
+"card": null,
+"start": 561.5678749999996,
+"end": 568.680083333333,
+"shot": 59,
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "It includes coaching and business training, and some people also get a weekly living allowance or keep receiving their E I.",
+"card": null,
+"start": 568.880083333333,
+"end": 575.4556666666664,
+"shot": 60,
+"credit": {
+"title": "The main staircase at the Royal Palace of Brussels",
+"creator": "KingBaudoin",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_main_staircase_at_the_Royal_Palace_of_Brussels.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "The catch is that your business idea can't already be started.",
+"card": {
+"type": "rule",
+"title": "NS Self-Employment program",
+"text": "40 weeks of coaching and training; the business can't already be started",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 575.7556666666663,
+"end": 579.0509999999997,
+"shot": 60,
+"credit": {
+"title": "The main staircase at the Royal Palace of Brussels",
+"creator": "KingBaudoin",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:The_main_staircase_at_the_Royal_Palace_of_Brussels.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "So if that program is part of your plan, check with them before you launch on the side, not after.",
+"card": {
+"type": "rule",
+"title": "NS Self-Employment program",
+"text": "40 weeks of coaching and training; the business can't already be started",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 579.2509999999997,
+"end": 584.9733333333331,
+"shot": 61,
+"credit": {
+"title": "Garden path - Tivoli Gardens (Copenhagen) - DSC08390",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Garden_path_-_Tivoli_Gardens_(Copenhagen)_-_DSC08390.JPG",
+"via": "Wikimedia Commons",
+"query": "garden path"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "So the smart order looks like this.",
+"card": {
+"type": "rule",
+"title": "NS Self-Employment program",
+"text": "40 weeks of coaching and training; the business can't already be started",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 585.2733333333331,
+"end": 587.2452916666664,
+"shot": 61,
+"credit": {
+"title": "Garden path - Tivoli Gardens (Copenhagen) - DSC08390",
+"creator": "Daderot",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Garden_path_-_Tivoli_Gardens_(Copenhagen)_-_DSC08390.JPG",
+"via": "Wikimedia Commons",
+"query": "garden path"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "Prove it on the side, build the runway, sort out the safety net, then quit.",
+"card": {
+"type": "rule",
+"title": "NS Self-Employment program",
+"text": "40 weeks of coaching and training; the business can't already be started",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 587.4452916666664,
+"end": 592.1712083333331,
+"shot": 62,
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "Here's what that looks like as a to do list.",
+"card": null,
+"start": 592.3712083333331,
+"end": 594.4373333333332,
+"shot": 62,
+"credit": {
+"title": "Stepping stones in Nakashima River, Nagasaki",
+"creator": "Yoshi Canopus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stepping_stones_in_Nakashima_River,_Nagasaki.jpg",
+"via": "Wikimedia Commons",
+"query": "stepping stones"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "Six steps.",
+"card": {
+"type": "list",
+"title": "Before you hand in notice",
+"items": [
+"Know your break-even",
+"Count your runway",
+"Land paying customers",
+"Set up EI and tax early"
+]
+},
+"start": 595.6873333333332,
+"end": 596.5645833333332,
+"shot": 63,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "None of them need a business degree.",
+"card": {
+"type": "list",
+"title": "Before you hand in notice",
+"items": [
+"Know your break-even",
+"Count your runway",
+"Land paying customers",
+"Set up EI and tax early"
+]
+},
+"start": 596.7645833333332,
+"end": 598.3587916666665,
+"shot": 63,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "One.",
+"card": {
+"type": "list",
+"title": "Before you hand in notice",
+"items": [
+"Know your break-even",
+"Count your runway",
+"Land paying customers",
+"Set up EI and tax early"
+]
+},
+"start": 598.6587916666665,
+"end": 599.2443333333332,
+"shot": 63,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Work out your break even with B D C's formula.",
+"card": {
+"type": "list",
+"title": "Before you hand in notice",
+"items": [
+"Know your break-even",
+"Count your runway",
+"Land paying customers",
+"Set up EI and tax early"
+]
+},
+"start": 599.4443333333332,
+"end": 602.3702916666666,
+"shot": 63,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Your fixed costs, divided by your gross margin.",
+"card": {
+"type": "list",
+"title": "Before you hand in notice",
+"items": [
+"Know your break-even",
+"Count your runway",
+"Land paying customers",
+"Set up EI and tax early"
+]
+},
+"start": 602.5702916666667,
+"end": 605.5966666666667,
+"shot": 64,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Use your monthly costs, and you get the monthly sales you need.",
+"card": {
+"type": "list",
+"title": "Before you hand in notice",
+"items": [
+"Know your break-even",
+"Count your runway",
+"Land paying customers",
+"Set up EI and tax early"
+]
+},
+"start": 605.7966666666667,
+"end": 609.0742500000001,
+"shot": 64,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "That's your first target.",
+"card": null,
+"start": 609.2742500000002,
+"end": 610.4781250000002,
+"shot": 64,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Two.",
+"card": null,
+"start": 610.7781250000002,
+"end": 611.3760000000002,
+"shot": 65,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Count your runway the way we did earlier, but this time add both halves of C P P and a share for income tax to the monthly costs.",
+"card": null,
+"start": 611.5760000000002,
+"end": 618.917666666667,
+"shot": 65,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Then see how many months your savings actually cover.",
+"card": null,
+"start": 619.117666666667,
+"end": 622.363166666667,
+"shot": 66,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Three.",
+"card": null,
+"start": 622.6631666666669,
+"end": 623.2569166666669,
+"shot": 66,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Land paying customers while you're still employed.",
+"card": null,
+"start": 623.456916666667,
+"end": 625.8296250000003,
+"shot": 66,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Not likes, not friends saying they'd buy it.",
+"card": null,
+"start": 626.0296250000004,
+"end": 629.199041666667,
+"shot": 66,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "People who paid.",
+"card": null,
+"start": 629.399041666667,
+"end": 630.366666666667,
+"shot": 67,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "If you can't find them on evenings and weekends, quitting gives you more time, but not more customers.",
+"card": null,
+"start": 630.5666666666671,
+"end": 635.430916666667,
+"shot": 67,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Four.",
+"card": null,
+"start": 635.730916666667,
+"end": 636.374166666667,
+"shot": 67,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Decide on E I special benefits early.",
+"card": null,
+"start": 636.574166666667,
+"end": 639.570916666667,
+"shot": 68,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "With a twelve month wait, the best time to register is a year before you think you'll need it.",
+"card": null,
+"start": 639.7709166666671,
+"end": 644.3123333333338,
+"shot": 68,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Five.",
+"card": null,
+"start": 644.6123333333337,
+"end": 645.276166666667,
+"shot": 69,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Set up the tax side from the first sale.",
+"card": null,
+"start": 645.476166666667,
+"end": 647.7312083333337,
+"shot": 69,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "A separate account, a pot for tax and C P P every time you're paid, and an eye on that thirty thousand dollar line.",
+"card": null,
+"start": 647.9312083333338,
+"end": 654.8728333333338,
+"shot": 69,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "Six.",
+"card": null,
+"start": 655.1728333333338,
+"end": 655.749666666667,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "If you're out of work in Nova Scotia, talk to Nova Scotia Works before you start anything, so you don't rule yourself out of the Self Employment program.",
+"card": null,
+"start": 655.9496666666671,
+"end": 663.6652500000005,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Most new businesses don't make it to ten years.",
+"card": {
+"type": "point",
+"text": "A customer, a cushion, a plan for the boring bills"
+},
+"start": 663.9652500000004,
+"end": 666.7539166666671,
+"shot": 71,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "But the ones that last usually didn't start with a dramatic resignation.",
+"card": {
+"type": "point",
+"text": "A customer, a cushion, a plan for the boring bills"
+},
+"start": 666.9539166666672,
+"end": 670.4998333333339,
+"shot": 71,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "They started with a paying customer, a cushion, and a plan for the boring bills.",
+"card": {
+"type": "point",
+"text": "A customer, a cushion, a plan for the boring bills"
+},
+"start": 670.6998333333339,
+"end": 674.6494583333339,
+"shot": 71,
+"credit": {
+"title": "Post it notes",
+"creator": "EraserGirl",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg",
+"via": "Wikimedia Commons",
+"query": "sticky notes"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "This is Waypoint Software, at waypointns dot ca.",
+"card": {
+"type": "point",
+"text": "A customer, a cushion, a plan for the boring bills"
+},
+"start": 674.9494583333338,
+"end": 678.6714583333338,
+"shot": 72,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+}
+]
+}

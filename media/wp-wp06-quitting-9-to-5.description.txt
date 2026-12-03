@@ -1,0 +1,36 @@
+What actually happens when Canadians quit a job to start a business: how many new businesses really survive (ISED and Statistics Canada numbers, including the Atlantic picture), why it's usually cash and not the idea (break-even vs runway, with BDC's own examples), the three things your paycheque quietly covered (both halves of CPP, EI, and tax instalments and the $30,000 GST/HST line), what the research says about starting on the side first, Nova Scotia's Self-Employment program, and six steps to take before you hand in notice.
+General information as of December 2026. This isn't legal or tax advice.
+waypointns.ca
+
+Chapters
+0:00 Cold open: the quitting myth
+0:57 Do most new businesses really fail?
+3:01 Why it's cash, not the idea
+5:28 A quick word from Waypoint (that's us)
+5:59 What your paycheque was quietly covering
+8:21 How to quit smart
+9:54 What to actually do before you quit
+
+Sources
+- ISED Canada: Key Small Business Statistics 2025 (survival rates, births and exits, Nova Scotia counts): https://ised-isde.canada.ca/site/sme-research-statistics/en/node/439
+- Statistics Canada: Labour Statistics at a Glance, self-employment (71-222-X): https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2024001-eng.htm
+- Statistics Canada, The Daily, Feb 16 2000: Failure rates for new Canadian firms: https://www150.statcan.gc.ca/n1/daily-quotidien/000216/dq000216b-eng.htm
+- BDC glossary: break-even point (formula and example): https://bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/glossary/break-even-point
+- BDC: 9 common mistakes to avoid when starting a new business: https://www.bdc.ca/en/articles-tools/start-buy-business/start-business/9-common-mistakes-avoid-when-starting-new-business
+- BDC: 10 warning signs you could be heading for financial trouble: https://bdc.ca/en/articles-tools/money-finance/manage-finances/warning-signs-you-could-heading-financial-trouble
+- BDC: Entrepreneurial spark, Canada's self-employed study (Feb 2026): https://www.bdc.ca/globalassets/digizuite/58784-entrepreneurial-spark-canada-self-employed-study.pdf
+- Government of Canada: Contributions to the Canada Pension Plan (2026 rates): https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html
+- Service Canada: Employment Insurance and quitting your job: https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/quit-job.html
+- ESDC: EI benefits and independent workers and professionals: https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/independent-workers.html
+- Service Canada: EI benefits for self-employed people (six special benefits, 2026 maximum): https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers
+- ESDC: EI special benefits for self-employed people (registration, 12-month wait, 60 days to cancel, premiums after a claim): https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/self-employed-special-benefits.html
+- Service Canada: EI for self-employed people, who can qualify: https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html
+- CRA: who has to pay income tax instalments: https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/who-pays-instalments.html
+- CRA: when to register for and start charging the GST/HST (small supplier, $30,000): https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge
+- Raffiee and Feng (2014), Should I quit my day job? Academy of Management Journal: https://msbfile03.usc.edu/digitalmeasures/joe.raffiee/intellcont/Raffiee_Feng_2014_AMJ-1.pdF
+- The Globe and Mail: It's better to start a business while you're still employed elsewhere: https://www.theglobeandmail.com/amp/report-on-business/small-business/sb-money/its-better-to-start-a-business-while-youre-still-employed-elsewhere-study/article20799736/
+- Government of Nova Scotia: Self-Employment program (Employment Nova Scotia): https://novascotia.ca/employmentnovascotia/programs/self-employment.asp
+
+Photos: CC0 / public domain, credits at https://github.com/vk1311/snortlo/blob/main/podcasts/CREDITS.md
+
+Narrated with an AI voice. Every fact is sourced above. waypointns.ca
