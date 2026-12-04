@@ -1,0 +1,219 @@
+{
+ "channel": "Snortlo",
+ "series": "Lo Explains #17",
+ "format": "concept",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "theme": "ancient",
+ "hook": {
+  "pillars": "headline text INVENTED IN|PRISON + recordscratch + shake",
+  "formula": "Unexpected Truth"
+ },
+ "sources": [
+  "https://blog.ubiquity.acm.org/extraordinary-ordinary-things-toothbrush/",
+  "https://www.history.com/articles/who-invented-the-toothbrush",
+  "https://dentistry.co.uk/2014/06/04/brief-step-history/"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR DENTIST",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "INVENTED IN|PRISON",
+    "bg1": "#E8F4FF",
+    "bg2": "#3D7FE8"
+   },
+   "text": "You think your toothbrush came from a lab? The one you use was basically invented in prison.",
+   "sfx": "recordscratch",
+   "meme": "shake"
+  },
+  {
+   "set": "kitchen",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Let's rewind. For thousands of years, people didn't brush. They chewed.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "CHEW|STICKS",
+    "bg1": "#FFF4D6",
+    "bg2": "#8B5A2B"
+   },
+   "text": "Chew sticks. A twig, chewed until the end frays into a little brush. Found as far back as about three thousand five hundred B C.",
+   "sfx": "crunch"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "CHINA|1400s",
+    "bg1": "#FCE8E6",
+    "bg2": "#C8553D"
+   },
+   "text": "Then, around the fourteen hundreds, China gets the upgrade. Stiff hog hair on a bamboo handle.",
+   "sfx": "ding"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "Meanwhile, plenty of people were still scrubbing their teeth with a rough cloth. Like the ancient Greeks.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "ENGLAND|1770",
+    "bg1": "#F3E8FF",
+    "bg2": "#7B3FC4"
+   },
+   "text": "Enter William Addis. In seventeen seventy, he's convicted of causing a riot and thrown in jail.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "night",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     },
+     "hold": "sandwich"
+    }
+   ],
+   "text": "Bored in his cell, he saves a little bone from his dinner. Drills tiny holes in it.",
+   "sfx": "tick"
+  },
+  {
+   "set": "night",
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "reach",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "boss",
+     "x": 800,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Gets some bristles from a guard. Ties them into the holes. Glues them in.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "PRISON|TOOTHBRUSH",
+    "bg1": "#E9F7EF",
+    "bg2": "#2E8B57"
+   },
+   "text": "Boom. A toothbrush. Made out of leftovers, behind bars.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "ADDIS|BRUSHES",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ],
+   "text": "Once he's out, around seventeen eighty, he starts selling them. He dies a very wealthy man.",
+   "sfx": "cashregister"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "FAMILY|TILL 1996",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8A33D"
+   },
+   "text": "And his family kept the toothbrush business going until nineteen ninety six.",
+   "sfx": "pk_kidscheer"
+  },
+  {
+   "set": "desk",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.4,
+    "on": "me"
+   },
+   "text": "So tonight, when you brush, thank a guy who got bored in jail.",
+   "sfx": "vineboom"
+  }
+ ],
+ "pack_sounds": [
+  "relhy Gaming Sound Effects/Kids Cheering -> pk_kidscheer"
+ ]
+}
