@@ -9,3 +9,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-03 | backup/pc-memes/81ae762.png (finished meme, copied as memes/templates/finished/seatbelt-mobius.png) | seatbelt-mobius (finished) |
 | 2026-12-03 | backup/pc-memes/e466549.jpg (finished meme, copied as memes/templates/finished/my-name-is-rich.jpg) | my-name-is-rich (finished) |
 | 2026-12-03 | backup/pc-memes/eaa135b.jpg (finished meme, copied as memes/templates/finished/squirrel-switchblade.jpg) | squirrel-switchblade (finished) |
+| 2026-12-04 | backup/pc-memes/124cd92.jpg (finished meme, copied as memes/templates/finished/outfit-socks-houses.jpg) | outfit-socks-houses (finished) |
+| 2026-12-04 | backup/pc-memes/685b724.jpg (finished meme, copied as memes/templates/finished/ssd-cheetah-hdd-cat.jpg) | ssd-cheetah-hdd-cat (finished) |

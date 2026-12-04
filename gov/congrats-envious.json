@@ -1,0 +1,15 @@
+{
+ "day": "20260514",
+ "start": 16938.7,
+ "end": 16956.5,
+ "tail": 0.5,
+ "top_text": "Me congratulating my brother|on his promotion at Christmas dinner:",
+ "sfx": [
+  {"at_word": "unanimous", "name": "ding", "delay": 0.05, "gain": 0.7},
+  {"at_word": "envious", "name": "recordscratch", "delay": 0.1, "gain": 0.9},
+  {"at_word": "them", "name": "vineboom", "delay": 0.3, "last": true}
+ ],
+ "hold_end": 1.8,
+ "end_on_word": "them",
+ "end_on_last": true
+}
