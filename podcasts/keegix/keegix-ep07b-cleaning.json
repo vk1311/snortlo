@@ -1,0 +1,1194 @@
+{
+ "brand": "keegix",
+ "episode": "7b",
+ "slug": "keegix-ep07b-cleaning",
+ "air_date": "2026-12-16",
+ "title": "Airbnb Cleaning Checklist: Turnovers, Timing & Hiring a Cleaner | Keegix Podcast",
+ "card_title": "The vacation rental cleaning checklist",
+ "guest": {
+  "name": "Gord",
+  "role": "Cottage host and cleaner, South Shore NS",
+  "voice": "bm_daniel"
+ },
+ "hook": {
+  "pillars": "headline text (\"A hair in the bathroom is often an order problem, not effort\" point card) + pop sfx on the card + slow zoom on bathroom sink photo",
+  "formula": "Unexpected Truth"
+ },
+ "description": "A vacation rental cleaning checklist for hosts: what guests notice first (hair, bathrooms, smells, linens), the turnover room by room, cleaning vs disinfecting with Government of Canada guidance, time between guests and Airbnb's preparation time setting, spare linen sets, backup cleaners, hiring a cleaner vs doing it yourself, damage photos and the cleanliness rating.\nIn the news: Meaford, Ontario starts Phase 3 of its STR rules (42 of about 135 listings registered), and Severn's licence makes garbage rules part of what renters must understand.\nHosts and guests on this show are AI voices. Facts are sourced below. Gord is a fictional character, not a real person.\nPlatform and local rules are as of December 2026 and change often; rules vary by city and province. Not legal or tax advice.\nStart free for one property: keegix.com/start",
+ "tags": [
+  "airbnb cleaning checklist",
+  "vacation rental cleaning",
+  "airbnb turnover checklist",
+  "short term rental cleaning",
+  "airbnb same day turnover",
+  "airbnb preparation time",
+  "hiring an airbnb cleaner",
+  "airbnb cleaning fee",
+  "airbnb cleanliness rating",
+  "airbnb checkout chores 2026",
+  "cleaning vs disinfecting canada",
+  "severn short term rental licence",
+  "meaford short term rentals",
+  "keegix podcast"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "bathroom sink",
+    "white bedsheets",
+    "bathtub",
+    "kitchen sink"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's something most hosts get backwards. When a guest finds a hair in a bathroom that looked spotless, the problem usually isn't how hard the cleaner scrubbed. It's the order they cleaned in.",
+     "card": {
+      "type": "point",
+      "text": "A hair in the bathroom is often an order problem, not effort"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And it matters more than it sounds. Airbnb's own cleaning guide names two things that disrupt a stay. Hair in the bathroom, and dirty dishes in the sink. On top of that, for bookings made since November twentieth, hosts generally can't ask guests to wash those dishes or strip the beds. So the whole turnover sits with you, or with your cleaner.",
+     "card": {
+      "type": "point",
+      "text": "Since Nov 20, 2026: the whole Airbnb turnover is the host's job"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So today, the vacation rental cleaning checklist. What guests notice first, how much time to leave between guests, and whether to hire a cleaner or do it yourself. And stay for the one step that should start every single turnover, before anyone picks up a cloth."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "cottage porch",
+    "lake cottage",
+    "folded blankets",
+    "front door",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Keegix Podcast, a weekly show about running a B and B, a cottage or a short term rental. I'm Nicole. Every fact we use is sourced in the description.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "This is a bonus episode, all about cleaning. The turnover checklist room by room, the time between check out and check in, laundry and linens, hiring a cleaner versus doing it yourself, and how cleanliness shows up in your reviews."
+    },
+    {
+     "who": "host",
+     "text": "My guest is Gord. Gord plays someone who has turned over cottages on Nova Scotia's South Shore for years, both as the host and as the cleaner. Not a real person. Welcome, Gord.",
+     "card": {
+      "type": "point",
+      "text": "Gord plays a cottage host and cleaner. Not a real person."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. Quick note first. Anything about platform rules or local rules today is as of December twenty twenty six. Rules vary by city and province, so check the current pages for your own listing. This isn't legal advice."
+    },
+    {
+     "who": "host",
+     "text": "Good. And we'll start with the news, because two Ontario towns just made moves on short term rentals, and one of them put garbage on the list."
+    }
+   ]
+  },
+  {
+   "heading": "In the news: Meaford starts Phase 3 of its STR rules, and Severn's garbage rule",
+   "visuals": [
+    "Georgian Bay",
+    "harbour",
+    "lakeside dock",
+    "garbage bins",
+    "recycling bin",
+    "Ontario lake"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Story one, and it has a number in it that surprised me. Meaford, Ontario. On November twenty third, council voted six to zero to start phase three of its short term rental project.",
+     "card": {
+      "type": "history",
+      "year": "Nov 23, 2026",
+      "text": "Meaford council votes 6-0 to start Phase 3 of its STR rules"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The Meaford Independent reported that staff will review the Official Plan and the zoning rules, and could prepare amendments and a dedicated bylaw, with the review starting in twenty twenty seven. And the numbers are telling. Roughly one hundred and thirty five active listings. Sixty four registry applicants, with twenty two of them found non compliant. That leaves forty two properties on the registry.",
+     "card": {
+      "type": "stat",
+      "big": "42 of ~135",
+      "label": "Meaford properties on the STR registry vs. active listings",
+      "source": "The Meaford Independent"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So most listings in town aren't on the registry yet."
+    },
+    {
+     "who": "guest",
+     "text": "Right. And one more detail from that story. The mayor raised fire inspections and safety precautions for these units, if a registration and bylaw move forward."
+    },
+    {
+     "who": "host",
+     "text": "Story two, quickly, from the Township of Severn, also in Ontario. Its short term rental licences start on January first, twenty twenty seven, and one line on the township's page is about turnovers."
+    },
+    {
+     "who": "guest",
+     "text": "Licence holders have to make sure renters understand the rules on noise, parking, garbage, fireworks, open air burning, pets and the property's amenities. So garbage day and where the bins go is now part of the deal, not a favour.",
+     "card": {
+      "type": "list",
+      "title": "Severn: renters must understand",
+      "items": [
+       "Noise and parking",
+       "Garbage",
+       "Fireworks, open-air burning",
+       "Pets and amenities"
+      ],
+      "source": "Township of Severn"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And if a neighbour has a complaint?"
+    },
+    {
+     "who": "guest",
+     "text": "The township says to contact the property's responsible person first, and then file a bylaw complaint. The responsible person has to answer by phone or email within one hour, and attend the property within two hours when that's needed. Rules vary by town. This isn't legal advice.",
+     "card": {
+      "type": "rule",
+      "title": "Severn, Ontario",
+      "text": "Responsible person answers within 1 hour and attends within 2 hours when required",
+      "source": "Township of Severn",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And a quick reminder on the platform side, because it shapes every turnover now. For Airbnb bookings made on or after November twentieth, hosts generally can't ask guests to do checkout tasks that take real effort or time, or that a cleaner would normally do. Airbnb's examples are stripping the bed, taking trash offsite, and washing and putting away dishes.",
+     "card": {
+      "type": "rule",
+      "title": "Airbnb, bookings from Nov 20, 2026",
+      "text": "No effortful checkout chores, like stripping beds, washing dishes or taking trash offsite",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And Airbnb's fee page adds that hosts shouldn't charge fees or penalties for skipped cleaning or checkout tasks. We covered that change in earlier episodes. Today's question is what it means for the clean itself."
+    },
+    {
+     "who": "host",
+     "text": "So Gord, let's start where guests start. When they open the door, what do they notice first?"
+    }
+   ]
+  },
+  {
+   "heading": "What guests notice first in an Airbnb: hair, bathrooms, smells and linens",
+   "visuals": [
+    "bathroom sink",
+    "towel rack",
+    "open window",
+    "white bedsheets",
+    "pillows",
+    "bathtub"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "The bathroom, almost every time. Airbnb's resource article on cleaning says that if guests find hair in the bathroom or dirty dishes in the sink, their stay is disrupted. And it says that can lead to a bad review, or even an early checkout.",
+     "card": {
+      "type": "point",
+      "text": "Hair in the bathroom or dishes in the sink can disrupt a stay"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So why do guests still find hair in a bathroom that was just cleaned? You call it an order problem."
+    },
+    {
+     "who": "guest",
+     "text": "A host on the Airbnb Community forum described guests leaving hair in a shared bathroom, and the bad reviews that followed. The replies were full of practical tips, and the best one was about order. Vacuum or sweep first, including the walls, under the sink and the shelves. Only then wipe with a wet cloth. Because a wet cloth on a hairy floor just spreads the hair around.",
+     "card": {
+      "type": "list",
+      "title": "Hair: the order that works",
+      "items": [
+       "Vacuum dry first",
+       "Then wet clean",
+       "Let it dry, check again",
+       "Lint roller on fabrics"
+      ],
+      "source": "Airbnb Community forum"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's so simple. And I bet most people do it the other way."
+    },
+    {
+     "who": "guest",
+     "text": "Most people grab the spray bottle first, because it feels like cleaning. Other hosts in that thread added a lint roller or sticky tape for stray hairs, and checking the laundry as it comes out, because hair can survive a wash and a dry and end up right back on a towel. Then one last walk through, just hunting for hair. Mops and cloths miss some."
+    },
+    {
+     "who": "host",
+     "text": "What's second after the bathroom?"
+    },
+    {
+     "who": "guest",
+     "text": "Smell. It's the first thing that hits when the door opens. Airbnb's own checklist ends with the line, the space smells fresh and clean. And a professional cleaner quoted in another Airbnb article says that trying to mask odours with bleach or air fresheners usually doesn't work.",
+     "card": {
+      "type": "point",
+      "text": "Masking odours rarely works. Remove the source, then air it out."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what does work?"
+    },
+    {
+     "who": "guest",
+     "text": "Fresh air first. Open the windows while you clean, when the weather allows. That same article suggests running an air purifier for two or three hours for stronger smells. And it notes guests may be sensitive to strong scents, so neutral is safer than a heavy fragrance."
+    },
+    {
+     "who": "host",
+     "text": "Here's what I really want to know. If a guest gives you a four on cleanliness, does it actually matter?"
+    },
+    {
+     "who": "guest",
+     "text": "It shows up as its own number. We'll come back to how the ratings work near the end, because there's a timing detail that catches a lot of hosts. But first, the third thing guests notice. Linens."
+    },
+    {
+     "who": "host",
+     "text": "What do guests look at, exactly?"
+    },
+    {
+     "who": "guest",
+     "text": "Whether the bed looks clean and fresh. Airbnb's checklist says all linens and towels clean, fresh and stain free, and beds remade, fluffed and lint rolled. Some hosts on the forum swear by white linens, because guests tend to see white as cleaner, and you can actually see a stain to treat it."
+    },
+    {
+     "who": "host",
+     "text": "And stains do happen."
+    },
+    {
+     "who": "guest",
+     "text": "They do. A new host with a rural cabin described white sheets and quilts that kept coming back stained with blood, mud and dirt. The replies said to soak blood stains in cold water first, because hot water can set them. And several hosts said to keep at least three sets per bed, so a stained set can come out of rotation without holding up the next guest.",
+     "card": {
+      "type": "list",
+      "title": "Stained linens",
+      "items": [
+       "Cold water first for blood",
+       "Treat before washing",
+       "Three sets per bed",
+       "Stained set out of rotation"
+      ],
+      "source": "Airbnb Community forum"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three sets per bed. Hold that thought, because I think it changes how tight a turnover can be."
+    },
+    {
+     "who": "guest",
+     "text": "It changes everything about timing. And remember the minimum is lower than people think. Airbnb's essential amenities are toilet paper, soap for hands and body, one towel per guest, one pillow per guest, and linens for each guest bed. That's the floor, not the goal.",
+     "card": {
+      "type": "list",
+      "title": "Airbnb essential amenities",
+      "items": [
+       "Toilet paper",
+       "Soap for hands and body",
+       "1 towel, 1 pillow per guest",
+       "Linens for each guest bed"
+      ],
+      "source": "Airbnb Help Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the floor is clear. Now the actual turnover. Gord, I promised people the one step that starts every turnover. What is it?"
+    }
+   ]
+  },
+  {
+   "heading": "Airbnb cleaning checklist: the turnover, room by room",
+   "visuals": [
+    "laundry basket",
+    "washing machine",
+    "spray bottle",
+    "dish rack",
+    "refrigerator",
+    "toilet paper roll",
+    "linen closet"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Strip the beds and start the laundry. Before anything else. Airbnb's cleaning guide puts it first, so you have time to do several loads if you need them. The washer runs while you clean everything else.",
+     "card": {
+      "type": "point",
+      "text": "Step one: strip the beds and start the laundry"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Because laundry is the slowest part."
+    },
+    {
+     "who": "guest",
+     "text": "It's the one clock you can't speed up. Everything else gets faster with practice. A washer and a dryer take what they take."
+    },
+    {
+     "who": "host",
+     "text": "Then what?"
+    },
+    {
+     "who": "guest",
+     "text": "Then work top to bottom. Dust and clean surfaces, with extra attention to the things people touch, like remotes and doorknobs. Make the beds, change the towels, reset the pillows and throws. Open the windows if you can. And floors last, so you pick up everything that fell while you worked.",
+     "card": {
+      "type": "list",
+      "title": "Turnover order",
+      "items": [
+       "Strip beds, start laundry",
+       "Surfaces and high-touch spots",
+       "Beds, towels, pillows",
+       "Floors last"
+      ],
+      "source": "Airbnb Resource Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let's go room by room. Bathroom."
+    },
+    {
+     "who": "guest",
+     "text": "Toilets, sinks, showers and tubs cleaned and disinfected. That's one of the twelve items on Airbnb's checklist. Then refill the shampoo, body wash and hand soap. And the hair hunt we talked about. For the final check, I turn on every light in the room. Hair hides in shadows."
+    },
+    {
+     "who": "host",
+     "text": "Kitchen. And there's a tiny trick here that guests really do notice."
+    },
+    {
+     "who": "guest",
+     "text": "Dishes, cookware and utensils clean and put away. Fridge, stove and oven clean and ready to use. No leftover food in the fridge. Refill the dish soap. And the professional cleaner in Airbnb's article leaves any disposable item, like a new dish sponge, in its wrapper, so the guest knows it's new.",
+     "card": {
+      "type": "list",
+      "title": "Kitchen",
+      "items": [
+       "Dishes clean and put away",
+       "No leftovers in the fridge",
+       "Stove and oven ready",
+       "New sponge, still wrapped"
+      ],
+      "source": "Airbnb Resource Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "I love that. It's tiny, but it's proof."
+    },
+    {
+     "who": "guest",
+     "text": "Same idea as folding the end of the toilet paper into a point, like a hotel. The cleaner in that article says guests notice little details. They're proof that a person actually did the work."
+    },
+    {
+     "who": "host",
+     "text": "Bedrooms and the living room."
+    },
+    {
+     "who": "guest",
+     "text": "Beds first, then personal items stored out of sight, then trash out, then floors. And the spots everyone forgets. Airbnb's article lists under the beds, inside drawers, the fronts and edges of cabinet doors, small appliances like the toaster, coffee maker and microwave, the decor and blinds, and the entryway or patio outside.",
+     "card": {
+      "type": "list",
+      "title": "Most-missed spots",
+      "items": [
+       "Under beds, inside drawers",
+       "Cabinet door edges",
+       "Toaster, coffee maker, microwave",
+       "Blinds and the entryway"
+      ],
+      "source": "Airbnb Resource Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's the part I think a lot of hosts skip. Cleaning versus disinfecting. Is there really a difference?"
+    },
+    {
+     "who": "guest",
+     "text": "A big one, and it's spelled out in guidance from the Public Health Agency of Canada. Cleaners don't necessarily kill germs, but cleaning removes germs and lowers their numbers. Disinfectants kill germs on surfaces using chemicals. So you clean first, and then you disinfect.",
+     "card": {
+      "type": "compare",
+      "left_title": "Cleaning",
+      "left": "Removes dirt and lowers germ numbers",
+      "right_title": "Disinfecting",
+      "right": "Kills germs on surfaces. Clean first."
+     }
+    },
+    {
+     "who": "host",
+     "text": "How do I know a product is a real disinfectant?"
+    },
+    {
+     "who": "guest",
+     "text": "In Canada, look for a D I N on the label. That's a drug identification number. The guidance describes it as an eight digit number from Health Canada that confirms the product is approved. Then follow the label, and leave the product on long enough. That's called contact time. Spray and wipe straight away, and it may not get that time.",
+     "card": {
+      "type": "stat",
+      "big": "DIN",
+      "label": "8-digit Health Canada number on approved hard-surface disinfectants",
+      "source": "Public Health Agency of Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which surfaces get the disinfectant?"
+    },
+    {
+     "who": "guest",
+     "text": "The guidance gives high touch examples like doorknobs, light switches and cabinet handles. In a rental, I'd add the remotes, the fridge handle and the toilet flush. And one safety rule from Health Canada. Never mix bleach with other cleaning products, because it can produce a toxic gas. Keep products in their original containers, out of reach of children and pets.",
+     "card": {
+      "type": "rule",
+      "title": "Health Canada",
+      "text": "Never mix bleach with other cleaning products. It can produce toxic gas.",
+      "source": "Health Canada",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Restocking. How do you keep track without counting toilet rolls every week?"
+    },
+    {
+     "who": "guest",
+     "text": "An Airbnb article on maintaining quality describes a simple rule. If anything is reported low, it gets replenished at the next clean. That's the whole system. The cleaner notes what's running low, and it's in the cupboard by the next turnover. And every two or three months, Airbnb's cleaning article suggests a deep clean, for the things a normal turnover skips.",
+     "card": {
+      "type": "point",
+      "text": "Noted low at this clean, restocked by the next"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. Quick break, and then the question every new host asks. How much time do you really need between guests?"
+    }
+   ]
+  },
+  {
+   "heading": "A word from Keegix",
+   "visuals": [
+    "welcome mat",
+    "house keys",
+    "porch light",
+    "folded towels"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "A quick word from the people who make this show. Keegix makes a digital welcome book. Guests open it by scanning a Q R sign by the door, with no app to download. It holds the check in steps, the wifi, the house rules and your local picks.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "And for turnovers, it's a handy home for simple checkout instructions, like lock up and where the keys go, plus a page on where things live. So guests and your cleaner can find the spare blankets, the extra towels and the recycling without texting you."
+    }
+   ]
+  },
+  {
+   "heading": "How much time between Airbnb guests? Same-day turnovers and preparation time",
+   "visuals": [
+    "wall clock",
+    "alarm clock",
+    "clothes dryer",
+    "folded sheets",
+    "lake cottage",
+    "stopwatch"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Gord. Same day turnovers. Check out in the morning, check in the afternoon. Honestly, is that crazy?"
+    },
+    {
+     "who": "guest",
+     "text": "It's normal, and it's where most cleaning problems start. Your window is whatever sits between your checkout time and your check in time. Every late checkout, and every early check in you say yes to, comes out of that window."
+    },
+    {
+     "who": "host",
+     "text": "Does Airbnb give hosts a tool for this?"
+    },
+    {
+     "who": "guest",
+     "text": "It does. It's called preparation time. Airbnb says you choose how many nights to block off before and after each reservation. The options are none, one night, or two nights.",
+     "card": {
+      "type": "list",
+      "title": "Airbnb preparation time",
+      "items": [
+       "None",
+       "1 night before and after",
+       "2 nights before and after"
+      ],
+      "source": "Airbnb Resource Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Two nights sounds like a lot."
+    },
+    {
+     "who": "guest",
+     "text": "For most places it is. Airbnb's help page gives one example, a forty eight hour window between guests for enhanced cleaning. But every blocked night is a night nobody can book. So it's a trade. Some hosts keep it at none and plan the day carefully, and block a night by hand before a turnover they know will be hard, like after a big group.",
+     "card": {
+      "type": "point",
+      "text": "Every blocked night is a night nobody can book"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about advance notice?"
+    },
+    {
+     "who": "guest",
+     "text": "That's the other setting. It's how much time you need between a booking and the arrival. Airbnb's options are same day, one, two, three or seven days. If you allow same day bookings, you also set a cut off hour. And if your cleaner can't come at short notice, a same day booking on a day you haven't cleaned is the one that hurts.",
+     "card": {
+      "type": "list",
+      "title": "Advance notice options",
+      "items": [
+       "Same day, with a cut-off hour",
+       "1, 2 or 3 days",
+       "7 days"
+      ],
+      "source": "Airbnb Resource Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now, those three sets of linens per bed. Why do they change everything about timing?"
+    },
+    {
+     "who": "guest",
+     "text": "Because they take laundry out of the critical window. With one set per bed, the next guest's sheets are in your washer while you clean. Nothing gets made until the dryer finishes. With a spare set on the shelf, you make the bed right away, and wash the dirty set after the new guest arrives.",
+     "card": {
+      "type": "compare",
+      "left_title": "One set per bed",
+      "left": "Beds wait for the dryer",
+      "right_title": "Spare sets",
+      "right": "Make beds now, wash later"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Airbnb's cleaning article says it in one line. It's better to have spare sets of clean sheets and towels for same day turnarounds."
+    },
+    {
+     "who": "host",
+     "text": "And towels? How many?"
+    },
+    {
+     "who": "guest",
+     "text": "Airbnb's minimum is one per guest. A host on the forum, answering a new host, suggested at least two sets per guest, because guests often use more than you'd expect. That thread also suggested leaving an extra set of sheets for each bed somewhere guests know about."
+    },
+    {
+     "who": "host",
+     "text": "Okay, picture the morning. Guests leave at eleven, the next ones arrive at four. Walk me through it."
+    },
+    {
+     "who": "guest",
+     "text": "At eleven, you or the cleaner walk in and do a quick photo walk through before touching anything. I'll explain why in a minute. Then beds stripped, laundry on. Bathroom, kitchen, surfaces. Beds made from the spare sets. Floors last. A final walk with every light on, hunting for hair. Then a few photos of the finished rooms. If there's time, fold the laundry. If not, it waits.",
+     "card": {
+      "type": "list",
+      "title": "Same-day turnover",
+      "items": [
+       "Photo walk-through first",
+       "Strip beds, laundry on",
+       "Clean, then spare sets on",
+       "Final check, lights on"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the day the cleaner just doesn't show?"
+    },
+    {
+     "who": "guest",
+     "text": "That's the nightmare. Airbnb's cleaning article says to find a second cleaner, or another backup plan, in case your cleaner can't make it one day. And there's a good Airbnb Community thread on exactly this."
+    },
+    {
+     "who": "host",
+     "text": "What did hosts there do?"
+    },
+    {
+     "who": "guest",
+     "text": "A few things. One host shares a backup arrangement with another local host, so each can call the other's cleaner, and pays a bonus for last minute work. Another keeps two cleaners and confirms each one the night before. And one made a laminated binder with where everything is and what each room needs, so any new cleaner can step in.",
+     "card": {
+      "type": "list",
+      "title": "Backup plans hosts use",
+      "items": [
+       "Share cleaners with a nearby host",
+       "Confirm the night before",
+       "A written guide for any cleaner"
+      ],
+      "source": "Airbnb Community forum"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So let's do it. Hire a cleaner, or do it yourself?"
+    }
+   ]
+  },
+  {
+   "heading": "Hiring an Airbnb cleaner vs doing it yourself",
+   "visuals": [
+    "cleaning caddy",
+    "binder",
+    "notebook",
+    "cottage porch",
+    "laundry room",
+    "country road"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Start with yourself, even if you plan to hire. Airbnb's cleaning article says to run through the cleaning process once yourself, so you know exactly what needs to be done. You can't explain a job you've never done, and you can't judge a fair price for it either.",
+     "card": {
+      "type": "point",
+      "text": "Clean it yourself once before you hire anyone"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What drives the cost of hiring someone?"
+    },
+    {
+     "who": "guest",
+     "text": "I won't give prices, because they vary so much from town to town. But what moves the price is easy to list. The number of beds and bathrooms. Whether laundry is included or done somewhere else. How far the cleaner drives. How tight the window is. And short notice. A same day turnover on a Saturday in July is a different job from a Tuesday in March.",
+     "card": {
+      "type": "list",
+      "title": "What moves a cleaner's price",
+      "items": [
+       "Beds and bathrooms",
+       "Laundry included or not",
+       "Travel distance",
+       "Tight or short-notice windows"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And doing it yourself?"
+    },
+    {
+     "who": "guest",
+     "text": "Then the cost is your time, and often your weekends. It works when you live close, your bookings are spread out, and you don't mind the work. It gets hard with back to back stays, a long drive, or a day job that doesn't bend."
+    },
+    {
+     "who": "host",
+     "text": "How should a host think about the cleaning fee either way?"
+    },
+    {
+     "who": "guest",
+     "text": "Airbnb's article on cleaning fees says the fee is meant to pay for supplies or a housekeeping service, not as a way to earn extra money. On Airbnb it's a flat amount per booking. And Airbnb notes a cleaning fee raises the total price, which matters because guests see the total. So the article suggests some hosts set a lower cleaning fee for one or two night stays.",
+     "card": {
+      "type": "rule",
+      "title": "Airbnb cleaning fees",
+      "text": "A flat fee per booking. No penalties for skipped cleaning or checkout tasks.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's the part I think catches people. If I hire a cleaner, are they my employee?"
+    },
+    {
+     "who": "guest",
+     "text": "That depends on the real working relationship, and it's worth checking. The Canada Revenue Agency looks at several factors to decide whether a worker is an employee or self employed. Who controls how and when the work is done. Who supplies the tools and equipment. Whether the worker can hire helpers or send someone else. And whether they take on financial risk, run their own business, and can make a profit or a loss.",
+     "card": {
+      "type": "list",
+      "title": "CRA: employee or self-employed?",
+      "items": [
+       "Who controls the work",
+       "Who supplies tools",
+       "Can they hire helpers",
+       "Financial risk and profit"
+      ],
+      "source": "Canada Revenue Agency"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So a cleaning business with its own supplies and lots of clients looks different from a neighbour I tell exactly what to do and when."
+    },
+    {
+     "who": "guest",
+     "text": "That's the general idea, though the C R A weighs all the factors together, along with what both sides intended. If you're not sure, ask the C R A or an accountant. This isn't legal or tax advice."
+    },
+    {
+     "who": "host",
+     "text": "Once you've hired someone, how do you keep the standard steady?"
+    },
+    {
+     "who": "guest",
+     "text": "Three things. First, a written checklist, the same every time. Airbnb's article on maintaining quality says a detailed turnover checklist means cleaners always follow the same routine, so nothing gets overlooked. Second, photos of how each room looks when it's ready. The bed, the towels, the kitchen. Third, one clear place for messages, so the cleaner can flag low supplies or damage right away.",
+     "card": {
+      "type": "list",
+      "title": "Keeping a cleaner's standard",
+      "items": [
+       "Same checklist every time",
+       "Photos of ready rooms",
+       "One place for messages"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the schedule?"
+    },
+    {
+     "who": "guest",
+     "text": "Send bookings to your cleaner as soon as they come in, not the night before. Flag anything unusual, like a big group or a pet. And confirm the day before, like that host on the forum does."
+    },
+    {
+     "who": "host",
+     "text": "Gord, why should the photo walk through happen before cleaning, and not after?"
+    },
+    {
+     "who": "guest",
+     "text": "Because once it's clean, the evidence is gone. If a guest damages something, Airbnb's host damage protection page says to file a reimbursement request in the Resolution Centre within fourteen days of the guest's checkout. With photos or videos, estimates and receipts.",
+     "card": {
+      "type": "stat",
+      "big": "14 days",
+      "label": "To file a damage reimbursement request after the guest's checkout",
+      "source": "Airbnb Help Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Does that cover any cleaning?"
+    },
+    {
+     "who": "guest",
+     "text": "Some. Airbnb lists extra cleaning to remove stains left by guests or pet accidents, and smoke odour removal. But not cleaning that comes with normal checkout, like laundry, dishes or trash removal. So part of the cleaner's job is to spot what's unusual and photograph it before fixing it.",
+     "card": {
+      "type": "compare",
+      "left_title": "Can be covered",
+      "left": "Guest stains, pet accidents, smoke odour",
+      "right_title": "Not covered",
+      "right": "Normal laundry, dishes, trash"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Airbnb cleanliness rating: how reviews work, and what to do with a four",
+   "visuals": [
+    "desk lamp",
+    "coffee mug",
+    "bookshelf",
+    "cottage window",
+    "teapot"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Gord, earlier I asked whether a four on cleanliness matters, and you said there's a timing detail. Let's have it."
+    },
+    {
+     "who": "guest",
+     "text": "First, how it works. Airbnb guests give an overall rating, and separate ratings for cleanliness, accuracy, check in, communication, location and value. The overall rating is its own score, not an average of the others. And your rating appears once at least three guests have rated your home.",
+     "card": {
+      "type": "list",
+      "title": "Airbnb rating categories",
+      "items": [
+       "Overall (its own score)",
+       "Cleanliness, accuracy",
+       "Check-in, communication",
+       "Location, value"
+      ],
+      "source": "Airbnb Help Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And what does Airbnb say cleanliness means?"
+    },
+    {
+     "who": "guest",
+     "text": "Its help page frames it as a question. Did the home meet our standards? It should be free of health hazards like mould and pests, and free of extensive dust, pet dander, dirty dishes and so on."
+    },
+    {
+     "who": "host",
+     "text": "And the timing detail? Because I'd guess most hosts have never read it."
+    },
+    {
+     "who": "guest",
+     "text": "Guests and hosts each have fourteen days after checkout to write a review. Reviews are published when both are in, or when the fourteen days end. And you can only edit your review until it's published. So a cleaning problem raised in a message during the stay is your chance to fix it before it ever becomes a review.",
+     "card": {
+      "type": "rule",
+      "title": "Airbnb reviews",
+      "text": "14 days after checkout to review. Published when both submit or the window ends.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So fix it during the stay."
+    },
+    {
+     "who": "guest",
+     "text": "Yes. Airbnb's reliability standards say hosts should answer time sensitive issues, and messages close to check in, within an hour during local daytime hours. So if a guest sends a photo of a dirty mug, answer fast, offer to send someone, and mean it.",
+     "card": {
+      "type": "point",
+      "text": "Fix it during the stay, before it becomes a review"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And when a four comes in anyway?"
+    },
+    {
+     "who": "guest",
+     "text": "Treat it as information. Read the written part, ask the cleaner what was different that day, and fix the cause. If a review mentions hair, it usually means the final check got rushed, not that the cleaner is bad."
+    },
+    {
+     "who": "host",
+     "text": "One more on the new rules. If guests aren't stripping beds anymore, will the place be messier at checkout?"
+    },
+    {
+     "who": "guest",
+     "text": "Probably a little, at least for bookings made since November twentieth. So plan for it. Build the stripping, the dishes and the trash into your cleaner's time and your cleaning fee. Your checkout instructions can still ask guests to lock up and say where the keys go, and Airbnb gives please turn off the lights as an example of a request. Its checkout article says guests expect checkout to be relatively simple.",
+     "card": {
+      "type": "point",
+      "text": "Checkout: lock up, keys back, lights off. The rest is the clean."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let's do some quick host questions. Because there are a few I hear all the time."
+    }
+   ]
+  },
+  {
+   "heading": "Host questions: pet hair, dishwashers, long stays and deep cleans",
+   "visuals": [
+    "dog leash",
+    "dishwasher",
+    "lint roller",
+    "sofa cushions",
+    "oven door",
+    "window glass"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "First. A pet friendly listing. How do you deal with pet hair?"
+    },
+    {
+     "who": "guest",
+     "text": "Airbnb's cleaning article suggests dryer balls to cut down on lint and hair in the laundry, and a reusable lint roller for pet hair on fabric furniture. I'd add vacuum the sofa, not just the floor. And Airbnb's own cleanliness definition names pet dander, so this is the check you never skip.",
+     "card": {
+      "type": "list",
+      "title": "Pet hair",
+      "items": [
+       "Dryer balls in the laundry",
+       "Lint roller on fabrics",
+       "Vacuum the sofa too"
+      ],
+      "source": "Airbnb Resource Centre"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Second. Can I still ask guests to load the dishwasher?"
+    },
+    {
+     "who": "guest",
+     "text": "Airbnb's policy gives washing and putting away dishes as an example of what's generally not allowed, and it doesn't mention loading the dishwasher either way. The test it gives is whether a task takes significant effort or time, or would normally be done by a cleaner. So if you're unsure, leave it off, and plan for dishes in the clean. As of December twenty twenty six. This isn't legal advice."
+    },
+    {
+     "who": "host",
+     "text": "Third. A long stay, say three weeks. Do I clean during the stay?"
+    },
+    {
+     "who": "guest",
+     "text": "Offer it, don't impose it. That forum host suggested leaving an extra set of sheets per bed and plenty of towels where guests can find them, and said that on stays longer than twenty eight days, guests generally do their own laundry. A mid stay clean at a time the guest agrees to is a nice touch. Just remember it's their home for now, so arrange it with them first."
+    },
+    {
+     "who": "host",
+     "text": "Fourth, and this is the one that gets emotional. The guest left the place a disaster. Can I charge them for it?"
+    },
+    {
+     "who": "guest",
+     "text": "Not for skipped chores. Airbnb says no fees or penalties for failing to do cleaning or checkout tasks. Real damage is different. Guest stains, pet accidents and smoke odour can go through host damage protection, with photos, within fourteen days. Ordinary mess is what the cleaning fee is for.",
+     "card": {
+      "type": "compare",
+      "left_title": "Ordinary mess",
+      "left": "Covered by your cleaning fee",
+      "right_title": "Real damage",
+      "right": "Photos, claim within 14 days"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And last. How often should I deep clean?"
+    },
+    {
+     "who": "guest",
+     "text": "Airbnb's cleaning article suggests every two or three months. That's for the things a turnover skips. Inside the oven, the blinds, under and behind the furniture, the windows. In a cottage, the end of the busy season is a natural time to do it.",
+     "card": {
+      "type": "point",
+      "text": "Deep clean every two or three months"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Good. Let's recap."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five takeaways",
+   "visuals": [
+    "lake cottage",
+    "white bedsheets",
+    "bathroom sink",
+    "porch chairs"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Five takeaways, and the last one is the one that can save a claim. Number one. Guests notice the bathroom, hair, smell and linens first. And hair is often an order problem. Vacuum dry, then wet clean, then check with every light on.",
+     "card": "clear"
+    },
+    {
+     "who": "guest",
+     "text": "Number two. Start every turnover by stripping the beds and starting the laundry, and do the floors last. Clean first, then disinfect, with a product that has a D I N, left on for its contact time.",
+     "card": {
+      "type": "list",
+      "title": "Takeaways",
+      "items": [
+       "Dry first, then wet, lights on",
+       "Laundry first, floors last",
+       "Clean, then disinfect"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Number three. Keep spare linen sets so beds never wait for the dryer, and use preparation time and advance notice when a turnover will be tight."
+    },
+    {
+     "who": "guest",
+     "text": "Number four. Clean it yourself once before you hire. Write the checklist down, keep a backup cleaner, and check with the C R A or an accountant on how you're set up.",
+     "card": {
+      "type": "list",
+      "title": "Takeaways",
+      "items": [
+       "Spare linen sets",
+       "Written checklist, backup cleaner",
+       "Photos before you clean"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And number five. Photograph before you clean, file damage within fourteen days, and fix problems during the stay, because reviews come in within fourteen days of checkout."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "calm lake",
+    "front door",
+    "porch light",
+    "cottage porch"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's this bonus episode of the Keegix Podcast. If you want your check in steps, your checkout instructions and where things live on one page guests open from a sign by the door, you can start free for one property at keegix dot com slash start. Sources for every rule and number are in the description."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. And at your next turnover, put the spare sheets on the bed before the old ones even reach the washer."
+    },
+    {
+     "who": "host",
+     "text": "Thanks to Gord for the cleaner's view. Next Tuesday, short term rental registries and rules across Canada. See you then."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Township of Severn: Short-term rentals (licensing from Jan 1, 2027)",
+   "url": "https://www.severn.ca/STRS"
+  },
+  {
+   "label": "The Meaford Independent: Council approves initiation of third phase of short-term rental regulation project (Nov 25, 2026)",
+   "url": "https://themeafordindependent.ca/council-approves-initiation-of-third-phase-of-short-term-rental-regulation-project/"
+  },
+  {
+   "label": "Airbnb Help Centre: Reasonable house rules and requests (bookings from Nov 20, 2026)",
+   "url": "https://www.airbnb.ca/help/article/4168"
+  },
+  {
+   "label": "Skift: Airbnb's new policy for hosts, don't ask guests to wash dishes or strip beds (Oct 21, 2026)",
+   "url": "https://skift.com/2026/10/21/airbnbs-new-policy-for-hosts-dont-ask-guests-to-wash-dishes-or-strip-beds/"
+  },
+  {
+   "label": "Airbnb Help Centre: Add additional fees to home listings (cleaning fee; no penalties for checkout tasks)",
+   "url": "https://www.airbnb.ca/help/article/2385"
+  },
+  {
+   "label": "Airbnb Resource Centre: A clear and simple checkout (Oct 20, 2026)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/a-clear-and-simple-checkout-584"
+  },
+  {
+   "label": "Airbnb Resource Centre: Ensuring your place is sparkling clean (Feb 17, 2023)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/ensuring-your-place-is-sparkling-clean-570"
+  },
+  {
+   "label": "Airbnb Resource Centre: How to put Airbnb's cleaning process into practice (Aug 20, 2024)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/how-to-put-airbnbs-5-step-cleaning-process-into-practice-187"
+  },
+  {
+   "label": "Airbnb Resource Centre: Maintaining quality (Jan 4, 2024)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/maintaining-quality-651"
+  },
+  {
+   "label": "Airbnb Resource Centre: How to set a cleaning fee (Mar 31, 2026)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/how-to-set-a-cleaning-fee-470"
+  },
+  {
+   "label": "Airbnb Help Centre: Host reliability standards",
+   "url": "https://www.airbnb.ca/help/article/2895"
+  },
+  {
+   "label": "Airbnb Help Centre: What are essential amenities?",
+   "url": "https://www.airbnb.ca/help/article/2343"
+  },
+  {
+   "label": "Airbnb Help Centre: Preparation time between reservations",
+   "url": "https://www.airbnb.ca/help/article/2923"
+  },
+  {
+   "label": "Airbnb Resource Centre: Updating your availability settings (updated Jul 14, 2025)",
+   "url": "https://www.airbnb.ca/resources/hosting-homes/a/updating-your-availability-708"
+  },
+  {
+   "label": "Airbnb Help Centre: Host damage protection, how to request reimbursement",
+   "url": "https://www.airbnb.ca/help/article/279"
+  },
+  {
+   "label": "Airbnb Help Centre: How star ratings work",
+   "url": "https://www.airbnb.ca/help/article/1257"
+  },
+  {
+   "label": "Airbnb Help Centre: Host and guest reviews for stays (14-day window)",
+   "url": "https://www.airbnb.ca/help/article/13"
+  },
+  {
+   "label": "Public Health Agency of Canada: Cleaning and disinfecting public spaces (cleaning vs disinfecting, DIN, contact time)",
+   "url": "https://www.canada.ca/en/public-health/services/publications/diseases-conditions/cleaning-disinfecting-public-spaces.html"
+  },
+  {
+   "label": "Health Canada: Use household chemicals safely",
+   "url": "https://www.canada.ca/en/health-canada/services/home-safety/household-chemical-safety.html"
+  },
+  {
+   "label": "Canada Revenue Agency: Employee or self-employed, contract formed outside Quebec",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/canada-pension-plan-cpp-employment-insurance-ei-rulings/employee-self-employed/contract-outside-quebec.html"
+  },
+  {
+   "label": "Airbnb Community: Guests leaving bad reviews over bathroom cleanliness (host thread, retold)",
+   "url": "https://community.withairbnb.com/t5/Support-with-your-bookings/Guests-leaving-bad-reviews-over-bathroom-cleanliness/m-p/866364"
+  },
+  {
+   "label": "Airbnb Community: Bedding, constant stains issues (host thread, retold)",
+   "url": "https://community.withairbnb.com/t5/Support-with-your-bookings/Bedding-constant-stains-issues/m-p/1452398"
+  },
+  {
+   "label": "Airbnb Community: Laundry (host thread on towels and linen sets, retold)",
+   "url": "https://community.withairbnb.com/t5/Ask-about-your-listing/LAUNDRY/td-p/2081093"
+  },
+  {
+   "label": "Airbnb Community: Do you have backup cleaners? (host thread, retold)",
+   "url": "https://community.withairbnb.com/t5/Advice-on-your-space/Do-you-have-backup-cleaners/m-p/1872505"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Why guests still find hair after cleaning",
+   "from": [
+    3,
+    1
+   ],
+   "to": [
+    3,
+    3
+   ],
+   "caption": "Hair in a just-cleaned bathroom is often an order problem: vacuum dry first, then wet clean.\n#airbnbhost #cleaningtips #shorttermrental"
+  },
+  {
+   "title": "Cleaning vs disinfecting: not the same job",
+   "from": [
+    4,
+    13
+   ],
+   "to": [
+    4,
+    16
+   ],
+   "caption": "Clean first, then disinfect. In Canada, look for a DIN and leave it on for the contact time.\n#airbnbhost #cleaninghacks #bnbhost"
+  },
+  {
+   "title": "Three sets of sheets per bed",
+   "from": [
+    6,
+    8
+   ],
+   "to": [
+    6,
+    10
+   ],
+   "caption": "Spare linen sets take laundry out of a same-day turnover. Make the bed now, wash later.\n#airbnbhost #airbnbtips #hostingtips"
+  },
+  {
+   "title": "Is your Airbnb cleaner your employee?",
+   "from": [
+    7,
+    7
+   ],
+   "to": [
+    7,
+    9
+   ],
+   "caption": "The CRA looks at control, tools, helpers and financial risk. Not tax advice; ask an accountant.\n#airbnbhost #smallbusinesscanada #shorttermrental"
+  },
+  {
+   "title": "Photograph before you clean, not after",
+   "from": [
+    7,
+    15
+   ],
+   "to": [
+    7,
+    18
+   ],
+   "caption": "Airbnb damage requests are due within 14 days of checkout, with photos. Normal cleaning isn't covered.\n#airbnbhost #aircover #hostingtips"
+  }
+ ]
+}

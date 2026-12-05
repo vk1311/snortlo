@@ -1,3 +1,12 @@
 {
- "kaggle_failures": []
+ "kaggle_failures": [
+  {
+   "at": "2026-12-05 03:10",
+   "note": "FAILED timed out after 6868s (vatsalthakkar1311/snortlo-tts has status \"KernelWorkerStatus.QUEUED\")"
+  },
+  {
+   "at": "2026-12-05 04:55",
+   "note": "FAILED timed out after 5400s (vatsalthakkar1311/snortlo-tts has status \"KernelWorkerStatus.QUEUED\")"
+  }
+ ]
 }

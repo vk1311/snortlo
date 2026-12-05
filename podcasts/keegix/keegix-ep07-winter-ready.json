@@ -1,0 +1,1117 @@
+{
+ "brand": "keegix",
+ "episode": 7,
+ "slug": "keegix-ep07-winter-ready",
+ "air_date": "2026-12-15",
+ "title": "How to Get a Cabin or Cottage Ready for Winter Guests: Pipes, Heat, Snow & the Welcome Book | Keegix Podcast",
+ "card_title": "Getting a cabin ready for winter guests",
+ "guest": {
+  "name": "Owen",
+  "role": "Cabin host, Nova Scotia's Eastern Shore",
+  "voice": "bm_daniel"
+ },
+ "hook": {
+  "pillars": "headline text (\"Dec to Feb\" stat card: when half of Nova Scotia's home heating fires happen) + pop sfx on the card + slow zoom on wood stove photo",
+  "formula": "Unexpected Truth"
+ },
+ "description": "How to get a cabin or cottage ready for winter guests: keeping pipes from freezing (thermostat minimums, trickling taps, what insurers look for), wood stove, space heater and carbon monoxide safety, snow clearing, roof snow and icicles, winter directions and 511, power outages, and what to put in the winter section of your welcome book.\nIn the news: Toronto's proposed accommodation tax rise to 8.5% from March 2027, Severn, Ontario's short-term rental licences from Jan 1, 2027, and a Nova Scotia registration reminder.\nHosts and guests on this show are AI voices. Facts are sourced below. Owen is a fictional character, not a real person.\nSafety advice is from official and insurer sources; every property is different, so ask a qualified pro about yours. Rules are as of December 2026 and vary by province and city. Not legal advice.\nStart free for one property: keegix.com/start",
+ "tags": [
+  "winterize airbnb cabin",
+  "prevent frozen pipes rental",
+  "cottage winter rental tips",
+  "short term rental winter checklist",
+  "thermostat setting when away winter",
+  "wood stove safety rental",
+  "carbon monoxide alarm cabin",
+  "snow removal airbnb host",
+  "roof snow ice dams",
+  "511 nova scotia",
+  "nova scotia power outage",
+  "airbnb welcome book winter",
+  "house manual winter section",
+  "toronto municipal accommodation tax 2027",
+  "severn short term rental licence",
+  "keegix podcast"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "wood stove",
+    "frozen lake",
+    "smoke detector",
+    "snowy cabin"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Most hosts think the big winter risk at a cabin is the cold. Frozen pipes, a dead furnace, a snowed in driveway. Those are real. But Nova Scotia's Fire Marshal points to the opposite side of it. Half of all home heating fires in this province happen in December, January and February.",
+     "card": {
+      "type": "stat",
+      "big": "Dec to Feb",
+      "label": "When half of Nova Scotia's home heating fires happen",
+      "source": "NS Fire Marshal"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And the heat has a quieter risk too. Health Canada says carbon monoxide has no smell, no taste and no colour. Your guest won't notice it. An alarm will.",
+     "card": {
+      "type": "point",
+      "text": "Carbon monoxide: no smell, no taste, no colour"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So today, getting a cabin or cottage ready for winter guests. Pipes, heat, snow, the driveway, the power going out, and what goes in the welcome book. And stay for the welcome book part, because there's one thing hosts write in it that they really shouldn't."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "log cabin",
+    "pine forest snow",
+    "Nova Scotia coast",
+    "cabin window",
+    "snowy porch"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Keegix Podcast, a weekly show about running a B and B, a cottage or a short term rental. I'm Nicole. Every fact we use is sourced in the description.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "This is episode seven. Winter. How to keep pipes from freezing when guests come and go, how to keep the heat safe, who clears the snow and when, what guests need to know about roads and power outages, and how to write the winter page of your welcome book."
+    },
+    {
+     "who": "host",
+     "text": "My guest today is Owen. Owen plays a host with two log cabins on Nova Scotia's Eastern Shore. Not a real person, and not a plumber or a lawyer. Welcome, Owen.",
+     "card": {
+      "type": "point",
+      "text": "Owen plays a cabin host. Not a real person."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. One note before we start. The safety advice today comes from official sources, and we'll name them. But every cabin is different. A wood stove, a heat pump and an oil furnace all need their own care. So when in doubt, ask a qualified pro about your own place."
+    },
+    {
+     "who": "host",
+     "text": "Good. And later, Owen has the exact snow depth one insurer says means it's time to clear a roof. But first, a quick look at the news."
+    }
+   ]
+  },
+  {
+   "heading": "In the news: Toronto's proposed accommodation tax rise, Severn's new licences, and Nova Scotia registration",
+   "visuals": [
+    "Toronto skyline",
+    "lake cottage",
+    "floor plan",
+    "Nova Scotia coast",
+    "winter harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Story one is from Toronto. A city staff report dated November seventeenth proposes raising Toronto's Municipal Accommodation Tax from six percent to eight and a half percent, starting March first, twenty twenty seven. The tax applies to hotels and short term rentals. Stays paid in full before that date would stay at six percent.",
+     "card": {
+      "type": "rule",
+      "title": "Toronto (proposed)",
+      "text": "Accommodation tax from 6% to 8.5%, effective Mar 1, 2027",
+      "source": "City of Toronto staff report",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "The report estimates one hundred and sixty five point nine million dollars in extra revenue over three years. And Toronto has been at eight and a half before. A temporary increase ended on August first, twenty twenty six. So if you host there, watch for council's decision."
+    },
+    {
+     "who": "host",
+     "text": "Story two. The Township of Severn in Ontario starts licensing short term rentals on January first, twenty twenty seven. Applications are open now, and the fee is two hundred and fifty dollars per rental bedroom, plus H S T."
+    },
+    {
+     "who": "guest",
+     "text": "And here's the part that fits today's show. The application asks for a floor plan showing bedroom windows and fuel fired appliances, and a renter information package with a renter code of conduct. That's a welcome book, written into a licence.",
+     "card": {
+      "type": "list",
+      "title": "Severn licence asks for",
+      "items": [
+       "Proof of ownership",
+       "Signed code of conduct",
+       "Floor plan with appliances",
+       "Renter information package"
+      ],
+      "source": "Township of Severn"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Story three, at home. No new Nova Scotia rule this month, and registration still stands. Places rented for twenty eight days or less must be registered before they operate, and renewal is due by April first each year. Rules vary by province and city, as of December twenty twenty six. This isn't legal advice.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "Register stays of 28 days or less before operating. Renew by April 1.",
+      "source": "Province of Nova Scotia",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay, Owen. Pipes. Because I have a feeling a lot of hosts turn the heat down further than official advice says."
+    }
+   ]
+  },
+  {
+   "heading": "How to keep pipes from freezing in a cabin or cottage between guests",
+   "visuals": [
+    "thermostat dial",
+    "frozen pipe",
+    "copper pipes",
+    "outdoor faucet",
+    "pipe insulation",
+    "water valve",
+    "icicles"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "You might be right. The Government of British Columbia's emergency preparedness advice says that when you're away, set the thermostat no lower than twelve degrees Celsius, and have someone check on the home.",
+     "card": {
+      "type": "stat",
+      "big": "12°C",
+      "label": "Lowest thermostat setting when you're away",
+      "source": "Government of BC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Twelve. And on an Airbnb host forum thread about winterizing between guests, one host said they keep the heat at about fifty Fahrenheit. That's ten Celsius."
+    },
+    {
+     "who": "guest",
+     "text": "Which is under that twelve degree line. And here's the part nobody tells you. The thermostat only reads the air where it hangs, usually in a warm room. The pipe under the sink on an outside wall, or the one in the crawlspace, can be a lot colder than that number."
+    },
+    {
+     "who": "host",
+     "text": "So what else does the official advice say?"
+    },
+    {
+     "who": "guest",
+     "text": "B C's list is short. Turn off the water to outdoor faucets, and take off and store the hoses. Insulate exposed pipes outside, and inside in unheated spots like attics and crawlspaces. And insulate the hot water pipes too.",
+     "card": {
+      "type": "list",
+      "title": "Before the cold",
+      "items": [
+       "Thermostat no lower than 12°C",
+       "Shut outdoor taps, store hoses",
+       "Insulate pipes in crawlspaces",
+       "Someone checks the home"
+      ],
+      "source": "Government of BC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What does the insurance side say?"
+    },
+    {
+     "who": "guest",
+     "text": "The Insurance Bureau of Canada, which speaks for home insurers, says insulate pipes exposed to cold air, and keep the thermostat at a constant temperature, day and night. When extreme cold is in the forecast, open taps so some water flows. The federal government's winter storm page says it in six words. Run a trickle of water to prevent pipes from freezing.",
+     "card": {
+      "type": "point",
+      "text": "Extreme cold coming? Let the taps trickle."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Constant, day and night. So no turning it way down overnight to save on oil."
+    },
+    {
+     "who": "guest",
+     "text": "Right. And that matters for your insurance too. The Insurance Bureau told one personal finance site that a standard home policy typically covers frozen and burst pipes when the pipes are in the heated part of the home and reasonable steps were taken to keep the heat on.",
+     "card": {
+      "type": "point",
+      "text": "Insurers look for heat kept on and reasonable steps taken"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the catch?"
+    },
+    {
+     "who": "guest",
+     "text": "Two catches. Many policies exclude frozen pipe damage when a home counts as vacant. And most policies say how often a competent person has to check the home during an absence. Those details differ by policy. So the job this week is simple. Call your insurer and ask what they count as vacant, for a cabin that sits empty between guests.",
+     "card": {
+      "type": "list",
+      "title": "Ask your insurer",
+      "items": [
+       "What counts as vacant?",
+       "How often must someone check?",
+       "Are frozen pipes covered?"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's a story that shows why. A cabin owner in Tennessee described it on a real estate investor forum."
+    },
+    {
+     "who": "guest",
+     "text": "A guest reported no water on Christmas Eve. The pipes had frozen. The next day the guest said the heat wasn't working, and checked out. Nobody shut off the water or went in. Four days after Christmas, a cleaner and a heating company opened the door and found water throughout the cabin. Warped floors, and restoration companies booked up over the holidays."
+    },
+    {
+     "who": "host",
+     "text": "Four days."
+    },
+    {
+     "who": "guest",
+     "text": "And another owner in that thread said several pipes burst in their area the same night, during an unusually long cold snap. Plumbers were backed up, and roads were too icy for staff to get to work. So in a real cold snap, help is slow. Your plan has to work before help arrives.",
+     "card": {
+      "type": "point",
+      "text": "In a cold snap, help is slow. Plan before it hits."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what's the plan?"
+    },
+    {
+     "who": "guest",
+     "text": "Three parts. First, know where your main water shut off is, and label it. B C's advice for a burst pipe is turn off the main valve, righty tighty, and call a plumber. Second, someone local who can get there. In that Airbnb forum thread, hosts kept coming back to a local co host or a trusted neighbour, paid per visit, who checks in during cold snaps. Third, a warning before it's too late. Replies in the Tennessee thread suggested smart thermostats with temperature alerts, and water leak sensors.",
+     "card": {
+      "type": "list",
+      "title": "The cold snap plan",
+      "items": [
+       "Label the main shut-off",
+       "A local person on call",
+       "Temperature and leak alerts"
+      ],
+      "source": "Government of BC, host forums"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the guests?"
+    },
+    {
+     "who": "guest",
+     "text": "Guests are part of it. A host in another forum thread sends an automatic message after check in, asking guests to let the cold water drip in freezing weather. I'd put it in the welcome book too. Please don't set the heat below this number, even when you head out for the day."
+    },
+    {
+     "who": "host",
+     "text": "Next is the heat itself. And this is where the Fire Marshal's number from the top comes in. Plus a rule about wood stove ashes I'd never heard before."
+    }
+   ]
+  },
+  {
+   "heading": "Wood stove, space heater and carbon monoxide safety in a winter rental",
+   "visuals": [
+    "firewood pile",
+    "fireplace embers",
+    "chimney snow",
+    "space heater",
+    "smoke detector",
+    "stove pipe",
+    "woodshed"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Let's start with the ashes, since you asked. Halifax Fire's home heating page says store ashes in a metal container with a tight fitting metal lid. Never a cardboard box or a plastic container. Let them cool for twenty four hours, put the container outside at least ten feet from anything that can burn, and leave the ashes in it for a week.",
+     "card": {
+      "type": "list",
+      "title": "Wood stove ashes",
+      "items": [
+       "Metal can, tight metal lid",
+       "Never cardboard or plastic",
+       "Outside, 10 ft from anything",
+       "Leave them for a week"
+      ],
+      "source": "Halifax Fire"
+     }
+    },
+    {
+     "who": "host",
+     "text": "A week."
+    },
+    {
+     "who": "guest",
+     "text": "A week. And for a guest, the risky moment is checkout morning. They're tidying up and want to be helpful, and the ash ends up in the kitchen garbage. So the welcome book should say exactly where the ash can lives, and that it's fine to leave the ashes in the stove if they're not sure."
+    },
+    {
+     "who": "host",
+     "text": "What about the stove itself?"
+    },
+    {
+     "who": "guest",
+     "text": "Halifax Fire says fireplaces and wood and pellet stoves should be inspected every year by a W E T T certified professional, and that chimneys need cleaning and inspection by a qualified person at least once a year. Health Canada says the same about cleaning the chimney of a wood burning fireplace every year.",
+     "card": {
+      "type": "point",
+      "text": "Wood stove and chimney: inspected and cleaned every year"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Space heaters. A lot of cabins have one in the corner of the cold bedroom. And there's a plug habit the fire safety people single out."
+    },
+    {
+     "who": "guest",
+     "text": "Nova Scotia's Fire Marshal says keep anything that can burn at least one metre from any heat source. A fireplace, a wood stove, a radiator or a space heater. Plug in only one heat producing appliance per outlet. And Halifax Fire adds, no extension cords or power bars, don't leave a heater running unattended, and look for a certification mark like C S A or U L C.",
+     "card": {
+      "type": "stat",
+      "big": "1 metre",
+      "label": "Keep anything that can burn this far from any heat source",
+      "source": "NS Fire Marshal"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And Halifax's page says three feet, so about the same thing."
+    },
+    {
+     "who": "guest",
+     "text": "And think about what guests bring in. Wet mittens on top of the stove. A rack of wet socks pulled close to the heater. A blanket over a chair. So I'd write the one metre rule into the welcome book with a photo of your actual stove, and put a boot tray and a drying rack where you want wet things to go."
+    },
+    {
+     "who": "host",
+     "text": "Now the quiet danger. Carbon monoxide."
+    },
+    {
+     "who": "guest",
+     "text": "Health Canada lists the mild symptoms as tiredness, headaches and shortness of breath. Which, for a guest who just drove four hours through a snowstorm, sounds like a normal Friday night.",
+     "card": {
+      "type": "list",
+      "title": "Carbon monoxide: mild signs",
+      "items": [
+       "Tiredness",
+       "Headaches",
+       "Shortness of breath"
+      ],
+      "source": "Health Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's exactly what makes it dangerous."
+    },
+    {
+     "who": "guest",
+     "text": "Right. So the alarm does the noticing. Health Canada says the most important place for a carbon monoxide alarm is in hallways, outside sleeping areas, with at least one that has battery backup, and a certification mark on the alarm and the box. The Fire Marshal says test it at least once a month.",
+     "card": {
+      "type": "point",
+      "text": "CO alarm outside bedrooms, battery backup, tested monthly"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Once a month. For a cabin, that's a good turnover habit."
+    },
+    {
+     "who": "guest",
+     "text": "It's on my checklist between stays. And here's a winter one that surprised me. Health Canada says check exhaust vents during and after snowstorms for ice, snow or debris, including the vent on a gas stove or fireplace. A big drift against the side of a cabin can cover a vent.",
+     "card": {
+      "type": "point",
+      "text": "After a storm, clear snow from exhaust vents"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What should a guest do if the alarm goes off?"
+    },
+    {
+     "who": "guest",
+     "text": "Health Canada's steps are simple, and they belong word for word in the welcome book. Leave the home immediately and get to fresh air. Don't try to find the source. Once you're outside, call nine one one. And don't go back in until a professional has fixed the problem.",
+     "card": {
+      "type": "list",
+      "title": "If the CO alarm sounds",
+      "items": [
+       "Get out to fresh air",
+       "Don't look for the source",
+       "Call 911 from outside",
+       "Wait for a professional"
+      ],
+      "source": "Health Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And generators. Some rural hosts keep one for outages."
+    },
+    {
+     "who": "guest",
+     "text": "The federal power outage page says run portable fuel burning generators at least six metres, that's twenty feet, from any home or building. Not in a shed, garage, crawlspace or basement, even with the doors open. And never plug one into a wall outlet. The Red Cross puts it bluntly. Carbon monoxide kills. So if guests aren't meant to touch it, say so in writing, and say who will.",
+     "card": {
+      "type": "stat",
+      "big": "6 metres",
+      "label": "Minimum distance from a portable generator to any building",
+      "source": "Government of Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Quick break, and then snow. Because one cabin host's guests complained about the snow more than anything, and the fix wasn't a bigger plow."
+    }
+   ]
+  },
+  {
+   "heading": "A word from Keegix",
+   "visuals": [
+    "front door",
+    "welcome mat",
+    "snowy porch",
+    "porch light"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "A quick word from the people who make this show. Keegix makes a digital welcome book for hosts. Guests scan a Q R sign by the door and it opens on their phone, no app. The heat, the wood stove steps, the snow plan and who to call, all on one page.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "And when your winter instructions change, you update that one page instead of reprinting a binder. You can try it free for one property, and the link is at the end of the show."
+    }
+   ]
+  },
+  {
+   "heading": "Snow and ice at a rental: driveway, walkways, roof snow and icicles",
+   "visuals": [
+    "snowy driveway",
+    "snowbank",
+    "snow fence",
+    "rock salt",
+    "snow covered roof",
+    "icicles roof",
+    "log cabin snow"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So Owen, the snow complaint."
+    },
+    {
+     "who": "guest",
+     "text": "A host on the Airbnb Community forum described a log cabin in heavy snow country. Guests kept complaining about snow on the deck and the driveway, and about having no central heat. And the most surprised were guests who'd never really seen snow."
+    },
+    {
+     "who": "host",
+     "text": "What did the other hosts tell them?"
+    },
+    {
+     "who": "guest",
+     "text": "Mostly, set expectations before the booking. Say in the listing that there's no central heat, and that snow clearing covers the paths you need to get in. Show real winter photos. And send a message before arrival with the forecast and what to pack. Guests are more accepting when they know what's coming.",
+     "card": {
+      "type": "point",
+      "text": "Say what gets cleared, and when, before they book"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So who should clear it? The host or the guest?"
+    },
+    {
+     "who": "guest",
+     "text": "That's your call, and your insurer's, and your town's. Rules on clearing and liability vary by province and town, so I won't pretend there's one answer. What I'd say is, decide it, and write it down. At my cabins, a contractor plows the driveway after a storm, and I make sure the path from the parking spot to the door is cleared and salted before check in. Guests get a bucket of salt by the door for anything that falls after."
+    },
+    {
+     "who": "host",
+     "text": "Before check in. Not the morning after. And stay with us, because the roof number I promised at the start is coming up next."
+    },
+    {
+     "who": "guest",
+     "text": "Before check in, because a tired guest carrying bags across ice in the dark is the worst version of this. The federal winter storm page says keep shovels, salt and snow removal supplies somewhere easy to reach, and salt walkways to cut the risk of slipping on ice. In rural areas, it suggests snow fences to reduce drifting snow on roads and paths.",
+     "card": {
+      "type": "list",
+      "title": "Snow plan",
+      "items": [
+       "Who plows, and when",
+       "Path cleared before check-in",
+       "Salt by the door",
+       "Snow fence for drifts"
+      ],
+      "source": "Government of Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. The roof. This is the one hosts don't think about until a stain shows up on the ceiling."
+    },
+    {
+     "who": "guest",
+     "text": "Desjardins, the insurer, says clear a roof once there's sixty centimetres of snow, or five centimetres of ice, because ice is much denser than snow. And it lists warning signs. Doors or windows that are suddenly hard to open or close, new or growing cracks in the ceiling or walls, and unusual creaking from the building.",
+     "card": {
+      "type": "stat",
+      "big": "60 cm",
+      "label": "Roof snow depth where Desjardins says to clear it, or 5 cm of ice",
+      "source": "Desjardins"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Doors sticking. That's something a guest would notice before you do. Does that go in the welcome book?"
+    },
+    {
+     "who": "guest",
+     "text": "It does. If a door suddenly sticks after a big snow, or you hear creaking, tell me right away. And never ask a guest to clear a roof. Desjardins' first rule is work from the ground with a roof rake, or call a pro. Co operators, another insurer, says don't walk on a snowy roof at all.",
+     "card": {
+      "type": "point",
+      "text": "Roof snow: work from the ground, or hire a pro"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about icicles? They look great in listing photos."
+    },
+    {
+     "who": "guest",
+     "text": "They do. But Co operators says long, thick icicles can be a sign of an ice dam. That's melted snow refreezing at the edge of the roof and blocking drainage, usually because warm air is escaping into the attic. Knocking them down from the ground is risky and doesn't fix the cause. And Desjardins warns that icicles and sheets of ice can fall suddenly.",
+     "card": {
+      "type": "point",
+      "text": "Long, thick icicles can mean an ice dam"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So you don't want a guest's car parked under the eaves."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. Pick a parking spot away from the roof line, mark it, and put it in the welcome book. One more insurance note. The Insurance Bureau says coverage for ice damming is usually optional. So that's another question for your insurer this week.",
+     "card": {
+      "type": "point",
+      "text": "Ice dam coverage is usually optional. Ask your insurer."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now let's get guests to the cabin in the first place. Because directions that work fine in July can be the wrong directions in January."
+    }
+   ]
+  },
+  {
+   "heading": "Winter driving directions, road conditions and power outages: what to tell guests",
+   "visuals": [
+    "snowy lane",
+    "snowy forest",
+    "power lines snow",
+    "flashlight",
+    "lantern",
+    "starry night snow"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "That's real. A map app may pick the shortest road, and that isn't always the best one in snow. So my winter directions say which road to take when it's snowing, even if it's longer, and which one to skip."
+    },
+    {
+     "who": "host",
+     "text": "And road conditions?"
+    },
+    {
+     "who": "guest",
+     "text": "In Nova Scotia, the province points everyone to five one one. It describes itself as a free traveller information service, with road conditions, traffic events, cameras and ferry updates. The province's winter page also links highway cameras and a plow tracker.",
+     "card": {
+      "type": "stat",
+      "big": "511",
+      "label": "Nova Scotia's free road conditions and traveller information service",
+      "source": "Province of Nova Scotia"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What do guests misread?"
+    },
+    {
+     "who": "guest",
+     "text": "One line I'd copy straight into the welcome book. The five one one definitions page says no report does not mean normal driving conditions. And covered means all the wheels of a car are on snow or ice.",
+     "card": {
+      "type": "point",
+      "text": "No report on 511 doesn't mean the road is fine"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the drive itself?"
+    },
+    {
+     "who": "guest",
+     "text": "The federal winter storm page says avoid driving during a storm and wait until it passes. Check forecasts and driving conditions. Avoid travelling alone and at night. And watch for black ice, which can be hard to see even when visibility is good. If you're trapped, stay in the vehicle and keep the tail pipe clear of snow.",
+     "card": {
+      "type": "list",
+      "title": "Winter drive",
+      "items": [
+       "Wait out the storm",
+       "Check conditions first",
+       "Avoid night and solo drives",
+       "Stuck? Stay in, clear tailpipe"
+      ],
+      "source": "Government of Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So a guest is arriving in a storm. Do you tell them to come anyway?"
+    },
+    {
+     "who": "guest",
+     "text": "I tell them their safety beats the check in time. If a storm is forecast, I message the day before. Here's the forecast, here's five one one, and if you'd rather arrive tomorrow, call me and we'll work it out. Whether any money moves depends on your platform's cancellation policy, so check that before you promise anything."
+    },
+    {
+     "who": "host",
+     "text": "Here's what I really want to know. The power goes out at ten at night, it's minus fifteen, and you're an hour away. What does the guest do?"
+    },
+    {
+     "who": "guest",
+     "text": "That's the page most welcome books are missing. Start with light. The federal power outage page says keep flashlights with batteries where people can reach them, and use flashlights instead of candles to lower the risk of fire. So there's a flashlight in a fixed spot in every bedroom and one by the door, and the book says where.",
+     "card": {
+      "type": "point",
+      "text": "Outages: flashlights, not candles"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Then?"
+    },
+    {
+     "who": "guest",
+     "text": "Then who to tell. Nova Scotia Power's outage line is one eight seven seven, four two eight, six zero zero four. It's staffed twenty four hours a day, and the outage map shows estimated restoration times. Its storm checklist says the map updates every ten minutes. And it says treat every downed line as live, stay clear, and report it.",
+     "card": {
+      "type": "list",
+      "title": "Nova Scotia Power",
+      "items": [
+       "Outage line: 1-877-428-6004",
+       "Map updates every 10 minutes",
+       "Treat downed lines as live"
+      ],
+      "source": "Nova Scotia Power"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And that restoration time can change, right?"
+    },
+    {
+     "who": "guest",
+     "text": "Right. Nova Scotia Power calls it its best estimate, and says crews may revise it once they see the damage. So I tell guests, check the map, and message me either way."
+    },
+    {
+     "who": "host",
+     "text": "What else goes on that outage page? Because I hear there's a thermostat tip in there that sounds backwards."
+    },
+    {
+     "who": "guest",
+     "text": "It does. The federal page says turn the thermostat down, so a power surge doesn't do damage when the power comes back. And don't open the fridge or freezer unless you have to. A full freezer keeps food frozen for twenty four to forty eight hours if the door stays shut. Unplug electronics, and leave one light on inside so you know when it's back.",
+     "card": {
+      "type": "stat",
+      "big": "24 to 48 hrs",
+      "label": "How long a full, closed freezer keeps food frozen in an outage",
+      "source": "Government of Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the pipes, in a long outage in the cold?"
+    },
+    {
+     "who": "guest",
+     "text": "That's the hard one. The same federal page says pipes can freeze during winter outages, and suggests draining the plumbing. That's not a job for a guest who's never seen your cabin. So my book says, if the power's been out for a few hours and the cabin is getting cold, call me, and I'll send my local person or come myself."
+    },
+    {
+     "who": "host",
+     "text": "And while they wait?"
+    },
+    {
+     "who": "guest",
+     "text": "Nova Scotia Power suggests a seventy two hour emergency kit, and the Red Cross says be ready to look after yourself for at least three days, with water, food, a portable radio, warm clothes and blankets. For a cabin, that's a labelled bin in the closet, and the book says which closet.",
+     "card": {
+      "type": "list",
+      "title": "Outage bin",
+      "items": [
+       "Flashlights and batteries",
+       "Water and snacks",
+       "Blankets and warm layers",
+       "Portable radio"
+      ],
+      "source": "Red Cross, NS Power"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which brings us to the welcome book. And the thing I teased at the top, the one thing hosts write in it that they shouldn't."
+    }
+   ]
+  },
+  {
+   "heading": "What to put in the winter section of your cabin welcome book",
+   "visuals": [
+    "thermostat",
+    "wood stove",
+    "door keypad",
+    "binder",
+    "bookshelf",
+    "cabin interior",
+    "porch light"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So, Owen. The winter page. Walk me through it, and then the thing they shouldn't write."
+    },
+    {
+     "who": "guest",
+     "text": "Six parts. One, the heat. Where the thermostat is, the setting to leave it on, and the lowest number not to go under, even when they're out for the day. If you have a heat pump with its own remote, add a photo of the remote with the right buttons circled.",
+     "card": {
+      "type": "list",
+      "title": "The winter page",
+      "items": [
+       "The heat and lowest setting",
+       "Wood stove how-to",
+       "If the heat goes off",
+       "Who to call"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Two?"
+    },
+    {
+     "who": "guest",
+     "text": "Two, the wood stove, if there is one. How to open the damper, how to light it, which wood to use and where it's stacked, the one metre rule, and where the metal ash can lives. Plus one line. If you're not sure, don't. The furnace works fine on its own."
+    },
+    {
+     "who": "host",
+     "text": "Three?"
+    },
+    {
+     "who": "guest",
+     "text": "Three, if the heat goes off. What to check first. Is the power on? Is the thermostat set to heat? Is there a fuel gauge they can read? And when to stop checking and call you. Keep it to steps a guest can do safely. Nobody should be resetting a furnace in the crawlspace with a flashlight in their teeth."
+    },
+    {
+     "who": "host",
+     "text": "Four?"
+    },
+    {
+     "who": "guest",
+     "text": "Four, who to call, in order. You. Your local backup person. The power company's outage line. Nine one one for emergencies, with the carbon monoxide steps word for word. Real names and numbers, not just, contact your host.",
+     "card": {
+      "type": "list",
+      "title": "Who to call, in order",
+      "items": [
+       "You, the host",
+       "Your local backup",
+       "Power outage line",
+       "911 for emergencies"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Five? And then the door code, I promise."
+    },
+    {
+     "who": "guest",
+     "text": "Five, snow and parking. Where to park, away from the roof line. Who plows, and when. Where the salt is. What to do if the car won't make it up the hill. And the five one one note, that no report doesn't mean normal."
+    },
+    {
+     "who": "host",
+     "text": "And six."
+    },
+    {
+     "who": "guest",
+     "text": "Six, the outage page we just went through. Flashlights, the bin, the fridge rule, the outage map, and when to call you.",
+     "card": {
+      "type": "list",
+      "title": "The winter page, continued",
+      "items": [
+       "Snow and parking",
+       "Power outages",
+       "Then read it like a stranger"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what's the one thing hosts write in a welcome book that they really shouldn't? I promised we'd get here."
+    },
+    {
+     "who": "guest",
+     "text": "The door code. Printed on the first page, or shown in a photo of the keypad, or written in a binder that sits on the counter for months. Codes leak from there. Someone photographs the page, a past guest remembers it, or a listing photo catches the book open on the table.",
+     "card": {
+      "type": "point",
+      "text": "Never put the door code in the welcome book"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So where does it go?"
+    },
+    {
+     "who": "guest",
+     "text": "In a private message to the booking guest, close to arrival. And a fresh code for each stay, if your lock allows it. The welcome book can just say, your door code is in your booking messages. That way the book can be shared, even left open on the table, and the code still isn't in it."
+    },
+    {
+     "who": "host",
+     "text": "That's so simple."
+    },
+    {
+     "who": "guest",
+     "text": "And the same goes for the alarm code and the code for a key box. Anything that opens something stays out of the book."
+    },
+    {
+     "who": "host",
+     "text": "One more. Paper or digital?"
+    },
+    {
+     "who": "guest",
+     "text": "In winter I like a short paper card by the thermostat and one by the stove, because those are the two places people stand when they're confused. The full book can live on their phone. And Severn's new licence asks for a renter information package, so some towns are already heading that way. Whatever the format, read it once like a stranger arriving at night in a snowstorm. If you'd be confused, they will be.",
+     "card": {
+      "type": "point",
+      "text": "Read it like a stranger arriving in a snowstorm"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let's recap."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five takeaways",
+   "visuals": [
+    "frozen lake",
+    "snowy cabin",
+    "pine forest snow",
+    "firewood pile"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Number one. Keep the heat on and steady. B C's advice is no lower than twelve degrees Celsius when you're away, and the Insurance Bureau says keep it constant, day and night. Let taps trickle in extreme cold.",
+     "card": "clear"
+    },
+    {
+     "who": "guest",
+     "text": "Number two. Label your main water shut off, have a local person who can get there, and ask your insurer what counts as vacant and how often someone has to check.",
+     "card": {
+      "type": "list",
+      "title": "Takeaways",
+      "items": [
+       "Heat on, at least 12°C",
+       "Label the main shut-off",
+       "Ask your insurer about vacancy"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Number three. Wood stove ashes go in a metal can with a tight lid, outside, for a week. Keep anything that can burn a metre from heat. And put a certified carbon monoxide alarm outside the bedrooms, tested every month."
+    },
+    {
+     "who": "guest",
+     "text": "Number four. Clear the path before check in, park away from the eaves, and clear roofs from the ground, or hire a pro.",
+     "card": {
+      "type": "list",
+      "title": "Takeaways",
+      "items": [
+       "Ashes: metal can, one week",
+       "CO alarm, tested monthly",
+       "Path clear before check-in"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And number five. Give the winter page six parts. The heat, the stove, if the heat goes off, who to call, snow and parking, and outages. And keep the door code out of it."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "snowy cottage",
+    "calm lake",
+    "front door",
+    "cabin window"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's episode seven of the Keegix Podcast. If you want your winter page, the stove steps and who to call on one page guests open from a sign by the door, you can start free for one property at keegix dot com slash start. Sources for every rule and number are in the description."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. And tonight, go find your main water shut off, and put a label on it."
+    },
+    {
+     "who": "host",
+     "text": "Thanks to Owen for the host's view. Tomorrow there's a bonus episode on cleaning and turnovers. And next Tuesday, short term rental registries and rules across Canada. New episodes every Tuesday. See you next week."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Nova Scotia government news release: Fire safety for the holiday season and year-round (Fire Marshal tips, Dec 20, 2024)",
+   "url": "https://news.novascotia.ca/en/2024/12/20/fire-safety-holiday-season-and-year-round-0"
+  },
+  {
+   "label": "Health Canada: Infographic, carbon monoxide",
+   "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/infographic-carbon-monoxide.html"
+  },
+  {
+   "label": "Health Canada: Carbon monoxide, preventing exposure",
+   "url": "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide/preventing-exposure.html"
+  },
+  {
+   "label": "City of Toronto staff report to Executive Committee: Municipal Accommodation Tax rate (Nov 17, 2026)",
+   "url": "https://www.toronto.ca/legdocs/mmis/2027/ex/bgrd/backgroundfile-291119.pdf"
+  },
+  {
+   "label": "City of Toronto: Municipal Accommodation Tax rates and exemptions",
+   "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-accommodation-tax/rates-and-exemptions"
+  },
+  {
+   "label": "Township of Severn: Short-term rentals (licensing from Jan 1, 2027)",
+   "url": "https://www.severn.ca/STRS"
+  },
+  {
+   "label": "Province of Nova Scotia: Register your short-term accommodation",
+   "url": "https://www.novascotia.ca/register-your-short-term-accommodation"
+  },
+  {
+   "label": "Government of British Columbia, PreparedBC: Simple ways to prevent your pipes from freezing this winter (Dec 20, 2024)",
+   "url": "https://blog.gov.bc.ca/emergencymanagement/prevent-your-pipes-from-freezing/"
+  },
+  {
+   "label": "Insurance Bureau of Canada: Good, better, best winter storm protection (Dec 3, 2025)",
+   "url": "https://www.ibc.ca/news-insights/in-focus/good-better-best-winter-storm-protection-learn-the-most-impactful-resilience-strategies-for-your-home"
+  },
+  {
+   "label": "Money.ca: Home insurance winter absence requirements in Canada (with Insurance Bureau of Canada guidance)",
+   "url": "https://money.ca/insurance/home-insurance/home-insurance-winter-absence-requirements-canada"
+  },
+  {
+   "label": "Government of Canada: Winter storms, how to prepare",
+   "url": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/winter-storms/how-prepare.html"
+  },
+  {
+   "label": "Government of Canada: Power outages, how to prepare",
+   "url": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/power-outages/how-prepare.html"
+  },
+  {
+   "label": "Halifax Fire: Home heating safety (space heaters, wood stoves, ashes)",
+   "url": "https://cdn.halifax.ca/safety-security/fire-emergency/fire-prevention-safety/resident-safety/home-heating"
+  },
+  {
+   "label": "Canadian Red Cross: Winter storms",
+   "url": "https://www.redcross.ca/how-we-help/emergencies-and-disasters-in-canada/types-of-emergencies/winter-storms"
+  },
+  {
+   "label": "Desjardins: Roof snow removal tips",
+   "url": "https://www.desjardins.com/en/tips/roof-snow-removal.html"
+  },
+  {
+   "label": "Co-operators: Prevent dangerous ice dams on your roof",
+   "url": "https://www.cooperators.ca/en/resource-centre/stay-safe/ice-dam-prevention"
+  },
+  {
+   "label": "Province of Nova Scotia: Road conditions and 511 (winter page)",
+   "url": "https://novascotia.ca/tran/winter"
+  },
+  {
+   "label": "511 Nova Scotia: Road condition definitions",
+   "url": "https://511.novascotia.ca/about/definitions"
+  },
+  {
+   "label": "Nova Scotia Power: Outage Centre",
+   "url": "https://nspower.ca/outages"
+  },
+  {
+   "label": "Nova Scotia Power: Storm safety and preparedness checklist (Sep 19, 2024)",
+   "url": "https://nspower.ca/about-us/articles/details/articles/2024/09/19/storm-safety---preparedness-checklist"
+  },
+  {
+   "label": "Airbnb Community: Winterizing homes in between guests (host thread, retold)",
+   "url": "https://community.withairbnb.com/t5/Hosting/Winterizing-homes-in-between-guests/td-p/1512264"
+  },
+  {
+   "label": "Airbnb Community: Cabin heating during winter (host thread, retold)",
+   "url": "https://community.withairbnb.com/t5/Advice-on-your-space/Cabin-heating-during-winter/m-p/1894271/highlight/true"
+  },
+  {
+   "label": "BiggerPockets forum: No notice that pipes were frozen from management company (owner thread, retold)",
+   "url": "https://biggerpockets.com/forums/530/topics/1085879-no-notice-that-pipes-were-frozen-from-management-company"
+  },
+  {
+   "label": "BiggerPockets forum: Airbnb, how to keep pipes from freezing during winter (host thread, retold)",
+   "url": "https://www.biggerpockets.com/forums/530/topics/1078690-airbnb-how-to-keep-pipes-from-freezing-during-winter"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The winter cabin risk hosts overlook",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    2
+   ],
+   "caption": "Frozen pipes get the attention, but half of Nova Scotia's home heating fires happen Dec to Feb. #cabinlife #airbnbhost #wintersafety"
+  },
+  {
+   "title": "Frozen pipes, four days, nobody checked",
+   "from": [
+    3,
+    11
+   ],
+   "to": [
+    3,
+    14
+   ],
+   "caption": "No water on Christmas Eve, heat out the next day, and nobody went in for four days. Plan before the cold snap. #airbnbhost #frozenpipes #shorttermrental"
+  },
+  {
+   "title": "The winter danger guests can't smell",
+   "from": [
+    4,
+    9
+   ],
+   "to": [
+    4,
+    13
+   ],
+   "caption": "Carbon monoxide has no smell, taste or colour. Alarm outside the bedrooms, battery backup, tested monthly. #carbonmonoxide #airbnbhost #cabinrental"
+  },
+  {
+   "title": "Those pretty icicles might mean trouble",
+   "from": [
+    6,
+    12
+   ],
+   "to": [
+    6,
+    15
+   ],
+   "caption": "Long, thick icicles can be a sign of an ice dam. Park guests away from the eaves. #icedam #airbnbhost #wintertips"
+  },
+  {
+   "title": "Never put this in your welcome book",
+   "from": [
+    8,
+    12
+   ],
+   "to": [
+    8,
+    15
+   ],
+   "caption": "Keep the door code out of the welcome book. Send it privately, and change it every stay. #airbnbhost #welcomebook #hostingtips"
+  }
+ ]
+}

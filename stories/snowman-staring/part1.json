@@ -1,0 +1,327 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "neighbours",
+ "hook": {
+  "pillars": "headline text IT TURNS|AT NIGHT + whoosh + slow zoom",
+  "formula": "question (Unexpected Truth-style: the creep was never the neighbour)"
+ },
+ "pack_sounds": [
+  "TikTok megapack '_Slap_ Oh! Sound effect' (Drive 1-bCN3h98KIDI9QS5qvo7swluUnm5Ux18) -> pk_slapoh"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR NEIGHBOUR",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "IT TURNS|AT NIGHT",
+    "bg1": "#E8F1F8",
+    "bg2": "#7FA6C9"
+   },
+   "text": "Why does my neighbour's giant inflatable snowman keep staring into my kitchen window?",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "December first, Ray next door puts up a three metre snowman. Fine. Festive.",
+   "sfx": "pop"
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 760,
+     "facing": -1,
+     "pose": "eat",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "Next morning I'm eating cereal, I look up, and its big black eyes are pressed against my window.",
+   "sfx": "huh",
+   "cam": {
+    "zoom": 1.4,
+    "on": "me"
+   }
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 200,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "to": 640
+    }
+   ],
+   "text": "So that night I sneak over in my slippers and turn it to face the road.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "7 AM|STARING|AGAIN",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8C877"
+   },
+   "text": "Seven AM. Staring again. Smiling. Like it knows something.",
+   "sfx": "dundun",
+   "meme": "shake"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 720,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "me",
+   "text": "So I march over. Ray, buddy, your snowman is a creep. Ray says, I haven't touched it. I thought you were turning it.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "bedroom",
+   "state": {
+    "dark": true,
+    "phone": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "So I set up my doorbell camera. Two AM. Someone in a fuzzy bathrobe spins the snowman toward our kitchen.",
+   "sfx": "heartbeat"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "IT WAS|MY WIFE",
+    "bg1": "#FFE3E3",
+    "bg2": "#E0453A"
+   },
+   "text": "It was my wife.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.6
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "co2",
+     "x": 380,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 760,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "She says, I do the dishes at that window every night. That snowman keeps me company.",
+   "sfx": "aww"
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 760,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "flat",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 380,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "me",
+   "text": "I said, I'm literally standing right behind you. She said, yes, but the snowman listens.",
+   "sfx": "pk_slapoh"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 400,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ],
+   "text": "So I bought her a snowman of her own. Put it in our yard, facing the kitchen.",
+   "sfx": "cashregister"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "co1",
+     "x": 700,
+     "facing": -1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "Next morning, Ray's snowman is turned to face ours. Ray says, he looked lonely.",
+   "sfx": "ooh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "11 SNOWMEN|1 STREET",
+    "bg1": "#EAF7E6",
+    "bg2": "#3E8E41"
+   },
+   "text": "Now there are eleven snowmen on our street, all facing each other, like a meeting I wasn't invited to.",
+   "sfx": "bruh",
+   "cam": {
+    "zoom": 1.2,
+    "at": [
+     540,
+     900
+    ]
+   }
+  },
+  {
+   "set": "bedroom",
+   "state": {
+    "dark": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "And every night at two AM, I hear the front door. She's still out there turning them. So they don't get bored.",
+   "sfx": "rimshot",
+   "pause": 0.8
+  }
+ ]
+}

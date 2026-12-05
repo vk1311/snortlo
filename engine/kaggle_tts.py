@@ -15,7 +15,8 @@ import base64, json, os, shutil, subprocess, sys, tempfile, time, zipfile
 USER = os.environ.get("KAGGLE_USERNAME", "vatsalthakkar1311").lower()
 SLUG = os.environ.get("KAGGLE_TTS_SLUG", "snortlo-tts")
 RAW = "https://raw.githubusercontent.com/vk1311/snortlo/main/engine/voices/"
-MAX_WAIT = int(os.environ.get("KAGGLE_MAX_WAIT", "5400"))      # seconds to wait for a run
+MAX_WAIT = int(os.environ.get("KAGGLE_MAX_WAIT", "5400"))      # seconds to wait for a run (once it is running)
+QUEUE_MAX = int(os.environ.get("KAGGLE_QUEUE_MAX", "3600"))   # seconds to wait while the kernel sits QUEUED (Dec 5, 2026)
 
 KERNEL = r'''
 import base64, json, os, subprocess, sys, time, urllib.request, zipfile
@@ -92,17 +93,24 @@ def run(cfg, out_dir):
             return False, "push failed: " + out[-400:]
     # big nights (sleep story + podcast) take ~5 s per line on the T4; scale the wait so a slow run isn't logged as "Kaggle down"
     wait = max(MAX_WAIT, 900 + 8 * len(cfg.get("jobs", [])))
-    t0, status = time.time(), ""
-    while time.time() - t0 < wait:
+    # Dec 5, 2026: the GPU queue held the kernel QUEUED for the whole 6,868 s budget (then again on the retry).
+    # Queue time now has its own cap (QUEUE_MAX), and the run budget only starts once the kernel leaves the queue,
+    # so a stuck queue falls back sooner while a slow but running batch still gets its full time.
+    t0 = t_run = time.time(); status = ""; queued = True
+    while True:
         time.sleep(20)
         code, status = kaggle("kernels", "status", f"{USER}/{SLUG}")
         s = status.lower()
+        if queued and "queued" not in s:
+            queued, t_run = False, time.time()
         if int(time.time() - t0) % 300 < 20:  # progress line every ~5 min, so a background log shows it's alive
             print(f"[kaggle] {int(time.time() - t0)}s, {len(cfg.get('jobs', []))} lines: {status.strip()[-80:]}", file=sys.stderr, flush=True)
         if "complete" in s: break
         if "error" in s or "cancel" in s: return False, "run failed: " + status[-300:]
-    else:
-        return False, f"timed out after {wait}s ({status[-120:]})"
+        if queued and time.time() - t0 > QUEUE_MAX:
+            return False, f"still queued after {QUEUE_MAX}s ({status[-120:]})"
+        if not queued and time.time() - t_run > wait:
+            return False, f"timed out after {wait}s of running ({status[-120:]})"
     dl = tempfile.mkdtemp(prefix="kgout-")
     code, out = kaggle("kernels", "output", f"{USER}/{SLUG}", "-p", dl, timeout=1800)
     zp = os.path.join(dl, "tts_out.zip")
