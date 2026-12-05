@@ -1,9 +1,9 @@
 # TIK TOK MEME SOUND MEGAPACK index (Vatsal's Drive folder 11ncWPFsLXmE9xdERsHIb8pOZWae2YUC9)
 
 Snortlo only (approved Dec 1, 2026). Use as-is, rotate, log per video. Re-list nightly; Drive paging repeats pages, so this list grows over several nights.
-Left out by name filter (explicit, slurs, violence/scares, politics): 21 files. Also skip clips of commercial songs and TV shows when a plainer sound fits.
+Left out by name filter (explicit, slurs, violence/scares, politics): 22 files (one sexual/political row removed Dec 5). Also skip clips of commercial songs and TV shows when a plainer sound fits.
 
-Last listed: 2026-12-02 (partial: Drive pagination looped after ~200 files).
+Last listed: 2026-12-05 (no files created since Dec 2; earlier pages partial: Drive pagination looped after ~200 files).
 
 | file | Drive file id | size (bytes) | length (s, once downloaded) |
 |---|---|---|---|
@@ -12,7 +12,6 @@ Last listed: 2026-12-02 (partial: Drive pagination looped after ~200 files).
 | CROISSANT.mp3 | 1spJBzXbbjd0g08sQkjtc4owhtH10fAiB | 358124 | |
 | dad snore #memes.mp3 | 13IopGEuxsbnu0MGyuU4ltMgaGu4hXoFE | 441083 | |
 | Dedotated Wam.mp3 | 1oMJgGCywlgUCJhQgMngoNhtX6VnnKp4d | 1278046 | |
-| Donald Trump I'm gonna Cum.mp3 | 14o0015YxE1LTNQ-ZGZL4Zv9fxIX8se6m | 641703 | |
 | Dont be so rude.mp3 | 1AOapaGnGXML5ue0Zk5jBCwtticK3reGc | 422275 | |
 | Enemy AC130 Above! (CoD Sound) - Sound Effect for editing.mp3 | 100-Umi1pO2Brbk0ZcqWd4351XfObUGVC | 101491 | |
 | FitnessGram Pacer Test #Shorts.mp3 | 14qc35IHPt8QxX-QT8IBJIQPkpT2ch0n0 | 2273324 | |

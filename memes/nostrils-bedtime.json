@@ -1,0 +1,78 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #104",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "sleep",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/reateable/6d13cad.jpg",
+ "hook": {
+  "pillars": "caption 'Me *goes to bed*' + pop + push-in, panels revealed, last panel + pack punch + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR ROOMMATE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.4,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/nostrils-bedtime.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.36
+    ],
+    "align": "top",
+    "box_top": 160,
+    "zoom_speed": 0.02
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "",
+   "hold": 1.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/nostrils-bedtime.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.68
+    ],
+    "align": "top",
+    "box_top": 160,
+    "zoom_speed": 0.02
+   },
+   "sfx": "ding"
+  },
+  {
+   "text": "",
+   "hold": 5.0,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/nostrils-bedtime.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 160,
+    "zoom_speed": 0.02
+   },
+   "sfx": "pk_mlghorns",
+   "meme": "shake"
+  }
+ ]
+}

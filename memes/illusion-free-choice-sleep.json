@@ -1,0 +1,60 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #106",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "sleep",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/me irl/9f75821.jpg",
+ "hook": {
+  "pillars": "two-doors setup + riser + push-in, full reveal (same exit) + pack punch + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR WIFE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/illusion-free-choice-sleep.jpg",
+    "crop": [
+     0,
+     0,
+     0.6,
+     1
+    ],
+    "align": "top",
+    "box_top": 600,
+    "zoom_speed": 0.01
+   },
+   "sfx": "riser"
+  },
+  {
+   "text": "",
+   "hold": 6.0,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/illusion-free-choice-sleep.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 600,
+    "zoom_speed": 0.01
+   },
+   "sfx": "pk_patricklaugh",
+   "meme": "shake"
+  }
+ ]
+}
