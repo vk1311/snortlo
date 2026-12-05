@@ -1,0 +1,14 @@
+{
+ "day": "20260430",
+ "start": 27764.5,
+ "end": 27793.5,
+ "tail": 0.6,
+ "top_text": "Me at Christmas dinner, waiting for|everyone to stop talking so we can eat:",
+ "sfx": [
+  {"at_word": "order", "name": "tick", "delay": 0.4, "gain": 0.8},
+  {"at_word": "entertain", "name": "sadtrombone", "delay": 0.0, "gain": 0.7},
+  {"at_word": "floor", "name": "vineboom", "delay": 0.3}
+ ],
+ "hold_end": 1.8,
+ "end_on_word": "floor"
+}

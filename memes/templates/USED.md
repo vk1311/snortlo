@@ -11,3 +11,6 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-03 | backup/pc-memes/eaa135b.jpg (finished meme, copied as memes/templates/finished/squirrel-switchblade.jpg) | squirrel-switchblade (finished) |
 | 2026-12-04 | backup/pc-memes/124cd92.jpg (finished meme, copied as memes/templates/finished/outfit-socks-houses.jpg) | outfit-socks-houses (finished) |
 | 2026-12-04 | backup/pc-memes/685b724.jpg (finished meme, copied as memes/templates/finished/ssd-cheetah-hdd-cat.jpg) | ssd-cheetah-hdd-cat (finished) |
+| 2026-12-05 | backup/pc-memes/reateable/6d13cad.jpg (finished meme, copied as memes/templates/finished/nostrils-bedtime.jpg) | nostrils-bedtime (finished) |
+| 2026-12-05 | backup/pc-memes/me irl/60df402.jpg (finished meme, copied as memes/templates/finished/slept-late-checks-phone.jpg) | slept-late-checks-phone (finished) |
+| 2026-12-05 | backup/pc-memes/me irl/9f75821.jpg (finished meme, copied as memes/templates/finished/illusion-free-choice-sleep.jpg) | illusion-free-choice-sleep (finished) |
