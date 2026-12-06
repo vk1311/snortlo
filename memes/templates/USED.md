@@ -14,3 +14,6 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-05 | backup/pc-memes/reateable/6d13cad.jpg (finished meme, copied as memes/templates/finished/nostrils-bedtime.jpg) | nostrils-bedtime (finished) |
 | 2026-12-05 | backup/pc-memes/me irl/60df402.jpg (finished meme, copied as memes/templates/finished/slept-late-checks-phone.jpg) | slept-late-checks-phone (finished) |
 | 2026-12-05 | backup/pc-memes/me irl/9f75821.jpg (finished meme, copied as memes/templates/finished/illusion-free-choice-sleep.jpg) | illusion-free-choice-sleep (finished) |
+| 2026-12-06 | backup/pc-memes/me irl/2228319.jpg (finished meme, copied as memes/templates/finished/app-muscle-memory.jpg) | app-muscle-memory (finished) |
+| 2026-12-06 | backup/pc-memes/me irl/2d9b4ff.png (finished meme, copied as memes/templates/finished/3am-spoon-drop.png) | 3am-spoon-drop (finished) |
+| 2026-12-06 | backup/pc-memes/school & math/7e36288.jpg (finished meme, copied as memes/templates/finished/wrong-answer-cat.jpg) | wrong-answer-cat (finished) |

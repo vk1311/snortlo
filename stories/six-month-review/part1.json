@@ -1,0 +1,55 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "dating",
+ "hook": {
+  "pillars": "headline text SIX MONTH|REVIEW + whoosh + slow zoom",
+  "formula": "question (Unexpected Truth-style: the review was a promotion)"
+ },
+ "pack_sounds": ["relhy pack MLG 'wow' -> pk_mlgwow"],
+ "end_card": {"text": "SEND THIS TO|YOUR PARTNER", "secs": 2.5},
+ "beats": [
+  {"set": "closeup", "state": {"show": "text", "big": "SIX MONTH|REVIEW", "bg1": "#FFF0F3", "bg2": "#E0607E"},
+   "text": "Why did my girlfriend hand me a printed performance review on our six month anniversary?", "sfx": "whoosh", "meme": "slowzoom"},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "co2", "x": 380, "facing": 1, "pose": "hold", "face": {"eyes": "smug", "mouth": "smile"}, "act": "talk"},
+    {"who": "me", "x": 760, "facing": -1, "pose": "stand", "face": {"eyes": "happy", "mouth": "smile"}}],
+   "speaker": "co2", "text": "Dinner's done, candles are lit, and she slides a folder across the table. Annual review. Well, six month review.", "sfx": "pop"},
+  {"set": "closeup", "state": {"show": "text", "big": "TEXTING|3 OUT OF 5", "bg1": "#EEF3FF", "bg2": "#5B7BD5"},
+   "text": "Communication, three out of five. Comment: replies to long heartfelt texts with a thumbs up.", "sfx": "bruh", "meme": "shake"},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "me", "x": 600, "facing": -1, "pose": "shocked", "face": {"eyes": "wide", "mouth": "o"}}],
+   "text": "Dishes, two out of five. Comment: soaks one pan for four business days and calls it a process.", "sfx": "oof", "cam": {"zoom": 1.35, "on": "me"}},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "me", "x": 760, "facing": -1, "pose": "point", "face": {"eyes": "angry", "mouth": "frown"}},
+    {"who": "co2", "x": 380, "facing": 1, "pose": "shrug", "face": {"eyes": "smug", "mouth": "smile"}}],
+   "speaker": "me", "text": "I said, this is a relationship, not a job. She said, then why do you call me boss every time I'm right?", "sfx": "waitwhat"},
+  {"set": "closeup", "state": {"show": "text", "big": "PAGE TWO|GOALS", "bg1": "#FFF7E0", "bg2": "#E3B23C"},
+   "text": "Then I flip to page two. Goals for next quarter. Meet her grandma. Learn her coffee order. Get a key.", "sfx": "riser"},
+  {"set": "closeup", "state": {"show": "text", "big": "A KEY?!", "bg1": "#FFE3E3", "bg2": "#E0453A"},
+   "text": "Wait. A key? To her place?", "sfx": "busted", "meme": "shake", "pause": 0.5},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "co2", "x": 380, "facing": 1, "pose": "talk", "face": {"eyes": "happy", "mouth": "grin"}, "act": "talk"},
+    {"who": "me", "x": 760, "facing": -1, "pose": "shocked", "face": {"eyes": "wide", "mouth": "o"}}],
+   "speaker": "co2", "text": "She says, it's not a review, it's a promotion. From boyfriend to someone with a drawer.", "sfx": "aww"},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "me", "x": 600, "facing": -1, "pose": "celebrate", "face": {"eyes": "happy", "mouth": "grin"}, "act": "bounce"}],
+   "text": "So I did what any good employee would do. I asked about the benefits.", "sfx": "cashregister"},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "co2", "x": 380, "facing": 1, "pose": "cross", "face": {"eyes": "smug", "mouth": "smile"}},
+    {"who": "me", "x": 760, "facing": -1, "pose": "stand", "face": {"eyes": "dot", "mouth": "flat"}}],
+   "speaker": "co2", "text": "She said, benefits include half the closet, my dog, and Sunday brunch with my mother. Mandatory.", "sfx": "pk_mlgwow"},
+  {"set": "closeup", "state": {"show": "text", "big": "COUNTER|OFFER", "bg1": "#EAF7E6", "bg2": "#3E8E41"},
+   "text": "I countered. Full closet, the dog, and brunch every other Sunday.", "sfx": "dundun", "cam": {"zoom": 1.2, "at": [540, 900]}},
+  {"set": "kitchen", "state": {}, "cast": [
+    {"who": "co2", "x": 380, "facing": 1, "pose": "hold", "face": {"eyes": "smug", "mouth": "smile"}, "act": "talk"},
+    {"who": "me", "x": 760, "facing": -1, "pose": "cross", "face": {"eyes": "flat", "mouth": "flat"}}],
+   "speaker": "co2", "text": "She said, interesting. Let me take that to management. Then she called her mom. On speaker.", "sfx": "ooh"},
+  {"set": "bedroom", "state": {"dark": true}, "cast": [
+    {"who": "me", "x": 540, "facing": 1, "pose": "slump", "face": {"eyes": "flat", "mouth": "flat"}}],
+   "text": "Offer rejected. Brunch is every Sunday. But I got the drawer. The small one by the radiator. The one that doesn't close.", "sfx": "rimshot", "pause": 0.8}
+ ]
+}

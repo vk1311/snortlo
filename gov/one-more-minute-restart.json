@@ -1,0 +1,15 @@
+{
+ "day": "20260122",
+ "start": 11473.3,
+ "end": 11495.0,
+ "tail": 0.5,
+ "top_text": "Me after someone interrupts my story|and I get to finish it:",
+ "sfx": [
+  {"at_word": "expired", "name": "recordscratch", "delay": 0.1, "gain": 0.8},
+  {"at_word": "minute", "name": "ding", "delay": 0.1, "gain": 0.7},
+  {"at_word": "network", "name": "bruh", "delay": 0.3, "last": true}
+ ],
+ "hold_end": 1.8,
+ "end_on_word": "network",
+ "end_on_last": true
+}

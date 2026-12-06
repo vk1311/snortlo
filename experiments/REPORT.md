@@ -1,29 +1,29 @@
 # Snortlo experiment scoreboard
-_updated 2026-12-05 · score = average of log(1 + views_72h) x sqrt(% watched / 100) on YouTube (views AND watching, since Dec 1, 2026), higher is better_
+_updated 2026-12-06 · score = average of log(1 + views_72h) x sqrt(% watched / 100) on YouTube (views AND watching, since Dec 1, 2026), higher is better_
 _ret = average % of the video watched (YouTube Analytics, lifetime; capped at 150% in the score). Videos without retention yet use the series average._
 
 ## stories
 
-- parts: **1** 3.77 (n=40), ret 45% (n=41)
-- hook_style: **question** 4.03 (n=22), ret 47% (n=23) · **pov** 3.87 (n=12), ret 47% (n=12) · **shock_statement** 3.83 (n=17), ret 46% (n=17) · **number_list** 3.48 (n=10), ret 42% (n=10)
-- narrator_voice: **am_puck** 3.85 (n=41), ret 45% (n=42)
-- speed: **1.1** 3.62 (n=34), ret 43% (n=35)
-- music: **True** 3.85 (n=55), ret 46% (n=56)
-- title_style: **emoji_end** 4.07 (n=16), ret 51% (n=17) · **all_lowercase** 3.76 (n=39), ret 44% (n=39) · **quote_from_story** 3.69 (n=3), ret 41% (n=3)
-- part1_hour: **9** 3.71 (n=34), ret 45% (n=35) · **12** 3.63 (n=19), ret 43% (n=19)
-- theme: **election_aftermath** 4.62 (n=4), ret 53% (n=4) · **work** 4.40 (n=6), ret 55% (n=7) · **family** 4.21 (n=9), ret 49% (n=9) · **school** 3.83 (n=9), ret 44% (n=9) · **customers** 3.74 (n=15), ret 44% (n=15) · **pets** 3.61 (n=8), ret 44% (n=8) · **roommates** 3.50 (n=3), ret 46% (n=3) · **neighbours** 3.46 (n=3), ret 40% (n=3) · **dating** 3.36 (n=7), ret 40% (n=7) · **seasonal** 3.22 (n=8), ret 43% (n=8)
+- parts: **1** 3.73 (n=41), ret 45% (n=42)
+- hook_style: **question** 3.95 (n=23), ret 47% (n=24) · **pov** 3.87 (n=12), ret 47% (n=12) · **shock_statement** 3.83 (n=17), ret 46% (n=17) · **number_list** 3.48 (n=10), ret 42% (n=10)
+- narrator_voice: **am_puck** 3.81 (n=42), ret 44% (n=43)
+- speed: **1.1** 3.57 (n=35), ret 43% (n=36)
+- music: **True** 3.82 (n=56), ret 46% (n=57)
+- title_style: **emoji_end** 3.95 (n=17), ret 50% (n=18) · **all_lowercase** 3.76 (n=39), ret 44% (n=39) · **quote_from_story** 3.69 (n=3), ret 41% (n=3)
+- part1_hour: **9** 3.66 (n=35), ret 44% (n=36) · **12** 3.63 (n=19), ret 43% (n=19)
+- theme: **election_aftermath** 4.62 (n=4), ret 53% (n=4) · **family** 4.21 (n=9), ret 49% (n=9) · **work** 4.06 (n=7), ret 53% (n=8) · **school** 3.83 (n=9), ret 44% (n=9) · **customers** 3.74 (n=15), ret 44% (n=15) · **pets** 3.61 (n=8), ret 44% (n=8) · **roommates** 3.50 (n=3), ret 46% (n=3) · **neighbours** 3.46 (n=3), ret 40% (n=3) · **dating** 3.36 (n=7), ret 40% (n=7) · **seasonal** 3.22 (n=8), ret 43% (n=8)
 
 ## memes
 
-- format: **teacher_class** 6.82 (n=8), ret 124% (n=9) · **x_years_later** 6.39 (n=33), ret 98% (n=33) · **me_vs_mom** 6.14 (n=16), ret 88% (n=16) · **when_you** 6.11 (n=7), ret 127% (n=7) · **pov** 5.86 (n=7), ret 94% (n=7) · **expectation_reality** 5.38 (n=6), ret 99% (n=6) · **nobody_me** 5.37 (n=8), ret 91% (n=8) · **starter_pack** 5.23 (n=8), ret 93% (n=8)
-- punch_sound: **fahh** 6.45 (n=10), ret 112% (n=11) · **metalpipe** 6.25 (n=4), ret 93% (n=4) · **bruh** 6.14 (n=38), ret 100% (n=38) · **phonk** 6.14 (n=13), ret 96% (n=13) · **roast** 6.01 (n=7), ret 86% (n=7) · **random:punch** 5.81 (n=5), ret 119% (n=5) · **vineboom** 5.73 (n=11), ret 97% (n=12) · **bonecrack** 5.55 (n=5), ret 83% (n=5)
-- length: **short_6_9s** 6.63 (n=29), ret 120% (n=30) · **long_12_16s** 5.82 (n=64), ret 90% (n=65)
-- voiced: **True** 6.23 (n=27), ret 110% (n=29) · **False** 6.00 (n=66), ret 94% (n=66)
-- deepfry: **True** 6.16 (n=27), ret 98% (n=27) · **False** 6.03 (n=66), ret 100% (n=68)
-- post_hour: **8** 6.20 (n=34), ret 93% (n=35) · **20** 6.00 (n=25), ret 108% (n=25) · **13** 5.96 (n=11), ret 102% (n=11)
-- theme: **sleep** 6.86 (n=14), ret 133% (n=15) · **food** 6.34 (n=11), ret 94% (n=11) · **phone** 6.31 (n=5), ret 93% (n=5) · **family** 6.25 (n=7), ret 100% (n=7) · **school** 6.13 (n=9), ret 99% (n=9) · **money** 6.10 (n=20), ret 94% (n=20) · **friends** 5.59 (n=13), ret 90% (n=13) · **election_aftermath** 5.52 (n=7), ret 94% (n=7) · **work** 4.99 (n=7), ret 80% (n=8)
-- template: **True** – (n=0), ret 65% (n=1) · **False** – (n=0), ret 259% (n=1)
-- meme_source: **drawn** 6.07 (n=93), ret 100% (n=94) · **template** – (n=0), ret 65% (n=1) · **finished** – (n=0)
+- format: **teacher_class** 6.57 (n=9), ret 105% (n=9) · **x_years_later** 6.39 (n=33), ret 98% (n=33) · **me_vs_mom** 6.14 (n=16), ret 88% (n=16) · **when_you** 6.11 (n=7), ret 127% (n=7) · **pov** 5.86 (n=7), ret 94% (n=7) · **expectation_reality** 5.38 (n=6), ret 99% (n=6) · **nobody_me** 5.37 (n=8), ret 91% (n=8) · **starter_pack** 5.23 (n=8), ret 93% (n=8)
+- punch_sound: **fahh** 6.28 (n=11), ret 97% (n=11) · **metalpipe** 6.25 (n=4), ret 93% (n=4) · **phonk** 6.14 (n=13), ret 96% (n=13) · **bruh** 6.14 (n=38), ret 100% (n=38) · **roast** 6.01 (n=7), ret 86% (n=7) · **random:punch** 5.81 (n=5), ret 119% (n=5) · **vineboom** 5.64 (n=12), ret 97% (n=12) · **bonecrack** 5.55 (n=5), ret 83% (n=5)
+- length: **short_6_9s** 6.55 (n=30), ret 109% (n=33) · **long_12_16s** 5.80 (n=65), ret 90% (n=65)
+- voiced: **True** 6.12 (n=29), ret 104% (n=29) · **False** 6.00 (n=66), ret 93% (n=69)
+- deepfry: **True** 6.16 (n=27), ret 98% (n=27) · **False** 5.99 (n=68), ret 95% (n=71)
+- post_hour: **8** 6.16 (n=35), ret 91% (n=36) · **20** 6.00 (n=25), ret 106% (n=26) · **13** 5.96 (n=11), ret 102% (n=11)
+- theme: **sleep** 6.71 (n=15), ret 122% (n=15) · **food** 6.34 (n=11), ret 94% (n=11) · **phone** 6.31 (n=5), ret 93% (n=5) · **family** 6.25 (n=7), ret 100% (n=7) · **school** 6.13 (n=9), ret 99% (n=9) · **money** 6.10 (n=20), ret 94% (n=20) · **friends** 5.58 (n=13), ret 91% (n=14) · **election_aftermath** 5.52 (n=7), ret 94% (n=7) · **work** 4.94 (n=8), ret 80% (n=8)
+- template: **True** 4.59 (n=1), ret 67% (n=1) · **False** 4.57 (n=1), ret 64% (n=4)
+- meme_source: **drawn** 6.05 (n=94), ret 98% (n=94) · **template** 4.59 (n=1), ret 67% (n=1) · **finished** – (n=0), ret 55% (n=3)
 
 ## sleep stories (Fridays; score uses views_7d)
 
