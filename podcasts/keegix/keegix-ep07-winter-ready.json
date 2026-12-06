@@ -173,7 +173,7 @@
     "copper pipes",
     "outdoor faucet",
     "pipe insulation",
-    "water valve",
+    "shutoff valve",
     "icicles"
    ],
    "lines": [
@@ -313,9 +313,9 @@
     "firewood pile",
     "fireplace embers",
     "chimney snow",
-    "space heater",
+    "oil filled radiator",
     "smoke detector",
-    "stove pipe",
+    "wood stove",
     "woodshed"
    ],
    "lines": [
@@ -598,9 +598,9 @@
     "snowy lane",
     "snowy forest",
     "power lines snow",
-    "flashlight",
-    "lantern",
-    "starry night snow"
+    "candle flame",
+    "oil lamp",
+    "snowy field at night"
    ],
    "lines": [
     {
@@ -753,7 +753,7 @@
     "door keypad",
     "binder",
     "bookshelf",
-    "cabin interior",
+    "wooden bunk beds",
     "porch light"
    ],
    "lines": [

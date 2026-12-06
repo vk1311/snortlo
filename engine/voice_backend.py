@@ -148,10 +148,21 @@ def _chatterbox(todo):
         py = _ensure_chatterbox()
         jobs = [{"text": t, "ref": os.path.join(HERE, "voices", v + ".wav"),
                  "out": os.path.join(CACHE, _key("chatterbox", v, t) + ".wav")} for v, t in todo]
-        with tempfile.TemporaryDirectory() as d:
-            jf, sp = os.path.join(d, "j.json"), os.path.join(d, "cbx.py")
-            json.dump(jobs, open(jf, "w")); open(sp, "w").write(CBX_SCRIPT)
-            subprocess.run([py, sp, jf], check=True, cwd=d)
+        # Dec 6, 2026: one long Chatterbox process for a whole podcast (~370 lines) was OOM-killed (-9) and the
+        # last 76 lines fell to Kokoro (a different voice mid-episode). Run fresh processes of 50 lines; a chunk
+        # that dies is retried once (lines already written are skipped).
+        CH = 50
+        for attempt in (1, 2):
+            left = [j for j in jobs if not os.path.exists(j["out"])]
+            for k in range(0, len(left), CH):
+                with tempfile.TemporaryDirectory() as d:
+                    jf, sp = os.path.join(d, "j.json"), os.path.join(d, "cbx.py")
+                    json.dump(left[k:k + CH], open(jf, "w")); open(sp, "w").write(CBX_SCRIPT)
+                    r = subprocess.run([py, sp, jf], cwd=d)
+                    if r.returncode != 0: print(f"[voice] chatterbox chunk exit {r.returncode} (attempt {attempt})", flush=True)
+            if all(os.path.exists(j["out"]) for j in jobs): break
+        miss = sum(not os.path.exists(j["out"]) for j in jobs)
+        if miss: return False, f"Chatterbox left {miss} of {len(jobs)} lines"
         return True, f"{len(jobs)} lines on Chatterbox (CPU)"
     except Exception as e:
         return False, f"Chatterbox failed: {e!r}"[:300]
