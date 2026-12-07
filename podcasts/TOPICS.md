@@ -40,7 +40,7 @@ Backups: short-term rental insurance; Airbnb hosting for beginners in Canada. (V
 |---|---|---|---|
 | Dec 3 | staffkin-ep05-toxic-boss | The toxic boss: the signs, the research on abusive supervision, and what a team can do | made Nov 23, scheduled |
 | Dec 10 | staffkin-ep06-bullying | Workplace bullying and harassment in Canada: what counts, what the rules say, what a manager does first | made Nov 30, scheduled |
-| Dec 17 | staffkin-ep07-work-stress | Work stress: where it comes from, the early signs, and what actually helps (kind, no diagnosing, 9-8-8 when relevant) | to do |
+| Dec 17 | staffkin-ep07-work-stress | Work stress: where it comes from, the early signs, and what actually helps (kind, no diagnosing, 9-8-8 when relevant) | made Dec 7, scheduled (Chatterbox voices; Kaggle queued) |
 | Dec 24 | staffkin-ep08-motivation | What actually motivates employees (Herzberg's hygiene factors, self-determination theory, the bonus myth) | to do |
 | Dec 31 | staffkin-ep09-communication | Why workplace messages go wrong, and how small teams fix it | to do |
 Backups: imposter syndrome at work; people-pleasing at work; quiet quitting.
