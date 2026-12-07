@@ -1,0 +1,1248 @@
+{
+ "brand": "staffkin",
+ "episode": 7,
+ "slug": "staffkin-ep07-work-stress",
+ "air_date": "2026-12-17",
+ "title": "Work Stress: Where It Comes From, the Early Signs, and What Actually Helps | Staffkin Podcast",
+ "card_title": "Work stress: the signs and what helps",
+ "thumb_title": "Too busy, or too little say?",
+ "guest": {
+  "name": "Ross",
+  "role": "Operations manager, grocery and seafood plants, 20 years",
+  "voice": "bm_daniel"
+ },
+ "hook": {
+  "pillars": "bold stat card 'Little say' + whoosh on the card's slide-in + slow zoom on stopwatch photo",
+  "formula": "Unexpected Truth"
+ },
+ "description": "Work stress: where it comes from, the early signs in a person and in a team, and what actually helps, kindly and without diagnosing anyone.\nThe research: Hans Selye at McGill (1936), the Yerkes-Dodson myth, Karasek's demand and control model, Siegrist's effort and reward, Statistics Canada's work stress surveys and a 2017 manager training trial.\nThe rules: Nova Scotia breaks and rest days, WCB Nova Scotia's gradual onset psychological injury coverage. In the news: Nova Scotia's November jobs numbers and wage growth.\nHosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.\nIf you or someone you know is in crisis in Canada, call or text 9-8-8.",
+ "tags": [
+  "work stress",
+  "workplace stress",
+  "signs of stress at work",
+  "job strain",
+  "demand control model",
+  "how to help a stressed employee",
+  "work stress canada",
+  "workplace mental health nova scotia",
+  "manager mental health training",
+  "stress management at work",
+  "small business management",
+  "workplace psychology"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "stopwatch",
+    "wall clock",
+    "stacked chairs",
+    "rain window"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Most people think work stress comes from having too much to do. That's only half of it. A researcher in nineteen seventy nine found the real trouble starts when you have too much to do, and too little say over how you do it.",
+     "card": {
+      "type": "stat",
+      "big": "Little say",
+      "label": "High demands plus low control: the pattern behind job strain",
+      "source": "Karasek, 1979"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And here's the part that surprised me. In Canada, the group that reported the most work stress wasn't the people at the bottom. It was managers. Among core aged workers, more than a third of people in management said their work stress was high or very high. The people we expect to spot stress in everyone else are often carrying the most of it.",
+     "card": {
+      "type": "stat",
+      "big": "37.3%",
+      "label": "of core-aged managers in Canada reported high or very high work stress",
+      "source": "Statistics Canada, 2023"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So today, work stress. Where it actually comes from, the early signs in a person and in a team, and what actually helps. Including a four hour training for managers that one study linked with less sick leave across a whole fire service."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "lighthouse",
+    "coffee mug",
+    "notebook",
+    "Halifax harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Staffkin Podcast, the show about workplace psychology for people who manage people. I'm Eric. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "Last week we talked about bullying. This week is about something almost everyone carries at some point. Stress at work. Not burnout, which we covered back in episode one, but the everyday pressure that comes before it.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "Where the word came from",
+       "Where work stress comes from",
+       "The early signs",
+       "What actually helps"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "My guest is Ross. Ross plays an operations manager who has run grocery and seafood plant teams here in Nova Scotia for twenty years. Not a real person, not a doctor, and not a lawyer. Every workplace story today is a made up example. Welcome, Ross."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Eric. One thing before we start. If you're listening because work is wearing you down right now, that isn't a weakness, and you're not the only one. Nobody here is going to diagnose anybody. We'll talk about what people notice, and where to get real help."
+    },
+    {
+     "who": "host",
+     "text": "And stay for the part on the early signs. There's one sign almost every manager reads the wrong way, and it's often one of the first to show up."
+    }
+   ]
+  },
+  {
+   "heading": "In the news: Nova Scotia's jobs and wages, December 2026",
+   "visuals": [
+    "Halifax skyline",
+    "shipping containers",
+    "construction crane",
+    "calculator",
+    "bridge at night"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "First, a quick look at the news, as of December twenty twenty six. On December fourth, Statistics Canada released its jobs numbers for November."
+    },
+    {
+     "who": "guest",
+     "text": "Nova Scotia's unemployment rate fell to five point nine percent in November, down from six point two in October. Across Canada it was six point four percent.",
+     "card": {
+      "type": "stat",
+      "big": "5.9%",
+      "label": "Nova Scotia unemployment rate, November 2026 (Canada: 6.4%)",
+      "source": "Statistics Canada, Dec 4, 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the province put out its own update on December first."
+    },
+    {
+     "who": "guest",
+     "text": "Right. The province says Nova Scotia's real economy grew three percent. And it says average weekly wages for payroll employees rose five point three percent from January to August, compared with the year before. That was the highest wage growth of any province.",
+     "card": {
+      "type": "stat",
+      "big": "+5.3%",
+      "label": "NS average weekly wages, Jan to Aug 2026, vs a year earlier",
+      "source": "Government of Nova Scotia, Dec 1, 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So why does a jobs report belong in an episode about stress?"
+    },
+    {
+     "who": "guest",
+     "text": "Because a tight job market changes who carries the load. When fewer people are looking for work, an empty shift can take longer to fill. And until it's filled, the people who stayed pick up the slack. That's my read as a manager, not something the reports say. But it's a fair question for December. Who on your team has been covering a gap?",
+     "card": {
+      "type": "point",
+      "text": "December question: who has been covering a gap?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Links to both releases are in the description. Now, before the signs and the fixes, a question. Where did the word stress even come from? Because the answer starts in Montreal."
+    }
+   ]
+  },
+  {
+   "heading": "What is work stress? Hans Selye and where the word came from",
+   "visuals": [
+    "Montreal skyline",
+    "laboratory glassware",
+    "microscope",
+    "old books",
+    "library shelves",
+    "test tubes"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay, Ross. Montreal."
+    },
+    {
+     "who": "guest",
+     "text": "In July, nineteen thirty six, a young researcher at McGill University named Hans Selye published a short letter in the journal Nature. He was an assistant professor of biochemistry there. The title was, A Syndrome Produced by Diverse Nocuous Agents.",
+     "card": {
+      "type": "history",
+      "year": "1936",
+      "text": "At McGill, Hans Selye publishes the letter that launches modern stress research"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Nocuous. That's not a word I use."
+    },
+    {
+     "who": "guest",
+     "text": "He didn't either. He'd written noxious, meaning harmful, and the editor changed it. His idea was that the body reacts in a similar way to very different kinds of strain. He called it the general adaptation syndrome, and it has three stages."
+    },
+    {
+     "who": "guest",
+     "text": "First, an alarm reaction, when the body mobilizes its defences. Second, a stage of resistance, when it adapts. And third, a stage of exhaustion, when it can't keep it up.",
+     "card": {
+      "type": "list",
+      "title": "Selye's three stages",
+      "items": [
+       "Alarm",
+       "Resistance",
+       "Exhaustion"
+      ],
+      "source": "Selye, 1936"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That third one sounds a lot like a December rush."
+    },
+    {
+     "who": "guest",
+     "text": "It does. And Selye himself kept going. One review of his work counts more than seventeen hundred articles and thirty nine books on stress. He moved to the University of Montreal in nineteen forty five and stayed until he retired in nineteen seventy seven. So the modern idea of stress has deep Canadian roots.",
+     "card": {
+      "type": "stat",
+      "big": "1,700+",
+      "label": "articles by Selye, plus 39 books on stress",
+      "source": "Review of Selye's work, PMC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what is work stress, in plain words?"
+    },
+    {
+     "who": "guest",
+     "text": "The Canadian Centre for Occupational Health and Safety, C C O H S, describes it as harmful physical and emotional responses that can happen when the demands of a job are more than the control a worker has over meeting them. And they make a point I like. Stress is the reaction, not the situation itself.",
+     "card": {
+      "type": "point",
+      "text": "Work stress: when job demands outrun the control you have over them"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the same busy shift can be fine for one person and too much for another."
+    },
+    {
+     "who": "guest",
+     "text": "Right. C C O H S also says some stress can be positive. The trouble starts when it goes past what a person can cope with."
+    },
+    {
+     "who": "host",
+     "text": "Most people think a little stress makes everyone sharper. But the evidence behind that idea is a lot shakier than it sounds."
+    },
+    {
+     "who": "guest",
+     "text": "Here's the part nobody tells you about that one. It usually traces back to something called the Yerkes Dodson law, from nineteen oh eight. And the original study wasn't about office workers. It was about mice. Japanese dancing mice.",
+     "card": {
+      "type": "history",
+      "year": "1908",
+      "text": "Yerkes and Dodson study dancing mice; it later becomes the stress curve"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Mice. Not office workers."
+    },
+    {
+     "who": "guest",
+     "text": "Mice. And the paper was cited only about ten times in the next fifty years, before people started calling it a law. Even now, the shape of that curve varies a lot from task to task, and nobody has firmly established why. So, a little pressure helps everyone, is a nice story. It isn't a rule you can run a team on.",
+     "card": {
+      "type": "point",
+      "text": "A little stress helps everyone? A shaky rule to run a team on"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. If demands and control are the key, let's get specific. Where does work stress actually come from? There's one finding in here that I think changes how a manager should see their own job."
+    }
+   ]
+  },
+  {
+   "heading": "Where work stress comes from: demand, control and reward",
+   "visuals": [
+    "filing cabinet",
+    "balance scale",
+    "empty warehouse aisle",
+    "staircase",
+    "traffic at night",
+    "conveyor rollers"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "The big one is a model from nineteen seventy nine. A researcher named Robert Karasek published it in a journal called Administrative Science Quarterly. He looked at two things. Job demands, meaning how much pressure the work puts on you. And decision latitude, meaning how much say you have over how you do it.",
+     "card": {
+      "type": "history",
+      "year": "1979",
+      "text": "Karasek's demand and control model: pressure plus little say means strain"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And what did he find?"
+    },
+    {
+     "who": "guest",
+     "text": "Mental strain was most linked with the combination. High demands and low decision latitude. He called that job strain. But here's the twist. Jobs with high demands and plenty of say could be what he called active jobs, the kind where people learn and grow.",
+     "card": {
+      "type": "compare",
+      "left_title": "High demand, little say",
+      "left": "Job strain",
+      "right_title": "High demand, real say",
+      "right": "An active job"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So busy isn't the problem. Busy with no control is."
+    },
+    {
+     "who": "guest",
+     "text": "That's the heart of it. And it means you may be able to lower strain without lowering what the job produces. You give people more say over how the work gets done."
+    },
+    {
+     "who": "host",
+     "text": "Does this show up in health, or just in mood?"
+    },
+    {
+     "who": "guest",
+     "text": "A follow up study of Swedish men, published in nineteen eighty one by Karasek and colleagues, found that a hectic, demanding job and low control over the work were both linked with heart and blood vessel disease. Those links held after they accounted for age, education, smoking and weight.",
+     "card": {
+      "type": "point",
+      "text": "Swedish men, 1981: demanding jobs and low control linked to heart disease"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Then in nineteen ninety six, a researcher named Johannes Siegrist added another angle. Effort and reward. When people put in high effort and get low reward back, like few chances to move up, or a job that never feels secure, that imbalance predicted new heart problems in a study of blue collar men.",
+     "card": {
+      "type": "point",
+      "text": "High effort, low reward: the other side of work stress"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So it's not only pressure. It's whether the work gives something back."
+    },
+    {
+     "who": "guest",
+     "text": "Right. And in his model, reward isn't only pay. It includes things like a chance to move up, and knowing your job is secure."
+    },
+    {
+     "who": "host",
+     "text": "What does it look like in Canada?"
+    },
+    {
+     "who": "guest",
+     "text": "Statistics Canada asked workers in twenty twenty three. The most common cause of work stress was a heavy workload, named by twenty three point seven percent. Next was balancing work and personal life, at fifteen point seven percent.",
+     "card": {
+      "type": "list",
+      "title": "Top causes of work stress",
+      "items": [
+       "Heavy workload: 23.7%",
+       "Work-life balance: 15.7%"
+      ],
+      "source": "Statistics Canada, 2023"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "In health care and social assistance, more than one in four reported high or very high stress. And health care workers named emotional load almost twice as often as workers overall."
+    },
+    {
+     "who": "host",
+     "text": "Now, the managers number from the top."
+    },
+    {
+     "who": "guest",
+     "text": "Right. Among core aged workers, that's twenty five to fifty four, thirty seven point three percent of people in management reported high or very high stress. That was higher than the other job groups in the report."
+    },
+    {
+     "who": "host",
+     "text": "Why managers?"
+    },
+    {
+     "who": "guest",
+     "text": "A newer survey gives a clue. In Statistics Canada's survey on working conditions, released in January, about half of managers said they frequently work to tight deadlines. And about a third did unpaid work in their free time several times a month. For all workers, that was seventeen percent.",
+     "card": {
+      "type": "stat",
+      "big": "34.6%",
+      "label": "of managers did unpaid work in their free time several times a month",
+      "source": "Statistics Canada, 2024-2025 survey"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the person who's supposed to notice everyone's stress is often the most stretched."
+    },
+    {
+     "who": "guest",
+     "text": "That's the finding that changed how I see the job. If you're the one running on empty, it's harder to notice anyone else. So part of looking after a team is looking after the person running it."
+    },
+    {
+     "who": "host",
+     "text": "Anything else in that survey?"
+    },
+    {
+     "who": "guest",
+     "text": "Two things. About one in six workers frequently deal with angry or dissatisfied clients, patients or students. In health occupations, it's more than a third. And seventy three point six percent of employees said their manager is usually supportive. In health care and social assistance, it was sixty six point two.",
+     "card": {
+      "type": "stat",
+      "big": "73.6%",
+      "label": "of Canadian employees say their manager is usually supportive",
+      "source": "Statistics Canada, 2024-2025 survey"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the World Health Organization has its own list?"
+    },
+    {
+     "who": "guest",
+     "text": "It does. The W H O's list of risks to mental health at work includes heavy workloads and understaffing, long or inflexible hours, little control over the job, unclear roles, job insecurity, and poor support from colleagues or supervisors. Plus harassment and bullying, which we covered last week.",
+     "card": {
+      "type": "list",
+      "title": "WHO: risks at work",
+      "items": [
+       "Heavy workload, understaffing",
+       "Little control over the job",
+       "Unclear roles",
+       "Job insecurity"
+      ],
+      "source": "WHO"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. That's where it comes from. Next, how you'd actually spot it, starting with that sign managers read the wrong way. But first, a quick word."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "notebook",
+    "desk lamp",
+    "pen and paper",
+    "laptop"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick word from the show. Staffkin is the people tool behind this podcast. It helps small teams keep simple notes on check ins, workloads and follow ups, so a manager can see who's been covering extra shifts in one place, instead of trying to remember it all."
+    },
+    {
+     "who": "host",
+     "text": "There's a free way to try it, linked in the description. Okay, the signs."
+    }
+   ]
+  },
+  {
+   "heading": "The early signs of work stress, in a person and in a team",
+   "visuals": [
+    "thermometer",
+    "alarm clock",
+    "barometer",
+    "cracked glass",
+    "coffee cups",
+    "empty break room"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So, Ross. What are the early signs of stress at work?"
+    },
+    {
+     "who": "guest",
+     "text": "First, the ground rule. A manager doesn't diagnose. You're not deciding what's wrong with someone. You're noticing a change in how they are at work. That's it.",
+     "card": {
+      "type": "point",
+      "text": "Notice a change. Don't diagnose."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "C C O H S groups the signs in three. Physical ones, like headaches, muscle tension, tiredness or trouble sleeping. Mental and emotional ones, like forgetfulness, anxiety, irritability, anger and trouble focusing. And behavioural ones, like pulling away from people, and errors in judgment.",
+     "card": {
+      "type": "list",
+      "title": "Signs of stress",
+      "items": [
+       "Headaches, tension, poor sleep",
+       "Forgetful, irritable, unfocused",
+       "Pulling away from people",
+       "Errors in judgment"
+      ],
+      "source": "CCOHS"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the one managers read the wrong way?"
+    },
+    {
+     "who": "guest",
+     "text": "Irritability. Someone who's normally easygoing starts snapping at coworkers, or at you. A lot of managers read that as an attitude problem, and they answer it with discipline. But irritability is right there on the list of stress signs. So before you write someone up for their tone, it's worth asking what changed.",
+     "card": {
+      "type": "point",
+      "text": "Snappy isn't always attitude. Ask what changed."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's a hard habit to break."
+    },
+    {
+     "who": "guest",
+     "text": "It is. I'm not saying you ignore how people treat each other. You still deal with it. But you deal with it after you've asked a real question."
+    },
+    {
+     "who": "host",
+     "text": "What about signs in someone's work?"
+    },
+    {
+     "who": "guest",
+     "text": "The U K's Health and Safety Executive lists a few changes in a worker. Taking more time off. Arriving later. Seeming more twitchy or nervous. And the word that matters there is change. Someone who's always been quiet isn't a warning sign. Someone who used to chat and suddenly stopped might be."
+    },
+    {
+     "who": "host",
+     "text": "And in a whole team?"
+    },
+    {
+     "who": "guest",
+     "text": "The same source has a list I'd tape inside every manager's door. More arguments. Higher turnover. More reports of stress. More sick days. Performance slipping. And more complaints and grievances.",
+     "card": {
+      "type": "list",
+      "title": "Team stress signs",
+      "items": [
+       "More arguments",
+       "More sick days",
+       "People leaving",
+       "More complaints"
+      ],
+      "source": "UK Health and Safety Executive"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Those sound like separate problems."
+    },
+    {
+     "who": "guest",
+     "text": "That's the trap. You see turnover and think hiring. You see complaints and think one bad apple. You see sick days and think attendance policy. Sometimes they're all the same problem, showing up in different places."
+    },
+    {
+     "who": "host",
+     "text": "Is there a Canadian number on time off for stress?"
+    },
+    {
+     "who": "guest",
+     "text": "In that twenty twenty three Statistics Canada release, seven point five percent of employed people had taken time off work for stress or mental health reasons in the past year.",
+     "card": {
+      "type": "stat",
+      "big": "7.5%",
+      "label": "of employed Canadians took time off for stress or mental health in a year",
+      "source": "Statistics Canada, 2023"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And over the long term?"
+    },
+    {
+     "who": "guest",
+     "text": "C C O H S says long term stress is linked with things like anxiety, insomnia, high blood pressure, heart disease and depression. Which is exactly why this isn't a manager's job to sort out alone. If someone is struggling, the right people are their doctor or a mental health professional."
+    },
+    {
+     "who": "host",
+     "text": "If you're struggling to tell whether someone on your team is just having a bad week, or something more, here's the simple test."
+    },
+    {
+     "who": "guest",
+     "text": "Compare them to themselves, not to everyone else. Is this a change from how they usually are? How long has it lasted? And is it showing up in more than one way, like sleep, mood and mistakes all at once? A bad week passes. A pattern doesn't. If you see a pattern, it's time for a quiet conversation. Not a diagnosis, and not a lecture. Just a conversation, where you say what you've noticed and then you listen.",
+     "card": {
+      "type": "list",
+      "title": "The simple test",
+      "items": [
+       "A change from their usual?",
+       "Lasting more than a week?",
+       "Showing up in several ways?"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "We'll get to exactly how that conversation goes. But first, the fixes. Because the fix most workplaces reach for first isn't the one the guidance puts first."
+    }
+   ]
+  },
+  {
+   "heading": "What actually helps with work stress: fix the job first",
+   "visuals": [
+    "binder",
+    "open window",
+    "fern leaf",
+    "kettle",
+    "harbour sunrise",
+    "park bench"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So, Ross. What's the fix most workplaces reach for first?"
+    },
+    {
+     "who": "guest",
+     "text": "A stress workshop. A wellness poster. A breathing app. Those can help people cope. But C C O H S says employers should deal with the root causes, rather than relying only on stress management training. Individual coping alone isn't enough.",
+     "card": {
+      "type": "point",
+      "text": "Fix the job first. Coping tips come second."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what does fixing the job look like?"
+    },
+    {
+     "who": "guest",
+     "text": "C C O H S spells it out. Balanced workloads and reasonable deadlines. Varied tasks and chances to learn. Some say in decisions. Clear expectations, training and support. Treating people fairly, and recognizing their work.",
+     "card": {
+      "type": "list",
+      "title": "Fix the job",
+      "items": [
+       "Balanced workloads, real deadlines",
+       "Some say in decisions",
+       "Clear expectations",
+       "Fairness and recognition"
+      ],
+      "source": "CCOHS"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's Karasek and Siegrist again. Demand, control, reward."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. And the cheapest one is control. You might not be able to hire two more people in December. But you can ask the team how they'd split the work. You can let people swap shifts without three approvals. You can say, here's what has to be done by Friday, you pick the order."
+    },
+    {
+     "who": "host",
+     "text": "What does the World Health Organization recommend?"
+    },
+    {
+     "who": "guest",
+     "text": "W H O guidance has four kinds of help. Changes to the work itself, like assessing risks and offering flexible arrangements. Training for managers. Training for workers on mental health. And help for individuals, like stress management skills and physical activity.",
+     "card": {
+      "type": "list",
+      "title": "WHO: what helps",
+      "items": [
+       "Change the work itself",
+       "Train managers",
+       "Train workers",
+       "Support individuals"
+      ],
+      "source": "WHO"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And in twenty twenty two, the W H O and the International Labour Organization said that, for the first time, the W H O was recommending manager training. The goal is to help managers spot and respond to people in distress, listen better, and understand how job stress affects mental health."
+    },
+    {
+     "who": "host",
+     "text": "Most people think stress training is for the stressed employee. So what happens when you train the manager instead?"
+    },
+    {
+     "who": "guest",
+     "text": "That's what researchers at the University of New South Wales tested, at Fire and Rescue New South Wales in Australia. Eighty eight managers, overseeing about four thousand staff. Some managers got a four hour mental health training. Some didn't.",
+     "card": {
+      "type": "stat",
+      "big": "4 hours",
+      "label": "of mental health training for managers in a 2017 randomized trial",
+      "source": "UNSW, The Lancet Psychiatry"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Over the next six months, staff whose managers had the training took eighteen percent less work related sick leave. In the group without the training, work related absence went up ten percent.",
+     "card": {
+      "type": "compare",
+      "left_title": "Managers trained",
+      "left": "18% less work-related sick leave",
+      "right_title": "Not trained",
+      "right": "Work-related absence up 10%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "From four hours."
+    },
+    {
+     "who": "guest",
+     "text": "From four hours. It's one study, in one workplace, so I wouldn't promise anyone the same numbers. But it shows where the lever is. It's the person who sets the schedule and answers the questions."
+    },
+    {
+     "who": "host",
+     "text": "Now the rules side, because some of this isn't optional in Nova Scotia."
+    },
+    {
+     "who": "guest",
+     "text": "This is general information, as of December twenty twenty six. Under Nova Scotia's labour standards, employees are entitled to an unbroken half hour break, so nobody works more than five hours in a row without one. And employers must give at least twenty four hours in a row of rest in every seven days, with limited exceptions for emergencies.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "A 30-minute break so no one works over 5 hours straight; 24 hours' rest every 7 days",
+      "source": "NS Labour Standards",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Breaks sound basic."
+    },
+    {
+     "who": "guest",
+     "text": "They are. They're also the first thing to go in a rush. If your December plan only works because people skip their breaks, it isn't really a plan."
+    },
+    {
+     "who": "guest",
+     "text": "Second, workers' compensation. Since September first, twenty twenty four, W C B Nova Scotia has covered gradual onset psychological injury. That means injury from significant work stressors over time, like bullying or harassment. Nova Scotia was the first Atlantic province to cover it.",
+     "card": {
+      "type": "history",
+      "year": "2024",
+      "text": "WCB Nova Scotia starts covering gradual onset psychological injury"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And in an October opinion piece, the province's labour minister and the head of W C B Nova Scotia wrote that since September first, twenty twenty five, employers must take reasonable precautions to protect workers from psychological injury. They also said W C B recorded one hundred and seventy four psychological injury claims in twenty twenty five.",
+     "card": {
+      "type": "stat",
+      "big": "174",
+      "label": "psychological injury claims recorded by WCB Nova Scotia in 2025",
+      "source": "WCB Nova Scotia, Oct 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And nationally?"
+    },
+    {
+     "who": "guest",
+     "text": "There's the voluntary national standard for psychological health and safety, which we talked about in episode four. The Mental Health Commission of Canada says a revised second edition is now available. Rules vary by province and by type of workplace, so check what applies to yours."
+    },
+    {
+     "who": "host",
+     "text": "This isn't legal advice. Next, the conversation. Because noticing is the easy part compared with what you say next."
+    }
+   ]
+  },
+  {
+   "heading": "How to talk to someone who seems stressed, and how to recover yourself",
+   "visuals": [
+    "two coffee mugs",
+    "forest path",
+    "teapot",
+    "walking trail",
+    "lake in autumn",
+    "wooden dock"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Ross, you've noticed a change. What do you actually say?"
+    },
+    {
+     "who": "guest",
+     "text": "Pick a quiet moment, not right after a blow up. Then describe what you've seen, not what you think it means. Something like, you've seemed really stretched the last couple of weeks, and I wanted to check in. How are things going?",
+     "card": {
+      "type": "list",
+      "title": "The check in",
+      "items": [
+       "A quiet moment",
+       "Say what you saw",
+       "Ask, then listen",
+       "Ask what would help"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And then?"
+    },
+    {
+     "who": "guest",
+     "text": "Then stop talking. Let them answer, even if the answer is, I'm fine. C C O H S makes a point here. People who are struggling may not realize their employer has noticed. Just knowing you noticed can matter."
+    },
+    {
+     "who": "host",
+     "text": "What if they open up?"
+    },
+    {
+     "who": "guest",
+     "text": "Ask what would help at work. That's your part. Maybe it's a clearer list of priorities, a different shift, or one task taken off their plate. C C O H S suggests building a plan together, with clearer expectations, more support, and realistic deadlines you check on."
+    },
+    {
+     "who": "host",
+     "text": "What do you not say?"
+    },
+    {
+     "who": "guest",
+     "text": "Don't guess at a diagnosis. Don't tell them they seem depressed, or that they must have anxiety. Don't tell them everyone's stressed and to push through. And don't promise things you can't deliver.",
+     "card": {
+      "type": "point",
+      "text": "Describe the change. Don't name a condition."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And where do you point them?"
+    },
+    {
+     "who": "guest",
+     "text": "If you have an employee assistance program, an E A P, mention it. It usually offers confidential short term counselling. Their family doctor. Someone they trust. And in Nova Scotia, the Provincial Mental Health and Addictions Crisis Line is open twenty four hours a day, seven days a week, at one eight eight eight, four two nine, eight one six seven."
+    },
+    {
+     "who": "guest",
+     "text": "And if things ever feel like too much, anywhere in Canada you can call or text nine eight eight, any time of day or night.",
+     "card": {
+      "type": "point",
+      "text": "In Canada, call or text 9-8-8, any time"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Managers, you're often the most stretched person on the team. So here's something you can use in the next ten minutes."
+    },
+    {
+     "who": "guest",
+     "text": "Take ten minutes at the start of your next workday and decide what actually matters today. C C O H S suggests exactly that, ten minutes each morning to set priorities. Then, for one or two weeks, jot down when stress hits. Where you were, who was involved, how you reacted. Look back, and patterns can show up. The long commute. The same meeting every Tuesday. The interruptions that never let you finish a thought. Once you can see the pattern, you can start changing it.",
+     "card": {
+      "type": "list",
+      "title": "The ten minute start",
+      "items": [
+       "10 minutes to set priorities",
+       "Note when stress hits",
+       "Look back for patterns"
+      ],
+      "source": "CCOHS"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And after work?"
+    },
+    {
+     "who": "guest",
+     "text": "There's research on that too. In twenty oh seven, Sabine Sonnentag and Charlotte Fritz described four recovery experiences. Detachment, meaning actually switching off from work. Relaxation. Mastery, meaning learning something or taking on a challenge outside work. And control over your own free time.",
+     "card": {
+      "type": "list",
+      "title": "Four ways to recover",
+      "items": [
+       "Switch off from work",
+       "Relax",
+       "Learn something new",
+       "Own your free time"
+      ],
+      "source": "Sonnentag and Fritz, 2007"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Mastery is the surprising one."
+    },
+    {
+     "who": "guest",
+     "text": "It is. Rest isn't only the couch. Sometimes it's a fiddle lesson, or fixing up an old boat. Something where you get better at a thing that isn't your job."
+    },
+    {
+     "who": "host",
+     "text": "Okay. Let's test all of this on some situations. And the fourth one is the one I think managers will recognize in themselves."
+    }
+   ]
+  },
+  {
+   "heading": "Five work stress situations, and what a manager does",
+   "visuals": [
+    "grocery shelves",
+    "deli counter display",
+    "fishing boats",
+    "lobster traps stack",
+    "empty corridor",
+    "snowy parking lot"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Ross, made up situations. First one."
+    },
+    {
+     "who": "guest",
+     "text": "A grocery store in December. The deli lead, who's been there nine years, starts snapping at the new hires. Twice this week she's left without saying goodbye. Her manager's first thought is a talk about attitude."
+    },
+    {
+     "who": "host",
+     "text": "The sign we said gets misread."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. So before the attitude talk, look at the job. She's been covering two open shifts since November, and she's training three new people while running the counter. That's high demand and low control, right there. Start with a check in. Then fix the schedule, and take the training off her plate for two weeks. Deal with how she spoke to people too, but after.",
+     "card": {
+      "type": "point",
+      "text": "Look at the job before the attitude"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Second."
+    },
+    {
+     "who": "guest",
+     "text": "A personal care worker in a long term care home. Calm, kind, great with families. Lately she's calling in sick more, and she seems far away on shift. She mentions one resident's family that has been angry with her at every visit."
+    },
+    {
+     "who": "host",
+     "text": "Emotional load."
+    },
+    {
+     "who": "guest",
+     "text": "Right. Health care workers name it almost twice as often as workers overall. You can't make the family pleasant. But you can back her up. Join her for those visits, or take those conversations yourself for a while. And mention the E A P privately, without making it sound like a punishment.",
+     "card": {
+      "type": "point",
+      "text": "You can't remove every stressor. You can share the load."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Third."
+    },
+    {
+     "who": "guest",
+     "text": "A seafood plant at peak season. Long days, ten hour shifts. The line has started making small mistakes. Nobody complains, because everyone needs the hours."
+    },
+    {
+     "who": "host",
+     "text": "Nobody complaining isn't the same as fine."
+    },
+    {
+     "who": "guest",
+     "text": "It isn't. Small mistakes and slipping performance are team signs. So check that breaks are really happening, not just on paper. Rotate the hardest stations. And ask the crew how they'd change the shift pattern. Remember Karasek. Same demand, more say, and the strain can come down.",
+     "card": {
+      "type": "point",
+      "text": "Rotate the hardest jobs. Ask the crew."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the fourth. The one managers will recognize in themselves."
+    },
+    {
+     "who": "guest",
+     "text": "The manager. He's doing unpaid work every evening, answering messages at eleven at night. He's short with his own family and tells himself it's just December. Nobody checks on him, because he's the one who checks on everyone."
+    },
+    {
+     "who": "host",
+     "text": "That's the thirty seven percent."
+    },
+    {
+     "who": "guest",
+     "text": "It is. So the advice is the same. Notice the change in yourself. Take ten minutes each morning. Pick a time the phone goes down. Talk to someone above you about the load, or to your own doctor. And if it ever feels like too much, call or text nine eight eight.",
+     "card": {
+      "type": "point",
+      "text": "Managers need the check in too"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Is there a fifth? There always seems to be a fifth."
+    },
+    {
+     "who": "guest",
+     "text": "A quick one. A new hire in the office who keeps asking the same questions, and stays late every night. Nobody ever told her what a good week looks like. She has three people giving her tasks, and each one thinks theirs comes first."
+    },
+    {
+     "who": "host",
+     "text": "That's not a workload problem. That's a clarity problem."
+    },
+    {
+     "who": "guest",
+     "text": "Right. Unclear roles are on the W H O's list of risks, and C C O H S lists unclear expectations as a cause of stress. So sit down with her and the three people giving her work. Agree on one list, in one order, with one person who decides when things clash. That costs you half an hour.",
+     "card": {
+      "type": "point",
+      "text": "Unclear roles are a stressor. One list, one order."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So in all five, what's the common thread?"
+    },
+    {
+     "who": "guest",
+     "text": "Notice a change. Ask, don't diagnose. Then fix the part of the job you control. The situations change. That order doesn't."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five things to remember about work stress",
+   "visuals": [
+    "notebook",
+    "sunrise",
+    "fern leaf",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's recap. Ross, five things."
+    },
+    {
+     "who": "guest",
+     "text": "One. Work stress is the reaction when job demands outrun the control you have over them, and the modern idea of stress took off from a lab at McGill in nineteen thirty six. Two. The pattern to watch is high demand, low control and low reward, not just busy.",
+     "card": {
+      "type": "list",
+      "title": "Remember",
+      "items": [
+       "Demands outrun control",
+       "High demand, little say",
+       "Look for change",
+       "Fix the job first"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Three. Look for change. In a person, irritability, poor sleep, more mistakes. In a team, arguments, sick days, turnover and complaints. And don't diagnose."
+    },
+    {
+     "who": "guest",
+     "text": "Four. Fix the job first. Workload, deadlines, real say, and recognition. Breaks and rest days are the law in Nova Scotia. Five. Managers are often the most stretched, and training them is where the W H O and at least one big trial point."
+    },
+    {
+     "who": "host",
+     "text": "And if you're the one who's stressed right now?"
+    },
+    {
+     "who": "guest",
+     "text": "Take it seriously, and be kind to yourself about it. Talk to someone you trust, or your doctor. Use your E A P if you have one. And in Canada, you can call or text nine eight eight, any time."
+    },
+    {
+     "who": "host",
+     "text": "Thanks, Ross."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks for having me, Eric."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "ocean horizon",
+    "sunset",
+    "city lights night",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's the show for this week. Every study, survey and rule we mentioned is linked in the description."
+    },
+    {
+     "who": "host",
+     "text": "Next week, what actually motivates employees. Herzberg, self determination theory, and the bonus myth. If this episode helped, share it with someone who manages people. You can try it free at staffkin dot com. And take care of yourselves this December."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Statistics Canada, The Daily (June 19, 2023): Work-related stress most often caused by heavy workloads and work-life balance",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/230619/dq230619c-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Jan 16, 2026): Canadian Survey on Working Conditions, 2024-2025",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260116/dq260116b-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Dec 4, 2026): Labour Force Survey, November 2026",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+  },
+  {
+   "label": "Government of Nova Scotia (Dec 1, 2026): Province's economy showing strong growth",
+   "url": "https://news.novascotia.ca/en/2026/12/01/provinces-economy-showing-strong-growth"
+  },
+  {
+   "label": "Nova Scotia Finance and Treasury Board, Daily Stats (Nov 6, 2026): Labour market trends, October 2026",
+   "url": "https://novascotia.ca/finance/statistics/news.asp?id=22481"
+  },
+  {
+   "label": "Stress: Eight Decades after Its Definition by Hans Selye (review, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9954077/"
+  },
+  {
+   "label": "Yerkes-Dodson law (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law"
+  },
+  {
+   "label": "CCOHS: Workplace stress, general",
+   "url": "https://www.ccohs.ca/oshanswers/psychosocial/stress.html"
+  },
+  {
+   "label": "CCOHS: Mental health, dealing with stress in the workplace",
+   "url": "https://www.ccohs.ca/oshanswers/psychosocial/mh/stress_workplace.html"
+  },
+  {
+   "label": "CCOHS: Mental health, psychosocial risk factors in the workplace",
+   "url": "https://www.ccohs.ca/oshanswers/psychosocial/mh/mentalhealth_risk.html"
+  },
+  {
+   "label": "Mind Tools: The demand-control model of job stress (Karasek, 1979, Administrative Science Quarterly)",
+   "url": "https://prime.mindtools.com/pages/article/demand-control-model-stress.htm"
+  },
+  {
+   "label": "Summary: Karasek (1979), Job demands, job decision latitude, and mental strain: implications for job redesign",
+   "url": "https://xodn348.github.io/llm-wiki/paper/10_2307_2392498/"
+  },
+  {
+   "label": "Karasek et al. (1981), Job decision latitude, job demands, and cardiovascular disease: a prospective study of Swedish men, American Journal of Public Health 71(7)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1619770"
+  },
+  {
+   "label": "Siegrist (1996), Adverse health effects of high-effort/low-reward conditions, Journal of Occupational Health Psychology 1(1)",
+   "url": "https://www.labourline.org/KENTIKA-19109194124919273769-8-Adverse-health-effects-of-high.htm"
+  },
+  {
+   "label": "WHO fact sheet: Mental health at work",
+   "url": "https://who.int/news-room/fact-sheets/detail/mental-health-at-work"
+  },
+  {
+   "label": "WHO and ILO (Sept 28, 2022): Call for new measures to tackle mental health issues at work",
+   "url": "https://www.who.int/news/item/28-09-2022-who-and-ilo-call-for-new-measures-to-tackle-mental-health-issues-at-work"
+  },
+  {
+   "label": "WHO (2022): Guidelines on mental health at work",
+   "url": "https://www.who.int/publications/i/item/9789240053052"
+  },
+  {
+   "label": "UNSW Newsroom (Oct 12, 2017): Training managers can improve workers' mental health (Fire and Rescue NSW trial, The Lancet Psychiatry)",
+   "url": "https://www.unsw.edu.au/newsroom/news/2017/10/training-managers-can-improve-workers--mental-health"
+  },
+  {
+   "label": "UK Health and Safety Executive: Signs of stress",
+   "url": "https://www.hse.gov.uk/STRESS/signs.htm"
+  },
+  {
+   "label": "Sonnentag and Fritz (2007), The Recovery Experience Questionnaire, Journal of Occupational Health Psychology 12(3)",
+   "url": "https://kops.uni-konstanz.de/entities/publication/901f4299-e3f5-46af-99cb-a27bdd4bca71"
+  },
+  {
+   "label": "Government of Nova Scotia, Labour Standards: Breaks, period of rest",
+   "url": "https://novascotia.ca/lwd/employmentrights/hours.asp"
+  },
+  {
+   "label": "WCB Nova Scotia (Sept 2024): Gradual onset psychological injury coverage takes effect",
+   "url": "https://www.wcb.ns.ca/news/2024/gradual-onset-psychological-injury-coverage-improved-funeral-benefits-take-effect"
+  },
+  {
+   "label": "WCB Nova Scotia (Oct 9, 2026): Op-ed, Not all injuries are visible",
+   "url": "https://www.wcb.ns.ca/news/2026/op-ed-not-all-injuries-are-visible"
+  },
+  {
+   "label": "Mental Health Commission of Canada: National Standard for Psychological Health and Safety in the Workplace",
+   "url": "https://mentalhealthcommission.ca/workplace-standard/"
+  },
+  {
+   "label": "Nova Scotia Health: Provincial Mental Health and Addictions Crisis Line",
+   "url": "https://mha.nshealth.ca/en/services/provincial-mental-health-and-addictions-crisis-line"
+  },
+  {
+   "label": "Government of Canada: Mental health support, get help (9-8-8 Suicide Crisis Helpline)",
+   "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Too busy isn't the real work stress",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    1
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "Too much to do plus too little say: that's the pattern researchers call job strain.\n#workstress #management #workplace"
+  },
+  {
+   "title": "A little stress makes you sharper? Not so fast",
+   "from": [
+    3,
+    11
+   ],
+   "to": [
+    3,
+    14
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "The famous stress curve started with a 1908 study of dancing mice.\n#workstress #psychology #manager"
+  },
+  {
+   "title": "Stressed, or just a bad week?",
+   "from": [
+    6,
+    17
+   ],
+   "to": [
+    6,
+    18
+   ],
+   "hook": "You vs Problem",
+   "caption": "Compare people to themselves, not to everyone else. Then talk, don't diagnose.\n#workstress #manager #mentalhealthatwork"
+  },
+  {
+   "title": "Train the manager, not just the stressed worker",
+   "from": [
+    7,
+    9
+   ],
+   "to": [
+    7,
+    13
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "One 2017 trial gave managers four hours of mental health training. One study, but it shows where the lever is.\n#workstress #leadership #management"
+  },
+  {
+   "title": "Managers: try this in the next 10 minutes",
+   "from": [
+    8,
+    11
+   ],
+   "to": [
+    8,
+    12
+   ],
+   "hook": "Fast Reward",
+   "caption": "Ten minutes to set priorities, then two weeks of noting when stress hits.\n#workstress #managertips #smallbusiness"
+  }
+ ]
+}
