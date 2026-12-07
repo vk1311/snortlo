@@ -1,0 +1,185 @@
+{
+ "channel": "Snortlo",
+ "series": "Lo Explains #18",
+ "format": "concept",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "theme": "geography",
+ "hook": {
+  "pillars": "headline text NOT EVEN|CLOSE + whoosh + slow zoom",
+  "formula": "Unexpected Truth"
+ },
+ "sources": [
+  "https://www.snopes.com/fact-check/canada-lakes/",
+  "https://thecanadianencyclopedia.ca/en/article/lakes-in-canada-plain-language-summary"
+ ],
+ "pack_sounds": [
+  "MyInstants 'anime wow' -> pk_animewow"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR CANADIAN FRIEND",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "NOT EVEN|CLOSE",
+    "bg1": "#E6F4FF",
+    "bg2": "#1F6FB2"
+   },
+   "text": "Most people think Canada has more lakes than the rest of the world combined. Nope. The truth is weirder.",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "That line goes viral every year. Fact checkers looked it up. It's false.",
+   "sfx": "buzzer"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "863,550",
+    "bg1": "#E8F7EE",
+    "bg2": "#2E8B57"
+   },
+   "text": "A science database called HydroLAKES counts eight hundred sixty three thousand Canadian lakes bigger than about twenty four acres.",
+   "sfx": "ding"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "WORLD|3X MORE",
+    "bg1": "#FFF4D6",
+    "bg2": "#8B5A2B"
+   },
+   "text": "The rest of the world has at least three times that. But Canada still has more lakes than any other single country.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "2 MILLION",
+    "bg1": "#E6F4FF",
+    "bg2": "#1F6FB2"
+   },
+   "text": "Count the little ones and The Canadian Encyclopedia says Canada has about two million lakes. So why here?",
+   "sfx": "hmm"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "ICE|AGE",
+    "bg1": "#EEF6FF",
+    "bg2": "#4A90D9"
+   },
+   "text": "Blame the ice age. Giant glaciers sat on top of Canada and dragged across the rock like a bulldozer.",
+   "sfx": "thunder",
+   "meme": "shake"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "act": "talk"
+    }
+   ],
+   "speaker": "me",
+   "text": "They scraped out holes and dumped piles of rock. When the ice melted, every hole filled with water.",
+   "sfx": "splash"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "WAIT,|WHAT?",
+    "bg1": "#FFE8E8",
+    "bg2": "#E0453A"
+   },
+   "text": "And here's the wild part. All that fresh water could cover the entire country more than two metres deep.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.3
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   },
+   "text": "Two metres. That's over my head. Like, way over.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "METEOR|LAKE",
+    "bg1": "#F3E8FF",
+    "bg2": "#7A4BC2"
+   },
+   "text": "Bonus. One lake in Quebec, Manicouagan, fills a crater from a meteorite that hit about two hundred million years ago.",
+   "sfx": "pk_animewow"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": 1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "So no, not more than the whole world. Just the most of any country. Still a flex.",
+   "sfx": "phonk"
+  }
+ ]
+}

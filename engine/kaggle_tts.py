@@ -82,7 +82,8 @@ def run(cfg, out_dir):
     open(os.path.join(work, "run.py"), "w").write(script)
     json.dump({"id": f"{USER}/{SLUG}", "title": SLUG, "code_file": "run.py", "language": "python",
                "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
-               "machine_shape": "NvidiaTeslaT4",
+               # Dec 7, 2026: T4 sat QUEUED 4 nights running; KAGGLE_MACHINE_SHAPE lets a run try another GPU (e.g. NvidiaTeslaP100)
+               "machine_shape": os.environ.get("KAGGLE_MACHINE_SHAPE", "NvidiaTeslaT4"),
                "dataset_sources": [], "competition_sources": [], "kernel_sources": []},
               open(os.path.join(work, "kernel-metadata.json"), "w"))
     if cfg.get("mode") == "collect":  # re-attach to a kernel that is already running (Nov 20: the voices process was killed mid-run)

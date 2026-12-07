@@ -1,0 +1,371 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "work",
+ "hook": {
+  "pillars": "headline text I DIDN'T|ENTER + recordscratch + slow zoom",
+  "formula": "pov (Unexpected Truth-style: winning a contest you never entered)"
+ },
+ "pack_sounds": [
+  "MyInstants 'shocked' -> pk_shocked"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR COWORKER",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "I DIDN'T|ENTER",
+    "bg1": "#FFF1E6",
+    "bg2": "#C8102E"
+   },
+   "text": "POV: you just won the office ugly sweater contest, and you were not even entering.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "UGLY SWEATER|FRIDAY",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 300,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "Linda from H R announced ugly sweater day for Friday. I nodded. I forgot instantly.",
+   "sfx": "pop"
+  },
+  {
+   "set": "bedroom",
+   "state": {
+    "clock": "7:40"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "So Friday I wore my nice sweater. The good one. The one my mom knitted me herself.",
+   "sfx": "sparkle"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "JINGLE|JINGLE",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 220,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 860,
+     "facing": -1,
+     "pose": "laugh",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "laugh"
+    }
+   ],
+   "text": "I walk in. Reindeer. Blinking lights. Dave's sweater plays jingle bells every time he moves.",
+   "sfx": "ding"
+  },
+  {
+   "set": "desk",
+   "state": {
+    "desk": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "hold",
+     "hold": "cup",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "I'm the only normal person in the building. And people keep taking pictures of me. Why are they taking pictures?",
+   "sfx": "shutter"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 320,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "dot",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "bubble": {
+    "text": "BOLD.",
+    "x": 320,
+    "y": 430,
+    "tail": 30
+   },
+   "text": "Linda walks past, looks me up and down and says, bold. Very bold. I said, thanks?",
+   "sfx": "hmm"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "VOTES|3 PM",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 300,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "hold": "paper",
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "Three o'clock, results. Third place, Dave's singing sweater. Second place, the guy dressed as a full tree.",
+   "sfx": "drumroll"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "FIRST|PLACE",
+    "bg1": "#FFF6D6",
+    "bg2": "#D4A017"
+   },
+   "text": "And first place, by a landslide, unanimous...",
+   "sfx": "riser",
+   "slow": true
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "ME?!",
+    "bg1": "#FFE8E8",
+    "bg2": "#E0453A"
+   },
+   "text": "Me.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.4
+  },
+  {
+   "set": "desk",
+   "state": {
+    "desk": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.4,
+    "on": "me"
+   },
+   "text": "Forty one votes. Everybody. Even my boss voted for it. My boss, who signs my paycheque.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "CHAMPION|OF UGLY",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 300,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "The prize? A twenty five dollar gift card and my photo on the company page. Caption: our champion of ugly.",
+   "sfx": "pk_shocked"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "SO PROUD!!",
+     "I MADE THAT",
+     "KNITTING ANOTHER"
+    ]
+   },
+   "text": "Then my mom, who follows the company page, commented. So proud! I made that! Knitting him another one for Christmas!",
+   "sfx": "textbuzz"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "ANOTHER|ONE"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     },
+     "fx": {
+      "red": 0.6
+     }
+    }
+   ],
+   "text": "So now I have two. She thinks I won for style. Every coworker knows I won for the opposite.",
+   "sfx": "sadtrombone"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "DEFENDING|CHAMP",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "And honestly? Next year, I'm wearing both. I'm defending the title.",
+   "sfx": "phonk",
+   "meme": "slowzoom"
+  }
+ ]
+}
