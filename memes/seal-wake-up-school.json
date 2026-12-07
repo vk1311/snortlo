@@ -1,0 +1,80 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #110",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "sleep",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/school & math/939ea07.gif (first frame)",
+ "picked_format": "teacher_class",
+ "punch_sound": "metalpipe",
+ "hook": {
+  "pillars": "setup caption + whoosh + push-in, seal reveal + pack snore, metal pipe + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR MOM",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.2,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/seal-wake-up-school.png",
+    "crop": [
+     0,
+     0,
+     1,
+     0.16
+    ],
+    "align": "top",
+    "box_top": 420,
+    "zoom_speed": 0.01
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "",
+   "hold": 1.3,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/seal-wake-up-school.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 420,
+    "zoom_speed": 0.01
+   },
+   "sfx": "pk_dadsnore"
+  },
+  {
+   "text": "",
+   "hold": 4.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/seal-wake-up-school.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 420,
+    "zoom_speed": 0.01
+   },
+   "sfx": "metalpipe",
+   "meme": "shake"
+  }
+ ]
+}

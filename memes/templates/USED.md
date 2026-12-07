@@ -17,3 +17,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-06 | backup/pc-memes/me irl/2228319.jpg (finished meme, copied as memes/templates/finished/app-muscle-memory.jpg) | app-muscle-memory (finished) |
 | 2026-12-06 | backup/pc-memes/me irl/2d9b4ff.png (finished meme, copied as memes/templates/finished/3am-spoon-drop.png) | 3am-spoon-drop (finished) |
 | 2026-12-06 | backup/pc-memes/school & math/7e36288.jpg (finished meme, copied as memes/templates/finished/wrong-answer-cat.jpg) | wrong-answer-cat (finished) |
+| 2026-12-07 | backup/pc-memes/school & math/939ea07.gif (finished meme, first frame copied as memes/templates/finished/seal-wake-up-school.png) | seal-wake-up-school (finished) |
+| 2026-12-07 | backup/pc-memes/school & math/69afdfb.jpg (finished meme, copied as memes/templates/finished/pi-onion-opinion.jpg) | pi-onion-opinion (finished) |
