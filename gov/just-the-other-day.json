@@ -1,0 +1,14 @@
+{
+ "day": "20260428",
+ "start": 22606.1,
+ "end": 22639.3,
+ "tail": 2.5,
+ "top_text": "My grandma telling a story|from 1974:",
+ "sfx": [
+  {"at_word": "founding", "name": "whoosh", "delay": 0.0, "gain": 0.6},
+  {"at_word": "day", "name": "rimshot", "delay": 0.3, "last": true}
+ ],
+ "hold_end": 1.6,
+ "end_on_word": "day",
+ "end_on_last": true
+}
