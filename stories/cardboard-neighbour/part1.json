@@ -1,0 +1,285 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "neighbours",
+ "hook": {
+  "pillars": "headline text HE WAS|CARDBOARD + whoosh + slow zoom",
+  "formula": "pov (Unexpected Truth-style: your friendliest neighbour was never real)"
+ },
+ "pack_sounds": [
+  "relhy pack 'derp' -> pk_derp"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR NEIGHBOUR",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "HE WAS|CARDBOARD",
+    "bg1": "#F4EBDD",
+    "bg2": "#B07D48"
+   },
+   "text": "POV: you find out the neighbour you've waved at every morning for three years is made of cardboard.",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "co1",
+     "x": 760,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "me",
+   "text": "Every morning, seven fifteen, I walk out, and Gord is in his front window. I wave. Gord smiles.",
+   "sfx": "pop"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 760,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "Rain, snow, my birthday. Gord is always there. Same smile. Same shirt. One December he wore a little Santa hat, and I gave him a thumbs up. What a nice, consistent man.",
+   "sfx": "ding"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 200,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "flat"
+     },
+     "to": 520
+    },
+    {
+     "who": "co1",
+     "x": 760,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "Then Saturday, the wind blows a little too hard. And Gord just falls over. Flat. Face first.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "FLAT.|FACE FIRST.",
+    "bg1": "#FFF4D6",
+    "bg2": "#E8C877"
+   },
+   "text": "Gord is a cardboard cutout.",
+   "sfx": "pk_derp",
+   "meme": "shake",
+   "pause": 0.5
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     },
+     "fx": {
+      "red": 0.6
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   },
+   "text": "Three years. Over a thousand waves. I once mouthed happy new year to a piece of a box.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "co2",
+     "x": 720,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "So I ask the lady across the street. She says, oh, Gord? Gord lives in Florida. That's so burglars think he's home.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "WAIT.|THE CAMERA",
+    "bg1": "#FFE3E3",
+    "bg2": "#E0453A"
+   },
+   "text": "And then I see it. Right under the cardboard Gord. A doorbell camera.",
+   "sfx": "reveal",
+   "slow": true
+  },
+  {
+   "set": "bedroom",
+   "state": {
+    "dark": true,
+    "phone": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "text": "That night I get a message from a number in Florida. It's real Gord.",
+   "sfx": "textbuzz"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "WE WATCH YOU",
+     "EVERY MORNING",
+     "WITH COFFEE"
+    ]
+   },
+   "text": "My wife and I watch you wave every morning with our coffee. It's the best part of our day. Please don't stop.",
+   "sfx": "aww"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 760,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "So I stood him back up. Taped his feet down. And Monday, seven fifteen, I waved.",
+   "sfx": "sadviolin"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 400,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ],
+   "text": "Now I do a bigger wave. Sometimes a little dance. I have an audience in Florida, and they need me.",
+   "sfx": "crowdcheer",
+   "meme": "slowzoom"
+  }
+ ]
+}

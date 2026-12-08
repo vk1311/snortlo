@@ -1,0 +1,15 @@
+{
+ "day": "20260120",
+ "start": 12986.8,
+ "end": 13004.0,
+ "tail": 0.5,
+ "top_text": "Me restarting my whole sentence|after I called my teacher Mom:",
+ "sfx": [
+  {"at_word": "suspend", "name": "recordscratch", "delay": 0.1, "gain": 0.8},
+  {"at_word": "madam", "name": "ding", "delay": 0.1, "gain": 0.7},
+  {"at_word": "time", "name": "bruh", "delay": 0.3, "last": true}
+ ],
+ "hold_end": 1.8,
+ "end_on_word": "time",
+ "end_on_last": true
+}

@@ -1,0 +1,62 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #112",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "family",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/reateable/6a35926.jpg",
+ "picked_format": "teacher_class",
+ "punch_sound": "pk_huwaa",
+ "hook": {
+  "pillars": "setup caption + pop + push-in, speakers reveal + pk_huwaa + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR MOM",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.4,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/mom-phone-volume.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.265
+    ],
+    "align": "top",
+    "box_top": 320,
+    "zoom_speed": 0.01
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "",
+   "hold": 5.4,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/mom-phone-volume.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 320,
+    "zoom_speed": 0.01
+   },
+   "sfx": "pk_huwaa",
+   "meme": "shake"
+  }
+ ]
+}

@@ -1,0 +1,667 @@
+{
+ "brand": "waypoint",
+ "format": "waypoint-explainer",
+ "episode": 7,
+ "slug": "wp07-big-companies-less-tax",
+ "air_date": "2026-12-14",
+ "topic": 7,
+ "title": "How Big Companies Legally Pay Less Tax Than You (and What You Can Copy)",
+ "card_title": "How big companies legally pay less tax than you",
+ "thumb_title": "THEY PAY LESS?",
+ "hook": {
+  "pillars": "headline card 'A big company's rate: 29%. Your next dollar: 37%.' + record scratch on the opening photo zoom + slow zoom",
+  "formula": "Unexpected Truth ('In Nova Scotia, a big corporation's profit is taxed at a lower rate than the next dollar of a middle income paycheque')"
+ },
+ "hook_sfx": "scratch",
+ "description": "How large companies legally end up paying less tax than the rate on the sticker, and which of the same rules a small business in Canada can use. The statutory vs effective tax rate (29% for a big company in Nova Scotia vs about 37% on a middle-income paycheque's next dollar), deferral through capital cost allowance and immediate expensing, losses carried forward, SR&ED credits, transfer pricing and the Cameco court case, the 15% global minimum tax (Pillar Two and Canada's Global Minimum Tax Act), and what a small business can use: the small business rate (9% federal + 1.5% Nova Scotia), home office expenses, CCA, losses, the refundable SR&ED credit and salary vs dividends for RRSP room. Then five steps to take this year.\nGeneral information as of December 2026. This isn't legal or tax advice.\nwaypointns.ca",
+ "tags": [
+  "how big companies pay less tax",
+  "corporate tax canada",
+  "effective tax rate",
+  "statutory vs effective tax rate",
+  "small business deduction",
+  "nova scotia small business tax",
+  "ccpc tax rate",
+  "sr&ed tax credit",
+  "capital cost allowance",
+  "transfer pricing",
+  "global minimum tax",
+  "pillar two",
+  "home office deduction canada",
+  "salary vs dividends",
+  "waypoint software"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open: two tax rates",
+   "visuals": [
+    "glass skyscraper",
+    "city skyline at night",
+    "office tower",
+    "calculator",
+    "ledger book",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's an unexpected truth. In Nova Scotia, a big corporation's profit is taxed at a lower rate than the next dollar of a middle income paycheque.",
+     "card": {
+      "type": "point",
+      "text": "A big company's rate: 29%. Your next dollar: 37%."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And that's just the sticker price. What large companies actually pay can be far lower, and almost all of it is legal. Not secret tricks. Rules Parliament wrote on purpose."
+    },
+    {
+     "who": "host",
+     "text": "By the end, you'll know the five tools that open that gap, the court case the tax agency lost over a Swiss company, the global rule built to shrink it, and which of those same tools a small business in Nova Scotia can use too."
+    },
+    {
+     "who": "host",
+     "text": "Quick note. This is general information as of December twenty twenty six. This isn't legal or tax advice."
+    }
+   ]
+  },
+  {
+   "heading": "Is the sticker rate the rate they pay?",
+   "visuals": [
+    "office tower",
+    "calculator",
+    "ledger book",
+    "filing cabinet",
+    "glass facade",
+    "pencil"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So if the law says twenty nine percent, why does everyone say big companies pay less? Start with what school teaches.",
+     "card": {
+      "type": "point",
+      "text": "Is the sticker rate the rate they pay?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's a comparison almost nobody makes. Corporations pay tax on profit, not on sales. Federally, the basic rate is thirty eight percent of taxable income. After the provincial abatement and the general rate reduction, the net federal rate is fifteen percent.",
+     "card": {
+      "type": "rule",
+      "title": "Federal corporate tax",
+      "text": "38% basic rate, 15% net after the abatement and general reduction",
+      "source": "Canada Revenue Agency",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Nova Scotia adds fourteen percent on top. So a large company here pays about twenty nine percent on each dollar of taxable profit. That's the statutory rate, the one written in law.",
+     "card": {
+      "type": "stat",
+      "big": "29%",
+      "label": "General corporate rate in Nova Scotia: federal 15% + provincial 14%",
+      "source": "CRA; Nova Scotia Finance"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now you. In twenty twenty six, if you earn between about sixty two and ninety seven thousand dollars in Nova Scotia, your next dollar is taxed at twenty point five percent federally, plus sixteen point six seven percent provincially. That's about thirty seven percent.",
+     "card": {
+      "type": "compare",
+      "left_title": "Big company in NS",
+      "left": "29%",
+      "right_title": "Your next dollar ($62K-$97K)",
+      "right": "37.17%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "To be fair, that's not the whole story. When a corporation pays dividends, its shareholders pay personal tax on them too. But the corporate rate is what the company itself pays, and that's the bill we're following."
+    },
+    {
+     "who": "host",
+     "text": "Here's what school doesn't teach. That twenty nine percent only applies to taxable profit, and taxable profit is whatever is left after the law lets you subtract things. Tax paid divided by real profit is called the effective rate. That's where the gap lives."
+    },
+    {
+     "who": "host",
+     "text": "Finance Canada measures a version of this. It estimates the tax on a new business investment, called the marginal effective tax rate. It was fifteen point four percent before Budget twenty twenty five. With a deduction the government proposed in September twenty twenty six, Finance Canada says it falls to six point four percent.",
+     "card": {
+      "type": "stat",
+      "big": "6.4%",
+      "label": "Finance Canada's marginal effective tax rate on new investment with the proposed Productivity Mega Deduction (15.4% before Budget 2025)",
+      "source": "Finance Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the law says twenty nine, and the tax on a new investment could be closer to six. How? Five tools. And the first one isn't a deduction at all."
+    }
+   ]
+  },
+  {
+   "heading": "How do timing, losses and credits shrink the bill?",
+   "visuals": [
+    "factory machinery",
+    "industrial robot arm",
+    "stopwatch",
+    "laboratory glassware",
+    "microscope",
+    "binder"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The biggest tax break big companies use isn't a deduction. It's a clock. It's called deferral, paying tax later instead of now. School teaches depreciation: a machine wears out over years, so you spread its cost over those years. In Canada, that's capital cost allowance.",
+     "card": {
+      "type": "point",
+      "text": "Tool 1: deferral. Pay later, not never."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's the Canada Revenue Agency's own example. On a twenty percent class, the Accelerated Investment Incentive lets you deduct thirty percent in year one, then twenty, twenty, twenty, and ten. Same total. Just sooner.",
+     "card": {
+      "type": "list",
+      "title": "CRA example: Accelerated Investment Incentive",
+      "items": [
+       "Year 1: 30%",
+       "Years 2 to 4: 20% each",
+       "Year 5: 10%",
+       "Same total, just sooner"
+      ],
+      "source": "Canada Revenue Agency"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Put numbers on it. A large company in Nova Scotia buys a one hundred thousand dollar machine. Deduct thirty thousand in year one, and at twenty nine percent, that's eight thousand seven hundred dollars less tax this year. Deduct the full hundred thousand, and it's twenty nine thousand less this year.",
+     "card": {
+      "type": "compare",
+      "left_title": "Deduct $30K in year 1",
+      "left": "$8,700 less tax",
+      "right_title": "Deduct $100K in year 1",
+      "right": "$29,000 less tax"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Full immediate expensing goes further. The whole cost comes off in year one. The proposed mega deduction would allow that for about two thirds of business investment, on property bought on or after September fifteenth, twenty twenty six."
+    },
+    {
+     "who": "host",
+     "text": "Why does sooner matter? A company that buys equipment every year keeps pushing tax into the future. If it keeps growing, later can be a long way off. And money you don't pay this year can be invested this year."
+    },
+    {
+     "who": "host",
+     "text": "Tool two is losses. If a company loses money, it can use that loss to cut tax in other years. Back up to three years, or forward up to twenty.",
+     "card": {
+      "type": "rule",
+      "title": "Non-capital losses",
+      "text": "Carry back up to 3 years, or forward up to 20",
+      "source": "Canada Revenue Agency",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That sounds minor until you see the size. Finance Canada puts the value of non capital loss carry overs at about twelve point eight billion dollars of federal corporate tax in twenty twenty six.",
+     "card": {
+      "type": "stat",
+      "big": "$12.8B",
+      "label": "Federal corporate tax value of non-capital loss carry-overs, 2026 projection",
+      "source": "Finance Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Tool three is credits. A deduction lowers the profit you're taxed on. A credit comes straight off the tax itself. The big one is research. The Scientific Research and Experimental Development program, called S R and E D, gives a basic credit of fifteen percent of qualifying research spending.",
+     "card": {
+      "type": "point",
+      "text": "Tool 3: a deduction lowers profit. A credit lowers the tax."
+     }
+    },
+    {
+     "who": "host",
+     "text": "The difference is big. For a company paying twenty nine percent, a ten thousand dollar deduction saves two thousand nine hundred dollars. A ten thousand dollar credit saves the full ten thousand."
+    },
+    {
+     "who": "host",
+     "text": "Finance Canada projects those research credits at about five point three billion dollars in twenty twenty six.",
+     "card": {
+      "type": "stat",
+      "big": "$5.3B",
+      "label": "SR&ED investment tax credits, 2026 projection (refundable + non-refundable)",
+      "source": "Finance Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "None of this is cheating. Parliament wants companies to invest and do research, so it makes those things cheaper. But the bigger the company, the more of these it can stack. Which brings us to tool four, the one people actually mean when they say loophole."
+    }
+   ]
+  },
+  {
+   "heading": "How does profit end up in another country?",
+   "visuals": [
+    "world globe",
+    "cargo ship",
+    "shipping containers",
+    "container port",
+    "swiss alps",
+    "mountain lake"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Tool four is where the profit gets booked. A multinational is really a family of companies in different countries, and they sell things to each other. The price of those internal sales is called a transfer price.",
+     "card": {
+      "type": "point",
+      "text": "Tool 4: transfer pricing"
+     }
+    },
+    {
+     "who": "host",
+     "text": "School teaches the rule. Those prices should match what unrelated companies would charge each other. That's the arm's length principle. Sell to yourself cheaply out of a high tax country and dearly into a low tax one, and profit moves. That's why the rule exists."
+    },
+    {
+     "who": "host",
+     "text": "How much moves worldwide? The O E C D estimates profit shifting and related strategies cost governments one hundred to two hundred and forty billion U S dollars a year. That's four to ten percent of global corporate income tax.",
+     "card": {
+      "type": "stat",
+      "big": "US$100-240B",
+      "label": "Yearly revenue lost to base erosion and profit shifting, 4-10% of global corporate income tax",
+      "source": "OECD"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now a real Canadian case. In nineteen ninety nine, the uranium company Cameco set up a subsidiary in Switzerland. It bought uranium from other suppliers, and a large share of Cameco's own production, and resold it.",
+     "card": {
+      "type": "history",
+      "year": "1999",
+      "text": "Cameco sets up a Swiss subsidiary to buy and resell uranium"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Years later, uranium prices spiked, and the big profits landed in Switzerland. The Canada Revenue Agency moved all of those profits back to Canada and argued the setup was a sham. So who was right?"
+    }
+   ]
+  },
+  {
+   "heading": "A quick word from Waypoint (that's us)",
+   "promo": true,
+   "visuals": [
+    "apple orchard",
+    "closed laptop",
+    "coffee mug",
+    "spiral notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The ruling is coming. First, a quick word from us. This channel is made by Waypoint Software, in Kentville, Nova Scotia.",
+     "card": {
+      "type": "point",
+      "text": "A quick word from Waypoint (that's us)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "We build websites for small service businesses across Atlantic Canada, and the booking, quoting and invoicing tools that run behind them. When every quote, job and invoice sits in one place, the numbers your accountant asks for are already there. We shape it around how you already work. That's waypointns dot ca. Now, the ruling."
+    }
+   ]
+  },
+  {
+   "heading": "Did the courts, and the world, close the gap?",
+   "visuals": [
+    "stone pillars",
+    "world map",
+    "flags on poles",
+    "glass skyscraper",
+    "binder",
+    "chess board"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The Tax Court of Canada sided with Cameco in twenty eighteen. It rejected the sham argument and found the deals were commercially rational. The Federal Court of Appeal agreed in twenty twenty. In twenty twenty one, the Supreme Court of Canada declined to hear the government's appeal.",
+     "card": {
+      "type": "list",
+      "title": "Cameco vs the Crown",
+      "items": [
+       "2018: Tax Court sides with Cameco",
+       "2020: Federal Court of Appeal agrees",
+       "2021: Supreme Court won't hear it"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "The appeal court's view was that the transfer pricing rules don't let the government arbitrarily reallocate profits. And prices are judged on what was known when the deals were signed, not on how the market moved years later. The lesson isn't that a company did something wrong. The courts said it didn't. The lesson is that a legal structure can put profit where tax is lower, so the fix had to come from changing the rules."
+    },
+    {
+     "who": "host",
+     "text": "So countries changed them. Tool five is really the anti tool. It's the global minimum tax, from the O E C D plan known as Pillar Two. Canada wrote it into law as the Global Minimum Tax Act.",
+     "card": {
+      "type": "point",
+      "text": "The fix: a 15% global minimum tax"
+     }
+    },
+    {
+     "who": "host",
+     "text": "It covers multinational groups with at least seven hundred and fifty million euros in yearly revenue, in at least two of the four previous years. For fiscal years starting on or after December thirty first, twenty twenty three, those groups must pay an effective rate of at least fifteen percent in each country where they operate. Pay less somewhere, and a top up tax makes up the difference.",
+     "card": {
+      "type": "rule",
+      "title": "Global Minimum Tax Act",
+      "text": "Groups with EUR 750M+ revenue: at least 15% effective tax in each country",
+      "source": "CRA; Justice Laws",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Canada also added its own domestic top up tax. The C R A says it makes sure those groups with Canadian entities pay the minimum fifteen percent in Canada."
+    },
+    {
+     "who": "host",
+     "text": "Notice the word effective. The rule targets exactly the gap we've been talking about. But it's fifteen percent, not twenty nine. And in January twenty twenty six, one hundred and forty seven countries agreed a side by side package with new safe harbours, so the rules are still being adjusted."
+    },
+    {
+     "who": "host",
+     "text": "So yes, big companies still have more tools than you. But here's the part nobody tells small business owners. Several of those tools aren't reserved for giants. One of them is sized for you."
+    }
+   ]
+  },
+  {
+   "heading": "Which of these tools can a small business use?",
+   "visuals": [
+    "workbench",
+    "filing cabinet",
+    "calculator",
+    "piggy bank",
+    "spiral notebook",
+    "toolbox"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's a fast answer to a big question. Can a small company pay a lower corporate rate than the giants? In Nova Scotia, yes. A Canadian controlled private corporation, which most incorporated small businesses are, gets the small business deduction. Its federal rate is nine percent, on up to five hundred thousand dollars of active business income.",
+     "card": {
+      "type": "rule",
+      "title": "Small business deduction",
+      "text": "9% federal rate on up to $500,000 of active business income (CCPCs)",
+      "source": "CRA; Income Tax Act",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Nova Scotia's small business rate dropped to one point five percent in April twenty twenty five, on up to seven hundred thousand dollars. Together, that's about ten and a half percent.",
+     "card": {
+      "type": "stat",
+      "big": "10.5%",
+      "label": "Combined small business rate in Nova Scotia: federal 9% + provincial 1.5%",
+      "source": "CRA; Nova Scotia Finance"
+     }
+    },
+    {
+     "who": "host",
+     "text": "On one hundred thousand dollars of active business profit, that's about ten thousand five hundred dollars of corporate tax. At the big company rate of twenty nine percent, it would be twenty nine thousand.",
+     "card": {
+      "type": "compare",
+      "left_title": "Small business rate",
+      "left": "$10,500",
+      "right_title": "General rate",
+      "right": "$29,000"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Finance Canada estimates this one break is worth about six point two billion dollars in federal tax in twenty twenty six. That's more than the research credits.",
+     "card": {
+      "type": "stat",
+      "big": "$6.2B",
+      "label": "Federal value of the small business rate, 2026 projection",
+      "source": "Finance Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Here's the catch school skips. When money leaves the company as salary or dividends, it's taxed again on your personal return. So ten and a half percent isn't your total. The real advantage is the money you leave in the business, to buy equipment or carry you through a slow season."
+    },
+    {
+     "who": "host",
+     "text": "Next, ordinary expenses. If you work from home, you can deduct part of your heat, electricity, insurance, property tax and mortgage interest, if that space is your main place of business, or you use it only for the business and meet clients there regularly.",
+     "card": {
+      "type": "list",
+      "title": "Home office: the CRA tests",
+      "items": [
+       "Main place of business, OR",
+       "Used only for business, with regular client meetings",
+       "Split by area, and hours if shared"
+      ],
+      "source": "Canada Revenue Agency"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Split it by something reasonable, like the room's area divided by the home's. If the room doubles as a guest room, scale it by the hours used for business too."
+    },
+    {
+     "who": "host",
+     "text": "Timing works for you as well. The same capital cost allowance rules cover your tools, your equipment, your laptop. The Accelerated Investment Incentive still lets you claim more in the first year on property available for use before twenty twenty eight."
+    },
+    {
+     "who": "host",
+     "text": "Losses work the same way. A rough first year isn't wasted. That loss can come off profit in later years, as long as your records back it up."
+    },
+    {
+     "who": "host",
+     "text": "And research. Most Canadian controlled private corporations can get an enhanced S R and E D credit of thirty five percent on up to six million dollars of qualifying spending a year. On current spending, it's fully refundable. That means cash back, even with no tax to pay.",
+     "card": {
+      "type": "stat",
+      "big": "35%",
+      "label": "Refundable SR&ED credit for most CCPCs, on up to $6M of qualified spending",
+      "source": "Canada Revenue Agency"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Last, how you pay yourself. A salary counts as earned income, so it builds R R S P room, at eighteen percent of last year's earned income, up to thirty three thousand eight hundred and ten dollars for twenty twenty six. Dividends aren't on that list. Neither choice is automatically better. It depends on your numbers.",
+     "card": {
+      "type": "compare",
+      "left_title": "Salary",
+      "left": "Builds RRSP room",
+      "right_title": "Dividends",
+      "right": "No RRSP room"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "What to actually do",
+   "visuals": [
+    "spiral notebook",
+    "calculator",
+    "binder",
+    "stopwatch",
+    "lighthouse",
+    "sunrise harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So here's what to actually do. Five steps.",
+     "card": {
+      "type": "list",
+      "title": "Your five steps",
+      "items": [
+       "Know your effective rate",
+       "Check your small business rate",
+       "Track expenses as you go",
+       "Time big purchases",
+       "Ask about SR&ED early"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Know your effective rate. Take last year's tax and divide it by your actual profit. That number tells you more than any bracket."
+    },
+    {
+     "who": "host",
+     "text": "Two. If you're incorporated, confirm the small business rate is being applied, and ask your accountant how much profit to leave in the company and how much to pay out, salary or dividends."
+    },
+    {
+     "who": "host",
+     "text": "Three. Track expenses as they happen, not in April. Your home office share, vehicle use, equipment purchase dates. A deduction you can't prove is one you'll struggle to keep."
+    },
+    {
+     "who": "host",
+     "text": "Four. Time big purchases. Capital cost allowance starts when the asset is available for use, so equipment in service before your year end can generally be claimed that year."
+    },
+    {
+     "who": "host",
+     "text": "Five. If you're working on a technical problem, ask about S R and E D before the work starts, so the records exist from day one."
+    },
+    {
+     "who": "host",
+     "text": "Big companies don't pay less because of one secret trick. They use every rule, every year, with people whose whole job is reading them. You can use more of those rules than you think.",
+     "card": {
+      "type": "point",
+      "text": "Not one secret trick. Every rule, every year."
+     }
+    },
+    {
+     "who": "host",
+     "text": "This is Waypoint Software, at waypointns dot ca."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "CRA: Corporation tax rates (38% basic, 15% net general, 9% small business; Nova Scotia 14% and 1.5%, $700,000 limit)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates"
+  },
+  {
+   "label": "Government of Nova Scotia: Corporate income tax rates (1.5% from April 2025, $700,000 business limit)",
+   "url": "https://www.novascotia.ca/corporate-income-tax-rates"
+  },
+  {
+   "label": "Income Tax Act, section 125: small business deduction and $500,000 business limit",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html"
+  },
+  {
+   "label": "CRA: 2026 federal and provincial personal income tax rates",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html"
+  },
+  {
+   "label": "Government of Nova Scotia: Personal income tax rates and indexation (2026 brackets)",
+   "url": "https://www.novascotia.ca/personal-income-tax-rates-and-indexation"
+  },
+  {
+   "label": "Finance Canada (Sept 2026): Productivity Mega Deduction, marginal effective tax rates",
+   "url": "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html"
+  },
+  {
+   "label": "CRA: Accelerated Investment Incentive (CCA example, dates)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/accelerated-investment-incentive.html"
+  },
+  {
+   "label": "CRA T4002, Chapter 5: Losses (carry back 3 years, forward 20)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-8.html"
+  },
+  {
+   "label": "Finance Canada: Report on Federal Tax Expenditures 2026, part 2 (small business rate, SR&ED, loss carry-overs)",
+   "url": "https://www.canada.ca/en/department-finance/services/publications/federal-tax-expenditures/2026/part-2.html"
+  },
+  {
+   "label": "CRA: SR&ED investment tax credit (15% basic, 35% enhanced, $6 million limit, refundability)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/sred-claim/investment-tax-credit.html"
+  },
+  {
+   "label": "OECD: About BEPS (USD 100-240 billion a year, 4-10% of global CIT revenue)",
+   "url": "https://www.oecd.org/tax/beps/about/"
+  },
+  {
+   "label": "Global News (Feb 2021): Supreme Court won't hear CRA appeal in Cameco tax dispute",
+   "url": "https://globalnews.ca/news/7647940/supreme-court-canada-cra-tax-dispute-cameco"
+  },
+  {
+   "label": "Osler (June 2020): Federal Court of Appeal dismisses Crown's appeal in Cameco",
+   "url": "https://www.osler.com/en/insights/updates/federal-court-of-appeal-dismisses-crown-s-appeal-in-cameco/"
+  },
+  {
+   "label": "CRA: Global minimum tax, about the tax (15%, fiscal years from Dec 31, 2023)",
+   "url": "https://www.canada.ca/en/services/taxes/excise-taxes-duties-and-levies/global-minimum-tax/about.html"
+  },
+  {
+   "label": "Global Minimum Tax Act, section 9 (EUR 750 million revenue threshold)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/G-3.3/section-9.html"
+  },
+  {
+   "label": "OECD (Jan 5, 2026): International community agrees way forward on global minimum tax package",
+   "url": "https://www.oecd.org/en/about/news/press-releases/2025/12/international-community-agrees-way-forward-on-global-minimum-tax-package.html"
+  },
+  {
+   "label": "CRA: Running a business from your home (business-use-of-home tests)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/running-a-business-your-home.html"
+  },
+  {
+   "label": "CRA: How contributions affect your RRSP deduction limit (18%, $33,810 for 2026)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html"
+  },
+  {
+   "label": "CRA T4040: RRSPs and Other Registered Plans for Retirement (earned income)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Their tax rate vs your paycheque",
+   "from": [
+    1,
+    1
+   ],
+   "to": [
+    1,
+    3
+   ],
+   "sfx": "whoosh",
+   "hook": "text + whoosh + photo zoom; Unexpected Truth",
+   "caption": "In Nova Scotia, a big corporation's statutory rate is 29%. A middle-income paycheque's next dollar: about 37%. And the effective rate can be lower still. #tax #canada #smallbusiness"
+  },
+  {
+   "title": "The tax break that's just a clock",
+   "from": [
+    2,
+    0
+   ],
+   "to": [
+    2,
+    2
+   ],
+   "sfx": "ding",
+   "hook": "text + ding + photo zoom; Unexpected Truth",
+   "caption": "The biggest break big companies use isn't a deduction. It's deferral: claiming equipment costs sooner so tax gets paid later. CRA's own example inside. #tax #canada #business"
+  },
+  {
+   "title": "Small companies can beat the giants' rate",
+   "from": [
+    6,
+    0
+   ],
+   "to": [
+    6,
+    2
+   ],
+   "sfx": "riser",
+   "hook": "text + riser + photo zoom; Fast Reward",
+   "caption": "A small Canadian-controlled private corporation in Nova Scotia pays about 10.5% on active business income, vs 29% at the general rate. As of Dec 2026; not tax advice. #smallbusiness #novascotia #tax"
+  }
+ ]
+}
