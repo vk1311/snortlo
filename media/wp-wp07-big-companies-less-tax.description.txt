@@ -1,0 +1,38 @@
+How large companies legally end up paying less tax than the rate on the sticker, and which of the same rules a small business in Canada can use. The statutory vs effective tax rate (29% for a big company in Nova Scotia vs about 37% on a middle-income paycheque's next dollar), deferral through capital cost allowance and immediate expensing, losses carried forward, SR&ED credits, transfer pricing and the Cameco court case, the 15% global minimum tax (Pillar Two and Canada's Global Minimum Tax Act), and what a small business can use: the small business rate (9% federal + 1.5% Nova Scotia), home office expenses, CCA, losses, the refundable SR&ED credit and salary vs dividends for RRSP room. Then five steps to take this year.
+General information as of December 2026. This isn't legal or tax advice.
+waypointns.ca
+
+Chapters
+0:00 Cold open: two tax rates
+0:43 Is the sticker rate the rate they pay?
+2:33 How do timing, losses and credits shrink the bill?
+5:01 How does profit end up in another country?
+6:09 A quick word from Waypoint (that's us)
+6:39 Did the courts, and the world, close the gap?
+8:32 Which of these tools can a small business use?
+11:04 What to actually do
+
+Sources
+- https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates
+- https://www.novascotia.ca/corporate-income-tax-rates
+- https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html
+- https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html
+- https://www.novascotia.ca/personal-income-tax-rates-and-indexation
+- https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html
+- https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/accelerated-investment-incentive.html
+- https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-8.html
+- https://www.canada.ca/en/department-finance/services/publications/federal-tax-expenditures/2026/part-2.html
+- https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/sred-claim/investment-tax-credit.html
+- https://www.oecd.org/tax/beps/about/
+- https://globalnews.ca/news/7647940/supreme-court-canada-cra-tax-dispute-cameco
+- https://www.osler.com/en/insights/updates/federal-court-of-appeal-dismisses-crown-s-appeal-in-cameco/
+- https://www.canada.ca/en/services/taxes/excise-taxes-duties-and-levies/global-minimum-tax/about.html
+- https://laws-lois.justice.gc.ca/eng/acts/G-3.3/section-9.html
+- https://www.oecd.org/en/about/news/press-releases/2025/12/international-community-agrees-way-forward-on-global-minimum-tax-package.html
+- https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/running-a-business-your-home.html
+- https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html
+- https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html
+
+Photos: CC0 / public domain, credits at https://github.com/vk1311/snortlo/blob/main/podcasts/CREDITS.md
+
+Narrated with an AI voice. Every fact is sourced above. waypointns.ca

@@ -85,7 +85,8 @@ def pick(series, day=None):
 def report():
     lines = [f"# Snortlo experiment scoreboard", f"_updated {dt.date.today()} · score = average of log(1 + {ARMS['metric']}) x sqrt(% watched / 100) on YouTube (views AND watching, since Dec 1, 2026), higher is better_",
              "_ret = average % of the video watched (YouTube Analytics, lifetime; capped at 150% in the score). Videos without retention yet use the series average._", ""]
-    names = {"story": "stories", "meme": "memes", "sleep": f"sleep stories (Fridays; score uses {metric('sleep')})"}
+    # Dec 8, 2026: sleep stories were stopped by Vatsal on Dec 5, so the scoreboard no longer shows them
+    names = {"story": "stories", "meme": "memes"}
     for series in [x for x in names if x in ARMS]:
         lines += [f"## {names[series]}", ""]
         ret = retention_stats(series)
