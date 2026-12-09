@@ -1,0 +1,228 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "family",
+ "hook": {
+  "pillars": "headline text SHE HAS|TWO TREES + recordscratch + slow zoom",
+  "formula": "pov (Unexpected Truth-style: the tree everyone sees isn't her real one)"
+ },
+ "pack_sounds": [
+  "relhy pack 'tadaah' -> pk_tadaah"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR MOM",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SHE HAS|TWO TREES",
+    "bg1": "#E9F7EC",
+    "bg2": "#2E7D4F"
+   },
+   "text": "POV: you find out your mom has a secret second Christmas tree. In the basement.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "living",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 760,
+     "facing": -1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "Every year, the upstairs tree is perfect. White lights. Gold balls. Matching ribbon. Mom calls it the company tree. Nobody touches the company tree.",
+   "sfx": "sparkle"
+  },
+  {
+   "set": "living",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Which is weird, because where did all our old ornaments go? Twenty years of school crafts. Gone. Mom says, oh, I put them somewhere safe.",
+   "sfx": "hmm"
+  },
+  {
+   "set": "night",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "wide",
+      "mouth": "flat"
+     },
+     "to": 600
+    }
+   ],
+   "text": "So Saturday I go down to the basement for the snow shovel, and there's a glow behind the furnace.",
+   "sfx": "heartbeat"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "THE REAL|TREE",
+    "bg1": "#FFF4D6",
+    "bg2": "#C0392B"
+   },
+   "text": "A second tree. Crooked. Half the lights blinking. And covered in every single macaroni ornament we ever made.",
+   "sfx": "pk_tadaah",
+   "meme": "shake",
+   "pause": 0.4
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "POPSICLE STICK STAR",
+     "TOILET ROLL REINDEER",
+     "MACARONI ANGEL"
+    ]
+   },
+   "text": "The popsicle stick star. The toilet paper roll reindeer. My grade two angel, which honestly looks like a potato with wings.",
+   "sfx": "aww"
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "co2",
+     "x": 700,
+     "facing": -1,
+     "pose": "drink",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "me",
+     "x": 320,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "And there's a chair. And a coffee mug. Mom comes down the stairs, sees me, and goes, well. Now you know.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "co2",
+     "x": 700,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 320,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "The upstairs tree is for guests. This one is mine. I have my coffee here every morning. The cat can't reach it.",
+   "sfx": "ooh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "EVERY|MORNING",
+    "bg1": "#FFE8E8",
+    "bg2": "#E0453A"
+   },
+   "text": "She has been sitting alone in the basement with my potato angel. Every morning. For twelve years.",
+   "sfx": "sadviolin",
+   "slow": true
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 720,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   },
+   "text": "So now I go down there with her. And this year she handed me a bag of macaroni and some glue. Apparently I'm behind by twelve ornaments.",
+   "sfx": "bruh"
+  }
+ ]
+}

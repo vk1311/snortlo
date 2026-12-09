@@ -22,3 +22,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-08 | backup/pc-memes/reateable/6a35926.jpg (finished meme, copied as memes/templates/finished/mom-phone-volume.jpg) | mom-phone-volume (finished) |
 | 2026-12-08 | backup/pc-memes/reateable/9e8fba4.png (finished meme, copied as memes/templates/finished/school-sandwich-croc.png) | school-sandwich-croc (finished) |
 | 2026-12-08 | backup/pc-memes/anmals/33625d7.jpg (finished meme, copied as memes/templates/finished/dog-secret-tunnel.jpg) | dog-secret-tunnel (finished) |
+| 2026-12-09 | backup/pc-memes/school & math/5e47444.jpg (finished meme, copied as memes/templates/finished/end-of-year-party.jpg) | end-of-year-party (finished) |
+| 2026-12-09 | backup/pc-memes/me irl/4075b4b.jpg (finished meme, copied as memes/templates/finished/same-paragraph-skeleton.jpg) | same-paragraph-skeleton (finished) |
