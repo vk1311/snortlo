@@ -35,7 +35,7 @@
    "cast": [
     {
      "who": "me",
-     "x": 300,
+     "x": 200,
      "facing": 1,
      "pose": "point",
      "face": {
@@ -45,7 +45,7 @@
     },
     {
      "who": "co2",
-     "x": 760,
+     "x": 520,
      "facing": -1,
      "pose": "hips",
      "face": {
