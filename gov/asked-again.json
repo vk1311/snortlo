@@ -1,0 +1,13 @@
+{
+ "day": "20260115",
+ "start": 5734.5,
+ "end": 5768.0,
+ "end_on_word": "desk",
+ "tail": 0.4,
+ "top_text": "Customer service asking for my account number|again after putting me on hold:",
+ "sfx": [
+  {"at_word": "suspend", "name": "recordscratch", "delay": 0.1},
+  {"at_word": "yes", "name": "bruh", "delay": 0.0, "gain": 0.8}
+ ],
+ "hold_end": 2.0
+}
