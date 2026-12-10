@@ -1,0 +1,612 @@
+{
+ "brand": "waypoint",
+ "format": "waypoint-explainer",
+ "episode": 8,
+ "slug": "wp08-nobody-wants-to-work",
+ "air_date": "2026-12-18",
+ "topic": 8,
+ "title": "\"Nobody Wants to Work\": Three People Per Job, So Why Can't Owners Hire?",
+ "card_title": "\"Nobody wants to work\": the owner's side",
+ "thumb_title": "3 PEOPLE. 1 JOB.",
+ "hook": {
+  "pillars": "headline card '2022: 1 person per open job. 2026: almost 3.' + reveal sound on the opening photo zoom + slow zoom",
+  "formula": "Unexpected Truth ('In the spring of 2022, Canada had about one unemployed person for every open job. This summer, it was almost three.')"
+ },
+ "hook_sfx": "reveal",
+ "description": "The owner's side of \"nobody wants to work\", told fairly to owners and workers. What the data says (job vacancies fell from a record 997,000 in 2022 to about 507,000 in 2026, with almost three unemployed people per opening; Nova Scotia's vacancies fell from 22,300 to 13,890), why small owners still feel a shortage (CFIB and BDC surveys, rural hiring, the Annapolis Valley's 3.8% vacancy rate and lowest offered wage, Nova Scotia's $17 minimum wage), why workers aren't showing up (offered wages vs 8.7% shelter inflation, commutes and schedules), what school teaches (a shortage at a price) and what it doesn't (posting pay, schedules, speed, retention and training). Then five steps for owners.\nGeneral information as of December 2026. This isn't legal advice.\nwaypointns.ca",
+ "tags": [
+  "nobody wants to work",
+  "labour shortage canada",
+  "worker shortage",
+  "small business hiring",
+  "job vacancies canada",
+  "nova scotia jobs",
+  "nova scotia minimum wage 2026",
+  "annapolis valley",
+  "cfib labour shortage",
+  "pay transparency job postings",
+  "how to hire employees small business",
+  "employee retention",
+  "unemployment rate canada",
+  "cost of living nova scotia",
+  "waypoint software"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open: three people, one job",
+   "visuals": [
+    "apple orchard",
+    "lighthouse",
+    "harbour",
+    "stopwatch",
+    "empty chair",
+    "binder"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's an unexpected truth. In the spring of twenty twenty two, Canada had about one unemployed person for every open job. This summer, it was almost three.",
+     "card": {
+      "type": "point",
+      "text": "2022: 1 person per open job. 2026: almost 3."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So if nobody wants to work, why are three people looking for every job? And if three people are looking, why do so many small business owners in Nova Scotia still say they can't find anyone?"
+    },
+    {
+     "who": "host",
+     "text": "Both sides are telling the truth. That's the strange part. By the end, you'll know what the numbers actually say, the one region of Nova Scotia where hiring is hardest, why most job ads lose before anyone reads them, and five things an owner can do this month."
+    },
+    {
+     "who": "host",
+     "text": "Quick note. This is general information as of December twenty twenty six. It isn't legal advice."
+    }
+   ]
+  },
+  {
+   "heading": "Is there really a worker shortage?",
+   "visuals": [
+    "calculator",
+    "ledger book",
+    "stopwatch",
+    "filing cabinet",
+    "binder",
+    "pencil"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Is there really a shortage of workers in Canada? Four years ago, the numbers said yes. Today, they say something very different.",
+     "card": {
+      "type": "point",
+      "text": "Is there really a worker shortage?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Statistics Canada counts open jobs in its Job Vacancy and Wage Survey. In the second quarter of twenty twenty two, employers were trying to fill nine hundred and ninety seven thousand jobs. That was the highest number on record, and the vacancy rate was five point seven percent.",
+     "card": {
+      "type": "stat",
+      "big": "997,000",
+      "label": "Job vacancies in Canada, Q2 2022: a record (vacancy rate 5.7%)",
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now jump to this year. In August twenty twenty six, there were five hundred and seven thousand two hundred vacancies. The rate was two point eight percent, unchanged since December twenty twenty five. Open jobs roughly halved. That works out to two point nine unemployed people for every vacancy.",
+     "card": {
+      "type": "compare",
+      "left_title": "Q2 2022",
+      "left": "997,000",
+      "right_title": "Aug 2026",
+      "right": "507,200"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Meanwhile, more people are looking. The national unemployment rate reached six point nine percent in April twenty twenty six. In November, it was six point four.",
+     "card": {
+      "type": "stat",
+      "big": "6.4%",
+      "label": "Canada's unemployment rate, Nov 2026 (6.9% in April)",
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Jobs also fill faster than they did. At the end of twenty twenty two, thirty nine and a half percent of vacancies had been open for ninety days or more. By the spring of twenty twenty six, it was about one in four.",
+     "card": {
+      "type": "compare",
+      "left_title": "Open 90+ days, late 2022",
+      "left": "39.5%",
+      "right_title": "Q2 2026",
+      "right": "25.9%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And looking takes longer. In October, almost one in four unemployed Canadians had been searching for twenty seven weeks or more. From twenty seventeen to twenty nineteen, that share averaged about seventeen percent. And only about nineteen percent of unemployed people found a job from one month to the next, down from about twenty five percent before the pandemic.",
+     "card": {
+      "type": "stat",
+      "big": "23.7%",
+      "label": "Unemployed Canadians searching 27+ weeks, Oct 2026 (17.2% average, 2017 to 2019)",
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about here? Nova Scotia's vacancies peaked at twenty two thousand three hundred in the spring of twenty twenty two. By the spring of twenty twenty six, they were down to thirteen thousand eight hundred and ninety. That was the fastest yearly drop of any province.",
+     "card": {
+      "type": "compare",
+      "left_title": "NS, Q2 2022",
+      "left": "22,300",
+      "right_title": "NS, Q2 2026",
+      "right": "13,890"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Nova Scotia's unemployment rate was five point nine percent in November. Over the past year, the number of people working here rose by eighteen thousand six hundred."
+    },
+    {
+     "who": "host",
+     "text": "So on the national numbers, nobody wants to work doesn't hold up. But here's the twist. Nova Scotia's vacancy rate has been above the national average since early twenty twenty four. And one region sits above all the others. Hold that thought, because that region explains the whole argument."
+    }
+   ]
+  },
+  {
+   "heading": "Why do owners still feel a shortage?",
+   "visuals": [
+    "apple orchard",
+    "red barn",
+    "hay bales",
+    "apple blossoms",
+    "wooden dock",
+    "farm field"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So why does it still feel like a shortage from behind the counter? Because a national average doesn't hire anyone. An owner needs one person, with the right skills, in one town, on one schedule.",
+     "card": {
+      "type": "point",
+      "text": "Why do owners still feel a shortage?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The Canadian Federation of Independent Business, C F I B, surveys its members on this. In its twenty twenty five analysis, fifty three percent of small and medium firms called labour shortages a major barrier to growth. Sixty nine percent said the main obstacle was a lack of qualified candidates in their sector.",
+     "card": {
+      "type": "list",
+      "title": "CFIB: what small firms say",
+      "items": [
+       "53%: labour shortages hold back growth",
+       "69%: not enough qualified candidates",
+       "57%: pay expectations don't match",
+       "Half: can't match big-company pay"
+      ],
+      "source": "CFIB, 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Then the part owners don't love saying out loud. Fifty seven percent reported a gap between what candidates expect in pay or benefits and what the business offers. And half said they can't match the pay packages of large companies."
+    },
+    {
+     "who": "host",
+     "text": "B D C, the federal business bank, measured the same feeling growing. In its twenty twenty three study, sixty one percent of entrepreneurs said hiring and keeping employees was a challenge. Five years earlier, it was forty two percent.",
+     "card": {
+      "type": "stat",
+      "big": "61%",
+      "label": "Entrepreneurs who say hiring and keeping staff is a challenge (42% five years earlier)",
+      "source": "BDC, 2023"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Location matters too. In the C F I B survey, fifty four percent of businesses in rural areas or smaller centres had trouble attracting skilled workers, versus forty percent in larger cities. By industry, construction had it worst, with seventy seven percent reporting recruitment problems.",
+     "card": {
+      "type": "compare",
+      "left_title": "Rural and smaller centres",
+      "left": "54%",
+      "right_title": "Larger cities",
+      "right": "40%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "If you're an owner in the Valley who can't find anyone, here's your problem in one number. In the second quarter of twenty twenty six, the Annapolis Valley had the highest job vacancy rate in Nova Scotia, three point eight percent. It was the only region where the rate rose from a year earlier. And it had the lowest average offered wage in the province.",
+     "card": {
+      "type": "stat",
+      "big": "3.8%",
+      "label": "Annapolis Valley vacancy rate, Q2 2026: highest in NS, with the lowest offered wage",
+      "source": "NS Finance; Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Most open jobs, lowest offered pay, same place. That's not bad luck. It's the first thing they teach in economics."
+    },
+    {
+     "who": "host",
+     "text": "School teaches supply and demand. When people want more of something than is on offer, the price rises until the two meet. Economists have a dry phrase for what's left over: a shortage at a price. It means there aren't enough workers at the wage being offered. At a different wage, the picture changes.",
+     "card": {
+      "type": "point",
+      "text": "A shortage at a price"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That isn't a dig at owners. A small shop can't just print money. What it can pay depends on what customers will pay. And the floor keeps moving. Since October first, twenty twenty six, Nova Scotia's minimum wage is seventeen dollars an hour, after two raises this year. By law, each raise follows inflation plus one percent.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia minimum wage",
+      "text": "$17.00/hour since Oct 1, 2026 ($16.50, then $16.75 on Apr 1); set by CPI + 1%",
+      "source": "Government of Nova Scotia",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "C F I B says raising it twice a year doesn't fit how businesses here plan, and wants future raises tied to private sector wage growth. That's the owner's side of the squeeze."
+    },
+    {
+     "who": "host",
+     "text": "The worker's side is what that pay actually buys. And there's one comparison in Statistics Canada's own data that shows it, one most owners have never seen."
+    }
+   ]
+  },
+  {
+   "heading": "A quick word from Waypoint (that's us)",
+   "promo": true,
+   "visuals": [
+    "apple orchard",
+    "closed laptop",
+    "coffee mug",
+    "spiral notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That comparison is next. First, a quick word from the people who make this channel. Waypoint Software is a small team in Kentville, Nova Scotia.",
+     "card": {
+      "type": "point",
+      "text": "A quick word from Waypoint (that's us)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "We build websites for small service businesses across Atlantic Canada, plus the booking, quoting and invoicing tools that sit behind them. When you're short staffed, every hour on paperwork is an hour nobody else can cover. We build the software around how you already work. That's waypointns dot ca. Now, that comparison."
+    }
+   ]
+  },
+  {
+   "heading": "Why aren't workers showing up?",
+   "visuals": [
+    "apartment building",
+    "brick building",
+    "piggy bank",
+    "calculator",
+    "harbour",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Statistics Canada tracks two kinds of pay. What employees already earn, and what job ads offer new hires. In the second quarter of twenty twenty six, the average offered wage in Canada was twenty eight dollars and fifty five cents an hour. That was up two percent in a year. Pay for all employees rose three point six percent.",
+     "card": {
+      "type": "compare",
+      "left_title": "Offered to new hires",
+      "left": "+2.0%",
+      "right_title": "All employees",
+      "right": "+3.6%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "In Nova Scotia, the average offered wage was twenty five dollars and twenty five cents. That's three dollars and thirty cents an hour below the national figure. It did grow faster here, two point nine percent in a year. People already working in Nova Scotia saw average weekly earnings rise three point six percent by August, to about twelve hundred and twenty one dollars. So here too, as across Canada, pay for people already in jobs grew faster than the offers to new ones.",
+     "card": {
+      "type": "compare",
+      "left_title": "NS offered wage",
+      "left": "$25.25",
+      "right_title": "Canada",
+      "right": "$28.55"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now the other side of a worker's budget. In October twenty twenty six, prices in Nova Scotia were up five point nine percent from a year earlier. Nationally, it was three point one. Shelter costs here rose eight point seven percent, the fastest of any province, and rent was one of the biggest drivers.",
+     "card": {
+      "type": "stat",
+      "big": "8.7%",
+      "label": "Nova Scotia shelter inflation, Oct 2026, year over year: fastest of any province",
+      "source": "NS Finance; Statistics Canada CPI"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Put those side by side. Offered pay up about three percent. Shelter up almost nine. They cover slightly different periods, so it isn't a perfect match. But it shows the gap a worker is doing math on."
+    },
+    {
+     "who": "host",
+     "text": "This is where housing and the commute come in. If rent near the shop is out of reach, the worker lives farther away. The drive gets longer, and an early shift or a split shift stops being worth it."
+    },
+    {
+     "who": "host",
+     "text": "The jobs themselves matter too. Most Nova Scotia vacancies this spring needed no more than high school and less than a year of experience. Accommodation and food services had the highest vacancy rate of any industry."
+    },
+    {
+     "who": "host",
+     "text": "That cuts both ways. Many owners are hiring for jobs a worker can find in lots of places. So when ten businesses post similar jobs, the worker compares the pay, the hours and the drive, and picks. That isn't laziness. It's what a customer does when they compare three quotes."
+    },
+    {
+     "who": "host",
+     "text": "And here's a myth worth busting. Minimum wage jobs aren't mostly teenagers' pocket money. The province says thirty eight percent of minimum wage earners are over thirty, and seventy two percent hold permanent jobs. Only forty one percent work full time.",
+     "card": {
+      "type": "list",
+      "title": "NS minimum wage earners",
+      "items": [
+       "38% are over 30",
+       "72% hold permanent jobs",
+       "41% work full time",
+       "57% are women"
+      ],
+      "source": "Government of Nova Scotia"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Neither side is lying. Nationally, more people are looking than there are jobs. Locally, some owners really can't fill roles, especially rural ones offering less against rising rent. So if a small owner can't outbid a big employer, how do they compete?"
+    }
+   ]
+  },
+  {
+   "heading": "How does a small owner actually compete?",
+   "visuals": [
+    "binder",
+    "stopwatch",
+    "spiral notebook",
+    "sticky notes",
+    "calendar page",
+    "toolbox",
+    "fern leaf"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's what school doesn't teach. In economics, price is the signal. But in hiring, the price is often invisible.",
+     "card": {
+      "type": "point",
+      "text": "How does a small owner actually compete?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Indeed's Hiring Lab tracks Canadian job postings. In June twenty twenty six, fifty seven percent showed pay. But two provinces drove the growth. B C has required pay in postings since November twenty twenty three. Ontario's rule, for employers with twenty five or more staff, began in January."
+    },
+    {
+     "who": "host",
+     "text": "The effect was fast. In Ontario, forty nine percent of postings showed pay before the rule. By June, seventy one percent did."
+    },
+    {
+     "who": "host",
+     "text": "Outside those two provinces, only about forty one percent of postings showed pay, and that share has hovered near forty percent for about three years.",
+     "card": {
+      "type": "stat",
+      "big": "41%",
+      "label": "Indeed postings showing pay outside BC and Ontario, June 2026",
+      "source": "Indeed Hiring Lab"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So most ads a Nova Scotia job seeker scrolls past don't name a number. If yours does, it's the one they can actually compare. That's a change an owner can make tonight, for free."
+    },
+    {
+     "who": "host",
+     "text": "Next, the things big employers struggle to offer. B D C's advice for small firms in a tight market is to compete on more than pay. More responsibility, earlier. Independence. Real chances to learn. And perks like flexible hours, fitted to each person instead of one policy for everyone.",
+     "card": {
+      "type": "list",
+      "title": "BDC: compete on more than pay",
+      "items": [
+       "Responsibility, earlier",
+       "Independence",
+       "Chances to learn",
+       "Flexible hours, fitted to the person"
+      ],
+      "source": "BDC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Schedules are the quiet one. A small owner can say, you need Tuesdays off for your kid, done. For someone juggling a long drive or a second job, that can matter as much as the hourly rate."
+    },
+    {
+     "who": "host",
+     "text": "Then speed. A worker comparing ten ads will take the first decent offer. A small owner can answer an application the same day and interview that week, without layers of approval."
+    },
+    {
+     "who": "host",
+     "text": "And keeping people beats replacing them. B D C puts it plainly: hiring someone and getting them up to speed is expensive. Its tips are simple. Hire people likely to stay. Give them the time, tools and information to do the job well. Ask each person what matters to them."
+    },
+    {
+     "who": "host",
+     "text": "That's also the answer to the skills gap. Forty seven percent of firms in the C F I B survey said applicants' skills didn't match the role. But most Nova Scotia openings ask for less than a year of experience. So training on the job is often the realistic path, and the person you train already knows how you work."
+    },
+    {
+     "who": "host",
+     "text": "Here's the part nobody tells you. None of this means outbidding the biggest employer in town. It means making your offer visible, fast, and worth staying for."
+    }
+   ]
+  },
+  {
+   "heading": "What to actually do",
+   "visuals": [
+    "sticky notes",
+    "spiral notebook",
+    "calendar page",
+    "stopwatch",
+    "lighthouse",
+    "sunrise harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So here's what to actually do. Five steps.",
+     "card": {
+      "type": "list",
+      "title": "Your five steps",
+      "items": [
+       "Put the pay in the ad",
+       "Check your offer against the data",
+       "Put the schedule in the ad",
+       "Reply within a day or two",
+       "Plan to train, then ask who'd stay"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Put the pay in every job ad. An hourly number, or an honest range."
+    },
+    {
+     "who": "host",
+     "text": "Two. Check your offer against the data. Statistics Canada publishes offered wages by region and by job. If you're well under, you've found part of the problem."
+    },
+    {
+     "who": "host",
+     "text": "Three. Write the schedule into the ad too. Which days, which hours, and what can bend."
+    },
+    {
+     "who": "host",
+     "text": "Four. Reply to every applicant within a day or two, and keep the process to one conversation where you can."
+    },
+    {
+     "who": "host",
+     "text": "Five. Plan to train. Hire for reliability, then teach the task. And ask the people you already have what would make them stay."
+    },
+    {
+     "who": "host",
+     "text": "Nobody wants to work is the wrong sentence. The more useful one is, nobody wants this job, at this pay, on this schedule, this far from home. Every part of that sentence is something an owner can look at.",
+     "card": {
+      "type": "point",
+      "text": "This job. This pay. This schedule. This far from home."
+     }
+    },
+    {
+     "who": "host",
+     "text": "This is Waypoint Software, at waypointns dot ca."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Statistics Canada, The Daily (Sept 20, 2022): Job vacancies, second quarter 2022 (997,000, 5.7%, 1.1 unemployed per vacancy)",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/220920/dq220920b-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Oct 29, 2026): Payroll employment, earnings and hours, and job vacancies, August 2026 (507,200, 2.8%, 2.9 unemployed per vacancy)",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Nov 6, 2026): Labour Force Survey, October 2026 (6.9% April peak, long-term unemployment 23.7%)",
+   "url": "https://www150.statcan.gc.ca/daily-quotidien/261106/dq261106a-eng.htm"
+  },
+  {
+   "label": "Government of Nova Scotia, Finance: Labour Force Survey, November 2026 (NS 5.9%, Canada 6.4%)",
+   "url": "https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=22549"
+  },
+  {
+   "label": "CTV News (Dec 2026): Unemployment falls to 6.4% amid gain of 24,000 jobs in November",
+   "url": "https://www.ctvnews.ca/business/article/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november/"
+  },
+  {
+   "label": "Government of Nova Scotia, Finance: Job vacancies and wages, Q2 2026 (NS 3.1%, 13,890, Annapolis Valley 3.8%, offered wage $25.25)",
+   "url": "https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=22346"
+  },
+  {
+   "label": "HRD Canada (HCAMag): Canada's job vacancies hold steady in Q2 2026 (510,200, offered wage $28.55, +2.0% vs +3.6% all employees)",
+   "url": "https://www.hcamag.com/ca/specialization/payroll/canadas-job-vacancies-hold-steady-in-second-quarter-of-2026/589973"
+  },
+  {
+   "label": "Government of Nova Scotia, Finance: Analysis of Consumer Price Index, October 2026 (NS 5.9%, shelter 8.7%)",
+   "url": "https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=22502"
+  },
+  {
+   "label": "Government of Nova Scotia (Dec 2, 2025): Minimum wage to increase twice in 2026, reaching $17 in October",
+   "url": "https://news.novascotia.ca/en/2025/12/02/minimum-wage-increase-twice-2026-reaching-17-october"
+  },
+  {
+   "label": "CFIB: Statement on minimum wage increase in Nova Scotia (Oct 2026)",
+   "url": "https://www.cfib-fcei.ca/en/media/cfib-statement-on-minimum-wage-increase-in-nova-scotia"
+  },
+  {
+   "label": "CFIB: Mind the gap, workforce challenges holding back Canada's small businesses (June 2025)",
+   "url": "https://www.cfib-fcei.ca/en/research-economic-analysis/mind-the-gap-workforce-challenges-holding-back-canadas-small-businesses"
+  },
+  {
+   "label": "CFIB (June 10, 2025): Shortage of applicants, mismatched job expectations among key hiring challenges for small businesses",
+   "url": "https://www.cfib-fcei.ca/en/media/shortage-of-applicants-mismatched-job-expectations-among-key-hiring-challenges-for-small-businesses"
+  },
+  {
+   "label": "BDC: How to deal with the labour shortage (2023 study, 61% vs 42%)",
+   "url": "https://bdc.ca/en/about/analysis-research/labour-shortage"
+  },
+  {
+   "label": "BDC: How to retain employees in a tight job market",
+   "url": "https://bdc.ca/en/articles-tools/employees/manage/how-retain-employees-in-tight-job-market"
+  },
+  {
+   "label": "Indeed Hiring Lab Canada (July 23, 2026): Growth in Canadian salary transparency driven by two provinces",
+   "url": "https://hiringlab.indeed.com/en-ca/?p=14798"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Is there really a worker shortage?",
+   "from": [
+    1,
+    0
+   ],
+   "to": [
+    1,
+    2
+   ],
+   "sfx": "whoosh",
+   "hook": "text + whoosh + photo zoom; Unexpected Truth",
+   "caption": "In 2022, Canada had a record 997,000 open jobs. By August 2026: 507,200, with almost 3 unemployed people per opening (Statistics Canada). #jobs #canada #smallbusiness"
+  },
+  {
+   "title": "The Valley's hiring problem in one number",
+   "from": [
+    2,
+    5
+   ],
+   "to": [
+    2,
+    7
+   ],
+   "sfx": "tick",
+   "hook": "text + tick + photo zoom; You vs Problem",
+   "caption": "The Annapolis Valley had Nova Scotia's highest job vacancy rate in Q2 2026 (3.8%) and its lowest average offered wage. Economists call it a shortage at a price. #novascotia #smallbusiness #hiring"
+  },
+  {
+   "title": "The free fix most job ads skip",
+   "from": [
+    5,
+    0
+   ],
+   "to": [
+    5,
+    4
+   ],
+   "sfx": "payding",
+   "hook": "text + payding + photo zoom; Fast Reward",
+   "caption": "Outside BC and Ontario, only about 41% of job postings on Indeed show pay (Indeed Hiring Lab, June 2026). Put the number in yours. #hiring #smallbusiness #novascotia"
+  }
+ ]
+}

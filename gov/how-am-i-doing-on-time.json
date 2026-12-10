@@ -1,0 +1,14 @@
+{
+ "day": "20261209",
+ "start": 42406.0,
+ "end": 42431.0,
+ "end_on_word": "out",
+ "tail": 0.4,
+ "top_text": "Me 40 minutes into my wedding speech|checking if I still have time:",
+ "sfx": [
+  {"at_word": "deserved", "name": "ding", "delay": 0.0},
+  {"at_word": "time", "name": "recordscratch", "delay": 0.1},
+  {"at_word": "out", "name": "bruh", "delay": 0.2, "gain": 0.8}
+ ],
+ "hold_end": 2.0
+}

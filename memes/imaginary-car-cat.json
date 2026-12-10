@@ -1,0 +1,98 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #117",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "family",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/me irl/3aa74c8.jpg",
+ "picked_format": "x_years_later",
+ "punch_sound": "pk_mlghorns",
+ "hook": {
+  "pillars": "setup row + pop + push-in, rows revealed, parents row + recordscratch + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR MOM",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.0,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/imaginary-car-cat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.265
+    ],
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "",
+   "hold": 1.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/imaginary-car-cat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.52
+    ],
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "",
+   "hold": 1.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/imaginary-car-cat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.775
+    ],
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003
+   },
+   "sfx": "pk_mlghorns"
+  },
+  {
+   "text": "",
+   "hold": 4.0,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/imaginary-car-cat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003
+   },
+   "sfx": "recordscratch",
+   "meme": "shake"
+  }
+ ]
+}

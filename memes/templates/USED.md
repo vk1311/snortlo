@@ -24,3 +24,6 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-08 | backup/pc-memes/anmals/33625d7.jpg (finished meme, copied as memes/templates/finished/dog-secret-tunnel.jpg) | dog-secret-tunnel (finished) |
 | 2026-12-09 | backup/pc-memes/school & math/5e47444.jpg (finished meme, copied as memes/templates/finished/end-of-year-party.jpg) | end-of-year-party (finished) |
 | 2026-12-09 | backup/pc-memes/me irl/4075b4b.jpg (finished meme, copied as memes/templates/finished/same-paragraph-skeleton.jpg) | same-paragraph-skeleton (finished) |
+| 2026-12-10 | backup/pc-memes/me irl/3aa74c8.jpg (finished meme, copied as memes/templates/finished/imaginary-car-cat.jpg) | imaginary-car-cat (finished) |
+| 2026-12-10 | backup/pc-memes/me irl/8718de5.jpg (finished meme, copied as memes/templates/finished/zone-out-class-puppet.jpg) | zone-out-class-puppet (finished) |
+| 2026-12-10 | backup/pc-memes/me irl/ec9728d-1.gif (finished meme, middle frame copied as memes/templates/finished/fridge-sees-3am.png) | fridge-sees-3am (finished) |

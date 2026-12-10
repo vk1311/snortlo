@@ -1,0 +1,62 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #118",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "teacher_class",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/me irl/8718de5.jpg",
+ "picked_format": "x_years_later",
+ "punch_sound": "pk_wronganswer",
+ "hook": {
+  "pillars": "setup caption + first row + tick + push-in, reveal + pk_wronganswer + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR CLASSMATE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/zone-out-class-puppet.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.39
+    ],
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003
+   },
+   "sfx": "tick"
+  },
+  {
+   "text": "",
+   "hold": 6.0,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/zone-out-class-puppet.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003
+   },
+   "sfx": "pk_wronganswer",
+   "meme": "shake"
+  }
+ ]
+}

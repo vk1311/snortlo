@@ -1,0 +1,274 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "family",
+ "title": "POV: my grandma and her sister have mailed the same card for 40 years 💌 #shorts",
+ "hook": {
+  "pillars": "headline text SAME CARD|40 YEARS + recordscratch + slow zoom",
+  "formula": "pov (Unexpected Truth-style: the card isn't a card, it's a 40-year argument)"
+ },
+ "pack_sounds": [
+  "relhy pack 'slap oh' -> pk_slapoh"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR GRANDMA",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SAME CARD|40 YEARS",
+    "bg1": "#FFF1F4",
+    "bg2": "#C2185B"
+   },
+   "text": "POV: your grandma hands you a Christmas card to mail, and it's the same card she's been mailing since nineteen eighty four.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "living",
+   "state": {},
+   "cast": [
+    {
+     "who": "co1",
+     "x": 520,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 200,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "Grandma says, this goes to Aunt Dot. Do not open it. Do not bend it. Do not lose it.",
+   "sfx": "pop"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "hold": "paper",
+     "to": 620
+    }
+   ],
+   "text": "So obviously, halfway to the mailbox, I open it.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "1984: MY SHORTBREAD",
+     "IS BETTER. LOVE, BEV"
+    ]
+   },
+   "text": "Inside, one faded card, and in tiny handwriting, nineteen eighty four. My shortbread is better. Love, Bev.",
+   "sfx": "ding"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "1985: NO. LOVE, DOT",
+     "1986: YES. LOVE, BEV",
+     "1987: NO. LOVE, DOT"
+    ]
+   },
+   "text": "Nineteen eighty five. No it isn't. Love, Dot. Then yes it is. Then no it isn't. Every single year.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "A 40 YEAR|ARGUMENT",
+    "bg1": "#FFF4D6",
+    "bg2": "#12252F"
+   },
+   "text": "Both sides of the card. The inside flap. Somebody taped on a second page in two thousand and three.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.4
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "Two sisters have been mailing one argument back and forth for forty years, and nobody in this family knew.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "hips",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     },
+     "to": 560
+    }
+   ],
+   "speaker": "co1",
+   "text": "Then a voice behind me goes, I said do not open it. Grandma followed me. In slippers.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "kitchen",
+   "state": {},
+   "cast": [
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "hold": "paper"
+    },
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "worried",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "She takes the card, pulls a pen out of her slipper, and writes this year's line right there on the mailbox.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "2026: I'VE USED",
+     "STORE BOUGHT",
+     "SINCE 1991. BEV"
+    ]
+   },
+   "text": "Twenty twenty six. I've been using store bought since nineteen ninety one. Love, Bev.",
+   "sfx": "pk_slapoh",
+   "meme": "shake",
+   "pause": 0.5
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 600,
+     "facing": -1,
+     "pose": "laugh",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "laugh"
+    }
+   ],
+   "speaker": "co1",
+   "text": "Thirty five years of winning with the store bought. She licks the envelope and says, she's going to lose her mind.",
+   "sfx": "evillaugh"
+  },
+  {
+   "set": "street",
+   "state": {},
+   "cast": [
+    {
+     "who": "co1",
+     "x": 560,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "me",
+     "x": 240,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "Mail it. Then go buy me cookies. Same brand.",
+   "sfx": "cashregister"
+  }
+ ]
+}
