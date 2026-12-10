@@ -18,7 +18,7 @@ unapproved topic.
 | 5 | Mon 2026-12-07 | The Squeeze on Nova Scotia's Airbnb Hosts | made 2026-12-01, scheduled |
 | 6 | Fri 2026-12-11 | Everyone's Quitting the 9-5. Most Will Fail. | made 2026-12-03, scheduled |
 | 7 | Mon 2026-12-14 | How Big Companies Legally Pay Less Tax Than You | made 2026-12-08, scheduled |
-| 8 | Fri 2026-12-18 | "Nobody Wants to Work": The Owner's Side | to do |
+| 8 | Fri 2026-12-18 | "Nobody Wants to Work": The Owner's Side | made 2026-12-10, scheduled |
 | 9 | Mon 2026-12-21 | Why Franchises Are Quietly Struggling | to do |
 | 10 | Fri 2026-12-25 | Small Business Owners Never Retire. Here's Why. | to do |
 | 11 | Mon 2026-12-28 | The Online Course Bubble: Who Actually Gets Rich? | to do |
