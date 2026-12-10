@@ -1,0 +1,5039 @@
+{
+"slug": "wp08-nobody-wants-to-work",
+"brand": "waypoint",
+"duration": 714.5180000000007,
+"res": [
+1280,
+720
+],
+"shots": [
+{
+"start": 0.0,
+"end": 9.929291666666666,
+"img": "/home/claude/snortlo/waypoint/assets/7273483f86-0.jpg",
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 9.929291666666666,
+"end": 23.074625,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 1,
+"seg": 0
+},
+{
+"start": 23.074625,
+"end": 36.32720833333333,
+"img": "/home/claude/snortlo/waypoint/assets/aedc067cc6-0.jpg",
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+},
+"motion": 2,
+"seg": 0
+},
+{
+"start": 36.32720833333333,
+"end": 43.21862500000001,
+"img": "/home/claude/snortlo/waypoint/assets/aedc067cc6-1.jpg",
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+},
+"motion": 3,
+"seg": 0
+},
+{
+"start": 43.21862500000001,
+"end": 51.98720833333335,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 51.98720833333335,
+"end": 63.16279166666669,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 63.16279166666669,
+"end": 74.55633333333336,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 74.55633333333336,
+"end": 85.67466666666668,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 85.67466666666668,
+"end": 94.97175000000001,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-1.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 94.97175000000001,
+"end": 103.5196666666667,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-2.jpg",
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 103.5196666666667,
+"end": 114.62912500000003,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 114.62912500000003,
+"end": 128.31958333333338,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 128.31958333333338,
+"end": 139.34533333333334,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 139.34533333333334,
+"end": 147.303375,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 147.303375,
+"end": 155.8482083333333,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 155.8482083333333,
+"end": 165.30241666666663,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 165.30241666666663,
+"end": 169.1190833333333,
+"img": "/home/claude/snortlo/waypoint/assets/65080ebdbe-0.jpg",
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 169.1190833333333,
+"end": 180.3349166666666,
+"img": "/home/claude/snortlo/waypoint/assets/921f006099-0.jpg",
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 180.3349166666666,
+"end": 194.44958333333327,
+"img": "/home/claude/snortlo/waypoint/assets/921f006099-1.jpg",
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 194.44958333333327,
+"end": 202.31099999999992,
+"img": "/home/claude/snortlo/waypoint/assets/921f006099-2.jpg",
+"credit": {
+"title": "Red Barn in Spring",
+"creator": "Tungilik",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_Barn_in_Spring.JPG",
+"via": "Wikimedia Commons",
+"query": "red barn"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 202.31099999999992,
+"end": 212.37533333333326,
+"img": "/home/claude/snortlo/waypoint/assets/4b9b973f26-0.jpg",
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 212.37533333333326,
+"end": 223.18045833333323,
+"img": "/home/claude/snortlo/waypoint/assets/0e652f9b07-0.jpg",
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 223.18045833333323,
+"end": 239.23824999999988,
+"img": "/home/claude/snortlo/waypoint/assets/0e652f9b07-1.jpg",
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 239.23824999999988,
+"end": 250.06491666666653,
+"img": "/home/claude/snortlo/waypoint/assets/0e652f9b07-2.jpg",
+"credit": {
+"title": "Apple-tree blossoms 2017 G3",
+"creator": "George Chernilevsky",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 250.06491666666653,
+"end": 257.9988749999998,
+"img": "/home/claude/snortlo/waypoint/assets/b016faf324-1.jpg",
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 257.9988749999998,
+"end": 265.01999999999987,
+"img": "/home/claude/snortlo/waypoint/assets/921f006099-0.jpg",
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 265.01999999999987,
+"end": 272.78866666666653,
+"img": "/home/claude/snortlo/waypoint/assets/921f006099-1.jpg",
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 272.78866666666653,
+"end": 279.9509583333332,
+"img": "/home/claude/snortlo/waypoint/assets/921f006099-2.jpg",
+"credit": {
+"title": "Red Barn in Spring",
+"creator": "Tungilik",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_Barn_in_Spring.JPG",
+"via": "Wikimedia Commons",
+"query": "red barn"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 279.9509583333332,
+"end": 287.65779166666647,
+"img": "/home/claude/snortlo/waypoint/assets/4b9b973f26-0.jpg",
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 287.65779166666647,
+"end": 297.2459999999998,
+"img": "/home/claude/snortlo/waypoint/assets/0e652f9b07-0.jpg",
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 297.2459999999998,
+"end": 307.1258333333331,
+"img": "/home/claude/snortlo/waypoint/assets/0e652f9b07-1.jpg",
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 307.1258333333331,
+"end": 319.0552499999998,
+"img": "/home/claude/snortlo/waypoint/assets/0e652f9b07-2.jpg",
+"credit": {
+"title": "Apple-tree blossoms 2017 G3",
+"creator": "George Chernilevsky",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 319.0552499999998,
+"end": 331.0984166666664,
+"img": "/home/claude/snortlo/waypoint/assets/b016faf324-1.jpg",
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 331.0984166666664,
+"end": 340.9399166666664,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-0.jpg",
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 340.9399166666664,
+"end": 349.54295833333305,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-2.jpg",
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 349.54295833333305,
+"end": 357.39666666666636,
+"img": "/home/claude/snortlo/waypoint/assets/1b2a99945c-0.jpg",
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 357.39666666666636,
+"end": 361.87566666666635,
+"img": "/home/claude/snortlo/waypoint/assets/41de24a5e1-0.jpg",
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 361.87566666666635,
+"end": 369.79641666666635,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-0.jpg",
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 369.79641666666635,
+"end": 377.1572499999997,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-1.jpg",
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 377.1572499999997,
+"end": 387.51808333333304,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-2.jpg",
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 387.51808333333304,
+"end": 394.7338749999997,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-0.jpg",
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 394.7338749999997,
+"end": 403.45545833333307,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-1.jpg",
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 403.45545833333307,
+"end": 412.1759583333331,
+"img": "/home/claude/snortlo/waypoint/assets/4d5eea90dc-1.jpg",
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 412.1759583333331,
+"end": 420.9530833333331,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-0.jpg",
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 420.9530833333331,
+"end": 428.3950833333331,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-1.jpg",
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 428.3950833333331,
+"end": 437.47604166666645,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-2.jpg",
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 437.47604166666645,
+"end": 446.91304166666646,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-0.jpg",
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 446.91304166666646,
+"end": 453.9842916666665,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-1.jpg",
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 453.9842916666665,
+"end": 464.2915833333331,
+"img": "/home/claude/snortlo/waypoint/assets/4d5eea90dc-1.jpg",
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 464.2915833333331,
+"end": 477.1989999999997,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-0.jpg",
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 477.1989999999997,
+"end": 487.4499999999997,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-1.jpg",
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 487.4499999999997,
+"end": 496.49866666666634,
+"img": "/home/claude/snortlo/waypoint/assets/9e10e2dff6-2.jpg",
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 496.49866666666634,
+"end": 507.69145833333295,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-0.jpg",
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 507.69145833333295,
+"end": 512.6208333333329,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-1.jpg",
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 512.6208333333329,
+"end": 520.0390416666663,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 520.0390416666663,
+"end": 527.4246666666663,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-0.jpg",
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 527.4246666666663,
+"end": 539.1761666666664,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-1.jpg",
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 539.1761666666664,
+"end": 547.6824999999998,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-2.jpg",
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 547.6824999999998,
+"end": 555.9957916666664,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 555.9957916666664,
+"end": 563.9836666666664,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-0.jpg",
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 563.9836666666664,
+"end": 574.944958333333,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-1.jpg",
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 574.944958333333,
+"end": 584.5294999999999,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-2.jpg",
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 584.5294999999999,
+"end": 596.4999583333333,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 596.4999583333333,
+"end": 607.0501666666667,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-0.jpg",
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 607.0501666666667,
+"end": 614.8910833333334,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-1.jpg",
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 614.8910833333334,
+"end": 624.2003333333336,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-2.jpg",
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 624.2003333333336,
+"end": 632.1352500000003,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 632.1352500000003,
+"end": 641.9575416666669,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-0.jpg",
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 641.9575416666669,
+"end": 651.9360000000004,
+"img": "/home/claude/snortlo/waypoint/assets/bff4f518d5-1.jpg",
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 651.9360000000004,
+"end": 661.3766250000004,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 661.3766250000004,
+"end": 668.5408750000006,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 668.5408750000006,
+"end": 677.3405000000006,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 677.3405000000006,
+"end": 684.5480000000007,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 684.5480000000007,
+"end": 692.9252916666674,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 692.9252916666674,
+"end": 701.6478750000008,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 701.6478750000008,
+"end": 714.5180000000007,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 3,
+"seg": 6
+}
+],
+"events": [
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Here's an unexpected truth.",
+"card": {
+"type": "point",
+"text": "2022: 1 person per open job. 2026: almost 3."
+},
+"start": 2.6,
+"end": 4.246833333333333,
+"shot": 0,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "In the spring of twenty twenty two, Canada had about one unemployed person for every open job.",
+"card": {
+"type": "point",
+"text": "2022: 1 person per open job. 2026: almost 3."
+},
+"start": 4.446833333333333,
+"end": 9.729291666666667,
+"shot": 0,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "This summer, it was almost three.",
+"card": {
+"type": "point",
+"text": "2022: 1 person per open job. 2026: almost 3."
+},
+"start": 9.929291666666666,
+"end": 11.675875,
+"shot": 1,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "So if nobody wants to work, why are three people looking for every job?",
+"card": {
+"type": "point",
+"text": "2022: 1 person per open job. 2026: almost 3."
+},
+"start": 11.975875,
+"end": 16.176625,
+"shot": 1,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "And if three people are looking, why do so many small business owners in Nova Scotia still say they can't find anyone?",
+"card": null,
+"start": 16.376625,
+"end": 22.774625,
+"shot": 1,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "Both sides are telling the truth.",
+"card": null,
+"start": 23.074625,
+"end": 24.733875,
+"shot": 2,
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "That's the strange part.",
+"card": null,
+"start": 24.933875,
+"end": 26.492333333333335,
+"shot": 2,
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "By the end, you'll know what the numbers actually say, the one region of Nova Scotia where hiring is hardest, why most job ads lose before anyone reads them, and five things an owner can do this month.",
+"card": null,
+"start": 26.692333333333334,
+"end": 36.027208333333334,
+"shot": 2,
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "Quick note.",
+"card": null,
+"start": 36.32720833333333,
+"end": 37.01683333333333,
+"shot": 3,
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "This is general information as of December twenty twenty six.",
+"card": null,
+"start": 37.216833333333334,
+"end": 40.94554166666667,
+"shot": 3,
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "It isn't legal advice.",
+"card": null,
+"start": 41.145541666666674,
+"end": 42.71862500000001,
+"shot": 3,
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Is there really a shortage of workers in Canada?",
+"card": {
+"type": "point",
+"text": "Is there really a worker shortage?"
+},
+"start": 43.96862500000001,
+"end": 46.30279166666668,
+"shot": 4,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Four years ago, the numbers said yes.",
+"card": {
+"type": "point",
+"text": "Is there really a worker shortage?"
+},
+"start": 46.50279166666668,
+"end": 49.11308333333335,
+"shot": 4,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Today, they say something very different.",
+"card": {
+"type": "point",
+"text": "Is there really a worker shortage?"
+},
+"start": 49.31308333333335,
+"end": 51.68720833333335,
+"shot": 4,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "Statistics Canada counts open jobs in its Job Vacancy and Wage Survey.",
+"card": {
+"type": "stat",
+"big": "997,000",
+"label": "Job vacancies in Canada, Q2 2022: a record (vacancy rate 5.7%)",
+"source": "Statistics Canada"
+},
+"start": 51.98720833333335,
+"end": 56.398041666666686,
+"shot": 5,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "In the second quarter of twenty twenty two, employers were trying to fill nine hundred and ninety seven thousand jobs.",
+"card": {
+"type": "stat",
+"big": "997,000",
+"label": "Job vacancies in Canada, Q2 2022: a record (vacancy rate 5.7%)",
+"source": "Statistics Canada"
+},
+"start": 56.59804166666669,
+"end": 62.96279166666669,
+"shot": 5,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "That was the highest number on record, and the vacancy rate was five point seven percent.",
+"card": {
+"type": "stat",
+"big": "997,000",
+"label": "Job vacancies in Canada, Q2 2022: a record (vacancy rate 5.7%)",
+"source": "Statistics Canada"
+},
+"start": 63.16279166666669,
+"end": 67.76070833333335,
+"shot": 6,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "Now jump to this year.",
+"card": {
+"type": "compare",
+"left_title": "Q2 2022",
+"left": "997,000",
+"right_title": "Aug 2026",
+"right": "507,200"
+},
+"start": 68.06070833333335,
+"end": 69.56070833333335,
+"shot": 6,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "In August twenty twenty six, there were five hundred and seven thousand two hundred vacancies.",
+"card": {
+"type": "compare",
+"left_title": "Q2 2022",
+"left": "997,000",
+"right_title": "Aug 2026",
+"right": "507,200"
+},
+"start": 69.76070833333335,
+"end": 74.35633333333335,
+"shot": 6,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The rate was two point eight percent, unchanged since December twenty twenty five.",
+"card": {
+"type": "compare",
+"left_title": "Q2 2022",
+"left": "997,000",
+"right_title": "Aug 2026",
+"right": "507,200"
+},
+"start": 74.55633333333336,
+"end": 79.10987500000002,
+"shot": 7,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "Open jobs roughly halved.",
+"card": {
+"type": "compare",
+"left_title": "Q2 2022",
+"left": "997,000",
+"right_title": "Aug 2026",
+"right": "507,200"
+},
+"start": 79.30987500000002,
+"end": 81.15241666666668,
+"shot": 7,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "That works out to two point nine unemployed people for every vacancy.",
+"card": null,
+"start": 81.35241666666668,
+"end": 85.37466666666668,
+"shot": 7,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "Meanwhile, more people are looking.",
+"card": {
+"type": "stat",
+"big": "6.4%",
+"label": "Canada's unemployment rate, Nov 2026 (6.9% in April)",
+"source": "Statistics Canada"
+},
+"start": 85.67466666666668,
+"end": 87.30862500000002,
+"shot": 8,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "The national unemployment rate reached six point nine percent in April twenty twenty six.",
+"card": {
+"type": "stat",
+"big": "6.4%",
+"label": "Canada's unemployment rate, Nov 2026 (6.9% in April)",
+"source": "Statistics Canada"
+},
+"start": 87.50862500000002,
+"end": 92.36545833333335,
+"shot": 8,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "In November, it was six point four.",
+"card": {
+"type": "stat",
+"big": "6.4%",
+"label": "Canada's unemployment rate, Nov 2026 (6.9% in April)",
+"source": "Statistics Canada"
+},
+"start": 92.56545833333335,
+"end": 94.67175000000002,
+"shot": 8,
+"credit": {
+"title": "Museum flat file storage cabinet",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "Jobs also fill faster than they did.",
+"card": {
+"type": "compare",
+"left_title": "Open 90+ days, late 2022",
+"left": "39.5%",
+"right_title": "Q2 2026",
+"right": "25.9%"
+},
+"start": 94.97175000000001,
+"end": 96.93562500000002,
+"shot": 9,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "At the end of twenty twenty two, thirty nine and a half percent of vacancies had been open for ninety days or more.",
+"card": {
+"type": "compare",
+"left_title": "Open 90+ days, late 2022",
+"left": "39.5%",
+"right_title": "Q2 2026",
+"right": "25.9%"
+},
+"start": 97.13562500000002,
+"end": 103.31966666666669,
+"shot": 9,
+"credit": {
+"title": "Files,Pittsburgh City Hall,1892",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Files,Pittsburgh_City_Hall,1892.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "By the spring of twenty twenty six, it was about one in four.",
+"card": {
+"type": "compare",
+"left_title": "Open 90+ days, late 2022",
+"left": "39.5%",
+"right_title": "Q2 2026",
+"right": "25.9%"
+},
+"start": 103.5196666666667,
+"end": 106.85279166666669,
+"shot": 10,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "And looking takes longer.",
+"card": {
+"type": "stat",
+"big": "23.7%",
+"label": "Unemployed Canadians searching 27+ weeks, Oct 2026 (17.2% average, 2017 to 2019)",
+"source": "Statistics Canada"
+},
+"start": 107.15279166666669,
+"end": 108.46145833333335,
+"shot": 10,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "In October, almost one in four unemployed Canadians had been searching for twenty seven weeks or more.",
+"card": {
+"type": "stat",
+"big": "23.7%",
+"label": "Unemployed Canadians searching 27+ weeks, Oct 2026 (17.2% average, 2017 to 2019)",
+"source": "Statistics Canada"
+},
+"start": 108.66145833333336,
+"end": 114.42912500000003,
+"shot": 10,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "From twenty seventeen to twenty nineteen, that share averaged about seventeen percent.",
+"card": {
+"type": "stat",
+"big": "23.7%",
+"label": "Unemployed Canadians searching 27+ weeks, Oct 2026 (17.2% average, 2017 to 2019)",
+"source": "Statistics Canada"
+},
+"start": 114.62912500000003,
+"end": 119.7714166666667,
+"shot": 11,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "And only about nineteen percent of unemployed people found a job from one month to the next, down from about twenty five percent before the pandemic.",
+"card": null,
+"start": 119.9714166666667,
+"end": 128.01958333333337,
+"shot": 11,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "What about here?",
+"card": {
+"type": "compare",
+"left_title": "NS, Q2 2022",
+"left": "22,300",
+"right_title": "NS, Q2 2026",
+"right": "13,890"
+},
+"start": 128.31958333333338,
+"end": 129.08229166666672,
+"shot": 12,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "Nova Scotia's vacancies peaked at twenty two thousand three hundred in the spring of twenty twenty two.",
+"card": {
+"type": "compare",
+"left_title": "NS, Q2 2022",
+"left": "22,300",
+"right_title": "NS, Q2 2026",
+"right": "13,890"
+},
+"start": 129.2822916666667,
+"end": 134.31537500000005,
+"shot": 12,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "By the spring of twenty twenty six, they were down to thirteen thousand eight hundred and ninety.",
+"card": {
+"type": "compare",
+"left_title": "NS, Q2 2022",
+"left": "22,300",
+"right_title": "NS, Q2 2026",
+"right": "13,890"
+},
+"start": 134.51537500000003,
+"end": 139.14533333333335,
+"shot": 12,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "That was the fastest yearly drop of any province.",
+"card": {
+"type": "compare",
+"left_title": "NS, Q2 2022",
+"left": "22,300",
+"right_title": "NS, Q2 2026",
+"right": "13,890"
+},
+"start": 139.34533333333334,
+"end": 142.351,
+"shot": 13,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 7,
+"who": "host",
+"text": "Nova Scotia's unemployment rate was five point nine percent in November.",
+"card": null,
+"start": 142.651,
+"end": 147.103375,
+"shot": 13,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 7,
+"who": "host",
+"text": "Over the past year, the number of people working here rose by eighteen thousand six hundred.",
+"card": null,
+"start": 147.303375,
+"end": 152.0954583333333,
+"shot": 14,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "So on the national numbers, nobody wants to work doesn't hold up.",
+"card": null,
+"start": 152.39545833333332,
+"end": 155.64820833333332,
+"shot": 14,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "But here's the twist.",
+"card": null,
+"start": 155.8482083333333,
+"end": 157.17416666666665,
+"shot": 15,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "Nova Scotia's vacancy rate has been above the national average since early twenty twenty four.",
+"card": null,
+"start": 157.37416666666664,
+"end": 162.51399999999998,
+"shot": 15,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "And one region sits above all the others.",
+"card": null,
+"start": 162.71399999999997,
+"end": 165.10241666666664,
+"shot": 15,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 8,
+"who": "host",
+"text": "Hold that thought, because that region explains the whole argument.",
+"card": null,
+"start": 165.30241666666663,
+"end": 168.6190833333333,
+"shot": 16,
+"credit": {
+"title": "Museum flat file storage cabinet with art work",
+"creator": "Myotus",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Museum_flat_file_storage_cabinet_with_art_work.jpg",
+"via": "Wikimedia Commons",
+"query": "filing cabinet"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "So why does it still feel like a shortage from behind the counter?",
+"card": {
+"type": "point",
+"text": "Why do owners still feel a shortage?"
+},
+"start": 169.8690833333333,
+"end": 172.59441666666663,
+"shot": 17,
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "Because a national average doesn't hire anyone.",
+"card": {
+"type": "point",
+"text": "Why do owners still feel a shortage?"
+},
+"start": 172.79441666666662,
+"end": 175.0231666666666,
+"shot": 17,
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "An owner needs one person, with the right skills, in one town, on one schedule.",
+"card": {
+"type": "point",
+"text": "Why do owners still feel a shortage?"
+},
+"start": 175.2231666666666,
+"end": 180.0349166666666,
+"shot": 17,
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "The Canadian Federation of Independent Business, C F I B, surveys its members on this.",
+"card": {
+"type": "list",
+"title": "CFIB: what small firms say",
+"items": [
+"53%: labour shortages hold back growth",
+"69%: not enough qualified candidates",
+"57%: pay expectations don't match",
+"Half: can't match big-company pay"
+],
+"source": "CFIB, 2025"
+},
+"start": 180.3349166666666,
+"end": 185.9860416666666,
+"shot": 18,
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "In its twenty twenty five analysis, fifty three percent of small and medium firms called labour shortages a major barrier to growth.",
+"card": {
+"type": "list",
+"title": "CFIB: what small firms say",
+"items": [
+"53%: labour shortages hold back growth",
+"69%: not enough qualified candidates",
+"57%: pay expectations don't match",
+"Half: can't match big-company pay"
+],
+"source": "CFIB, 2025"
+},
+"start": 186.1860416666666,
+"end": 194.24958333333328,
+"shot": 18,
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Sixty nine percent said the main obstacle was a lack of qualified candidates in their sector.",
+"card": null,
+"start": 194.44958333333327,
+"end": 199.39120833333325,
+"shot": 19,
+"credit": {
+"title": "Red Barn in Spring",
+"creator": "Tungilik",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_Barn_in_Spring.JPG",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Then the part owners don't love saying out loud.",
+"card": null,
+"start": 199.69120833333326,
+"end": 202.11099999999993,
+"shot": 19,
+"credit": {
+"title": "Red Barn in Spring",
+"creator": "Tungilik",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_Barn_in_Spring.JPG",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Fifty seven percent reported a gap between what candidates expect in pay or benefits and what the business offers.",
+"card": null,
+"start": 202.31099999999992,
+"end": 208.46912499999993,
+"shot": 20,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "And half said they can't match the pay packages of large companies.",
+"card": null,
+"start": 208.66912499999992,
+"end": 212.07533333333325,
+"shot": 20,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "B D C, the federal business bank, measured the same feeling growing.",
+"card": {
+"type": "stat",
+"big": "61%",
+"label": "Entrepreneurs who say hiring and keeping staff is a challenge (42% five years earlier)",
+"source": "BDC, 2023"
+},
+"start": 212.37533333333326,
+"end": 216.48108333333326,
+"shot": 21,
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "In its twenty twenty three study, sixty one percent of entrepreneurs said hiring and keeping employees was a challenge.",
+"card": {
+"type": "stat",
+"big": "61%",
+"label": "Entrepreneurs who say hiring and keeping staff is a challenge (42% five years earlier)",
+"source": "BDC, 2023"
+},
+"start": 216.68108333333325,
+"end": 222.98045833333325,
+"shot": 21,
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Five years earlier, it was forty two percent.",
+"card": {
+"type": "stat",
+"big": "61%",
+"label": "Entrepreneurs who say hiring and keeping staff is a challenge (42% five years earlier)",
+"source": "BDC, 2023"
+},
+"start": 223.18045833333323,
+"end": 226.11045833333324,
+"shot": 22,
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Location matters too.",
+"card": {
+"type": "compare",
+"left_title": "Rural and smaller centres",
+"left": "54%",
+"right_title": "Larger cities",
+"right": "40%"
+},
+"start": 226.41045833333325,
+"end": 228.13462499999991,
+"shot": 22,
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "In the C F I B survey, fifty four percent of businesses in rural areas or smaller centres had trouble attracting skilled workers, versus forty percent in larger cities.",
+"card": {
+"type": "compare",
+"left_title": "Rural and smaller centres",
+"left": "54%",
+"right_title": "Larger cities",
+"right": "40%"
+},
+"start": 228.3346249999999,
+"end": 239.0382499999999,
+"shot": 22,
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "By industry, construction had it worst, with seventy seven percent reporting recruitment problems.",
+"card": null,
+"start": 239.23824999999988,
+"end": 244.77604166666654,
+"shot": 23,
+"credit": {
+"title": "Apple-tree blossoms 2017 G3",
+"creator": "George Chernilevsky",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "If you're an owner in the Valley who can't find anyone, here's your problem in one number.",
+"card": {
+"type": "stat",
+"big": "3.8%",
+"label": "Annapolis Valley vacancy rate, Q2 2026: highest in NS, with the lowest offered wage",
+"source": "NS Finance; Statistics Canada"
+},
+"start": 245.07604166666655,
+"end": 249.86491666666655,
+"shot": 23,
+"credit": {
+"title": "Apple-tree blossoms 2017 G3",
+"creator": "George Chernilevsky",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "In the second quarter of twenty twenty six, the Annapolis Valley had the highest job vacancy rate in Nova Scotia, three point eight percent.",
+"card": {
+"type": "stat",
+"big": "3.8%",
+"label": "Annapolis Valley vacancy rate, Q2 2026: highest in NS, with the lowest offered wage",
+"source": "NS Finance; Statistics Canada"
+},
+"start": 250.06491666666653,
+"end": 257.79887499999984,
+"shot": 24,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "It was the only region where the rate rose from a year earlier.",
+"card": null,
+"start": 257.9988749999998,
+"end": 261.1878333333332,
+"shot": 25,
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "And it had the lowest average offered wage in the province.",
+"card": null,
+"start": 261.38783333333316,
+"end": 264.71999999999986,
+"shot": 25,
+"credit": {
+"title": "Red barn in Virginia",
+"creator": "Packer1028",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_barn_in_Virginia.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "Most open jobs, lowest offered pay, same place.",
+"card": null,
+"start": 265.01999999999987,
+"end": 268.5867499999999,
+"shot": 26,
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "That's not bad luck.",
+"card": null,
+"start": 268.78674999999987,
+"end": 269.97612499999985,
+"shot": 26,
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "It's the first thing they teach in economics.",
+"card": null,
+"start": 270.17612499999984,
+"end": 272.4886666666665,
+"shot": 26,
+"credit": {
+"title": "Falu-red barn on R\u00f6e G\u00e5rd",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Falu-red_barn_on_R%C3%B6e_G%C3%A5rd.jpg",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "School teaches supply and demand.",
+"card": {
+"type": "point",
+"text": "A shortage at a price"
+},
+"start": 272.78866666666653,
+"end": 274.76279166666654,
+"shot": 27,
+"credit": {
+"title": "Red Barn in Spring",
+"creator": "Tungilik",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_Barn_in_Spring.JPG",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "When people want more of something than is on offer, the price rises until the two meet.",
+"card": {
+"type": "point",
+"text": "A shortage at a price"
+},
+"start": 274.96279166666653,
+"end": 279.7509583333332,
+"shot": 27,
+"credit": {
+"title": "Red Barn in Spring",
+"creator": "Tungilik",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Red_Barn_in_Spring.JPG",
+"via": "Wikimedia Commons",
+"query": "red barn"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "Economists have a dry phrase for what's left over: a shortage at a price.",
+"card": {
+"type": "point",
+"text": "A shortage at a price"
+},
+"start": 279.9509583333332,
+"end": 284.34595833333316,
+"shot": 28,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "It means there aren't enough workers at the wage being offered.",
+"card": {
+"type": "point",
+"text": "A shortage at a price"
+},
+"start": 284.54595833333315,
+"end": 287.4577916666665,
+"shot": 28,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "At a different wage, the picture changes.",
+"card": null,
+"start": 287.65779166666647,
+"end": 290.12616666666645,
+"shot": 29,
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "That isn't a dig at owners.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia minimum wage",
+"text": "$17.00/hour since Oct 1, 2026 ($16.50, then $16.75 on Apr 1); set by CPI + 1%",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 290.42616666666646,
+"end": 291.8676249999998,
+"shot": 29,
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "A small shop can't just print money.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia minimum wage",
+"text": "$17.00/hour since Oct 1, 2026 ($16.50, then $16.75 on Apr 1); set by CPI + 1%",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 292.0676249999998,
+"end": 294.0612916666665,
+"shot": 29,
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "What it can pay depends on what customers will pay.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia minimum wage",
+"text": "$17.00/hour since Oct 1, 2026 ($16.50, then $16.75 on Apr 1); set by CPI + 1%",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 294.26129166666647,
+"end": 297.0459999999998,
+"shot": 29,
+"credit": {
+"title": "Charles Oliver Murray - Apple Blossoms - B2005.19.13 - Yale Center for British Art",
+"creator": "Charles Oliver Murray",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Charles_Oliver_Murray_-_Apple_Blossoms_-_B2005.19.13_-_Yale_Center_for_British_Art.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "And the floor keeps moving.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia minimum wage",
+"text": "$17.00/hour since Oct 1, 2026 ($16.50, then $16.75 on Apr 1); set by CPI + 1%",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 297.2459999999998,
+"end": 298.6821666666665,
+"shot": 30,
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "Since October first, twenty twenty six, Nova Scotia's minimum wage is seventeen dollars an hour, after two raises this year.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia minimum wage",
+"text": "$17.00/hour since Oct 1, 2026 ($16.50, then $16.75 on Apr 1); set by CPI + 1%",
+"source": "Government of Nova Scotia",
+"as_of": "Dec 2026"
+},
+"start": 298.8821666666665,
+"end": 306.9258333333331,
+"shot": 30,
+"credit": {
+"title": "Apple Blossoms MET DT2145",
+"creator": "Charles-Fran\u00e7ois Daubigny",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apple_Blossoms_MET_DT2145.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "By law, each raise follows inflation plus one percent.",
+"card": null,
+"start": 307.1258333333331,
+"end": 310.80349999999976,
+"shot": 31,
+"credit": {
+"title": "Apple-tree blossoms 2017 G3",
+"creator": "George Chernilevsky",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "C F I B says raising it twice a year doesn't fit how businesses here plan, and wants future raises tied to private sector wage growth.",
+"card": null,
+"start": 311.10349999999977,
+"end": 318.8552499999998,
+"shot": 31,
+"credit": {
+"title": "Apple-tree blossoms 2017 G3",
+"creator": "George Chernilevsky",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg",
+"via": "Wikimedia Commons",
+"query": "apple blossoms"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "That's the owner's side of the squeeze.",
+"card": null,
+"start": 319.0552499999998,
+"end": 321.0255416666664,
+"shot": 32,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 2,
+"line": 10,
+"who": "host",
+"text": "The worker's side is what that pay actually buys.",
+"card": null,
+"start": 321.3255416666664,
+"end": 324.28041666666644,
+"shot": 32,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 2,
+"line": 10,
+"who": "host",
+"text": "And there's one comparison in Statistics Canada's own data that shows it, one most owners have never seen.",
+"card": null,
+"start": 324.48041666666643,
+"end": 330.5984166666664,
+"shot": 32,
+"credit": {
+"title": "Quay Wall N-1, showing detail of wooden curb and boat cleat, Pier B-1 in background - U.S. Naval Base, Pearl Harbor, Dry Dock No. 1, Approach Pier and Caisson Docking Wharf, Ocean end of HABS HI-515-6",
+"creator": "Franzen, David, creator",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Quay_Wall_N-1,_showing_detail_of_wooden_curb_and_boat_cleat,_Pier_B-1_in_background_-_U.S._Naval_Base,_Pearl_Harbor,_Dry_Dock_No._1,_Approach_Pier_and_Caisson_Docking_Wharf,_Ocean_end_of_HABS_HI-515-6.tif",
+"via": "Wikimedia Commons",
+"query": "wooden dock"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "That comparison is next.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 331.8484166666664,
+"end": 333.1673333333331,
+"shot": 33,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "First, a quick word from the people who make this channel.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 333.3673333333331,
+"end": 336.52724999999975,
+"shot": 33,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "Waypoint Software is a small team in Kentville, Nova Scotia.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 336.72724999999974,
+"end": 340.6399166666664,
+"shot": 33,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "We build websites for small service businesses across Atlantic Canada, plus the booking, quoting and invoicing tools that sit behind them.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 340.9399166666664,
+"end": 349.34295833333306,
+"shot": 34,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "When you're short staffed, every hour on paperwork is an hour nobody else can cover.",
+"card": null,
+"start": 349.54295833333305,
+"end": 354.31883333333303,
+"shot": 35,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "We build the software around how you already work.",
+"card": null,
+"start": 354.518833333333,
+"end": 357.1966666666664,
+"shot": 35,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "That's waypointns dot ca.",
+"card": null,
+"start": 357.39666666666636,
+"end": 359.6191249999997,
+"shot": 36,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Now, that comparison.",
+"card": null,
+"start": 359.8191249999997,
+"end": 361.37566666666635,
+"shot": 36,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "spiral notebook"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "Statistics Canada tracks two kinds of pay.",
+"card": {
+"type": "compare",
+"left_title": "Offered to new hires",
+"left": "+2.0%",
+"right_title": "All employees",
+"right": "+3.6%"
+},
+"start": 362.62566666666635,
+"end": 365.33191666666636,
+"shot": 37,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "What employees already earn, and what job ads offer new hires.",
+"card": {
+"type": "compare",
+"left_title": "Offered to new hires",
+"left": "+2.0%",
+"right_title": "All employees",
+"right": "+3.6%"
+},
+"start": 365.53191666666635,
+"end": 369.59641666666636,
+"shot": 37,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "In the second quarter of twenty twenty six, the average offered wage in Canada was twenty eight dollars and fifty five cents an hour.",
+"card": {
+"type": "compare",
+"left_title": "Offered to new hires",
+"left": "+2.0%",
+"right_title": "All employees",
+"right": "+3.6%"
+},
+"start": 369.79641666666635,
+"end": 376.9572499999997,
+"shot": 38,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "That was up two percent in a year.",
+"card": null,
+"start": 377.1572499999997,
+"end": 378.9063749999997,
+"shot": 39,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "Pay for all employees rose three point six percent.",
+"card": null,
+"start": 379.1063749999997,
+"end": 382.1379999999997,
+"shot": 39,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "In Nova Scotia, the average offered wage was twenty five dollars and twenty five cents.",
+"card": {
+"type": "compare",
+"left_title": "NS offered wage",
+"left": "$25.25",
+"right_title": "Canada",
+"right": "$28.55"
+},
+"start": 382.4379999999997,
+"end": 387.31808333333305,
+"shot": 39,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "That's three dollars and thirty cents an hour below the national figure.",
+"card": {
+"type": "compare",
+"left_title": "NS offered wage",
+"left": "$25.25",
+"right_title": "Canada",
+"right": "$28.55"
+},
+"start": 387.51808333333304,
+"end": 390.84908333333306,
+"shot": 40,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "It did grow faster here, two point nine percent in a year.",
+"card": {
+"type": "compare",
+"left_title": "NS offered wage",
+"left": "$25.25",
+"right_title": "Canada",
+"right": "$28.55"
+},
+"start": 391.04908333333304,
+"end": 394.53387499999974,
+"shot": 40,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "People already working in Nova Scotia saw average weekly earnings rise three point six percent by August, to about twelve hundred and twenty one dollars.",
+"card": null,
+"start": 394.7338749999997,
+"end": 403.2554583333331,
+"shot": 41,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "So here too, as across Canada, pay for people already in jobs grew faster than the offers to new ones.",
+"card": null,
+"start": 403.45545833333307,
+"end": 409.4667083333331,
+"shot": 42,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "Now the other side of a worker's budget.",
+"card": {
+"type": "stat",
+"big": "8.7%",
+"label": "Nova Scotia shelter inflation, Oct 2026, year over year: fastest of any province",
+"source": "NS Finance; Statistics Canada CPI"
+},
+"start": 409.7667083333331,
+"end": 411.9759583333331,
+"shot": 42,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "In October twenty twenty six, prices in Nova Scotia were up five point nine percent from a year earlier.",
+"card": {
+"type": "stat",
+"big": "8.7%",
+"label": "Nova Scotia shelter inflation, Oct 2026, year over year: fastest of any province",
+"source": "NS Finance; Statistics Canada CPI"
+},
+"start": 412.1759583333331,
+"end": 418.19841666666645,
+"shot": 43,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "Nationally, it was three point one.",
+"card": {
+"type": "stat",
+"big": "8.7%",
+"label": "Nova Scotia shelter inflation, Oct 2026, year over year: fastest of any province",
+"source": "NS Finance; Statistics Canada CPI"
+},
+"start": 418.39841666666644,
+"end": 420.7530833333331,
+"shot": 43,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 2,
+"who": "host",
+"text": "Shelter costs here rose eight point seven percent, the fastest of any province, and rent was one of the biggest drivers.",
+"card": {
+"type": "stat",
+"big": "8.7%",
+"label": "Nova Scotia shelter inflation, Oct 2026, year over year: fastest of any province",
+"source": "NS Finance; Statistics Canada CPI"
+},
+"start": 420.9530833333331,
+"end": 428.0950833333331,
+"shot": 44,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "Put those side by side.",
+"card": null,
+"start": 428.3950833333331,
+"end": 429.7154583333331,
+"shot": 45,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "Offered pay up about three percent.",
+"card": null,
+"start": 429.9154583333331,
+"end": 431.9172499999998,
+"shot": 45,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "Shelter up almost nine.",
+"card": null,
+"start": 432.1172499999998,
+"end": 433.72029166666647,
+"shot": 45,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "They cover slightly different periods, so it isn't a perfect match.",
+"card": null,
+"start": 433.92029166666646,
+"end": 437.27604166666646,
+"shot": 45,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 3,
+"who": "host",
+"text": "But it shows the gap a worker is doing math on.",
+"card": null,
+"start": 437.47604166666645,
+"end": 440.20491666666646,
+"shot": 46,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "This is where housing and the commute come in.",
+"card": null,
+"start": 440.5049166666665,
+"end": 442.82408333333314,
+"shot": 46,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "If rent near the shop is out of reach, the worker lives farther away.",
+"card": null,
+"start": 443.0240833333331,
+"end": 446.71304166666647,
+"shot": 46,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 4,
+"who": "host",
+"text": "The drive gets longer, and an early shift or a split shift stops being worth it.",
+"card": null,
+"start": 446.91304166666646,
+"end": 451.5435833333331,
+"shot": 47,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "The jobs themselves matter too.",
+"card": null,
+"start": 451.84358333333313,
+"end": 453.7842916666665,
+"shot": 47,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "Most Nova Scotia vacancies this spring needed no more than high school and less than a year of experience.",
+"card": null,
+"start": 453.9842916666665,
+"end": 459.3524999999998,
+"shot": 48,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 4,
+"line": 5,
+"who": "host",
+"text": "Accommodation and food services had the highest vacancy rate of any industry.",
+"card": null,
+"start": 459.5524999999998,
+"end": 463.9915833333331,
+"shot": 48,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 4,
+"line": 6,
+"who": "host",
+"text": "That cuts both ways.",
+"card": null,
+"start": 464.2915833333331,
+"end": 465.6458333333331,
+"shot": 49,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 6,
+"who": "host",
+"text": "Many owners are hiring for jobs a worker can find in lots of places.",
+"card": null,
+"start": 465.8458333333331,
+"end": 469.64683333333306,
+"shot": 49,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 6,
+"who": "host",
+"text": "So when ten businesses post similar jobs, the worker compares the pay, the hours and the drive, and picks.",
+"card": null,
+"start": 469.84683333333305,
+"end": 476.99899999999974,
+"shot": 49,
+"credit": {
+"title": "Apartment Complex 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 6,
+"who": "host",
+"text": "That isn't laziness.",
+"card": null,
+"start": 477.1989999999997,
+"end": 478.2962916666664,
+"shot": 50,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 6,
+"who": "host",
+"text": "It's what a customer does when they compare three quotes.",
+"card": null,
+"start": 478.49629166666637,
+"end": 481.6721666666664,
+"shot": 50,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "And here's a myth worth busting.",
+"card": {
+"type": "list",
+"title": "NS minimum wage earners",
+"items": [
+"38% are over 30",
+"72% hold permanent jobs",
+"41% work full time",
+"57% are women"
+],
+"source": "Government of Nova Scotia"
+},
+"start": 481.9721666666664,
+"end": 483.7762499999997,
+"shot": 50,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "Minimum wage jobs aren't mostly teenagers' pocket money.",
+"card": {
+"type": "list",
+"title": "NS minimum wage earners",
+"items": [
+"38% are over 30",
+"72% hold permanent jobs",
+"41% work full time",
+"57% are women"
+],
+"source": "Government of Nova Scotia"
+},
+"start": 483.9762499999997,
+"end": 487.2499999999997,
+"shot": 50,
+"credit": {
+"title": "Apartment Complex Recreational Area 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Recreational_Area_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "The province says thirty eight percent of minimum wage earners are over thirty, and seventy two percent hold permanent jobs.",
+"card": {
+"type": "list",
+"title": "NS minimum wage earners",
+"items": [
+"38% are over 30",
+"72% hold permanent jobs",
+"41% work full time",
+"57% are women"
+],
+"source": "Government of Nova Scotia"
+},
+"start": 487.4499999999997,
+"end": 493.79341666666636,
+"shot": 51,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 7,
+"who": "host",
+"text": "Only forty one percent work full time.",
+"card": null,
+"start": 493.99341666666635,
+"end": 496.1986666666663,
+"shot": 51,
+"credit": {
+"title": "Apartment Complex Parking Lot 1",
+"creator": "TylerMascola",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Apartment_Complex_Parking_Lot_1.png",
+"via": "Wikimedia Commons",
+"query": "apartment building"
+}
+},
+{
+"seg": 4,
+"line": 8,
+"who": "host",
+"text": "Neither side is lying.",
+"card": null,
+"start": 496.49866666666634,
+"end": 497.79774999999967,
+"shot": 52,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 8,
+"who": "host",
+"text": "Nationally, more people are looking than there are jobs.",
+"card": null,
+"start": 497.99774999999966,
+"end": 500.977958333333,
+"shot": 52,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 8,
+"who": "host",
+"text": "Locally, some owners really can't fill roles, especially rural ones offering less against rising rent.",
+"card": null,
+"start": 501.177958333333,
+"end": 507.49145833333296,
+"shot": 52,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 4,
+"line": 8,
+"who": "host",
+"text": "So if a small owner can't outbid a big employer, how do they compete?",
+"card": null,
+"start": 507.69145833333295,
+"end": 512.1208333333329,
+"shot": 53,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "Here's what school doesn't teach.",
+"card": {
+"type": "point",
+"text": "How does a small owner actually compete?"
+},
+"start": 513.3708333333329,
+"end": 514.8468749999996,
+"shot": 54,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "In economics, price is the signal.",
+"card": {
+"type": "point",
+"text": "How does a small owner actually compete?"
+},
+"start": 515.0468749999997,
+"end": 516.8529999999996,
+"shot": 54,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "But in hiring, the price is often invisible.",
+"card": {
+"type": "point",
+"text": "How does a small owner actually compete?"
+},
+"start": 517.0529999999997,
+"end": 519.7390416666664,
+"shot": 54,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Indeed's Hiring Lab tracks Canadian job postings.",
+"card": {
+"type": "point",
+"text": "How does a small owner actually compete?"
+},
+"start": 520.0390416666663,
+"end": 523.4338749999996,
+"shot": 55,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "In June twenty twenty six, fifty seven percent showed pay.",
+"card": {
+"type": "point",
+"text": "How does a small owner actually compete?"
+},
+"start": 523.6338749999996,
+"end": 527.2246666666663,
+"shot": 55,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "But two provinces drove the growth.",
+"card": null,
+"start": 527.4246666666663,
+"end": 529.5935416666663,
+"shot": 56,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "B C has required pay in postings since November twenty twenty three.",
+"card": null,
+"start": 529.7935416666663,
+"end": 533.7346249999997,
+"shot": 56,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Ontario's rule, for employers with twenty five or more staff, began in January.",
+"card": null,
+"start": 533.9346249999998,
+"end": 538.8761666666664,
+"shot": 56,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "The effect was fast.",
+"card": null,
+"start": 539.1761666666664,
+"end": 540.3471249999998,
+"shot": 57,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "In Ontario, forty nine percent of postings showed pay before the rule.",
+"card": null,
+"start": 540.5471249999998,
+"end": 544.8060416666665,
+"shot": 57,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "By June, seventy one percent did.",
+"card": null,
+"start": 545.0060416666665,
+"end": 547.3824999999998,
+"shot": 57,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Outside those two provinces, only about forty one percent of postings showed pay, and that share has hovered near forty percent for about three years.",
+"card": {
+"type": "stat",
+"big": "41%",
+"label": "Indeed postings showing pay outside BC and Ontario, June 2026",
+"source": "Indeed Hiring Lab"
+},
+"start": 547.6824999999998,
+"end": 555.6957916666664,
+"shot": 58,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "So most ads a Nova Scotia job seeker scrolls past don't name a number.",
+"card": {
+"type": "stat",
+"big": "41%",
+"label": "Indeed postings showing pay outside BC and Ontario, June 2026",
+"source": "Indeed Hiring Lab"
+},
+"start": 555.9957916666664,
+"end": 560.6330416666664,
+"shot": 59,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "If yours does, it's the one they can actually compare.",
+"card": null,
+"start": 560.8330416666664,
+"end": 563.7836666666664,
+"shot": 59,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "That's a change an owner can make tonight, for free.",
+"card": null,
+"start": 563.9836666666664,
+"end": 566.2842499999997,
+"shot": 60,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Next, the things big employers struggle to offer.",
+"card": {
+"type": "list",
+"title": "BDC: compete on more than pay",
+"items": [
+"Responsibility, earlier",
+"Independence",
+"Chances to learn",
+"Flexible hours, fitted to the person"
+],
+"source": "BDC"
+},
+"start": 566.5842499999997,
+"end": 569.6729166666663,
+"shot": 60,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "B D C's advice for small firms in a tight market is to compete on more than pay.",
+"card": {
+"type": "list",
+"title": "BDC: compete on more than pay",
+"items": [
+"Responsibility, earlier",
+"Independence",
+"Chances to learn",
+"Flexible hours, fitted to the person"
+],
+"source": "BDC"
+},
+"start": 569.8729166666664,
+"end": 574.744958333333,
+"shot": 60,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "More responsibility, earlier.",
+"card": {
+"type": "list",
+"title": "BDC: compete on more than pay",
+"items": [
+"Responsibility, earlier",
+"Independence",
+"Chances to learn",
+"Flexible hours, fitted to the person"
+],
+"source": "BDC"
+},
+"start": 574.944958333333,
+"end": 576.8140833333331,
+"shot": 61,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Independence.",
+"card": {
+"type": "list",
+"title": "BDC: compete on more than pay",
+"items": [
+"Responsibility, earlier",
+"Independence",
+"Chances to learn",
+"Flexible hours, fitted to the person"
+],
+"source": "BDC"
+},
+"start": 577.0140833333331,
+"end": 577.8457083333332,
+"shot": 61,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Real chances to learn.",
+"card": {
+"type": "list",
+"title": "BDC: compete on more than pay",
+"items": [
+"Responsibility, earlier",
+"Independence",
+"Chances to learn",
+"Flexible hours, fitted to the person"
+],
+"source": "BDC"
+},
+"start": 578.0457083333332,
+"end": 579.4224166666665,
+"shot": 61,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "And perks like flexible hours, fitted to each person instead of one policy for everyone.",
+"card": null,
+"start": 579.6224166666666,
+"end": 584.2294999999999,
+"shot": 61,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "Schedules are the quiet one.",
+"card": null,
+"start": 584.5294999999999,
+"end": 586.1758749999999,
+"shot": 62,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "A small owner can say, you need Tuesdays off for your kid, done.",
+"card": null,
+"start": 586.375875,
+"end": 590.8772083333333,
+"shot": 62,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "For someone juggling a long drive or a second job, that can matter as much as the hourly rate.",
+"card": null,
+"start": 591.0772083333334,
+"end": 596.1999583333334,
+"shot": 62,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "Then speed.",
+"card": null,
+"start": 596.4999583333333,
+"end": 597.402625,
+"shot": 63,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "A worker comparing ten ads will take the first decent offer.",
+"card": null,
+"start": 597.602625,
+"end": 601.2125,
+"shot": 63,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "A small owner can answer an application the same day and interview that week, without layers of approval.",
+"card": null,
+"start": 601.4125,
+"end": 606.7501666666667,
+"shot": 63,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "And keeping people beats replacing them.",
+"card": null,
+"start": 607.0501666666667,
+"end": 609.2869166666667,
+"shot": 64,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "B D C puts it plainly: hiring someone and getting them up to speed is expensive.",
+"card": null,
+"start": 609.4869166666667,
+"end": 614.6910833333334,
+"shot": 64,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "Its tips are simple.",
+"card": null,
+"start": 614.8910833333334,
+"end": 616.3291666666668,
+"shot": 65,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "Hire people likely to stay.",
+"card": null,
+"start": 616.5291666666668,
+"end": 618.0523333333334,
+"shot": 65,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "Give them the time, tools and information to do the job well.",
+"card": null,
+"start": 618.2523333333335,
+"end": 621.5812500000002,
+"shot": 65,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "Ask each person what matters to them.",
+"card": null,
+"start": 621.7812500000002,
+"end": 623.9003333333336,
+"shot": 65,
+"credit": {
+"title": "The morning dew gently rests on the fern leaf providing life giving moisture",
+"creator": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:The_morning_dew_gently_rests_on_the_fern_leaf_providing_life_giving_moisture.jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "That's also the answer to the skills gap.",
+"card": null,
+"start": 624.2003333333336,
+"end": 626.3530833333335,
+"shot": 66,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "Forty seven percent of firms in the C F I B survey said applicants' skills didn't match the role.",
+"card": null,
+"start": 626.5530833333336,
+"end": 631.9352500000002,
+"shot": 66,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "But most Nova Scotia openings ask for less than a year of experience.",
+"card": null,
+"start": 632.1352500000003,
+"end": 635.9678333333336,
+"shot": 67,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 9,
+"who": "host",
+"text": "So training on the job is often the realistic path, and the person you train already knows how you work.",
+"card": null,
+"start": 636.1678333333336,
+"end": 641.6575416666669,
+"shot": 67,
+"credit": {
+"title": "Palm-leaf fern. NZ (52675927969)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Palm-leaf_fern._NZ_(52675927969).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "Here's the part nobody tells you.",
+"card": null,
+"start": 641.9575416666669,
+"end": 643.4636250000002,
+"shot": 68,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "None of this means outbidding the biggest employer in town.",
+"card": null,
+"start": 643.6636250000003,
+"end": 646.8601666666669,
+"shot": 68,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 5,
+"line": 10,
+"who": "host",
+"text": "It means making your offer visible, fast, and worth staying for.",
+"card": null,
+"start": 647.060166666667,
+"end": 651.4360000000004,
+"shot": 68,
+"credit": {
+"title": "Blechnum novae-zelandiae,(palm-leaf fern ) (24201699371)",
+"creator": "Bernard Spragg. NZ from Christchurch, New Zealand",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Blechnum_novae-zelandiae,(palm-leaf_fern_)_(24201699371).jpg",
+"via": "Wikimedia Commons",
+"query": "fern leaf"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "So here's what to actually do.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 652.6860000000004,
+"end": 654.3027916666671,
+"shot": 69,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "Five steps.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 654.5027916666671,
+"end": 655.4348750000005,
+"shot": 69,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "One.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 655.7348750000004,
+"end": 656.3179166666671,
+"shot": 69,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Put the pay in every job ad.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 656.5179166666671,
+"end": 658.1752916666671,
+"shot": 69,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "An hourly number, or an honest range.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 658.3752916666672,
+"end": 661.0766250000005,
+"shot": 69,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Two.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 661.3766250000004,
+"end": 661.8649583333338,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Check your offer against the data.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 662.0649583333338,
+"end": 663.8235000000005,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Statistics Canada publishes offered wages by region and by job.",
+"card": {
+"type": "list",
+"title": "Your five steps",
+"items": [
+"Put the pay in the ad",
+"Check your offer against the data",
+"Put the schedule in the ad",
+"Reply within a day or two",
+"Plan to train, then ask who'd stay"
+]
+},
+"start": 664.0235000000006,
+"end": 668.3408750000006,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "If you're well under, you've found part of the problem.",
+"card": null,
+"start": 668.5408750000006,
+"end": 671.1090000000006,
+"shot": 71,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Three.",
+"card": null,
+"start": 671.4090000000006,
+"end": 671.9474166666672,
+"shot": 71,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Write the schedule into the ad too.",
+"card": null,
+"start": 672.1474166666673,
+"end": 674.1746250000006,
+"shot": 71,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Which days, which hours, and what can bend.",
+"card": null,
+"start": 674.3746250000006,
+"end": 677.0405000000006,
+"shot": 71,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Four.",
+"card": null,
+"start": 677.3405000000006,
+"end": 677.9729166666673,
+"shot": 72,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Reply to every applicant within a day or two, and keep the process to one conversation where you can.",
+"card": null,
+"start": 678.1729166666673,
+"end": 683.4585000000006,
+"shot": 72,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Five.",
+"card": null,
+"start": 683.7585000000006,
+"end": 684.3480000000006,
+"shot": 72,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Plan to train.",
+"card": null,
+"start": 684.5480000000007,
+"end": 685.551958333334,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Hire for reliability, then teach the task.",
+"card": null,
+"start": 685.7519583333341,
+"end": 688.8171666666674,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "And ask the people you already have what would make them stay.",
+"card": null,
+"start": 689.0171666666674,
+"end": 692.6252916666674,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "Nobody wants to work is the wrong sentence.",
+"card": {
+"type": "point",
+"text": "This job. This pay. This schedule. This far from home."
+},
+"start": 692.9252916666674,
+"end": 695.2275416666673,
+"shot": 74,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "The more useful one is, nobody wants this job, at this pay, on this schedule, this far from home.",
+"card": {
+"type": "point",
+"text": "This job. This pay. This schedule. This far from home."
+},
+"start": 695.4275416666674,
+"end": 701.4478750000007,
+"shot": 74,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "Every part of that sentence is something an owner can look at.",
+"card": {
+"type": "point",
+"text": "This job. This pay. This schedule. This far from home."
+},
+"start": 701.6478750000008,
+"end": 704.6715000000008,
+"shot": 75,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "This is Waypoint Software, at waypointns dot ca.",
+"card": null,
+"start": 704.9715000000008,
+"end": 708.6180000000007,
+"shot": 75,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+}
+]
+}

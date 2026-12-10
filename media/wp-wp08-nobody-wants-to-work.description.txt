@@ -1,0 +1,33 @@
+The owner's side of "nobody wants to work", told fairly to owners and workers. What the data says (job vacancies fell from a record 997,000 in 2022 to about 507,000 in 2026, with almost three unemployed people per opening; Nova Scotia's vacancies fell from 22,300 to 13,890), why small owners still feel a shortage (CFIB and BDC surveys, rural hiring, the Annapolis Valley's 3.8% vacancy rate and lowest offered wage, Nova Scotia's $17 minimum wage), why workers aren't showing up (offered wages vs 8.7% shelter inflation, commutes and schedules), what school teaches (a shortage at a price) and what it doesn't (posting pay, schedules, speed, retention and training). Then five steps for owners.
+General information as of December 2026. This isn't legal advice.
+waypointns.ca
+
+Chapters
+0:00 Cold open: three people, one job
+0:43 Is there really a worker shortage?
+2:49 Why do owners still feel a shortage?
+5:31 A quick word from Waypoint (that's us)
+6:01 Why aren't workers showing up?
+8:32 How does a small owner actually compete?
+10:51 What to actually do
+
+Sources
+- Statistics Canada, The Daily (Sept 20, 2022): Job vacancies, second quarter 2022 (997,000, 5.7%, 1.1 unemployed per vacancy): https://www150.statcan.gc.ca/n1/daily-quotidien/220920/dq220920b-eng.htm
+- Statistics Canada, The Daily (Oct 29, 2026): Payroll employment, earnings and hours, and job vacancies, August 2026 (507,200, 2.8%, 2.9 unemployed per vacancy): https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm
+- Statistics Canada, The Daily (Nov 6, 2026): Labour Force Survey, October 2026 (6.9% April peak, long-term unemployment 23.7%): https://www150.statcan.gc.ca/daily-quotidien/261106/dq261106a-eng.htm
+- Government of Nova Scotia, Finance: Labour Force Survey, November 2026 (NS 5.9%, Canada 6.4%): https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=22549
+- CTV News (Dec 2026): Unemployment falls to 6.4% amid gain of 24,000 jobs in November: https://www.ctvnews.ca/business/article/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november/
+- Government of Nova Scotia, Finance: Job vacancies and wages, Q2 2026 (NS 3.1%, 13,890, Annapolis Valley 3.8%, offered wage $25.25): https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=22346
+- HRD Canada (HCAMag): Canada's job vacancies hold steady in Q2 2026 (510,200, offered wage $28.55, +2.0% vs +3.6% all employees): https://www.hcamag.com/ca/specialization/payroll/canadas-job-vacancies-hold-steady-in-second-quarter-of-2026/589973
+- Government of Nova Scotia, Finance: Analysis of Consumer Price Index, October 2026 (NS 5.9%, shelter 8.7%): https://novascotia.ca/finance/statistics/archive_news.asp?dti=3&dto=0&id=22502
+- Government of Nova Scotia (Dec 2, 2025): Minimum wage to increase twice in 2026, reaching $17 in October: https://news.novascotia.ca/en/2025/12/02/minimum-wage-increase-twice-2026-reaching-17-october
+- CFIB: Statement on minimum wage increase in Nova Scotia (Oct 2026): https://www.cfib-fcei.ca/en/media/cfib-statement-on-minimum-wage-increase-in-nova-scotia
+- CFIB: Mind the gap, workforce challenges holding back Canada's small businesses (June 2025): https://www.cfib-fcei.ca/en/research-economic-analysis/mind-the-gap-workforce-challenges-holding-back-canadas-small-businesses
+- CFIB (June 10, 2025): Shortage of applicants, mismatched job expectations among key hiring challenges for small businesses: https://www.cfib-fcei.ca/en/media/shortage-of-applicants-mismatched-job-expectations-among-key-hiring-challenges-for-small-businesses
+- BDC: How to deal with the labour shortage (2023 study, 61% vs 42%): https://bdc.ca/en/about/analysis-research/labour-shortage
+- BDC: How to retain employees in a tight job market: https://bdc.ca/en/articles-tools/employees/manage/how-retain-employees-in-tight-job-market
+- Indeed Hiring Lab Canada (July 23, 2026): Growth in Canadian salary transparency driven by two provinces: https://hiringlab.indeed.com/en-ca/?p=14798
+
+Photos: CC0 / public domain, credits at https://github.com/vk1311/snortlo/blob/main/podcasts/CREDITS.md
+
+Narrated with an AI voice. Every fact is sourced above. waypointns.ca
