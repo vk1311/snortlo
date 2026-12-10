@@ -3,7 +3,7 @@
 Snortlo only (approved Dec 1, 2026). Use as-is, rotate, log per video. Re-list nightly; Drive paging repeats pages, so list only NEW files with search_files "parentId = '11ncWPFsLXmE9xdERsHIb8pOZWae2YUC9' and createdTime > '<last listed date>T00:00:00Z'" (one call, no paging loop; Dec 5, 2026).
 Left out by name filter (explicit, slurs, violence/scares, politics): 22 files (one sexual/political row removed Dec 5). Also skip clips of commercial songs and TV shows when a plainer sound fits.
 
-Last listed: 2026-12-08 (no files created since Dec 2; earlier pages partial: Drive pagination looped after ~200 files).
+Last listed: 2026-12-10 (no files created since Dec 2; earlier pages partial: Drive pagination looped after ~200 files).
 
 | file | Drive file id | size (bytes) | length (s, once downloaded) |
 |---|---|---|---|
