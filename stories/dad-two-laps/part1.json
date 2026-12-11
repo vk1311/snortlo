@@ -1,0 +1,273 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "family",
+ "title": "Why does my dad drive around the block twice every night? 🚗 #shorts",
+ "hook": {
+  "pillars": "headline text TWO LAPS|EVERY NIGHT + recordscratch + slow zoom",
+  "formula": "question (Unexpected Truth-style: it isn't a crisis, it's a dragon audiobook)"
+ },
+ "pack_sounds": [
+  "relhy pack 'anime wow' -> pk_animewow"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR DAD",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "TWO LAPS|EVERY NIGHT",
+    "bg1": "#EAF2FF",
+    "bg2": "#173B6C"
+   },
+   "text": "Why does my dad drive around the block twice, every single night, before he pulls into our driveway?",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 980,
+     "facing": -1,
+     "pose": "relax",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 620
+    }
+   ],
+   "text": "Every night at six, his headlights pass our house. Then they pass again. Then he parks like nothing happened.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "LAP 2|AGAIN"
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 560,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 220,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "Mom says, don't ask. Grandma says it's a midlife crisis. My little sister thinks he's lost.",
+   "sfx": "pop"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "flat"
+     },
+     "to": 560
+    }
+   ],
+   "text": "So tonight I hide in the back seat under a blanket, like a detective who is also eleven.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "HOUR 38|OF 41",
+    "bg1": "#FFF4D6",
+    "bg2": "#5B2A86"
+   },
+   "text": "He leaves work, turns on the radio, and it is not the radio. It's an audiobook. About dragons. Hour thirty eight of forty one.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.4
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "My dad, who falls asleep during every family movie, has secretly been listening to a fantasy saga for three years. Only in the car. Only in those two laps.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 640,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "speaker": "co2",
+   "text": "I sit up. He screams. I scream. He says, in the house, I'm Dad. In this car, I am Sir Roland of the Eastern Hills.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 280,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "co2",
+     "x": 660,
+     "facing": -1,
+     "pose": "cross",
+     "face": {
+      "eyes": "smug",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "me",
+   "text": "I tell him, just listen inside like a normal person. He says, absolutely not, and turns onto the block for lap number three.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "LAP 3:",
+     "THE FINAL",
+     "BATTLE"
+    ]
+   },
+   "text": "Because tonight is the final battle.",
+   "sfx": "riser"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 760,
+     "facing": -1,
+     "pose": "hold",
+     "hold": "cup",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 560
+    },
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "Twenty minutes later, Mom walks out to find us, climbs into the front seat with her tea, and says, shush, the dragon is about to talk.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "LAP|FOURTEEN",
+    "bg1": "#E8FFF1",
+    "bg2": "#0F6B3A"
+   },
+   "text": "Then our neighbour knocked on the window to check on us. He's in the back seat now. We're on lap fourteen.",
+   "sfx": "pk_animewow",
+   "meme": "shake",
+   "pause": 0.6
+  }
+ ]
+}

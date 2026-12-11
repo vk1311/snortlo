@@ -1,0 +1,180 @@
+{
+ "channel": "Snortlo",
+ "series": "Lo Explains #20",
+ "format": "concept",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "theme": "business",
+ "title": "Why do airlines sell more tickets than seats? ✈️ #shorts",
+ "hook": {
+  "pillars": "headline text 105 TICKETS|100 SEATS + whoosh + slow zoom",
+  "formula": "Unexpected Truth"
+ },
+ "sources": [
+  "https://www.britannica.com/story/why-do-airlines-overbook-seats-on-flights",
+  "https://otc-cta.gc.ca/eng/air-passenger-protection-regulations-highlights",
+  "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/bumping-denied-boarding-rebooking-refunds-compensation"
+ ],
+ "pack_sounds": [
+  "relhy pack 'mlg wow' -> pk_mlgwow"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR TRAVEL BUDDY",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "105 TICKETS|100 SEATS",
+    "bg1": "#E6F4FF",
+    "bg2": "#1F6FB2"
+   },
+   "text": "Most people think a plane sells one ticket per seat. Airlines often sell more tickets than there are seats. On purpose.",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "bedroom",
+   "state": {
+    "dark": true,
+    "clock": "6:40"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "closed",
+      "mouth": "wavy"
+     }
+    }
+   ],
+   "text": "Why? Because on every flight, some people just don't show up. They change plans, miss a connection, or sleep through the alarm. Like me.",
+   "sfx": "alarm"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "EMPTY SEAT|= $0",
+    "bg1": "#FFF4D6",
+    "bg2": "#12252F"
+   },
+   "text": "And an empty seat earns the airline nothing. So they study years of data for that exact route.",
+   "sfx": "sadtrombone"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": ""
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 520,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     },
+     "act": "talk"
+    }
+   ],
+   "cards": [
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "+5"
+   ],
+   "text": "If five people usually skip a flight, the airline sells about five extra tickets. Full plane, more money.",
+   "sfx": "cashregister"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "UP TO|$2,400",
+    "bg1": "#FFF1F4",
+    "bg2": "#C2185B"
+   },
+   "text": "But what if everybody shows up? In Canada, bumping you can cost the airline up to two thousand four hundred dollars. Per person.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.4
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "UNDER 6 H: $900",
+     "6 TO 9 H: $1,800",
+     "9 H OR MORE: $2,400"
+    ]
+   },
+   "text": "Under Canada's air passenger rules, the airline must ask for volunteers first. If it still bumps you for a reason it controls, you get nine hundred dollars if you arrive under six hours late, eighteen hundred for six to nine hours, and twenty four hundred for nine or more.",
+   "sfx": "tick"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "PAY NOW|OR IN 48H"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 420,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ],
+   "text": "And it has to pay when it tells you, or within forty eight hours. Rules as of December, not legal advice.",
+   "sfx": "payding"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "VOLUNTEERS?|ANYONE?"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "wide",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 720,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "So now I get to every airport three hours early, sitting right at the gate desk, just hoping they say the word volunteer.",
+   "sfx": "pk_mlgwow",
+   "meme": "shake",
+   "pause": 0.6
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "day": "20261208",
+ "start": 28207.5,
+ "end": 28231.0,
+ "end_on_word": "tomorrow",
+ "tail": 0.4,
+ "top_text": "Me at 4:59 PM on a Friday|asking if we can all go home now:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "adjourn", "name": "recordscratch", "delay": 0.1},
+  {"at_word": "have", "name": "ding", "delay": 0.2, "gain": 0.7},
+  {"at_word": "tomorrow", "name": "crowdcheer", "delay": 0.2, "gain": 0.7}
+ ],
+ "hold_end": 2.0
+}

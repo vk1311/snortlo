@@ -27,3 +27,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-10 | backup/pc-memes/me irl/3aa74c8.jpg (finished meme, copied as memes/templates/finished/imaginary-car-cat.jpg) | imaginary-car-cat (finished) |
 | 2026-12-10 | backup/pc-memes/me irl/8718de5.jpg (finished meme, copied as memes/templates/finished/zone-out-class-puppet.jpg) | zone-out-class-puppet (finished) |
 | 2026-12-10 | backup/pc-memes/me irl/ec9728d-1.gif (finished meme, middle frame copied as memes/templates/finished/fridge-sees-3am.png) | fridge-sees-3am (finished) |
+| 2026-12-11 | backup/pc-memes/me irl/71550cd.jpg (finished meme, copied as memes/templates/finished/party-leave-by-9.jpg) | party-leave-by-9 (finished) |
+| 2026-12-11 | backup/pc-memes/me irl/5c207ad.png (finished meme, copied as memes/templates/finished/song-lyrics-opera.png) | song-lyrics-opera (finished) |
