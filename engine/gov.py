@@ -66,6 +66,7 @@ def find(day, n=8):
         if not inwin: continue
         text = " ".join(c["t"] for c in inwin)
         score = sum(w * len(re.findall(p, text)) for p, w in TRIGGERS)
+        if len(re.findall(r"\b[A-Z']{2,}\b", re.sub(r"\[[A-Z ]+\]", "", text))) < 10: score -= 8  # Dec 11: applause-only windows (few spoken words) can't be caption-aligned at render; push them down
         cands.append({"day": day, "start": round(inwin[0]["s"], 2), "end": round(inwin[-1]["e"], 2), "score": score, "text": text})
     cands.sort(key=lambda c: -c["score"]); keep = []
     for c in cands:  # no overlapping picks
