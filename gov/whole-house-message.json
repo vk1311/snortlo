@@ -1,0 +1,15 @@
+{
+ "day": "20261211",
+ "start": 6954.6,
+ "end": 6975.5,
+ "end_on_word": "objection",
+ "tail": 0.4,
+ "top_text": "My dad calling a family meeting|just to say when dinner is:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "message", "name": "recordscratch", "delay": 0.1},
+  {"at_word": "noon", "name": "ding", "delay": 0.1, "gain": 0.7},
+  {"at_word": "objection", "name": "bruh", "delay": 0.2}
+ ],
+ "hold_end": 1.8
+}

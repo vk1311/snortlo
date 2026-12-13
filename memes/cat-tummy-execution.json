@@ -1,0 +1,62 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #122",
+ "band": false,
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "everyday",
+ "template": false,
+ "meme_source": "finished",
+ "template_path": "backup/pc-memes/anmals/5d272a3.jpg",
+ "picked_format": "x_years_later",
+ "punch_sound": "metalpipe",
+ "hook": {
+  "pillars": "setup caption + pop + push-in, reveal + metalpipe + shake",
+  "formula": "n/a (finished meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR CAT PERSON",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 2.6,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/cat-tummy-execution.jpg",
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003,
+    "crop": [
+     0,
+     0,
+     1,
+     0.235
+    ]
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "",
+   "hold": 6.4,
+   "set": "image",
+   "state": {
+    "image": "memes/templates/finished/cat-tummy-execution.jpg",
+    "align": "top",
+    "box_top": 300,
+    "zoom_speed": 0.003,
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "sfx": "metalpipe",
+   "meme": "shake"
+  }
+ ]
+}

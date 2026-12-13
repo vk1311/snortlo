@@ -6,3 +6,6 @@ Short sound effects from the Canada trending page (https://www.myinstants.com/en
 | wrong-answer-sound-effect | pk_wronganswer | https://www.myinstants.com/media/sounds/wrong-answer-sound-effect.mp3 | 2026-12-06 |
 | anime-wow-sound-effect | pk_animewow | https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3 | 2026-12-06 |
 | shocked-sound-effect | pk_shocked | https://www.myinstants.com/media/sounds/shocked-sound-effect.mp3 | 2026-12-06 |
+| huh-cat-meme | pk_huhcat | https://www.myinstants.com/media/sounds/huh-cat-meme.mp3 | 2026-12-13 |
+| capcut-explosion-sound | pk_explosion | https://www.myinstants.com/media/sounds/capcut-explosion-sound.mp3 | 2026-12-13 |
+| punch-gaming-sound-effect-hd | pk_gamepunch | https://www.myinstants.com/media/sounds/punch-gaming-sound-effect-hd_RzlG1GE.mp3 | 2026-12-13 |

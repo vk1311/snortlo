@@ -1,0 +1,302 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "school",
+ "title": "\"Only a parent can pick it up.\" My principal lost his jacket in 1998 #shorts",
+ "hook": {
+  "pillars": "headline text SINCE|1998 + recordscratch + slow zoom",
+  "formula": "shock_statement (Unexpected Truth-style: the owner is the principal)"
+ },
+ "pack_sounds": [
+  "relhy pack 'huwaa' -> pk_huwaa"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR TEACHER",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SINCE|1998",
+    "bg1": "#F3E8FF",
+    "bg2": "#4B1D7A"
+   },
+   "text": "There's a jacket in my school's lost and found that has been sitting there since nineteen ninety eight.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "classroom",
+   "state": {
+    "board": "LOST AND|FOUND",
+    "clock": "8:55"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "I'm the grade six hall monitor, so the lost and found box is basically my office. Every June they empty it. Every June, the jacket stays.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "classroom",
+   "state": {
+    "board": "DO NOT|TOUCH",
+    "clock": "10:10"
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "I asked the school secretary about it. She said, do not touch the jacket. The jacket is not your business, sweetie.",
+   "sfx": "pop"
+  },
+  {
+   "set": "classroom",
+   "state": {
+    "board": "LUNCH",
+    "clock": "12:05"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "flat"
+     },
+     "to": 600
+    }
+   ],
+   "text": "So obviously, at lunch, I touched the jacket. Tiny. Puffy. Bright purple. And inside the collar, a name tag, in marker.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "D. KOWALSKI",
+     "GRADE 4"
+    ]
+   },
+   "text": "D. Kowalski. Grade four.",
+   "sfx": "busted",
+   "meme": "shake",
+   "pause": 0.5
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "PRINCIPAL|KOWALSKI",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 640,
+     "facing": -1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "me",
+     "x": 280,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "Mister Kowalski is our principal. He went to this school as a kid, lost his jacket in grade four, and has walked past it every day for twelve years.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "PRINCIPAL|KOWALSKI",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "act": "talk",
+     "hold": "paper"
+    },
+    {
+     "who": "boss",
+     "x": 660,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "me",
+   "text": "I carry it into his office and say, sir, I think this is yours. He stares at it like he's seeing a ghost.",
+   "sfx": "pop"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "RULE 12|PARENTS ONLY",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 620,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "text": "He says, it is mine. But I can't take it. School rule. Lost items can only be picked up by a parent or guardian. I wrote that rule.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "RULE 12|PARENTS ONLY",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 620,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "worried",
+      "mouth": "wavy"
+     },
+     "act": "talk"
+    },
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "text": "So he calls his mom. On speaker. In front of me. Ma, I found my purple jacket. She says, finally.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "FRIDAY|3 PM",
+    "cooler": false
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 820,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     },
+     "to": 560,
+     "act": "talk"
+    },
+    {
+     "who": "boss",
+     "x": 300,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "worried",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "text": "Friday at three, a tiny grandma marches into the office, signs the sheet, and says, Danny, zip it up, it's cold out.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "THREE SIZES|TOO SMALL",
+    "bg1": "#F3E8FF",
+    "bg2": "#4B1D7A"
+   },
+   "text": "And my principal walked out to the parking lot in a purple jacket three sizes too small. Zipped all the way up.",
+   "sfx": "pk_huwaa",
+   "meme": "shake",
+   "pause": 0.6
+  }
+ ]
+}
