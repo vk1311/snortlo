@@ -29,3 +29,6 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-10 | backup/pc-memes/me irl/ec9728d-1.gif (finished meme, middle frame copied as memes/templates/finished/fridge-sees-3am.png) | fridge-sees-3am (finished) |
 | 2026-12-11 | backup/pc-memes/me irl/71550cd.jpg (finished meme, copied as memes/templates/finished/party-leave-by-9.jpg) | party-leave-by-9 (finished) |
 | 2026-12-11 | backup/pc-memes/me irl/5c207ad.png (finished meme, copied as memes/templates/finished/song-lyrics-opera.png) | song-lyrics-opera (finished) |
+| 2026-12-13 | backup/pc-memes/anmals/5d272a3.jpg (finished meme, copied as memes/templates/finished/cat-tummy-execution.jpg) | cat-tummy-execution (finished) |
+| 2026-12-13 | backup/pc-memes/me irl/1afa73b.jpg (finished meme, copied as memes/templates/finished/popsicle-stick-bite.jpg) | popsicle-stick-bite (finished) |
+| 2026-12-13 | backup/pc-memes/school & math/753340a.png (finished meme, copied as memes/templates/finished/flip-the-page.png) | flip-the-page (finished) |
