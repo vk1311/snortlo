@@ -1,0 +1,39 @@
+What actually motivates employees: Herzberg's hygiene factors and motivators, self-determination theory's autonomy, competence and relatedness, and the bonus myth, with five real situations for small teams.
+The research: Herzberg (1959) and his 1968 HBR article, Deci's 1971 puzzle study, the 1999 meta-analysis of 128 reward experiments, the Haifa day care fines, a 40-year meta-analysis on incentives, and Statistics Canada job satisfaction data.
+In the news: Canada's November wage growth and Q3 labour costs. The rule: Nova Scotia's $17 minimum wage.
+Hosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.
+
+Chapters
+0:00 Cold open
+0:43 Intro
+1:42 In the news: Canadian wages and pay, December 2026
+2:50 Herzberg's two factor theory: hygiene factors vs motivators
+7:14 Self determination theory at work: autonomy, competence and relatedness
+11:21 Brand break
+11:46 Do bonuses motivate employees? The overjustification effect and the bonus myth
+16:54 How to motivate employees without money: five situations
+21:28 Recap: five things to remember about employee motivation
+22:48 Outro
+
+Sources
+- Statistics Canada, The Daily (Dec 4, 2026): Labour Force Survey, November 2026: https://www150.statcan.gc.ca/daily-quotidien/261204/dq261204a-eng.htm
+- Statistics Canada, The Daily (Dec 3, 2026): Labour productivity, hourly compensation and unit labour cost, third quarter 2026: https://www150.statcan.gc.ca/n1/daily-quotidien/261203/dq261203b-eng.htm
+- Two-factor theory (Wikipedia): Herzberg, Mausner and Snyderman (1959), The Motivation to Work: https://en.wikipedia.org/wiki/Two-factor_theory
+- Frederick Herzberg (Wikipedia): https://en.wikipedia.org/wiki/Frederick_Herzberg
+- Herzberg (1968), One More Time: How Do You Motivate Employees? Harvard Business Review (reprint): https://qi.elft.nhs.uk/wp-content/uploads/2015/12/9-herzberg.pdf
+- Management and Accounting Web: summary of Herzberg (1968): https://maaw.info/ArticleSummaries/ArtSumHerzberg6803.htm
+- selfdeterminationtheory.org: The Theory: https://selfdeterminationtheory.org/the-theory/
+- Ryan and Deci (2000), Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being, American Psychologist 55(1): https://pubmed.ncbi.nlm.nih.gov/11392867/
+- McAnally and Hagger (2024), Self-Determination Theory and Workplace Outcomes, Behavioral Sciences 14(6): https://pmc.ncbi.nlm.nih.gov/articles/PMC11200516
+- Deci, Olafsen and Ryan (2017), Self-Determination Theory in Work Organizations: The State of a Science, Annual Review of Organizational Psychology and Organizational Behavior: https://mycourses.aalto.fi/pluginfile.php/1814006/mod_folder/intro/Self-determination%20theory__Deci%20et%20al.%2C%202017%20%281%29.pdf
+- Ryan, Ryan and Di Domenico: Beyond Reinforcement, Deci (1971) on the effects of rewards (selfdeterminationtheory.org): https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf
+- Deci, Koestner and Ryan (1999), A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation, Psychological Bulletin 125(6): https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf
+- Gneezy and Rustichini (2000), A Fine Is a Price, Journal of Legal Studies 29(1): https://Rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf
+- Cerasoli, Nicklin and Ford (2014), Intrinsic motivation and extrinsic incentives jointly predict performance: a 40-year meta-analysis, Psychological Bulletin 140(2): https://hillkm.com/EDUC_712/Cerasoli_Nicklin_Ford_2014.pdf
+- Statistics Canada (Jan 4, 2024): Are Canadians satisfied with their jobs?: https://www.statcan.gc.ca/o1/en/plus/5332-are-canadians-satisfied-their-jobs
+- Statistics Canada, The Daily (June 23, 2025): Public Service Employee Survey, 2024: https://www150.statcan.gc.ca/n1/daily-quotidien/250623/dq250623c-eng.htm
+- Government of Nova Scotia (Dec 2, 2025): Minimum wage to increase twice in 2026, reaching $17 in October: https://news.novascotia.ca/en/2025/12/02/minimum-wage-increase-twice-2026-reaching-17-october
+
+Photos: CC0 / public domain, credits at https://github.com/vk1311/snortlo/blob/main/podcasts/CREDITS.md
+
+Staffkin Podcast uses AI voices; the guest is a fictional character. Try it free at staffkin.com.
