@@ -1,0 +1,15 @@
+{
+ "day": "20260609",
+ "start": 16944.1,
+ "end": 16966.6,
+ "end_on_word": "did",
+ "end_on_last": true,
+ "tail": 0.4,
+ "top_text": "The teacher asking if my mom|really signed the permission slip:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "petition", "name": "recordscratch", "delay": 0.1},
+  {"at_word": "did", "name": "vineboom", "delay": 0.25}
+ ],
+ "hold_end": 1.8
+}
