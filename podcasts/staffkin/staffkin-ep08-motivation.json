@@ -1,0 +1,1147 @@
+{
+ "brand": "staffkin",
+ "episode": 8,
+ "slug": "staffkin-ep08-motivation",
+ "air_date": "2026-12-24",
+ "title": "What Actually Motivates Employees: Herzberg, Self-Determination Theory and the Bonus Myth | Staffkin Podcast",
+ "card_title": "What actually motivates employees",
+ "thumb_title": "Can a bonus kill motivation?",
+ "guest": {
+  "name": "Wes",
+  "role": "Building supply store and trades crew manager, 19 years",
+  "voice": "am_adam"
+ },
+ "hook": {
+  "pillars": "bold point card 'Pay for a fun task, then stop paying' + whoosh on the card's slide-in + slow zoom on jigsaw puzzle photo",
+  "formula": "Unexpected Truth"
+ },
+ "description": "What actually motivates employees: Herzberg's hygiene factors and motivators, self-determination theory's autonomy, competence and relatedness, and the bonus myth, with five real situations for small teams.\nThe research: Herzberg (1959) and his 1968 HBR article, Deci's 1971 puzzle study, the 1999 meta-analysis of 128 reward experiments, the Haifa day care fines, a 40-year meta-analysis on incentives, and Statistics Canada job satisfaction data.\nIn the news: Canada's November wage growth and Q3 labour costs. The rule: Nova Scotia's $17 minimum wage.\nHosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.",
+ "tags": [
+  "what motivates employees",
+  "employee motivation",
+  "herzberg two factor theory",
+  "hygiene factors",
+  "self determination theory",
+  "autonomy competence relatedness",
+  "do bonuses motivate employees",
+  "overjustification effect",
+  "how to motivate employees without money",
+  "employee recognition",
+  "small business management",
+  "workplace psychology"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "jigsaw puzzle",
+    "stopwatch",
+    "piggy bank",
+    "puzzle pieces"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Most people think paying someone extra for a task makes them like it more. In one classic experiment, the opposite happened. Students who were paid a dollar for each puzzle they solved spent less time on the puzzles once the money stopped, when nobody was watching.",
+     "card": {
+      "type": "point",
+      "text": "Pay for a fun task, then stop paying. Interest drops."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And it isn't one odd study. A review of one hundred and twenty eight experiments found the same pattern for money and prizes that people expect to get. But here's the twist. One kind of reward went the other way, and it costs nothing.",
+     "card": {
+      "type": "stat",
+      "big": "128",
+      "label": "experiments on rewards and motivation, reviewed in 1999",
+      "source": "Deci, Koestner and Ryan, 1999"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So today, what actually motivates people at work. Herzberg's hygiene factors, self determination theory, and the bonus myth. Stay to the end and you'll know which reward that is."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "lighthouse",
+    "coffee mug",
+    "Halifax harbour",
+    "notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Staffkin Podcast, the show about workplace psychology for people who manage people. I'm Eric. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "Last week was work stress. This week is the other side of the coin. Not what wears people down, but what makes them want to do good work in the first place. And yes, we'll get to money. Honestly.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "Herzberg's two factors",
+       "Autonomy, competence, relatedness",
+       "The bonus myth",
+       "What to try this week"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "My guest is Wes. Wes plays a manager who has run a family building supply store and a small trades crew in the Annapolis Valley for nineteen years. Not a real person, and not a lawyer. Every workplace story today is a made up example. Welcome, Wes."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Eric. And happy Christmas Eve to anyone listening today. I'll admit something up front. For years I thought motivation was a money problem. Bigger raise, harder work. Some of what we'll talk about today changed my mind, and some of it didn't."
+    },
+    {
+     "who": "host",
+     "text": "Good. Because the money question has a more interesting answer than yes or no. And it starts with this week's news."
+    }
+   ]
+  },
+  {
+   "heading": "In the news: Canadian wages and pay, December 2026",
+   "visuals": [
+    "Halifax skyline",
+    "construction crane",
+    "calculator",
+    "shipping containers",
+    "bridge at night"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "A quick look at the news, as of December twenty twenty six. On December fourth, Statistics Canada released its Labour Force Survey for November."
+    },
+    {
+     "who": "guest",
+     "text": "The number that fits today is wages. Average hourly wages across Canada were up two point four percent from a year earlier, to thirty seven dollars and eighty eight cents an hour. In October, the yearly growth was two point two percent.",
+     "card": {
+      "type": "stat",
+      "big": "+2.4%",
+      "label": "Average hourly wages in Canada, Nov 2026 vs a year earlier",
+      "source": "Statistics Canada, Dec 4, 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And there was a second release the day before."
+    },
+    {
+     "who": "guest",
+     "text": "Right. On December third, Statistics Canada said total business sector compensation rose one point five percent in the third quarter. Unit labour costs, what businesses pay in labour for each bit of output, went up for the sixth quarter in a row.",
+     "card": {
+      "type": "stat",
+      "big": "6 in a row",
+      "label": "Quarterly rises in unit labour costs, to Q3 2026",
+      "source": "Statistics Canada, Dec 3, 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So pay is going up, and labour is costing businesses more. Here's the question for a small employer. If you're paying more, are you getting a more motivated team?"
+    },
+    {
+     "who": "guest",
+     "text": "That's my question too, and that's my read, not something the reports say. Because a researcher in Pittsburgh asked almost that exact question back in the nineteen fifties. And his answer annoyed a lot of bosses."
+    },
+    {
+     "who": "host",
+     "text": "Links to both releases are in the description. Let's go to Pittsburgh."
+    }
+   ]
+  },
+  {
+   "heading": "Herzberg's two factor theory: hygiene factors vs motivators",
+   "visuals": [
+    "Pittsburgh bridges",
+    "steel mill",
+    "old books",
+    "library shelves",
+    "typewriter",
+    "balance scale"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay, Wes. Who was the researcher?"
+    },
+    {
+     "who": "guest",
+     "text": "Frederick Herzberg. He did his graduate degrees at the University of Pittsburgh. In nineteen fifty nine, he and two colleagues, Bernard Mausner and Barbara Snyderman, published a book called The Motivation to Work.",
+     "card": {
+      "type": "history",
+      "year": "1959",
+      "text": "Herzberg, Mausner and Snyderman publish The Motivation to Work"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And what did they actually do?"
+    },
+    {
+     "who": "guest",
+     "text": "They interviewed two hundred and three engineers and accountants in the Pittsburgh area. And they didn't ask, are you happy. They asked people to describe times when they felt exceptionally good about their job, and times when they felt exceptionally bad.",
+     "card": {
+      "type": "stat",
+      "big": "203",
+      "label": "engineers and accountants interviewed around Pittsburgh",
+      "source": "Two-factor theory, Herzberg 1959"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Stories, not ratings."
+    },
+    {
+     "who": "guest",
+     "text": "Here's what surprised Herzberg's team. The good stories and the bad stories were about different things. The good ones were about achievement, recognition, the work itself, responsibility and advancement. The bad ones were mostly about company policy, supervision, working conditions, relationships, and salary."
+    },
+    {
+     "who": "host",
+     "text": "So salary showed up on the bad side."
+    },
+    {
+     "who": "guest",
+     "text": "Mostly, yes. Herzberg split it into two groups. Motivators are the things in the work itself. Hygiene factors are the things around the work. Pay, policy, conditions, job security.",
+     "card": {
+      "type": "compare",
+      "left_title": "Hygiene factors",
+      "left": "Pay, policy, supervision, conditions, security",
+      "right_title": "Motivators",
+      "right": "Achievement, recognition, the work, responsibility, growth"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Why hygiene? It's a strange word for it."
+    },
+    {
+     "who": "guest",
+     "text": "Think of it like clean water. Clean water doesn't make you healthy, but dirty water makes you sick. Fix the hygiene factors and people stop being unhappy. But that doesn't make them motivated. It just gets them to neutral."
+    },
+    {
+     "who": "host",
+     "text": "So the opposite of dissatisfied isn't satisfied."
+    },
+    {
+     "who": "guest",
+     "text": "That was his big idea. Two separate scales. No dissatisfaction on one, satisfaction on the other. You can be paid fairly and still be bored stiff."
+    },
+    {
+     "who": "host",
+     "text": "Have you seen that in the store?"
+    },
+    {
+     "who": "guest",
+     "text": "Plenty. Years ago I gave the whole yard crew a raise in the same month. People were glad, and they said thanks. Three months later, the same two guys were still dragging their feet on Saturday mornings. The raise fixed a complaint. It didn't give anyone a new reason to care."
+    },
+    {
+     "who": "host",
+     "text": "That's a hard thing to hear when you've just spent the money."
+    },
+    {
+     "who": "guest",
+     "text": "It is. But it doesn't mean the raise was wasted. If I hadn't done it, I'd probably have lost one of them to the place down the road. That's the hygiene part. It keeps people from leaving unhappy. It doesn't make them lean in.",
+     "card": {
+      "type": "point",
+      "text": "A fair raise stops the damage. It doesn't create a reason to care."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And this got famous. There's a number about one of his articles that's hard to believe."
+    },
+    {
+     "who": "guest",
+     "text": "Very. In nineteen sixty eight he wrote an article in the Harvard Business Review called One More Time, How Do You Motivate Employees? It had sold one point two million reprints by nineteen eighty seven.",
+     "card": {
+      "type": "history",
+      "year": "1968",
+      "text": "Herzberg's HBR article; 1.2 million reprints sold by 1987"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So he became a management name."
+    },
+    {
+     "who": "guest",
+     "text": "He did. He was a professor of management at Case Western Reserve University, where he founded a Department of Industrial Mental Health. Then in nineteen seventy two he moved to the University of Utah, and stayed until he retired. He's best known for an idea called job enrichment, which we'll use later in the five situations."
+    },
+    {
+     "who": "host",
+     "text": "And what was in that nineteen sixty eight article?"
+    },
+    {
+     "who": "guest",
+     "text": "He pulled together twelve of his investigations, with samples of one thousand six hundred and eighty five employees. Of the things behind people's best moments at work, eighty one percent were motivators. Of the things behind their worst moments, sixty nine percent were hygiene factors.",
+     "card": {
+      "type": "stat",
+      "big": "81%",
+      "label": "of factors behind job satisfaction were motivators (1,685 employees)",
+      "source": "Herzberg, HBR 1968"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And didn't he have a name for the carrot and stick approach?"
+    },
+    {
+     "who": "guest",
+     "text": "He called it a kick in the pants. And he used a story about his own puppy. You can kick a dog to make it move, or hold up a biscuit so it comes to you. Either way, he said, the dog moves. But it's the person holding the biscuit who's motivated. The dog just wants the biscuit."
+    },
+    {
+     "who": "host",
+     "text": "That's a little harsh on the dog."
+    },
+    {
+     "who": "guest",
+     "text": "It is. But his point was that movement isn't motivation. A bonus can get people to move. Whether they keep moving once it's gone is a different question."
+    },
+    {
+     "who": "host",
+     "text": "Is the theory still accepted? Because I've heard it gets criticized."
+    },
+    {
+     "who": "guest",
+     "text": "It does, and that's fair. The main criticism is about the method. Critics say the clean split between the two lists may partly be a side effect of asking people to recall their best and worst moments, rather than something true of every job. It also doesn't account much for differences between people.",
+     "card": {
+      "type": "list",
+      "title": "Fair criticisms",
+      "items": [
+       "Split may come from the method",
+       "Ignores individual differences",
+       "Assumes happy means productive"
+      ],
+      "source": "Two-factor theory"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So how should a manager use it?"
+    },
+    {
+     "who": "guest",
+     "text": "As a checklist, not a law. If pay is unfair or the schedule is chaos, fix that first, because it drags everything down. But don't expect a fix there to light anyone up. For that, you need to look at the work itself."
+    },
+    {
+     "who": "host",
+     "text": "Which is where the second theory comes in. And this one's still very much alive. It has a lot to say about why a good employee who has everything they need can still feel flat."
+    }
+   ]
+  },
+  {
+   "heading": "Self determination theory at work: autonomy, competence and relatedness",
+   "visuals": [
+    "compass",
+    "chess board",
+    "seedlings",
+    "bookshelf",
+    "bridge over river",
+    "potted herbs"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Wes, self determination theory. Where does it come from?"
+    },
+    {
+     "who": "guest",
+     "text": "From two psychologists, Edward Deci and Richard Ryan. The theory's main overviews are theirs, including a key summary in the journal American Psychologist in the year two thousand."
+    },
+    {
+     "who": "host",
+     "text": "And the short version?"
+    },
+    {
+     "who": "guest",
+     "text": "People have three basic psychological needs. Autonomy, competence and relatedness. When those needs are met, motivation and well being tend to go up. When they're blocked, both tend to suffer.",
+     "card": {
+      "type": "list",
+      "title": "Three basic needs",
+      "items": [
+       "Autonomy",
+       "Competence",
+       "Relatedness"
+      ],
+      "source": "Ryan and Deci, 2000"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let's take them one at a time. Autonomy. Does that mean people do whatever they want?"
+    },
+    {
+     "who": "guest",
+     "text": "No, and that's the part people get wrong. Autonomy means feeling that what you do comes from your own choice. You can have a boss, deadlines, rules, and still feel autonomous, if you understand why and you have some say in how."
+    },
+    {
+     "who": "host",
+     "text": "Give me an example from the store."
+    },
+    {
+     "who": "guest",
+     "text": "Say I need the yard tidied before the spring rush. One way is, do it my way, by Friday. Another way is, here's why it matters, the trucks need room by Friday, how do you want to lay it out? Same job, same deadline. One feels like an order. The other feels like your project."
+    },
+    {
+     "who": "host",
+     "text": "Okay. Competence."
+    },
+    {
+     "who": "guest",
+     "text": "Feeling capable. That you're getting better at something and it shows. That's why clear feedback matters so much. Nobody feels competent if they never find out how they're doing.",
+     "card": {
+      "type": "point",
+      "text": "Competence needs feedback. Nobody feels capable in silence."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And relatedness."
+    },
+    {
+     "who": "guest",
+     "text": "Feeling supported, accepted and part of the group. The crew that covers for you when your kid is sick. The coworker who shows you the trick on the saw. People will work hard for people they feel connected to."
+    },
+    {
+     "who": "host",
+     "text": "Here's what I wonder. Which of the three do managers break most often without noticing?"
+    },
+    {
+     "who": "guest",
+     "text": "In my experience, autonomy. And usually by accident. You hire someone good, then you check every step they take, because you're nervous. That's my view, not a study. But from their side, the message is, I don't trust you. And the people most likely to feel it are your best ones, the ones who were bringing their own ideas."
+    },
+    {
+     "who": "host",
+     "text": "Micromanaging as a motivation killer."
+    },
+    {
+     "who": "guest",
+     "text": "Right. And the fix usually isn't to disappear. It's to agree on the result and the deadline, and then let them own the how. Check in on the outcome, not on every move.",
+     "card": {
+      "type": "point",
+      "text": "Agree on the result. Let them own the how."
+     }
+    },
+    {
+     "who": "host",
+     "text": "How does this connect to Herzberg?"
+    },
+    {
+     "who": "guest",
+     "text": "There's a nice overlap. Herzberg's motivators, achievement, responsibility, growth, look a lot like competence and autonomy. But self determination theory adds something important. It says the same reward can feel very different depending on how it's given."
+    },
+    {
+     "who": "host",
+     "text": "Meaning what?"
+    },
+    {
+     "who": "guest",
+     "text": "The researchers split motivation into kinds. Intrinsic motivation is doing something because it's satisfying in itself. Extrinsic motivation is doing it for something outside the task, like pay or approval. And extrinsic isn't all bad. If you really believe in why a task matters, even a boring one, that's still a fairly self driven kind of motivation.",
+     "card": {
+      "type": "compare",
+      "left_title": "Controlled",
+      "left": "I have to, or else",
+      "right_title": "Autonomous",
+      "right": "I want to, or I see why it matters"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the goal isn't to make every job fun."
+    },
+    {
+     "who": "guest",
+     "text": "Thank goodness, because counting inventory is never going to be fun. The goal is that people understand why it matters, feel able to do it well, and feel part of a team that cares."
+    },
+    {
+     "who": "host",
+     "text": "Is there evidence this works at work, not just in a lab? Because that's the test most theories fail."
+    },
+    {
+     "who": "guest",
+     "text": "A twenty twenty four review in the journal Behavioral Sciences pulled the workplace research together. Autonomous motivation and need satisfaction are linked with better performance, job satisfaction and engagement. And the controlled kind, plus blocked needs, is linked with more burnout and more turnover.",
+     "card": {
+      "type": "compare",
+      "left_title": "Needs met",
+      "left": "Better performance, satisfaction, engagement",
+      "right_title": "Needs blocked",
+      "right": "More burnout and turnover"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And managers can actually change this?"
+    },
+    {
+     "who": "guest",
+     "text": "There's a study I like. Researchers trained branch managers at a Fortune five hundred company to be more autonomy supportive. Afterward, their employees reported more job satisfaction and more trust in top management.",
+     "card": {
+      "type": "point",
+      "text": "Trained managers, more satisfied staff, more trust in the top."
+     }
+    },
+    {
+     "who": "host",
+     "text": "What did the training teach them?"
+    },
+    {
+     "who": "guest",
+     "text": "Things like seeing the job from the employee's side, offering choices, giving a reason when you ask for something, and giving feedback about the work, not about the person's worth. Small habits. None of them cost a cent.",
+     "card": {
+      "type": "list",
+      "title": "Autonomy support",
+      "items": [
+       "See it from their side",
+       "Offer real choices",
+       "Give a reason",
+       "Praise the work"
+      ],
+      "source": "Deci, Olafsen and Ryan, 2017"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which brings us right to money. Because if the free stuff matters this much, what happens when you add a bonus? That's the bonus myth, and it's right after this."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "notebook",
+    "pen and paper",
+    "laptop",
+    "coffee mug"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick word from the show. Staffkin is the hiring and onboarding kit behind this podcast, made for small Canadian teams without an H R person. It helps you write the job description, run fair interviews, and set up a first week checklist with thirty, sixty and ninety day goals, so a new hire knows from day one what good work looks like.",
+     "card": {
+      "type": "point",
+      "text": "Hire people, not paperwork."
+     }
+    },
+    {
+     "who": "host",
+     "text": "There's a free way to try it, linked in the description. Okay, money."
+    }
+   ]
+  },
+  {
+   "heading": "Do bonuses motivate employees? The overjustification effect and the bonus myth",
+   "visuals": [
+    "jigsaw puzzle",
+    "printing press",
+    "piggy bank",
+    "playground slide",
+    "measuring tape",
+    "conveyor rollers"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Wes, back to the cold open. The puzzle experiment. Tell me what actually happened."
+    },
+    {
+     "who": "guest",
+     "text": "It was Edward Deci again, in nineteen seventy one. University students worked on a block puzzle called Soma. Three sessions. In the middle one, half the students were paid a dollar for each puzzle they solved. The others weren't paid at all."
+    },
+    {
+     "who": "host",
+     "text": "And the trick was the break."
+    },
+    {
+     "who": "guest",
+     "text": "Right. In each session, the experimenter left the room for eight minutes. There were puzzles, there were magazines, you could do whatever you liked. Nobody watching. That's the real test of whether you like doing something.",
+     "card": {
+      "type": "history",
+      "year": "1971",
+      "text": "Deci's puzzle study: paid students, then a secret 8-minute free-choice break"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what happened in the last session, when the pay stopped?"
+    },
+    {
+     "who": "guest",
+     "text": "The paid students spent much less time on the puzzles during that free break than they had at the start. The unpaid group dropped a bit too, but less. To be fair, it was a small study, twenty four people, and the effect was only marginally significant on its own."
+    },
+    {
+     "who": "host",
+     "text": "So one small study. Why should a manager care?"
+    },
+    {
+     "who": "guest",
+     "text": "Because Deci also tried it in a real workplace. A college newspaper. Two teams wrote headlines. For three weeks, one team got fifty cents per headline. Then the money stopped.",
+     "card": {
+      "type": "stat",
+      "big": "50 cents",
+      "label": "per headline, paid to one newspaper team for 3 weeks",
+      "source": "Ryan, Ryan and Di Domenico, on Deci 1971"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And?"
+    },
+    {
+     "who": "guest",
+     "text": "After the pay ended, the team that had been paid showed little gain in speed, and there was a trend toward more absenteeism. Again, small. But it pointed the same way."
+    },
+    {
+     "who": "host",
+     "text": "And then the big review."
+    },
+    {
+     "who": "guest",
+     "text": "In nineteen ninety nine, Deci, Richard Koestner and Ryan pooled one hundred and twenty eight experiments in the journal Psychological Bulletin. Tangible rewards that people expected, like money for doing or finishing a task, lowered how much time people chose to spend on an interesting activity afterward. Rewards tied to how well you performed did too.",
+     "card": {
+      "type": "list",
+      "title": "Expected rewards that undermined interest",
+      "items": [
+       "Paid just for doing it",
+       "Paid for finishing it",
+       "Paid for doing it well"
+      ],
+      "source": "Deci, Koestner and Ryan, 1999"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And tangible rewards hit children harder than college students. So if you've ever paid a kid to read, the research has some questions for you."
+    },
+    {
+     "who": "host",
+     "text": "Okay. So now the twist. Out of all those rewards, which one went the other way?"
+    },
+    {
+     "who": "guest",
+     "text": "Positive feedback. In that same review, verbal rewards, basically specific praise for good work, increased people's interest and their free choice time. That held for college students. For young children it was weaker.",
+     "card": {
+      "type": "point",
+      "text": "The reward that raised interest: specific, honest positive feedback."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the free reward beat the paid one."
+    },
+    {
+     "who": "guest",
+     "text": "On that measure, yes. And one more detail. Surprise rewards, ones people didn't expect while they were working, had no effect either way. The trouble seems to come when people start doing the task to get the reward."
+    },
+    {
+     "who": "host",
+     "text": "What about rewards that have nothing to do with the task? Like a pizza lunch for everybody."
+    },
+    {
+     "who": "guest",
+     "text": "In that review, rewards that weren't tied to doing the task had no significant effect on interest either way. So the pizza lunch probably won't hurt motivation. It just won't build it. Enjoy the pizza."
+    },
+    {
+     "who": "host",
+     "text": "There's a famous one about fines too, isn't there?"
+    },
+    {
+     "who": "guest",
+     "text": "Yes, and it's the flip side. In nineteen ninety eight, two economists, Uri Gneezy and Aldo Rustichini, studied day cares in Haifa, Israel. Six of ten centres started fining parents ten shekels per child for coming more than ten minutes late.",
+     "card": {
+      "type": "history",
+      "year": "1998",
+      "text": "Haifa day cares fine late parents. Lateness goes up, not down."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let me guess. People came late more."
+    },
+    {
+     "who": "guest",
+     "text": "Almost twice as often. The researchers' reading was that the fine turned a favour into a price, something you could simply pay for. And when the fine was removed, lateness stayed high. Their paper was literally titled, A Fine Is a Price."
+    },
+    {
+     "who": "host",
+     "text": "Okay, so this is the bonus myth. Money is bad?"
+    },
+    {
+     "who": "guest",
+     "text": "No, and this is the part nobody tells you. Money isn't bad. It's just good at different things. A Psychological Bulletin review in twenty fourteen looked at forty years of research, one hundred and eighty three samples, over two hundred and twelve thousand people."
+    },
+    {
+     "who": "host",
+     "text": "And?"
+    },
+    {
+     "who": "guest",
+     "text": "Incentives were the better predictor of how much people got done. Intrinsic motivation was the better predictor of how well they did it. Quantity versus quality. And when incentives were tied directly to performance, intrinsic motivation predicted results less strongly.",
+     "card": {
+      "type": "compare",
+      "left_title": "Incentives",
+      "left": "Better predictor of quantity",
+      "right_title": "Intrinsic motivation",
+      "right": "Better predictor of quality"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So a piece rate for stacking lumber, fine. A bonus for creative work, careful."
+    },
+    {
+     "who": "guest",
+     "text": "That's a fair way to put it. Deci and Ryan's twenty seventeen review lands in a similar place. Their suggestion is fair pay that isn't tied directly to each bit of performance, inside a workplace where people feel supported. Pay fairly, then get money out of the way."
+    },
+    {
+     "who": "host",
+     "text": "And pay still matters to how people feel about their jobs."
+    },
+    {
+     "who": "guest",
+     "text": "It does. Statistics Canada asked workers in October twenty twenty three to rate their job satisfaction out of ten. Employees in the bottom ten percent of weekly earnings averaged seven point four. The top ten percent averaged eight point oh. Self employed people averaged eight point one.",
+     "card": {
+      "type": "stat",
+      "big": "7.4 vs 8.0",
+      "label": "Job satisfaction out of 10: lowest vs highest earners",
+      "source": "Statistics Canada, 2023 survey"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the top earners are a bit happier. But the self employed scored higher still. Why would that be?"
+    },
+    {
+     "who": "guest",
+     "text": "Nobody can say for sure from these numbers. But the self employed scoring that high is interesting, given everything we said about autonomy. That's my reading, the survey doesn't say why. And here in Nova Scotia, as of December twenty twenty six, the minimum wage is seventeen dollars an hour. It went up in April and again on October first. Pay at the floor is a hygiene factor. If it's not fair, nothing else lands. This isn't legal advice.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "Minimum wage is $17 an hour since October 1, 2026",
+      "source": "Government of Nova Scotia",
+      "as_of": "Dec 2026"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "How to motivate employees without money: five situations",
+   "visuals": [
+    "lumber yard",
+    "hardware store shelves",
+    "paint cans",
+    "workbench",
+    "two coffee mugs",
+    "open door"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay, Wes. Let's make this real. If you're struggling with a team that does the job but nothing more, here are five situations. You tell me what a manager does."
+    },
+    {
+     "who": "guest",
+     "text": "Go for it."
+    },
+    {
+     "who": "host",
+     "text": "One. Your best counter person has started doing the bare minimum. Pay is fine. She's been here six years."
+    },
+    {
+     "who": "guest",
+     "text": "First, I'd check the hygiene side quietly. Schedule, workload, anything unfair going on. If that's fine, then it's probably the work itself. Six years of the same tasks. Herzberg had a term for the fix. Vertical loading."
+    },
+    {
+     "who": "host",
+     "text": "Which means?"
+    },
+    {
+     "who": "guest",
+     "text": "Not more tasks of the same kind. That's just more work. Vertical means more responsibility. Let her own the special orders from start to finish. Give her the reports directly, instead of through me. Ask her to train the new hire.",
+     "card": {
+      "type": "list",
+      "title": "Vertical loading",
+      "items": [
+       "Fewer controls, same accountability",
+       "A complete unit of work",
+       "Reports go straight to them",
+       "New, harder tasks"
+      ],
+      "source": "Herzberg, HBR 1968"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Does that actually work?"
+    },
+    {
+     "who": "guest",
+     "text": "Herzberg described a trial with shareholder correspondents at a very large company. One group got enriched jobs, more responsibility and fewer checks. Performance actually dipped in the first couple of months. Then it climbed. Over six months, that group outperformed the control group, with lower absenteeism and much more positive feelings about the job.",
+     "card": {
+      "type": "stat",
+      "big": "6 months",
+      "label": "Enriched jobs: a dip first, then better results and less absence",
+      "source": "Herzberg, HBR 1968"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So expect a dip first. That's useful to know."
+    },
+    {
+     "who": "guest",
+     "text": "Very. A lot of managers would be tempted to give up in month two."
+    },
+    {
+     "who": "host",
+     "text": "Two. You want a messy yard cleaned up, and you're thinking of offering fifty bucks to whoever does it best."
+    },
+    {
+     "who": "guest",
+     "text": "For a simple, one time task, honestly, a small reward probably won't hurt. That's the quantity side. But if the yard is a constant problem, a contest won't fix it. I'd ask the crew to design how the yard should work and own it. That's autonomy plus a reason."
+    },
+    {
+     "who": "host",
+     "text": "Why would a contest backfire on a constant problem?"
+    },
+    {
+     "who": "guest",
+     "text": "Because then the yard gets tidy when there's a prize, and messy when there isn't. You've taught people the yard is worth fifty bucks, not that it matters. It's the day care again, in a smaller way.",
+     "card": {
+      "type": "point",
+      "text": "A prize can teach the price, not the reason."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three. And this one's for anyone who has hired recently. A new hire is three weeks in and seems flat."
+    },
+    {
+     "who": "guest",
+     "text": "That's usually competence. They don't know if they're doing well. So tell them, specifically. Not good job. Something like, the way you set up that deck order saved the driver a second trip. Specific praise was the one reward in the big review that raised interest.",
+     "card": {
+      "type": "point",
+      "text": "Praise the work, specifically. Not the person's worth."
+     }
+    },
+    {
+     "who": "host",
+     "text": "What if you can't think of anything specific?"
+    },
+    {
+     "who": "guest",
+     "text": "Then that's information too. It might mean you haven't watched their work closely enough to know. Spend a shift beside them. You'll find something, and they'll notice you looked."
+    },
+    {
+     "who": "host",
+     "text": "Four. You're about to roll out a new rule, everyone signs in and out on the tablet. People are already grumbling."
+    },
+    {
+     "who": "guest",
+     "text": "Give the reason. That's one of the core autonomy supportive habits. Say why, admit it's a hassle, and ask how to make it easier. People accept a lot more when they're treated like adults who can understand a reason.",
+     "card": {
+      "type": "point",
+      "text": "New rule? Give the reason, admit the hassle, ask."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And if they still grumble?"
+    },
+    {
+     "who": "guest",
+     "text": "Some will. That's normal. Autonomy support doesn't mean everyone agrees. It means they know why, they've been heard, and where there's real choice, they get it. Maybe the tablet rule is fixed, but where the tablet goes and how the sign in works can be their call."
+    },
+    {
+     "who": "host",
+     "text": "And five. The big one, and the trickiest. The owner wants a year end bonus tied to sales targets for the whole crew."
+    },
+    {
+     "who": "guest",
+     "text": "I'd go carefully. If the targets mean selling more of something simple, it may well push volume. But watch the quality side. Watch for people pushing the wrong product to hit a number. And remember the day care. Once you put a price on something, people may treat it as a deal, not a duty.",
+     "card": {
+      "type": "compare",
+      "left_title": "Sales bonus may lift",
+      "left": "Volume on simple sales",
+      "right_title": "Watch for",
+      "right": "Quality slips, wrong products pushed"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what would you do instead?"
+    },
+    {
+     "who": "guest",
+     "text": "Pay fairly all year, so nobody is waiting on a bonus to feel valued. If there's a good year, share it as a thank you that wasn't promised in advance. And put real effort into recognition, which is cheap and still rare."
+    },
+    {
+     "who": "host",
+     "text": "How rare?"
+    },
+    {
+     "who": "guest",
+     "text": "In the federal public service's employee survey for twenty twenty four, sixty four percent said they get meaningful recognition for work well done. So more than a third didn't say yes.",
+     "card": {
+      "type": "stat",
+      "big": "64%",
+      "label": "of federal public servants say they get meaningful recognition",
+      "source": "Statistics Canada, PSES 2024"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. And something a manager could do in the next ten minutes?"
+    },
+    {
+     "who": "guest",
+     "text": "Pick one person. Think of one specific thing they did well this month. Tell them today, in one or two sentences, what they did and why it mattered. Then ask one question. What part of your job would you like more say in? Just listen. Write it down."
+    },
+    {
+     "who": "host",
+     "text": "That's it?"
+    },
+    {
+     "who": "guest",
+     "text": "That's it. Feedback for competence, a question for autonomy, and the conversation itself for relatedness. It won't fix everything. But it costs ten minutes and it's on the right side of the research."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five things to remember about employee motivation",
+   "visuals": [
+    "notebook",
+    "sunrise",
+    "fern leaf",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's recap. Wes, five things."
+    },
+    {
+     "who": "guest",
+     "text": "One. Herzberg found that what makes people unhappy at work isn't simply the opposite of what motivates them. Fix pay, policy and conditions to stop the damage. Motivation comes from the work itself.",
+     "card": {
+      "type": "list",
+      "title": "Remember",
+      "items": [
+       "Fix hygiene, then enrich the work",
+       "Autonomy, competence, relatedness",
+       "Expected rewards can backfire",
+       "Praise the work, specifically"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Two. Self determination theory says people need autonomy, competence and relatedness. Autonomy doesn't mean no rules. It means a reason and some say."
+    },
+    {
+     "who": "guest",
+     "text": "Three. Expected rewards for interesting work can lower interest once they stop. Fines can turn a duty into a price. Incentives drive quantity better than quality."
+    },
+    {
+     "who": "host",
+     "text": "And four is the cheapest one on the list."
+    },
+    {
+     "who": "guest",
+     "text": "Four. Specific, honest positive feedback was the one reward that raised interest in the big review. It's free, and more than a third of federal public servants didn't say they get meaningful recognition."
+    },
+    {
+     "who": "guest",
+     "text": "Five. Pay fairly. Pay is a hygiene factor, and it matters. Then get money out of the way and give people work worth caring about."
+    },
+    {
+     "who": "host",
+     "text": "And if someone only remembers one thing?"
+    },
+    {
+     "who": "guest",
+     "text": "Movement isn't motivation. You can push people to move. If you want them to care, give them a reason, some say, and a team worth showing up for.",
+     "card": {
+      "type": "point",
+      "text": "Movement isn't motivation."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Thanks, Wes."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks for having me, Eric. And enjoy the holidays, everyone."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "sunset",
+    "city lights night",
+    "lighthouse",
+    "beach pebbles"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's the Staffkin Podcast for this week. Every study and survey we mentioned is linked in the description, and sources are in the description for every number too."
+    },
+    {
+     "who": "host",
+     "text": "Next week, on New Year's Eve, why workplace messages go wrong, and how small teams fix it. If this episode helped, share it with someone who manages people. Try it free at staffkin dot com. See you next week.",
+     "card": {
+      "type": "point",
+      "text": "Try it free at staffkin.com"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Statistics Canada, The Daily (Dec 4, 2026): Labour Force Survey, November 2026",
+   "url": "https://www150.statcan.gc.ca/daily-quotidien/261204/dq261204a-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Dec 3, 2026): Labour productivity, hourly compensation and unit labour cost, third quarter 2026",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/dq261203b-eng.htm"
+  },
+  {
+   "label": "Two-factor theory (Wikipedia): Herzberg, Mausner and Snyderman (1959), The Motivation to Work",
+   "url": "https://en.wikipedia.org/wiki/Two-factor_theory"
+  },
+  {
+   "label": "Frederick Herzberg (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Frederick_Herzberg"
+  },
+  {
+   "label": "Herzberg (1968), One More Time: How Do You Motivate Employees? Harvard Business Review (reprint)",
+   "url": "https://qi.elft.nhs.uk/wp-content/uploads/2015/12/9-herzberg.pdf"
+  },
+  {
+   "label": "Management and Accounting Web: summary of Herzberg (1968)",
+   "url": "https://maaw.info/ArticleSummaries/ArtSumHerzberg6803.htm"
+  },
+  {
+   "label": "selfdeterminationtheory.org: The Theory",
+   "url": "https://selfdeterminationtheory.org/the-theory/"
+  },
+  {
+   "label": "Ryan and Deci (2000), Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being, American Psychologist 55(1)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/"
+  },
+  {
+   "label": "McAnally and Hagger (2024), Self-Determination Theory and Workplace Outcomes, Behavioral Sciences 14(6)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11200516"
+  },
+  {
+   "label": "Deci, Olafsen and Ryan (2017), Self-Determination Theory in Work Organizations: The State of a Science, Annual Review of Organizational Psychology and Organizational Behavior",
+   "url": "https://mycourses.aalto.fi/pluginfile.php/1814006/mod_folder/intro/Self-determination%20theory__Deci%20et%20al.%2C%202017%20%281%29.pdf"
+  },
+  {
+   "label": "Ryan, Ryan and Di Domenico: Beyond Reinforcement, Deci (1971) on the effects of rewards (selfdeterminationtheory.org)",
+   "url": "https://selfdeterminationtheory.org/wp-content/uploads/2019/03/2019_RyanRyanDiDomencio_Deci1971.pdf"
+  },
+  {
+   "label": "Deci, Koestner and Ryan (1999), A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation, Psychological Bulletin 125(6)",
+   "url": "https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf"
+  },
+  {
+   "label": "Gneezy and Rustichini (2000), A Fine Is a Price, Journal of Legal Studies 29(1)",
+   "url": "https://Rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf"
+  },
+  {
+   "label": "Cerasoli, Nicklin and Ford (2014), Intrinsic motivation and extrinsic incentives jointly predict performance: a 40-year meta-analysis, Psychological Bulletin 140(2)",
+   "url": "https://hillkm.com/EDUC_712/Cerasoli_Nicklin_Ford_2014.pdf"
+  },
+  {
+   "label": "Statistics Canada (Jan 4, 2024): Are Canadians satisfied with their jobs?",
+   "url": "https://www.statcan.gc.ca/o1/en/plus/5332-are-canadians-satisfied-their-jobs"
+  },
+  {
+   "label": "Statistics Canada, The Daily (June 23, 2025): Public Service Employee Survey, 2024",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250623/dq250623c-eng.htm"
+  },
+  {
+   "label": "Government of Nova Scotia (Dec 2, 2025): Minimum wage to increase twice in 2026, reaching $17 in October",
+   "url": "https://news.novascotia.ca/en/2025/12/02/minimum-wage-increase-twice-2026-reaching-17-october"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Paying for a fun task can backfire",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    1
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "In a classic experiment, paid puzzle solvers played less once the money stopped.\n#employeemotivation #management #psychology"
+  },
+  {
+   "title": "Why a raise doesn't fix a bored team",
+   "from": [
+    3,
+    5
+   ],
+   "to": [
+    3,
+    9
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "Herzberg: fixing pay stops the damage. Motivation comes from the work itself.\n#herzberg #management #leadership"
+  },
+  {
+   "title": "The free reward that beat the bonus",
+   "from": [
+    6,
+    13
+   ],
+   "to": [
+    6,
+    16
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "In a review of 128 experiments, specific praise raised interest. Expected rewards often lowered it.\n#employeerecognition #manager #psychology"
+  },
+  {
+   "title": "Bonuses buy quantity, not quality",
+   "from": [
+    6,
+    24
+   ],
+   "to": [
+    6,
+    26
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "40 years of research: incentives predict how much gets done, intrinsic motivation how well.\n#bonus #employeemotivation #smallbusiness"
+  },
+  {
+   "title": "Managers: try this in the next 10 minutes",
+   "from": [
+    7,
+    28
+   ],
+   "to": [
+    7,
+    31
+   ],
+   "hook": "Fast Reward",
+   "caption": "One specific thank you and one question. Ten minutes, on the right side of the research.\n#managertips #employeemotivation #leadership"
+  }
+ ]
+}
