@@ -1,7 +1,7 @@
 # Nightly task schedule (UPDATED Oct 27, 2026; the live prompt is in the scheduled task "All channels nightly")
 
 ## ONE-TIME: Christmas specials (first run on or after Fri Dec 25, 2026)
-This block reached main only after Vatsal said yes to the three scripts, the times and the upload exception below. If the
+Vatsal approved the three scripts, the times and the upload exception below on Dec 24, 2026. If the
 three rows marked "Christmas special" in podcasts/TOPICS.md and waypoint/TOPICS.md already say "made", ignore it. It
 expires after the Dec 28, 2026 run: past that date, make nothing from it.
 
@@ -19,6 +19,9 @@ expires after the Dec 28, 2026 run: past that date, make nothing from it.
    Whatever isn't finished goes out on the next run.
 2. **Render, photo review, `block`, qc:** as usual (PODCAST_FORMAT.md, waypoint/WAYPOINT_FORMAT.md). Render them before
    anything that posts later than they do.
+   **Never schedule a broken one:** if an episode has missing or garbled audio, blank frames, the wrong length (podcasts at least
+   19 min, Waypoint 10:00 to 15:30) or a photo with people or logos that a re-render didn't fix, leave it and its Shorts
+   unscheduled, mark its row "made, HELD: <why>" and carry on with the others.
 3. **Shorts** (one a day per brand, that brand's YouTube + Facebook, never Instagram; usual captions):
    - Waypoint, 12:00: Dec 26 = short 2 ("Most stores here can't open"), Dec 27 = short 1, Dec 28 = short 3.
    - Keegix, shorts 1 to 5: Dec 26, 27, 28 and 29 at 12:00, Dec 30 at 15:00.
