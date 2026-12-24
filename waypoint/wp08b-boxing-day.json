@@ -1,0 +1,761 @@
+{
+ "brand": "waypoint",
+ "format": "waypoint-explainer",
+ "episode": "8b",
+ "slug": "wp08b-boxing-day",
+ "air_date": "2026-12-26",
+ "topic": "Christmas special",
+ "title": "Boxing Day Is Shrinking. Who Actually Makes Money?",
+ "card_title": "Boxing Day is shrinking: who makes money?",
+ "thumb_title": "BOXING DAY IS SHRINKING",
+ "hook": {
+  "pillars": "headline card 'Boxing Day: less than half of Black Friday' + riser sound on the opening photo zoom + slow zoom",
+  "formula": "Unexpected Truth ('Boxing Day is supposed to be Canada's big bargain day. At the till, it now sees less than half the transactions of Black Friday.')"
+ },
+ "hook_sfx": "riser",
+ "description": "Boxing Day and small business in Canada, by the numbers. Where the day came from (nobody agrees), how it became a sale, and what Moneris, Statistics Canada and the Retail Council of Canada show about Black Friday, December and Boxing Day. Then the discount math that hurts a small shop more than a big chain, why most stores must close on Boxing Day in Nova Scotia, New Brunswick, PEI and Newfoundland and Labrador, what employees can refuse, and how gift cards and returns really work. It ends with five steps for the quiet week between Christmas and New Year.\nGeneral information as of December 2026. This isn't legal or tax advice. The jacket prices are a made-up example.\nwaypointns.ca",
+ "tags": [
+  "boxing day canada",
+  "boxing day history",
+  "black friday vs boxing day",
+  "boxing day sales",
+  "small business canada",
+  "are stores open boxing day nova scotia",
+  "retail closing days",
+  "boxing day stat holiday",
+  "discount math",
+  "profit margin explained",
+  "gift card rules canada",
+  "return policy canada",
+  "christmas small business",
+  "atlantic canada business",
+  "waypoint software"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open: the sale day that got quiet",
+   "visuals": [
+    "gift box",
+    "wrapping paper",
+    "christmas ornament",
+    "snowbank",
+    "padlock",
+    "harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Here's an unexpected truth. Boxing Day is supposed to be Canada's big bargain day. At the till, it now sees less than half the transactions of Black Friday.",
+     "card": {
+      "type": "point",
+      "text": "Boxing Day: less than half of Black Friday"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Moneris, the payments company that counted, says the trend is still heading down."
+    },
+    {
+     "who": "host",
+     "text": "So who's actually making money when the red signs go up? And should a small shop hang one at all?"
+    },
+    {
+     "who": "host",
+     "text": "By the end, you'll know why thirty percent off can wipe out most of a small shop's profit, why the law in one part of Canada has strong opinions about the whole day, and what an owner can do with the quietest week of the year instead."
+    },
+    {
+     "who": "host",
+     "text": "Quick note. This is general information as of December twenty twenty six. This isn't legal or tax advice."
+    }
+   ]
+  },
+  {
+   "heading": "Where did Boxing Day come from?",
+   "visuals": [
+    "gift box",
+    "wooden chest",
+    "church steeple",
+    "old book",
+    "general store",
+    "snowbank"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Where does the name come from? It has nothing to do with boxing up gifts to return. Past that, even the experts disagree.",
+     "card": {
+      "type": "point",
+      "text": "Where did Boxing Day come from?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The Canadian Encyclopedia says the origin isn't definitively known. National Geographic lists the main theories. One is church donation boxes, with the money going to the poor the day after Christmas. Another is the Christmas box, a tip that working people collected from the customers they'd served all year. A third is servants getting the day off, with leftovers and gifts.",
+     "card": {
+      "type": "list",
+      "title": "Three theories, no final answer",
+      "items": [
+       "Church donation boxes",
+       "Tips for tradespeople",
+       "Servants' day off, with gifts"
+      ],
+      "source": "National Geographic"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The paper trail is a bit clearer. The word history site Wordorigins finds the earliest known use of the name in a London trial, in January seventeen forty three. The record reads, it was the day after Boxing Day.",
+     "card": {
+      "type": "history",
+      "year": "1743",
+      "text": "Earliest known use of the words Boxing Day, in a London trial"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Notice the direction. In all three theories, money or gifts go out, to people who worked or people in need. The sale came later."
+    },
+    {
+     "who": "host",
+     "text": "Here's an early Canadian one. On December twenty sixth, nineteen thirteen, a general store in Vernon, British Columbia advertised an economy sale. The ad said profits, costs and values had all been disregarded. Then it admitted the real goal. They wanted less stock on the shelves.",
+     "card": {
+      "type": "history",
+      "year": "1913",
+      "text": "A general store in Vernon, BC runs a December 26 sale to clear stock"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Then governments stepped in. Ontario's ban on Boxing Day shopping took effect in nineteen seventy five. Some stores opened anyway. In nineteen eighty five, the Toronto Star reported that a hundred and fifty four of them had been charged. Ontario only took Boxing Day off its restricted list in nineteen ninety six.",
+     "card": {
+      "type": "history",
+      "year": "1996",
+      "text": "Ontario stops treating Boxing Day as a restricted shopping holiday"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So in Ontario, the sale people call a tradition was against the law into the nineties. And about a decade after it became legal there, a rival crossed the border."
+    }
+   ]
+  },
+  {
+   "heading": "Did Black Friday beat Boxing Day?",
+   "visuals": [
+    "shopping bags",
+    "cash register",
+    "calculator",
+    "christmas lights",
+    "ledger book",
+    "gift box"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Black Friday spread to Canada around two thousand and five. Did it really beat Boxing Day? Start with what people do, not what they say.",
+     "card": {
+      "type": "point",
+      "text": "Did Black Friday beat Boxing Day?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Moneris processes card payments. Over the twenty twenty four holidays, it ranked Boxing Day among the quietest shopping days of the season, at forty six percent of Black Friday's volume.",
+     "card": {
+      "type": "stat",
+      "big": "46%",
+      "label": "Boxing Day's transaction volume compared with Black Friday, 2024 holidays",
+      "source": "Moneris, via Retail Insider"
+     }
+    },
+    {
+     "who": "host",
+     "text": "In twenty twenty five, it was under half again. And here's the number worth taping to the wall. That year, December twenty third reached ninety five percent of Black Friday. December twenty second reached ninety four.",
+     "card": {
+      "type": "compare",
+      "left_title": "Dec 23, 2025",
+      "left": "95% of Black Friday",
+      "right_title": "Boxing Day, 2025",
+      "right": "Under half"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Someone shopping on December twenty third needs a gift now. Waiting for half off isn't an option. So for a small shop, the days before Christmas often matter more than the day after."
+    },
+    {
+     "who": "host",
+     "text": "One fair warning. Those are national figures, and some provinces keep most stores closed on Boxing Day. That likely explains part of the gap, and we'll get to it."
+    },
+    {
+     "who": "host",
+     "text": "Surveys point the same way. In twenty eighteen, the Retail Council of Canada found forty percent of Canadians planned to shop on Black Friday, and thirty five percent on Boxing Day. In its twenty twenty six survey, eighty eight percent put Black Friday in their top three shopping days. Different questions, and both are intentions, not receipts.",
+     "card": {
+      "type": "stat",
+      "big": "88%",
+      "label": "Canadians ranking Black Friday a top-three shopping day (2026 survey of 2,500)",
+      "source": "Retail Council of Canada, Leger"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now the official count. Statistics Canada measures months, not single days. In twenty twenty three, November retail sales edged past December, sixty nine point two billion dollars to sixty nine point one. In twenty twenty four, December took the lead back, seventy two billion to seventy one.",
+     "card": {
+      "type": "list",
+      "title": "Retail sales, unadjusted",
+      "items": [
+       "Nov 2023: $69.2 billion",
+       "Dec 2023: $69.1 billion",
+       "Nov 2024: $71.0 billion",
+       "Dec 2024: $72.0 billion"
+      ],
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's basically a tie. In two thousand and six, there was a clear gap. December had nine point nine percent of the year's retail sales, and November had eight point four. For electronics and appliances, Statistics Canada said Black Friday appeared to have shifted some sales from December to November."
+    },
+    {
+     "who": "host",
+     "text": "Boxing Day isn't dead, though. The research firm Vividata expected about eight point six million Canadians to shop Boxing Week in twenty twenty five. That's roughly one adult in four."
+    },
+    {
+     "who": "host",
+     "text": "So plenty of people still want the deal. The real question is who can afford to give it to them."
+    }
+   ]
+  },
+  {
+   "heading": "Who can afford a deep discount?",
+   "visuals": [
+    "winter jacket",
+    "calculator",
+    "coat hanger",
+    "ledger book",
+    "warehouse shelves",
+    "pencil"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Thirty percent off doesn't cost a shop thirty percent. It can cost three quarters of the profit on the item. Here's the math, with a made up jacket.",
+     "card": {
+      "type": "point",
+      "text": "30% off can cost 75% of the profit"
+     }
+    },
+    {
+     "who": "host",
+     "text": "A small shop buys the jacket for sixty dollars and sells it for a hundred. That leaves forty dollars to cover rent, wages and the owner."
+    },
+    {
+     "who": "host",
+     "text": "Now take thirty percent off. The customer pays seventy. The jacket still cost sixty. Ten dollars left.",
+     "card": {
+      "type": "compare",
+      "left_title": "Example, full price",
+      "left": "$40 left",
+      "right_title": "30% off",
+      "right": "$10 left"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the shop has to sell four jackets to bring home what one used to. Four times the customers and four times the stock, just to stand still. Before you hang a sale sign, do that sum on one item. It takes a minute, and it's cheaper than finding out in January."
+    },
+    {
+     "who": "host",
+     "text": "Now the big chain. Same made up jacket, but it orders thousands, so say it pays forty five. At seventy dollars, it still keeps twenty five. Same sign in the window. Very different day.",
+     "card": {
+      "type": "compare",
+      "left_title": "Small shop at $70",
+      "left": "$10 left",
+      "right_title": "Big chain at $70",
+      "right": "$25 left"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That buying edge is real. A report published by Agriculture Canada says independent grocers don't have the same leverage with suppliers as large grocers do. It also describes payments that suppliers make to many retailers, just to get products on the shelf. That report is only about food. But it shows how a big store's price can have help behind it."
+    },
+    {
+     "who": "host",
+     "text": "And big doesn't mean rich on every sale. Statistics Canada put the profit margin for general merchandise retailers at six point one percent in twenty twenty four. About six cents on the dollar.",
+     "card": {
+      "type": "stat",
+      "big": "6.1%",
+      "label": "Profit margin, general merchandise retailers in Canada, 2024",
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "School teaches that a lower price sells more units. What it doesn't teach is to ask who's paying for the discount. For a chain, a supplier may be helping. For a small shop, it's usually the owner."
+    },
+    {
+     "who": "host",
+     "text": "Shoppers are suspicious too. After Black Friday in twenty twenty six, Angus Reid found that sixty four percent of buyers had questioned whether the discounts were genuine. And faking one is illegal. The Competition Bureau says a regular price has to be real. Either more than half of sales were at that price or higher, or the item was honestly offered at it for a substantial period.",
+     "card": {
+      "type": "rule",
+      "title": "Your \"regular price\" has to be real",
+      "text": "Over half of sales at that price or higher, or honestly offered at it for a substantial period",
+      "source": "Competition Bureau",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So a deep discount mostly pays for the seller with the cheapest stock. But in Atlantic Canada, there's a question that comes first. Is a store even allowed to open on Boxing Day? In Nova Scotia, the maximum fine is fifty thousand dollars. And in some cases, it's more."
+    }
+   ]
+  },
+  {
+   "heading": "A quick word from Waypoint (that's us)",
+   "promo": true,
+   "visuals": [
+    "apple orchard",
+    "closed laptop",
+    "coffee mug",
+    "spiral notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That answer is next. First, a word from the people behind this video. We're Waypoint Software, in Kentville, Nova Scotia.",
+     "card": {
+      "type": "point",
+      "text": "A quick word from Waypoint (that's us)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "We make websites for small service businesses in Atlantic Canada, along with the booking, quoting and invoicing tools that work behind them. So while your door is locked for the holidays, a customer can still ask for a quote or pick a time in January, and it's there when you get back. We start from how you already work. Have a look at waypointns dot ca. Now, about that locked door."
+    }
+   ]
+  },
+  {
+   "heading": "Can a store even open on Boxing Day?",
+   "visuals": [
+    "padlock",
+    "wooden door",
+    "lighthouse",
+    "snowy harbour",
+    "law books",
+    "key ring"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In all four Atlantic provinces, the law keeps most stores closed on Boxing Day. Nova Scotia, New Brunswick, Prince Edward Island, and Newfoundland and Labrador each name it as a closing day.",
+     "card": {
+      "type": "list",
+      "title": "Boxing Day: most stores closed by law",
+      "items": [
+       "Nova Scotia",
+       "New Brunswick",
+       "Prince Edward Island",
+       "Newfoundland and Labrador"
+      ],
+      "source": "Provincial closing laws, Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "In Nova Scotia, the penalty has teeth. The fine can go up to fifty thousand dollars, or the store's gross sales for that day, whichever is greater.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia: opening when you can't",
+      "text": "Fine up to $50,000 or the store's gross sales that day, whichever is greater",
+      "source": "Retail Business Designated Day Closing Act",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "There are exceptions. Restaurants can open. So can gas stations, bookstores, used clothing stores, and grocery stores of four thousand square feet or less. But for most shops here, the Boxing Day question isn't how deep to cut. It's that the door stays shut."
+    },
+    {
+     "who": "host",
+     "text": "The other provinces have their own exceptions. New Brunswick's include stores that mostly sell things like food and magazines, and normally have no more than three people working. Newfoundland and Labrador's include pharmacies and neighbourhood convenience stores. So check your own province's list before you plan anything."
+    },
+    {
+     "who": "host",
+     "text": "And if you sell a service, don't assume you're outside this. Nova Scotia's law covers services sold by retail, not only goods. Emergency work is exempt. If your business has a front door and you're unsure, call the province's Labour Standards office and ask."
+    },
+    {
+     "who": "host",
+     "text": "Now the part that catches owners out. Closed doesn't mean paid. Boxing Day isn't on the list of paid holidays in any of the four Atlantic provinces. Ontario is the other way around. Boxing Day came off the closing list there, but it's a public holiday under employment law.",
+     "card": {
+      "type": "compare",
+      "left_title": "Atlantic provinces",
+      "left": "Most stores closed, not a paid holiday",
+      "right_title": "Ontario",
+      "right": "Off the closing list, is a public holiday"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about staff? In Nova Scotia, an owner can still schedule people to stock shelves or clean behind the locked door. But employees of those closed stores have the right to refuse. They give seven days' notice. If the schedule comes later than that, they have two days to answer.",
+     "card": {
+      "type": "list",
+      "title": "Nova Scotia: staff of closed stores",
+      "items": [
+       "Can be scheduled behind closed doors",
+       "Can refuse the shift",
+       "Can't sign that right away",
+       "Union staff: check your agreement"
+      ],
+      "source": "NS Labour Standards"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That right can't be signed away, and the law protects people who use it. Staff under a union agreement follow different rules. An owner can also agree to make it a paid day, and Labour Standards could enforce that promise."
+    },
+    {
+     "who": "host",
+     "text": "So the store is dark for two days. But money is still moving, through two things already sitting on kitchen tables. One is the sweater that didn't fit. The other is thinner, and trickier."
+    }
+   ]
+  },
+  {
+   "heading": "What about returns and gift cards?",
+   "visuals": [
+    "gift card",
+    "wrapping paper",
+    "folded sweater",
+    "gift box",
+    "binder",
+    "pencil"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "A gift card isn't a finished sale. It's a promise, and in Nova Scotia, that promise can't expire.",
+     "card": {
+      "type": "point",
+      "text": "A gift card is a promise"
+     }
+    },
+    {
+     "who": "host",
+     "text": "A business here can't sell a gift card with an expiry date. If one gets printed anyway, the card still works as if the date wasn't there. And you can't charge a fee because it sat in a drawer. Promotional cards you give away are different.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia gift cards",
+      "text": "No expiry date and no inactivity fees on cards people paid for",
+      "source": "NS Gift Card Regulations",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The tax waits too. Under C R A policy, selling a gift certificate doesn't attract H S T. The tax can apply later, when someone spends it."
+    },
+    {
+     "who": "host",
+     "text": "So gift card cash in December is money for work you still owe. Keep a list of every card that hasn't been used, and don't spend that money like the job is done."
+    },
+    {
+     "who": "host",
+     "text": "It adds up. In the Retail Council's twenty twenty six survey, gift cards were sixteen percent of holiday budgets. With an average plan of nine hundred and eleven dollars, that's about a hundred and forty six dollars a person.",
+     "card": {
+      "type": "stat",
+      "big": "16%",
+      "label": "Gift cards' share of planned holiday budgets, 2026 survey",
+      "source": "Retail Council of Canada, Leger"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Then the sweater. Omnisend, an email marketing company, reported that order returns in Canada in the week after Christmas ran thirty nine percent above an average week in twenty twenty five."
+    },
+    {
+     "who": "host",
+     "text": "Here's what surprises people on both sides of the counter. The federal Office of Consumer Affairs says businesses in Canada don't have to accept a return unless the item is defective. After that, it's the store's own policy.",
+     "card": {
+      "type": "rule",
+      "title": "Returns in Canada",
+      "text": "No duty to take an item back unless it's defective; otherwise the store's policy applies",
+      "source": "Office of Consumer Affairs",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which means the policy only helps if it's written down before the lineup. How many days, receipt or no receipt, refund or exchange. Put it on the wall and on the website, and nobody has to argue on December twenty seventh."
+    }
+   ]
+  },
+  {
+   "heading": "What to actually do in the dead week",
+   "visuals": [
+    "binder",
+    "spiral notebook",
+    "calculator",
+    "house key",
+    "fireplace",
+    "sunrise harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So what do you do with the dead week, if the answer isn't a panic sale? The pressure is real. In a C F I B survey from October twenty twenty six, forty one percent of small businesses called the holidays important or critical to their finances. Among retailers, it was sixty seven percent. Here are five steps.",
+     "card": {
+      "type": "list",
+      "title": "Your quiet week, in order",
+      "items": [
+       "Post your dates, count stock",
+       "Then decide on a sale",
+       "Fill January",
+       "List what you owe"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Post your dates. The day you closed and the day you're back, on the door, the website and the voicemail. Now nobody's waiting on you, and you can stop checking."
+    },
+    {
+     "who": "host",
+     "text": "Two. Count. The C R A says you need to do an annual inventory. If your year ends on December thirty first, a quiet shop is the best time you'll get. One accepted way is to value each item at its cost or its fair market value, whichever is lower."
+    },
+    {
+     "who": "host",
+     "text": "Three. Only then, decide on a sale. Mark down the few things the count says are stuck, and run the jacket math on each one. Leave the rest at full price."
+    },
+    {
+     "who": "host",
+     "text": "Four. If you sell a service, you've got no shelf to clear. Discounting January just sells the same hours for less. Send the quotes and invoices you never got to, and offer past customers first pick of your January dates."
+    },
+    {
+     "who": "host",
+     "text": "Five. Write down what you owe. Unused gift cards, deposits, jobs you promised. One page."
+    },
+    {
+     "who": "host",
+     "text": "Do that once, and next Christmas Eve feels different. You turn the key and nothing follows you home. The dates are posted. The promises are on paper. Somewhere a red sign says half off, and it isn't your problem.",
+     "card": {
+      "type": "point",
+      "text": "Turn the key. Nothing follows you home."
+     }
+    },
+    {
+     "who": "host",
+     "text": "If the old stories are right, Boxing Day began as a day to give something back to the people who'd worked all year. If you own the place, that includes you."
+    },
+    {
+     "who": "host",
+     "text": "This is Waypoint Software, at waypointns dot ca."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Retail Insider (Jan 15, 2026): Black Friday tops holiday shopping days in 2025, Moneris data shows (Boxing Day under half of Black Friday; Dec 23 at 95%, Dec 22 at 94%)",
+   "url": "https://retail-insider.com/retail-insider/2026/01/black-friday-tops-holiday-shopping-days-in-2025-moneris-data-shows/"
+  },
+  {
+   "label": "Retail Insider (Jan 2025): Black Friday led holiday 2024 spending in Canada, Moneris (Boxing Day at 46%)",
+   "url": "https://retail-insider.com/retail-insider/2025/01/black-friday-leads-holiday-2024-spending-in-canada-moneris/"
+  },
+  {
+   "label": "Snopes: Boxing Day",
+   "url": "https://www.snopes.com/fact-check/boxing-day/"
+  },
+  {
+   "label": "The Canadian Encyclopedia: Boxing Day",
+   "url": "https://thecanadianencyclopedia.ca/en/article/boxing-day"
+  },
+  {
+   "label": "National Geographic: Why historians disagree about the origins of Boxing Day",
+   "url": "https://www.nationalgeographic.com/history/article/boxing-day-history-traditions"
+  },
+  {
+   "label": "Wordorigins.org: Boxing Day (earliest known use, 1743)",
+   "url": "https://www.wordorigins.org/big-list-entries/boxing-day"
+  },
+  {
+   "label": "Museum and Archives of Vernon: The history of Boxing Day (1913 sale)",
+   "url": "https://www.vernonmuseum.ca/the-history-of-boxing-day/"
+  },
+  {
+   "label": "CBC Archives: Boxing Day was the day for deals until the advent of Black Friday (1975, 1985, 1996, 2005)",
+   "url": "https://www.cbc.ca/archives/boxing-day-was-the-day-for-deals-until-the-advent-of-black-friday-1.5381308"
+  },
+  {
+   "label": "Global News (Nov 23, 2018): More Canadians plan to shop Black Friday than Boxing Day (Retail Council of Canada, 40% vs 35%)",
+   "url": "https://globalnews.ca/news/4692209/black-friday-vs-boxing-day"
+  },
+  {
+   "label": "Retail Council of Canada and Leger, 2026 Holiday Shopping Survey (88%, $911, gift cards 16%, n=2,500)",
+   "url": "https://www.newswire.ca/news-releases/canadians-plan-with-purpose-put-loved-ones-first-and-shop-smart-for-value-851464546.html"
+  },
+  {
+   "label": "Statistics Canada, StatsCAN Plus (Nov 25, 2024): Retailers and shoppers hoping for big sales this weekend (Nov and Dec 2023)",
+   "url": "https://www.statcan.gc.ca/o1/en/plus/7405-retailers-and-shoppers-hoping-big-sales-weekend"
+  },
+  {
+   "label": "Statistics Canada, StatsCAN Plus (Nov 26, 2025): Will Black Friday hit differently this year? (Nov and Dec 2024)",
+   "url": "https://www.statcan.gc.ca/o1/en/plus/8750-will-black-friday-hit-differently-year-consumers-and-retailers-changing-economic"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Nov 24, 2015): Black Friday, a closer look (December's share, 9.9% in 2006)",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/151124/dq151124b-eng.htm"
+  },
+  {
+   "label": "Yahoo Finance Canada (Dec 24, 2015): Boxing Day losing its appeal with Canadian shoppers (November's share, 8.4% in 2006)",
+   "url": "https://ca.finance.yahoo.com/blogs/insight/boxing-day-losing-its-appeal-with-canadian-shoppers-161557508.html"
+  },
+  {
+   "label": "Retail Insider (Dec 19, 2025): Boxing Day still matters for Canadian retail (Vividata, 8.6 million)",
+   "url": "https://retail-insider.com/retail-insider/2025/12/boxing-day-still-matters-for-canadian-retail-new-data-shows/"
+  },
+  {
+   "label": "Agriculture and Agri-Food Canada: Retail fees issue in the Canadian food industry",
+   "url": "https://agriculture.canada.ca/en/sector/data-reports/retail-fees-issue-canadian-food-industry"
+  },
+  {
+   "label": "Statistics Canada, The Daily (Feb 11, 2026): Annual retail trade, 2024 (general merchandise profit margin 6.1%)",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260211/dq260211b-eng.htm"
+  },
+  {
+   "label": "Retail Insider (Dec 16, 2026): Canadians shopped early for Black Friday (Angus Reid, 64% questioned discounts)",
+   "url": "https://retail-insider.com/retail-insider/2026/12/canadians-shopped-early-for-black-friday-as-rbc-card-spending-rose-10-4-over-the-weekend/"
+  },
+  {
+   "label": "Competition Bureau (Nov 2025): Businesses, make sure your Black Friday \"deals\" are real",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2025/11/businesses-make-sure-your-black-friday-deals-are-real.html"
+  },
+  {
+   "label": "Nova Scotia Legislature: Retail Business Designated Day Closing Act (Boxing Day, exemptions, fine)",
+   "url": "https://nslegislature.ca/sites/default/files/legc/statutes/retail%20business%20designated%20day%20closing.pdf"
+  },
+  {
+   "label": "Nova Scotia Labour Standards: Retail closing days questions and answers (right to refuse, not a paid holiday)",
+   "url": "https://novascotia.ca/lae/employmentrights/uniformclosingfaq.asp"
+  },
+  {
+   "label": "Nova Scotia Labour Standards: Summary of the holidays",
+   "url": "https://novascotia.ca/lae/employmentrights/SummaryofHolidays.asp"
+  },
+  {
+   "label": "Nova Scotia Labour Standards: Fact sheet, designated days for retail closing",
+   "url": "https://www.novascotia.ca/lae/employmentrights/docs/FactSheet-DesignatedDaysForRetailClosing.pdf"
+  },
+  {
+   "label": "New Brunswick: Days of Rest Act",
+   "url": "https://laws.gnb.ca/en/document/cs/D-4.2"
+  },
+  {
+   "label": "New Brunswick: Employment Standards Act (public holidays)",
+   "url": "https://laws.gnb.ca/en/document/cs/E-7.2"
+  },
+  {
+   "label": "Prince Edward Island: Retail Business Holidays Act",
+   "url": "https://authoringweb.gpei.ca/sites/default/files/legislation/R-13-02-Retail%20Business%20Holidays%20Act.pdf"
+  },
+  {
+   "label": "CBC News (Dec 2024): What's open and closed on PEI for Christmas and Boxing Day",
+   "url": "https://amp.cbc.ca/news/canada/prince-edward-island/pei-christmas-boxing-day-open-closed-2024-1.7417765"
+  },
+  {
+   "label": "Prince Edward Island: Paid holidays",
+   "url": "https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/paid-holidays"
+  },
+  {
+   "label": "Newfoundland and Labrador: Shops' Closing Act",
+   "url": "https://www.assembly.nl.ca/legislation/sr/statutes/s15.htm"
+  },
+  {
+   "label": "Newfoundland and Labrador: Shops' Closing Act exemption regulations",
+   "url": "https://assembly.nl.ca/Legislation/sr/Regulations/rc961115.htm"
+  },
+  {
+   "label": "Newfoundland and Labrador: Labour Standards Act (public holidays)",
+   "url": "https://assembly.nl.ca/Legislation/sr/statutes/l02.htm"
+  },
+  {
+   "label": "NTV News (Dec 22, 2025): Boxing Day, a designated retail closing day in the Atlantic provinces",
+   "url": "https://ntv.ca/?p=250622"
+  },
+  {
+   "label": "Government of Ontario: Public holidays, Your guide to the Employment Standards Act",
+   "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays"
+  },
+  {
+   "label": "Nova Scotia: Gift Card Regulations",
+   "url": "https://novascotia.ca/just/regulations/regs/cpgiftcard.htm"
+  },
+  {
+   "label": "Government of Nova Scotia: Consumer rights (gift cards)",
+   "url": "https://www.novascotia.ca/consumer-rights"
+  },
+  {
+   "label": "Canada Revenue Agency: GST/HST Policy Statement P-202, Gift certificates",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p-202/gift-certificates.html"
+  },
+  {
+   "label": "Retail Insider (Jan 2026): Post-holiday returns spike sharply across Canada (Omnisend, 39%)",
+   "url": "https://retail-insider.com/retail-insider/2026/01/post-holiday-returns-spike-sharply-across-canada-omnisend/"
+  },
+  {
+   "label": "Office of Consumer Affairs: Refund and exchange",
+   "url": "https://ised-isde.canada.ca/site/office-consumer-affairs/en/business-practices-and-consumer-concerns/refund-and-exchange"
+  },
+  {
+   "label": "CFIB (Nov 23, 2026): Seven in 10 small businesses relying on holiday sales worry about cutbacks (41%, 67%, n=1,675)",
+   "url": "https://www.cfib-fcei.ca/en/media/seven-in-10-small-businesses-relying-on-holiday-sales-worry-about-consumer-spending-cutbacks"
+  },
+  {
+   "label": "Canada Revenue Agency: Inventory and cost of goods sold",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/inventory-cost-goods-sold.html"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "30% off can eat 75% of profit",
+   "from": [
+    3,
+    0
+   ],
+   "to": [
+    3,
+    3
+   ],
+   "sfx": "payding",
+   "hook": "text + payding + photo zoom; You vs Problem",
+   "caption": "A made-up jacket, real math: buy at $60, sell at $100, then take 30% off. $40 of profit becomes $10. Do this sum before any sale. #smallbusiness #pricing #canada"
+  },
+  {
+   "title": "Boxing Day? Most stores here can't open",
+   "from": [
+    5,
+    0
+   ],
+   "to": [
+    5,
+    2
+   ],
+   "sfx": "scratch",
+   "hook": "text + scratch + photo zoom; Unexpected Truth",
+   "caption": "In all four Atlantic provinces, the law keeps most stores closed on Boxing Day. In Nova Scotia, the fine can reach $50,000 or the day's sales. General information as of Dec 2026, not legal advice. #boxingday #novascotia #smallbusiness"
+  },
+  {
+   "title": "A gift card isn't a sale yet",
+   "from": [
+    6,
+    0
+   ],
+   "to": [
+    6,
+    3
+   ],
+   "sfx": "ding",
+   "hook": "text + ding + photo zoom; Unexpected Truth",
+   "caption": "In Nova Scotia, a gift card someone paid for can't expire, and HST waits until it's spent. Keep a list of what you still owe. General information, not tax advice. #giftcards #smallbusiness #novascotia"
+  }
+ ]
+}

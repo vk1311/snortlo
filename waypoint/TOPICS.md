@@ -19,6 +19,7 @@ unapproved topic.
 | 6 | Fri 2026-12-11 | Everyone's Quitting the 9-5. Most Will Fail. | made 2026-12-03, scheduled |
 | 7 | Mon 2026-12-14 | How Big Companies Legally Pay Less Tax Than You | made 2026-12-08, scheduled |
 | 8 | Fri 2026-12-18 | "Nobody Wants to Work": The Owner's Side | made 2026-12-10, scheduled |
+| 8b | Sat 2026-12-26 (Christmas special) | Boxing Day Is Shrinking. Who Actually Makes Money? Extra episode outside the list of 20, script already written; see the ONE-TIME block at the top of NIGHTLY.md | script ready, to do |
 | 9 | Mon 2026-12-21 | Why Franchises Are Quietly Struggling | to do |
 | 10 | Fri 2026-12-25 | Small Business Owners Never Retire. Here's Why. | to do |
 | 11 | Mon 2026-12-28 | The Online Course Bubble: Who Actually Gets Rich? | to do |

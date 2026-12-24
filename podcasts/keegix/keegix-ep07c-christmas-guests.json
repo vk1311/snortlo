@@ -1,0 +1,1215 @@
+{
+ "brand": "keegix",
+ "episode": "7c",
+ "slug": "keegix-ep07c-christmas-guests",
+ "air_date": "2026-12-25",
+ "title": "Airbnb Guests at Christmas & New Year's: How Hosts Keep the Phone Quiet | Keegix Podcast",
+ "card_title": "Guests at Christmas, and a quiet phone",
+ "thumb_title": "No room at the inn?",
+ "guest": {
+  "name": "Simon",
+  "role": "B&B and cottage host, Nova Scotia's South Shore",
+  "voice": "bm_daniel"
+ },
+ "hook": {
+  "pillars": "headline text (compare card: the two Greek words in Luke, kataluma and pandocheion) + soft bell sfx on the card + slow zoom on the wooden manger photo",
+  "formula": "Unexpected Truth"
+ },
+ "description": "A Christmas special for short-term rental, cottage and B&B hosts: how to look after guests over Christmas and New Year's and still sit down to your own dinner with a quiet phone.\nWhat \"no room at the inn\" may really have meant, a sixth century rule about late guests, what goes wrong for guests on Christmas Day (closed shops, frozen turkeys, blocked drains, mystery appliances), who's on call, the one message to send, small welcomes for every kind of guest, and New Year's Eve house rules set kindly.\nHosts and guests on this show are AI voices. Facts are sourced below. Simon is a fictional character, not a real person.\nRules are as of December 2026 and vary by province and town. Not legal advice.\nStart free for one property: keegix.com/start",
+ "tags": [
+  "airbnb christmas hosting tips",
+  "christmas guests short term rental",
+  "airbnb new years eve house rules",
+  "airbnb host on call",
+  "vacation rental emergency plan",
+  "no room at the inn meaning",
+  "kataluma",
+  "airbnb welcome message christmas",
+  "christmas decorations airbnb",
+  "bed and breakfast christmas",
+  "new years eve party airbnb rules",
+  "halifax noise bylaw",
+  "nova scotia boxing day stores closed",
+  "frozen turkey thaw time",
+  "keegix podcast"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "wooden manger",
+    "stone stable",
+    "hay bales",
+    "olive trees",
+    "old wooden door"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The most famous story about having no room for a guest may not be about an inn at all. In the Christmas story, there's no room at the inn. But many scholars point out that the Greek word there isn't the one Luke uses for a commercial inn. It can also mean a guest room.",
+     "card": {
+      "type": "compare",
+      "left_title": "Luke 2:7",
+      "left": "kataluma: a lodging, or a guest room",
+      "right_title": "Luke 10:34",
+      "right": "pandocheion: an inn for all travellers"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "So picture it. Family's in town. The spare room is already taken. More guests are at the door, late, tired, and one of them is about to have a baby. And somebody in that house has to find a place for them."
+    },
+    {
+     "who": "host",
+     "text": "Two thousand years later, that's still a pretty good description of hosting at Christmas. So today, how to be the host who finds them a place, and still sits down to dinner with a quiet phone.",
+     "card": {
+      "type": "point",
+      "text": "Guests looked after. Host at the table. Phone quiet."
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Intro: a Christmas special for hosts",
+   "visuals": [
+    "Christmas wreath door",
+    "snowy cottage",
+    "candle in window",
+    "dinner table setting",
+    "evergreen garland"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Keegix Podcast, the show about running a B and B, a cottage or a short term rental. I'm Nicole, and this is our Christmas special. Every fact is sourced in the description.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "With me today is Simon. Simon plays a host with an old farmhouse B and B and two cottages on Nova Scotia's South Shore. Not a real person, and not a plumber, a firefighter or a lawyer. Merry Christmas, Simon.",
+     "card": {
+      "type": "point",
+      "text": "Simon plays a South Shore host. Not a real person."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Merry Christmas, Nicole. And if you're hearing this in the days after Christmas, you're not late. New Year's Eve is the same week all over again, with less turkey and more noise."
+    },
+    {
+     "who": "host",
+     "text": "Here's the plan. A rule written by a sixth century monk that solves the late arrival problem better than most of us do. The four things that go wrong for guests in Christmas week, and the one line that prevents each of them. Who answers the phone when you're carving. A few small welcomes, including for people who don't keep Christmas. And New Year's Eve.",
+     "card": {
+      "type": "list",
+      "title": "In this episode",
+      "items": [
+       "What goes wrong Christmas week",
+       "Who's on call",
+       "Small, kind welcomes",
+       "New Year's Eve rules"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And somewhere in there, a fridge that a guest was sure was locked. It wasn't."
+    }
+   ]
+  },
+  {
+   "heading": "No room at the inn? What the word meant, and a very old rule about late guests",
+   "visuals": [
+    "olive trees",
+    "stone steps",
+    "clay oil jug",
+    "stone abbey",
+    "monastery cloister",
+    "abbey gate",
+    "iron cooking pot",
+    "large pie"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Start with the inn, Simon. What are scholars actually saying?"
+    },
+    {
+     "who": "guest",
+     "text": "The word in Luke's Christmas story is kataluma. An article from Tyndale House, a Bible research centre in Cambridge, points out that Luke uses that same word later for the room where the Last Supper is held. A private upper room in a house. And when Luke wants a public inn, in the story of the Good Samaritan, he uses a different word. Pandocheion. A place that receives all travellers.",
+     "card": {
+      "type": "compare",
+      "left_title": "Kataluma",
+      "left": "The room for the Last Supper",
+      "right_title": "Pandocheion",
+      "right": "The inn in the Good Samaritan story"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So does everybody agree on guest room?"
+    },
+    {
+     "who": "guest",
+     "text": "No, and it's worth being fair about that. The debate is hundreds of years old. A twenty ten paper in the journal New Testament Studies, by Stephen Carlson, argues the word is broader. A place to stay. His reading is that they had no space in the place where they were staying. And none of this changes what the story means to people. It just makes it feel a bit more like a full house at Christmas.",
+     "card": {
+      "type": "history",
+      "year": "2010",
+      "text": "Stephen Carlson: kataluma means a place to stay, so no space there"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now the monk. Because I've been thinking about this one all week."
+    },
+    {
+     "who": "guest",
+     "text": "Hosting has always had one hard problem. Guests arrive when they arrive, and the people inside need their own life too. In the sixth century, Saint Benedict wrote a rule for running a monastery, with a chapter on guests.",
+     "card": {
+      "type": "history",
+      "year": "500s",
+      "text": "The Rule of Saint Benedict includes a chapter on receiving guests"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Every guest should be received as Christ. That's the famous part. The practical part is what I love. Guests get a separate kitchen, so when they turn up at unexpected times, they don't disturb the brothers."
+    },
+    {
+     "who": "host",
+     "text": "So a monk worked out how to feed late guests without wrecking everybody's evening?"
+    },
+    {
+     "who": "guest",
+     "text": "He did. And another chapter puts a wise old man at the gate, someone who can take a message and give a reply. His room is right beside it, so whoever comes always finds someone to answer them.",
+     "card": {
+      "type": "list",
+      "title": "Benedict's two fixes",
+      "items": [
+       "A kitchen just for guests",
+       "One person at the gate",
+       "Everyone else keeps their quiet"
+      ],
+      "source": "Rule of Saint Benedict, ch. 53 and 66"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So that's the whole episode, right there. Set things up so the guest can help themselves. And have one person whose job it is to answer."
+    },
+    {
+     "who": "guest",
+     "text": "That's it. Guests helped, brothers at peace. Everything after this is just the modern version.",
+     "card": {
+      "type": "point",
+      "text": "Let guests help themselves. Give one person the gate."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And did inns do Christmas dinner, back in the day?"
+    },
+    {
+     "who": "guest",
+     "text": "They did. Kevin James, a historian at the University of Guelph who studies old hotels, says even simple boarding houses sometimes served a roast at Christmas or New Year's. The grand hotels went a bit further. The university describes a Christmas pie from Whitby, in England, in eighteen forty two, with game birds, poultry, tongue, ham and a turkey in it.",
+     "card": {
+      "type": "history",
+      "year": "1842",
+      "text": "A Christmas pie in Whitby, England: game birds, poultry, tongue, ham and a turkey"
+     }
+    },
+    {
+     "who": "host",
+     "text": "One pie."
+    },
+    {
+     "who": "guest",
+     "text": "One pie. So if your guests ask whether the oven fits a big bird, remember it could be worse. And that oven question is where the trouble usually starts."
+    }
+   ]
+  },
+  {
+   "heading": "What goes wrong for guests on Christmas Day, and how to prevent it",
+   "visuals": [
+    "roast turkey",
+    "kitchen sink",
+    "frying pan",
+    "electric stove",
+    "snowy village",
+    "Christmas tree",
+    "refrigerator",
+    "mason jar"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay. It's Christmas week and there are guests in your place. What actually goes wrong?"
+    },
+    {
+     "who": "guest",
+     "text": "Four things, over and over. The shops, the kitchen, the drain, and the things in the house that only you know how to work. And the first one catches people who live twenty minutes away, never mind people who flew in.",
+     "card": {
+      "type": "list",
+      "title": "Christmas week trouble",
+      "items": [
+       "The shops are shut",
+       "The turkey and the oven",
+       "The kitchen drain",
+       "How things work here"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "The shops."
+    },
+    {
+     "who": "guest",
+     "text": "In Nova Scotia, Christmas Day, Boxing Day and New Year's Day are all designated retail closing days. As of December twenty twenty six, the province still lists all three. Many stores can't open. There are exceptions, like small grocery stores, some drug stores, gas stations and restaurants. But a guest who lands on the twenty fourth planning to shop tomorrow has a problem.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "Christmas Day, Boxing Day and New Year's Day are designated retail closing days, with some exceptions",
+      "source": "Province of Nova Scotia",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And that surprises people, because in a lot of places Boxing Day means the big sales."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. Your guest from away is thinking sales, and the grocery store is dark. So here's the one line. Big stores here are closed on these days, this is what stays open, and this is the last good time to shop. Rules differ by province, so check yours. This isn't legal advice.",
+     "card": {
+      "type": "point",
+      "text": "Tell guests what's shut, what's open, and when to shop"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about garbage day?"
+    },
+    {
+     "who": "guest",
+     "text": "Same idea. In Halifax, collection for New Year's Day moves to January second, says the city's calendar. A guest doesn't know that. They just know there's a bag of turkey bones and nobody came. So tell them the real day, that week, not the usual day."
+    },
+    {
+     "who": "host",
+     "text": "Number two. The turkey. And I think this is the one that quietly ruins dinners."
+    },
+    {
+     "who": "guest",
+     "text": "It's arithmetic, and nobody does it. Health Canada says to thaw poultry in the fridge, twenty four hours for every two and a half kilograms. So a seven and a half kilogram turkey needs three days. If your guests check in on Christmas Eve with a frozen one in the trunk, dinner is already late.",
+     "card": {
+      "type": "stat",
+      "big": "3 days",
+      "label": "Fridge thawing time for a 7.5 kg turkey, at 24 hours per 2.5 kg",
+      "source": "Health Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Oh no."
+    },
+    {
+     "who": "guest",
+     "text": "There's a rescue. Health Canada also allows thawing in cold water, as long as you change the water every thirty minutes and cook it right away. But that's somebody's whole afternoon at the sink. Far better to have it in your message before they pack. Along with what's in the kitchen. A roasting pan, yes or no. How wide the oven is. And a meat probe in the drawer, because the target for a whole bird is eighty two degrees Celsius.",
+     "card": {
+      "type": "list",
+      "title": "Before they pack, tell them",
+      "items": [
+       "Thaw the turkey before you travel",
+       "Roasting pan: yes or no",
+       "How big the oven is",
+       "Where the meat probe lives"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the oven itself?"
+    },
+    {
+     "who": "guest",
+     "text": "One for hosts, and it's the opposite of what you'd think. Don't run the self cleaning cycle right before a holiday. Apartment Therapy quotes a home services expert, Angie Hicks, saying that many ovens tend to have electrical parts fail after one. The advice is to leave it alone for the two weeks before a big meal. Wipe it by hand instead.",
+     "card": {
+      "type": "point",
+      "text": "No self-cleaning cycle in the two weeks before a big meal"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the most helpful thing you do for the oven could be what kills it. On Christmas morning."
+    },
+    {
+     "who": "guest",
+     "text": "And while they're cooking, the fire part, quickly. In the United States, Christmas Day and Christmas Eve were the second and third biggest days for home cooking fires in twenty twenty two. That's from the N F P A, the National Fire Protection Association. And the leading cause, all year, is just walking away from the stove.",
+     "card": {
+      "type": "stat",
+      "big": "2nd and 3rd",
+      "label": "Christmas Day and Christmas Eve among US days for home cooking fires, 2022",
+      "source": "NFPA"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which is so easy to do when the doorbell's going and somebody's opening presents."
+    },
+    {
+     "who": "guest",
+     "text": "So Halifax Fire says name a designated cook. One person who stays in the kitchen whenever something's on the stovetop. Keep a tight lid nearby to smother a small pan fire, and never put water on a grease fire. For a rental, hang the lid where people can see it, and say on your page where the extinguisher is.",
+     "card": {
+      "type": "list",
+      "title": "Safe kitchen",
+      "items": [
+       "Name a designated cook",
+       "Tight lid beside the stove",
+       "Never water on grease",
+       "Show where the extinguisher is"
+      ],
+      "source": "Halifax Fire"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three. The drain. There's a day plumbers have a name for."
+    },
+    {
+     "who": "guest",
+     "text": "Brown Friday. The day after American Thanksgiving. Roto-Rooter says its calls go up fifty percent compared with an average Friday. That's one company's own number, and it's Thanksgiving, not Christmas. But the cause is the same dinner. Grease and food waste going down the sink.",
+     "card": {
+      "type": "stat",
+      "big": "+50%",
+      "label": "Roto-Rooter's calls the day after US Thanksgiving, against an average Friday",
+      "source": "Scripps News"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And a guest isn't going to know what to do with a pan of hot fat in somebody else's kitchen."
+    },
+    {
+     "who": "guest",
+     "text": "No. So they'll do what's in front of them, which is the sink. Unless you put something else in front of them. An empty jar with a lid, beside the stove, with a label. Cooled grease goes in here. The city of Kelowna gives its residents the same advice. Let it cool, put it in a container with a lid, then put that in the trash. And keep a strainer over the drain.",
+     "card": {
+      "type": "point",
+      "text": "A labelled jar beside the stove: cooled grease goes in here"
+     }
+    },
+    {
+     "who": "host",
+     "text": "I love that. It costs nothing, and nobody had to read a rule."
+    },
+    {
+     "who": "guest",
+     "text": "And number four. Things only you know. This is where the locked fridge comes in."
+    },
+    {
+     "who": "host",
+     "text": "A guest once messaged her host in Ontario to say the fridge was locked. It wasn't locked. She was pulling the wrong side. The host said, try opening it from the other side.",
+     "card": {
+      "type": "point",
+      "text": "The fridge wasn't locked. It opened from the other side."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And then the stove. She thought it was gas. It was electric. The host shared it online, and it's easy to laugh. But think of it from her side. She's in a strange kitchen, she's hungry, and every handle is on the wrong side. She's not silly. She's just new here."
+    },
+    {
+     "who": "host",
+     "text": "That's most guests on the first night."
+    },
+    {
+     "who": "guest",
+     "text": "So walk into your own kitchen and pretend you've never been in it. Which way does the fridge open? Is the stove gas or electric? Which switch looks like a light and isn't? Take a photo of each one, and write one line under it.",
+     "card": {
+      "type": "point",
+      "text": "Walk in like a stranger. Photograph whatever makes you pause."
+     }
+    },
+    {
+     "who": "host",
+     "text": "One more before we move on. The tree. Because there's a job on it that nobody has."
+    },
+    {
+     "who": "guest",
+     "text": "If you put up a real tree, Halifax Fire says water it every day. A dry tree can catch fire quickly, and falling needles mean it's drying out. So who waters it at a rental? The host thinks the guest is doing it. The guest thinks it's a decoration. So write it down, or put up an artificial one. And swap the real candles for battery ones. In December, candles start almost half of home decoration fires in the U S.",
+     "card": {
+      "type": "stat",
+      "big": "46%",
+      "label": "Share of US home decoration fires in December started by candles",
+      "source": "NFPA"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "A word from Keegix",
+   "visuals": [
+    "front door wreath",
+    "welcome mat",
+    "porch light",
+    "snowy porch"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "A quick word from the people who make this show. Keegix makes a digital welcome book for hosts. Guests open it on their phone from a link or a Q R sign, with no app and no account. How the oven works, which day the garbage goes, what's open nearby and who to call, all in one place.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "And when the garbage day moves for the holidays, you change that one line, and nothing gets reprinted. More about it at the end."
+    }
+   ]
+  },
+  {
+   "heading": "Who's on call at Christmas? A backup plan for short-term rental hosts",
+   "visuals": [
+    "rotary phone",
+    "brass bell",
+    "dinner plates",
+    "water tap",
+    "snowy mailbox",
+    "stone gatehouse",
+    "copper pipes",
+    "notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So, Simon. It's Christmas Day. Your phone buzzes under the table. Do you look?"
+    },
+    {
+     "who": "guest",
+     "text": "Every host I know looks. And that's the thing worth fixing, because even when it's nothing, you've already left the table."
+    },
+    {
+     "who": "host",
+     "text": "There's a thread on Airbnb's host forum about exactly this. A host with five cottages asked whether it was unreasonable to turn her phone off from three o'clock on Christmas Eve until Boxing Day."
+    },
+    {
+     "who": "guest",
+     "text": "And you can understand why. The year before, a guest had called her every half hour about something she couldn't fix, because her suppliers were shut for Christmas.",
+     "card": {
+      "type": "point",
+      "text": "One guest. A call every half hour. Nothing she could do."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the other hosts said?"
+    },
+    {
+     "who": "guest",
+     "text": "Mostly, no, you can't disappear. One said there's no excuse for being unreachable over Christmas. Others were gentler. Block the dates if you want the day fully off. Get a co host for those days. Or don't switch the phone off, use do not disturb, and let only the hosting app or one number ring through.",
+     "card": {
+      "type": "list",
+      "title": "Ideas from the thread",
+      "items": [
+       "Block the dates",
+       "A co-host for the day",
+       "Do not disturb, with exceptions",
+       "Check in early, on the 23rd"
+      ],
+      "source": "Airbnb Community host thread"
+     }
+    },
+    {
+     "who": "host",
+     "text": "She had one idea I thought was clever, though."
+    },
+    {
+     "who": "guest",
+     "text": "Let people check in a day early, on the twenty third. So all the how does this work questions come while the shops and the trades are still open. You can borrow that even without the extra night. Message them in the first hour. Is anything not working, or not where you expected? You want to hear about the hot water at four in the afternoon on the twenty fourth. Not at noon on the twenty fifth.",
+     "card": {
+      "type": "point",
+      "text": "Ask in the first hour: is anything not working?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay, so back to the monk. Who's at the gate?"
+    },
+    {
+     "who": "guest",
+     "text": "One person, by name. It can be you, a relative, or a cleaner who doesn't keep Christmas and would be glad of the extra pay. At my place it's Anne, next door. What matters is that it's agreed, it's paid, and they can decide things without calling you. On a property investor forum, one reply said to give your backup clear authority to make decisions. Otherwise they're just a slower way of reaching you.",
+     "card": {
+      "type": "list",
+      "title": "Your backup needs",
+      "items": [
+       "Keys, and where the shut-offs are",
+       "A plumber who works holidays",
+       "A spending limit",
+       "The right to say yes"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "So give them the right to say yes. And a spending limit, so you both sleep."
+    },
+    {
+     "who": "guest",
+     "text": "Then you sort the calls before they come. Three piles. Pile one, ring us now. Water where it shouldn't be, no heat, no working toilet, locked out. A property writer on that same site says most real maintenance emergencies involve water. Pile two, message us and we'll sort it today. Pile three, message us and you'll hear back in the morning.",
+     "card": {
+      "type": "list",
+      "title": "Three piles",
+      "items": [
+       "Ring now: water, heat, toilet, lockout",
+       "Message: we'll fix it today",
+       "Message: we'll answer tomorrow"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And if it's really dangerous, they don't ring you at all."
+    },
+    {
+     "who": "guest",
+     "text": "Right. Nova Scotia's line on nine one one is, your health, safety or property is threatened and you need help right away. And here's the part that belongs on every rental's page. If they call from a cell phone, the call taker usually only has a rough location. A guest often has no idea what your civic address is. So put it at the top, in big type.",
+     "card": {
+      "type": "stat",
+      "big": "911",
+      "label": "From a cell phone, the call taker usually knows only your approximate location",
+      "source": "Province of Nova Scotia"
+     }
+    },
+    {
+     "who": "host",
+     "text": "I'd never thought of that. They know the listing name. The Cozy Loon."
+    },
+    {
+     "who": "guest",
+     "text": "And the Cozy Loon is not on the map. The other number is eight one one. Registered nurses, any hour, any day of the year, for the things that aren't an emergency. A fever, a rash, a cut you're not sure about. That's a nurse on the phone at two in the morning on Boxing Day.",
+     "card": {
+      "type": "list",
+      "title": "Top of the page",
+      "items": [
+       "The civic address",
+       "911 for emergencies",
+       "811 for a nurse, any hour",
+       "One name who will answer"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what do you do when it breaks and nobody can fix it until tomorrow? Because that's the real fear."
+    },
+    {
+     "who": "guest",
+     "text": "You tell them the truth, quickly. The same property writer had a tenant call on Christmas morning. The stove had died the day before a family dinner. He tried for a repair, and nobody was available. So he said so. Nothing until tomorrow. And the tenant understood, and moved dinner to a parent's place."
+    },
+    {
+     "who": "host",
+     "text": "Because someone answered."
+    },
+    {
+     "who": "guest",
+     "text": "Someone answered. And I've got a better one, because this one involved real money."
+    },
+    {
+     "who": "guest",
+     "text": "One host's guests packed up on Christmas Eve, drove off, and asked for a full refund. The reason was a power cut that lasted seventy five minutes. He sent them the power company's outage map, explained what was happening, and said if it goes out again, I'll pay for your hotel.",
+     "card": {
+      "type": "stat",
+      "big": "75 minutes",
+      "label": "A Christmas Eve power cut that nearly cost one host the whole booking",
+      "source": "BiggerPockets host thread"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And?"
+    },
+    {
+     "who": "guest",
+     "text": "They turned around and came back. The power stayed on, he never paid for a hotel, and they left five stars. The lights were the same as before. What changed was that somebody told them what was going on and what would happen next.",
+     "card": {
+      "type": "point",
+      "text": "Tell them what's happening, and what happens next"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That might be the whole job. So let's write the message. If you missed the twenty third, use it on the thirtieth."
+    },
+    {
+     "who": "guest",
+     "text": "Here's mine. We're so glad you're coming. Three things before you pack. Most big stores are closed on the holiday, so shop the day before. The kitchen has a roasting pan, and there's a jar for grease beside the stove. And for anything urgent, call this number, and Anne will answer. For anything else, send a message, and you'll hear from us in the morning. Everything about the house is on the page below. Have a lovely time.",
+     "card": {
+      "type": "list",
+      "title": "The one message",
+      "items": [
+       "What's closed, and when",
+       "What's in the kitchen",
+       "Who answers if it's urgent",
+       "Where everything else is"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's under a minute to read. And you know what it does? It tells the guest that somebody thought about them before they arrived."
+    },
+    {
+     "who": "guest",
+     "text": "And it tells you that you can put the phone in the other room. Because Anne has the gate."
+    }
+   ]
+  },
+  {
+   "heading": "Small welcoming touches for Christmas guests, whoever they are",
+   "visuals": [
+    "empty chair at table",
+    "mushroom soup",
+    "chocolate truffles",
+    "wrapped present",
+    "teapot",
+    "winter greenery",
+    "fireplace",
+    "gingerbread cookies"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's do the nice part. And I want to start with an empty chair."
+    },
+    {
+     "who": "guest",
+     "text": "In Poland, many families set one extra place at the table on Christmas Eve, and leave it empty. Culture dot P L, a Polish culture site, says it may go back to old rites for honouring ancestors. Later it was tied to the Holy Family being turned away. Today it's also for the unexpected guest. If someone knocks, there's already a plate.",
+     "card": {
+      "type": "point",
+      "text": "Poland's Christmas Eve table keeps one place for an unexpected guest"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And this month it got some recognition."
+    },
+    {
+     "who": "guest",
+     "text": "It did. Unesco has added that shared Christmas Eve tradition to its list of the world's intangible cultural heritage, after a joint bid from Poland, Lithuania and Ukraine. Reuters reported on it on December fourth. So the idea of keeping a place ready for a stranger is now officially a treasure.",
+     "card": {
+      "type": "history",
+      "year": "2026",
+      "text": "UNESCO lists the Christmas Eve supper shared by Poland, Lithuania and Ukraine"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What's the rental version of the empty chair?"
+    },
+    {
+     "who": "guest",
+     "text": "Something that says, we knew you were coming. It doesn't need to be big. There's a restaurant study from two thousand and two I like. When diners got a piece of chocolate with the bill, they tipped more than the ones who got nothing. And the researchers thought it was reciprocity. You give a little, and people want to give back.",
+     "card": {
+      "type": "history",
+      "year": "2002",
+      "text": "Study: diners given chocolate with the bill tipped more than those given none"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's a restaurant, though, not a cottage."
+    },
+    {
+     "who": "guest",
+     "text": "Fair. So don't take it as a promise about your reviews. Take it as a sign that small and unexpected counts. Hosts on Airbnb's forum mention chocolates, a panettone, something wrapped for the kids. One in Australia hangs a line of little wrapped presents, one for each day in December, and guests open the ones for the days they're there.",
+     "card": {
+      "type": "list",
+      "title": "Small welcomes hosts mention",
+      "items": [
+       "Chocolates or a panettone",
+       "A wrapped gift for the kids",
+       "A present for each day",
+       "Hot chocolate and biscuits"
+      ],
+      "source": "Airbnb Community, Air Hosts Forum"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now the question I think hosts are nervous to ask. What about guests who don't celebrate Christmas?"
+    },
+    {
+     "who": "guest",
+     "text": "There are a lot of them, so it's worth getting right. In the twenty twenty one census, about fifty three percent of people in Canada said they were Christian. Around thirty five percent had no religious affiliation. Others were Muslim, Hindu, Sikh, and many more faiths besides. And hosts say some people book that week to get away from Christmas.",
+     "card": {
+      "type": "stat",
+      "big": "53.3%",
+      "label": "People in Canada who reported being Christian in the 2021 census",
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So do you skip the tree?"
+    },
+    {
+     "who": "guest",
+     "text": "You ask. That's what several hosts on another forum said. One line. We usually put up a small tree, would you like it, or would you rather a plain cottage? And one host on Airbnb's forum decorates for winter instead. Think greenery, warm lights, blankets. It's cozy for everyone, and nobody has to explain themselves.",
+     "card": {
+      "type": "compare",
+      "left_title": "Ask first",
+      "left": "Would you like the tree up?",
+      "right_title": "Or go for winter",
+      "right": "Greenery, warm lights, blankets"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about someone on their own? You see a booking for one person, three nights, over the twenty fifth, and your heart does something."
+    },
+    {
+     "who": "guest",
+     "text": "Mine too. But careful with that. King's College London looked at the U K. In nineteen sixty nine, one in twenty said they'd spend Christmas Day alone. In twenty twenty four, it was one in nine. It doesn't tell us why, and it doesn't say they were sad.",
+     "card": {
+      "type": "stat",
+      "big": "1 in 9",
+      "label": "UK adults spending Christmas Day alone in 2024, up from 1 in 20 in 1969",
+      "source": "King's College London"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Some of them have been looking forward to it since October."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. A book, a bath, and nobody asking when they're getting married. So don't write, sorry you're alone. Write what you'd write to anyone, and leave a door open. We're around if you need anything. There's a carol service at seven if you'd like company, and no reply needed if you wouldn't.",
+     "card": {
+      "type": "point",
+      "text": "Leave the door open. Don't ask why they came alone."
+     }
+    },
+    {
+     "who": "host",
+     "text": "No reply needed. That's the kindest line in the whole message."
+    }
+   ]
+  },
+  {
+   "heading": "New Year's Eve at a rental: noise, extra guests and house rules set kindly",
+   "visuals": [
+    "fireworks",
+    "champagne glasses",
+    "old clock tower",
+    "snowy neighbourhood",
+    "record player",
+    "porch at night",
+    "wine glass"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Which brings us to New Year's Eve. The one hosts actually lose sleep over. So first, how likely is the party, really?"
+    },
+    {
+     "who": "guest",
+     "text": "Less likely than it feels at midnight. Airbnb says about zero point zero three percent of its reservations worldwide led to a reported party in twenty twenty five. That's roughly three in every ten thousand.",
+     "card": {
+      "type": "stat",
+      "big": "0.03%",
+      "label": "Airbnb reservations worldwide with a reported party in 2025",
+      "source": "ShortTermRentalz"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And they've tightened up for this New Year's."
+    },
+    {
+     "who": "guest",
+     "text": "They have. On December fourteenth, Airbnb said its extra screening for entire homes on New Year's Eve covers six countries this year, and Canada is one of them. It looks for signs of a risky booking, then blocks it or points the person to something like a hotel room. Last year, it says, that stopped about forty nine thousand five hundred people worldwide, and around three thousand in Canada.",
+     "card": {
+      "type": "stat",
+      "big": "About 3,000",
+      "label": "People in Canada stopped from booking entire homes last New Year's, says Airbnb",
+      "source": "ShortTermRentalz"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So that's the stranger who wants a party house. But that's not usually your problem, is it?"
+    },
+    {
+     "who": "guest",
+     "text": "No. Your problem is the lovely family of six who invites eight friends over for midnight. They're not breaking in. They just never knew it mattered. So the rule has to be there before they book, and it has to count visitors, not only sleepers.",
+     "card": {
+      "type": "point",
+      "text": "Count everyone in the house, not only the people sleeping over"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Give me the wording. Because most house rules sound like a parking ticket."
+    },
+    {
+     "who": "guest",
+     "text": "Try it with a reason and a yes in it. The house is set up for up to eight people at any time, visitors included, because that's what the septic and the parking can take. Please be indoors by ten, because sound carries across the water. Inside, stay up as late as you like. There are glasses in the top cupboard.",
+     "card": {
+      "type": "list",
+      "title": "A kind house rule has",
+      "items": [
+       "The number, visitors included",
+       "The honest reason",
+       "A clear quiet time",
+       "Something they can do"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "There are glasses in the top cupboard. So they hear no, and then they hear, have a good time."
+    },
+    {
+     "who": "guest",
+     "text": "And that's Airbnb's advice too, minus the glasses. Set guest limits, set quiet hours, and think about a two night minimum. And if they've already booked, you can't invent a new rule on the thirtieth. But you can remind them of the ones they agreed to, nicely, in that one message.",
+     "card": {
+      "type": "list",
+      "title": "Airbnb's tips for hosts",
+      "items": [
+       "Set a guest limit",
+       "Set quiet hours",
+       "Two-night minimum",
+       "Ask if details don't add up"
+      ],
+      "source": "ShortTermRentalz"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about the noise bylaw? I'd have guessed New Year's Eve was a free for all."
+    },
+    {
+     "who": "guest",
+     "text": "Partly, in some places. Halifax's noise bylaw lists New Year's Eve, and exempts sound that's part of the traditional or festive activities that day. Your town might not. And even where it's legal at midnight, your neighbour still has to like you in March. So check your own bylaw. As always, this isn't legal advice.",
+     "card": {
+      "type": "rule",
+      "title": "Halifax noise bylaw",
+      "text": "New Year's Eve is listed for traditional and festive activities. Other towns differ.",
+      "source": "Halifax By-law N-200",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And here's something I'd do this week. Give the neighbour a phone number."
+    },
+    {
+     "who": "guest",
+     "text": "Yes. Before New Year's, not after. We've got guests on the thirty first. If it's too loud, call me, or call Anne, at any hour. A neighbour with your number calls you. A neighbour without it calls the city.",
+     "card": {
+      "type": "point",
+      "text": "A neighbour with your number calls you first"
+     }
+    },
+    {
+     "who": "host",
+     "text": "One last story, because there's a lesson in it for January first."
+    },
+    {
+     "who": "guest",
+     "text": "This host cleaned up so quickly that it cost them the claim. They were in the U K, and a Christmas guest was asked to leave on Christmas Day itself, after neighbours reported drunken behaviour outside. A burnt floor, a broken oven, curry on the walls. The host got it ready for the next booking. And then the platform said no, because the damage hadn't been reported before the next guests arrived.",
+     "card": {
+      "type": "point",
+      "text": "Photos first. Then the mop."
+     }
+    },
+    {
+     "who": "host",
+     "text": "They cleaned up the evidence. Trying to be a good host."
+    },
+    {
+     "who": "guest",
+     "text": "That was back in twenty eighteen, and the rules may have changed, so look up the deadline your platform uses now. But the habit is free. On January first, before anyone touches a mop, walk through and take photos of every room. Most years there's nothing, and you've lost five minutes."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five things for a quiet phone",
+   "visuals": [
+    "snowy cottage at dusk",
+    "dinner table setting",
+    "brass bell",
+    "evergreen garland"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's bring it home. Five things. One. Before they pack, tell them what's closed, when to shop, and what's in the kitchen. If there's a turkey, it needs a day in the fridge for every two and a half kilograms.",
+     "card": "clear"
+    },
+    {
+     "who": "guest",
+     "text": "Two. Put the answer where the question happens. A jar for the grease. A photo of the fridge door. Your civic address at the top of the page.",
+     "card": {
+      "type": "list",
+      "title": "Takeaways",
+      "items": [
+       "Tell them before they pack",
+       "Answers where the questions happen",
+       "One named person on call"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three. Name one person at the gate, sort the calls into three piles, and ask in the first hour if anything isn't working."
+    },
+    {
+     "who": "guest",
+     "text": "Four. When something breaks, say what's happening and what happens next. Even if the answer is, tomorrow.",
+     "card": {
+      "type": "list",
+      "title": "Takeaways",
+      "items": [
+       "Say what happens next",
+       "Leave the door open, kindly",
+       "Count visitors, not only sleepers"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And five. Keep a place at the table for whoever turns up, however they spend the day. And for New Year's Eve, a kind rule, a real reason, and your number in the neighbour's phone."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "candle in window",
+    "snowy lane",
+    "front door wreath",
+    "cup of tea"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's our Christmas special. If you'd like the oven, the garbage day and the who to call part on one page your guests can open themselves, you can start free for one property at keegix dot com slash start. Sources for everything we said are in the description."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. And tonight, put an empty jar beside the stove, and your phone in the other room."
+    },
+    {
+     "who": "host",
+     "text": "Thanks to Simon for keeping the gate. New episodes come out on Tuesdays. From all of us, Merry Christmas if you're celebrating, a good rest if you're not, and a happy New Year. Now go and sit down. Your dinner's getting cold."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Tyndale House, Cambridge: Not in that poor lowly stable (kataluma and pandocheion in Luke)",
+   "url": "https://tyndale.cam.ac.uk/explore/articles/not-in-that-poor-lowly-stable/"
+  },
+  {
+   "label": "Stephen C. Carlson, The Accommodations of Joseph and Mary in Bethlehem, New Testament Studies 56 (2010), abstract",
+   "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/accommodations-of-joseph-and-mary-in-bethlehem-in-luke-27/E60EB9AEE5215FC0C989DE635DC80A7B"
+  },
+  {
+   "label": "Rule of Saint Benedict, chapter 53: The Reception of Guests",
+   "url": "https://pressbooks.palni.org/ruleofbenedict/?p=196"
+  },
+  {
+   "label": "Rule of Saint Benedict, chapter 66: The Porter of the Monastery",
+   "url": "https://pressbooks.palni.org/ruleofbenedict/?p=232"
+  },
+  {
+   "label": "History Today: Heavenly Hosts (sixth-century date of the Rule)",
+   "url": "https://www.historytoday.com/archive/heavenly-hosts"
+  },
+  {
+   "label": "University of Guelph: Hotel holiday experience is older than you think (Dec 2025)",
+   "url": "https://www.uoguelph.ca/news/archive/2025/12/hotel-holiday-experience-is-older-than-you-think-says-u-of-g-historian/"
+  },
+  {
+   "label": "Province of Nova Scotia: Summary of the holidays (retail closing days)",
+   "url": "https://novascotia.ca/lae/employmentrights/SummaryofHolidays.asp"
+  },
+  {
+   "label": "Province of Nova Scotia fact sheet: Designated days for retail closing (exceptions)",
+   "url": "https://www.novascotia.ca/lae/employmentrights/docs/FactSheet-DesignatedDaysForRetailClosing.pdf"
+  },
+  {
+   "label": "Halifax: 2026 waste collection schedule (January 1, 2027 moves to January 2)",
+   "url": "https://cdn.halifax.ca/sites/default/files/documents/home-property/garbage-recycling-green-cart/cc_hsw_wastecollectionschedule2026-print.pdf"
+  },
+  {
+   "label": "Health Canada: Poultry safety (thawing times and safe temperature)",
+   "url": "https://www.canada.ca/en/health-canada/services/meat-poultry-fish-seafood-safety/poultry-safety.html"
+  },
+  {
+   "label": "Apartment Therapy: Things that always break during the holidays (oven self-cleaning, Angie Hicks)",
+   "url": "https://www.apartmenttherapy.com/common-home-repairs-during-holidays-36854327"
+  },
+  {
+   "label": "NFPA news release: December is a leading month for US home fires (2024)",
+   "url": "https://www.prweb.com/releases/december-is-leading-month-for-us-home-fires-nfpa-offers-safety-tips-302327000.html"
+  },
+  {
+   "label": "Halifax Fire: Holiday season fire safety",
+   "url": "https://www.halifax.ca/safety-security/fire-emergency/fire-prevention-safety/resident-safety/holiday-fire-safety"
+  },
+  {
+   "label": "Scripps News: Plumbing companies brace for busy Brown Friday (Roto-Rooter figures)",
+   "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/plumbing-companies-brace-for-busy-brown-friday-after-thanksgiving"
+  },
+  {
+   "label": "City of Kelowna: Don't let fats, oils and grease ruin your holiday cheer",
+   "url": "https://www.kelowna.ca/node/580845"
+  },
+  {
+   "label": "Inkl: Airbnb owner stumped by confused guest (Ontario host, retold)",
+   "url": "https://inkl.com/news/airbnb-owner-stumped-by-confused-guest-who-couldn-t-open-fridge-or-use-oven"
+  },
+  {
+   "label": "Airbnb Community: Christmas (host thread on turning the phone off, retold)",
+   "url": "https://community.withairbnb.com/t5/Support-with-your-bookings/Christmas/m-p/2014429"
+  },
+  {
+   "label": "BiggerPockets forum: STR guest communication while on vacation (backup and authority, retold)",
+   "url": "https://www.biggerpockets.com/forums/530/topics/1291307-str-guest-communication-while-on-vacation"
+  },
+  {
+   "label": "BiggerPockets blog: How to handle emergency maintenance over the holidays",
+   "url": "https://www.biggerpockets.com/blog/emergency-maintenance-holidays"
+  },
+  {
+   "label": "Province of Nova Scotia: 911 emergency, when to call",
+   "url": "https://www.novascotia.ca/911-emergency-when-call"
+  },
+  {
+   "label": "Province of Nova Scotia: 811",
+   "url": "https://novascotia.ca/dhw/primaryhealthcare/811.asp"
+  },
+  {
+   "label": "BiggerPockets forum: Same day booking over New Year's (Christmas Eve power cut, retold)",
+   "url": "https://biggerpockets.com/forums/530/topics/1085405-same-day-booking-over-new-years"
+  },
+  {
+   "label": "Culture.pl: Why do Poles leave one chair empty on Christmas Eve?",
+   "url": "https://culture.pl/en/article/why-do-poles-leave-one-chair-empty-on-christmas-eve"
+  },
+  {
+   "label": "Reuters via Internazionale: Empty Christmas Eve seat among traditions listed by UNESCO (Dec 4, 2026)",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/empty-christmas-eve-seat-among-traditions-listed-by-unesco-for-poland-lithuania-and-ukraine"
+  },
+  {
+   "label": "Strohmetz, Rind, Fisher and Lynn, Sweetening the Till (2002), abstract",
+   "url": "https://ecommons.cornell.edu/entities/publication/49ee9efd-b182-49af-8346-a3c63391a552"
+  },
+  {
+   "label": "Airbnb Community: Personal touch for guests who book over the holiday (retold)",
+   "url": "https://community.withairbnb.com/t5/Hosting/Personal-touch-for-guests-who-book-over-the-holiday/m-p/256573"
+  },
+  {
+   "label": "Airbnb Community: Christmas gifts for guests (retold)",
+   "url": "https://community.withairbnb.com/t5/Hosting/Christmas-gifts-for-guests/m-p/1187436"
+  },
+  {
+   "label": "Airbnb Community: Decorating for guests (retold)",
+   "url": "https://community.withairbnb.com/t5/Advice-on-your-space/Decorating-for-guests/m-p/2185276"
+  },
+  {
+   "label": "Air Hosts Forum: Christmas whole house bookings (retold)",
+   "url": "https://airhostsforum.com/t/christmas-whole-house-bookings/9808"
+  },
+  {
+   "label": "Statistics Canada, The Daily: Religion in the 2021 Census",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/221026/dq221026b-eng.htm"
+  },
+  {
+   "label": "King's College London: Share of public spending Christmas alone has doubled since 1969 (Dec 2024)",
+   "url": "https://www.kcl.ac.uk/news/share-of-public-spending-christmas-alone-has-doubled-since-1969-study-finds"
+  },
+  {
+   "label": "ShortTermRentalz: Airbnb New Year's Eve anti-party technology (Dec 15, 2026)",
+   "url": "https://shorttermrentalz.com/news/airbnb-new-years-eve-anti-party-technology-2027/"
+  },
+  {
+   "label": "Rus Tourism News: Airbnb tightens New Year's Eve booking restrictions across six countries (Dec 15, 2026)",
+   "url": "https://www.rustourismnews.com/2026/12/15/airbnb-tightens-new-years-eve-booking-restrictions-across-six-countries/"
+  },
+  {
+   "label": "Halifax Regional Municipality: By-law N-200, Respecting Noise",
+   "url": "https://cdn.halifax.ca/sites/default/files/documents/city-hall/legislation-by-laws/By-LawN-200.pdf"
+  },
+  {
+   "label": "Air Hosts Forum: UK host's Christmas guest and the damage claim (2018, retold)",
+   "url": "https://airhostsforum.com/t/whichever-is-soonest-rigid-not-so-small-print-airbnb-doesn-t-do-christmas-cheer/20009"
+  },
+  {
+   "label": "Keegix: product details",
+   "url": "https://keegix.com"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "A monk solved late check-in",
+   "from": [
+    2,
+    5
+   ],
+   "to": [
+    2,
+    8
+   ],
+   "caption": "A sixth century rule for monks: a kitchen just for guests, and one person at the gate. Hosting hasn't changed much. #airbnbhost #hospitality #bedandbreakfast"
+  },
+  {
+   "title": "The guest who thought the fridge was locked",
+   "from": [
+    3,
+    24
+   ],
+   "to": [
+    3,
+    27
+   ],
+   "caption": "It wasn't locked. It opened from the other side. Walk into your own kitchen like a stranger. #airbnbhost #shorttermrental #hostingtips"
+  },
+  {
+   "title": "They packed up and demanded a refund",
+   "from": [
+    5,
+    20
+   ],
+   "to": [
+    5,
+    22
+   ],
+   "caption": "A 75-minute power cut, a guest already on the road, and the message that brought them back. #airbnbhost #guestexperience #hostingtips"
+  },
+  {
+   "title": "Booking alone at Christmas? Don't write this",
+   "from": [
+    6,
+    12
+   ],
+   "to": [
+    6,
+    15
+   ],
+   "caption": "One in nine UK adults were spending Christmas Day alone in a 2024 survey. Alone isn't the same as sad. #airbnbhost #christmasalone #hospitality"
+  },
+  {
+   "title": "Never clean up before you do this",
+   "from": [
+    7,
+    15
+   ],
+   "to": [
+    7,
+    17
+   ],
+   "caption": "Photos first, then the mop. One host's claim was turned down because the damage was reported too late. #airbnbhost #shorttermrental #newyearseve"
+  }
+ ]
+}

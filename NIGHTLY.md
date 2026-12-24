@@ -1,5 +1,35 @@
 # Nightly task schedule (UPDATED Oct 27, 2026; the live prompt is in the scheduled task "All channels nightly")
 
+## ONE-TIME: Christmas specials (first run on or after Fri Dec 25, 2026)
+This block reached main only after Vatsal said yes to the three scripts, the times and the upload exception below. If the
+three rows marked "Christmas special" in podcasts/TOPICS.md and waypoint/TOPICS.md already say "made", ignore it. It
+expires after the Dec 28, 2026 run: past that date, make nothing from it.
+
+**The scripts are written and approved. Don't rewrite or swap them** (change only `visuals`, if photo review needs it):
+
+| Script | Render to | Full episode (YouTube only) |
+|---|---|---|
+| podcasts/staffkin/staffkin-ep08b-switching-off.json | media/pod-staffkin-ep08b-switching-off.mp4 | Staffkin YouTube, Fri Dec 25, 15:00 |
+| podcasts/keegix/keegix-ep07c-christmas-guests.json | media/pod-keegix-ep07c-christmas-guests.mp4 | Keegix YouTube, Fri Dec 25, 15:00 |
+| waypoint/wp08b-boxing-day.json | media/wp-wp08b-boxing-day.mp4 | Waypoint YouTube, Sat Dec 26, 10:00 |
+
+1. **Voices:** add all three to the same `nightly.py voices` call as the night's other scripts (about 10,000 words more).
+   **Exception to the fail-safe for these three only:** if Kaggle is down, don't defer them to the next night. Render them the
+   same night with the engine `voices` wrote to engine/.voice_engine (Chatterbox, same voice clips), in the table's order.
+   Whatever isn't finished goes out on the next run.
+2. **Render, photo review, `block`, qc:** as usual (PODCAST_FORMAT.md, waypoint/WAYPOINT_FORMAT.md). Render them before
+   anything that posts later than they do.
+3. **Shorts** (one a day per brand, that brand's YouTube + Facebook, never Instagram; usual captions):
+   - Waypoint, 12:00: Dec 26 = short 2 ("Most stores here can't open"), Dec 27 = short 1, Dec 28 = short 3.
+   - Keegix, shorts 1 to 5: Dec 26, 27, 28 and 29 at 12:00, Dec 30 at 15:00.
+   - Staffkin, shorts 1 to 5: Dec 26 to 30 at 17:00 (12:00 is taken by ep 8's Shorts on Dec 26 to 29).
+4. **Upload exception:** Keegix + Staffkin YouTube may go up to 4 uploads a day combined, Dec 25 to Dec 30 only. From Dec 31
+   it's back to 2. The one-post-per-channel-in-2-hours rule still holds.
+5. Never move, edit or delete what's already in Postiz. If a slot above is taken or has passed, use the next free 10:00,
+   12:00, 15:00 or 17:00 for that channel, and keep the order: full episode first, then its Shorts.
+6. The regular rows (Keegix ep 9 for Dec 29, Staffkin ep 9 for Dec 31, the Waypoint list) carry on as normal.
+7. Log it, set the three rows to "made <date>, scheduled", and leave this block for history.
+
 **Dec 5, 2026: SLEEP STORIES STOPPED by Vatsal ("Stop the sleep stories effective immediately").** Never write, voice, render or schedule a sleep story again (including media/long-sleepy-stories-1-web.mp4), and don't bring them back as an experiment or proposal. Fridays use the freed YouTube slot like any other day (meme B, then meme C, if the cap allows). Older lines below that mention sleep stories are history only.
 
 **Oct 27, 2026:**

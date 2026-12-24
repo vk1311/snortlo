@@ -1,0 +1,1183 @@
+{
+ "brand": "staffkin",
+ "episode": "8b",
+ "slug": "staffkin-ep08b-switching-off",
+ "air_date": "2026-12-25",
+ "title": "Why You Can't Stop Thinking About Work on Your Days Off | Staffkin Podcast",
+ "card_title": "Why work follows you home for the holidays",
+ "thumb_title": "Off work. Still thinking?",
+ "guest": {
+  "name": "Martin",
+  "role": "Repair garage and parts counter manager, 21 years",
+  "voice": "am_adam"
+ },
+ "hook": {
+  "pillars": "bold point card 'It isn't that you care too much' + soft bell on the card + slow zoom on the dinner table photo",
+  "formula": "Unexpected Truth"
+ },
+ "description": "A holiday special: why your head goes back to work when your body has left, and how to switch off.\nThe research: the brain's default mode, what the Zeigarnik effect gets right and wrong (a 2025 meta-analysis), Wegner's white bear, why after-hours emails feel more urgent than they are, and why a five minute list can quiet an unfinished job.\nThe rules: Ontario's disconnecting from work policy and Nova Scotia's holiday pay, as of December 2026.\nHosts and guests on this show are AI voices. Facts are sourced below. Martin is a fictional character. Not legal or medical advice.\nIf you or someone you know is thinking about suicide, in Canada call or text 9-8-8, any time.\nTry Staffkin free: staffkin.com",
+ "tags": [
+  "cant stop thinking about work",
+  "how to switch off from work",
+  "psychological detachment",
+  "zeigarnik effect",
+  "work life balance",
+  "work stress",
+  "sunday scaries",
+  "after hours emails",
+  "right to disconnect canada",
+  "overthinking work",
+  "holiday burnout",
+  "workplace psychology",
+  "manager tips",
+  "staffkin podcast"
+ ],
+ "sources": [
+  {
+   "label": "Ghibellini and Meier (2025), Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects, Humanities and Social Sciences Communications 12",
+   "url": "https://www.kog.psy.unibe.ch/e48276/e1785865/s41599-025-05000-w1_ger.pdf"
+  },
+  {
+   "label": "Zeigarnik effect (Wikipedia): Kurt Lewin's waiter and the 1927 experiments",
+   "url": "https://en.wikipedia.org/wiki/Zeigarnik_effect"
+  },
+  {
+   "label": "Quanta Magazine (Feb 5, 2024): What your brain is doing when you're not doing anything (Raichle, 2001)",
+   "url": "https://www.quantamagazine.org/what-your-brain-is-doing-when-youre-not-doing-anything-20240205/"
+  },
+  {
+   "label": "Harvard Gazette (Nov 2010): Wandering mind not a happy mind (Killingsworth and Gilbert)",
+   "url": "https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/"
+  },
+  {
+   "label": "Zeigarnik's sleepless nights: unfinished tasks at the end of the week and weekend sleep, Journal of Occupational Health Psychology 22(2), 2017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27101340/"
+  },
+  {
+   "label": "Sonnentag and Niessen (2020), To Detach or Not to Detach?, Frontiers in Psychology 11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7596587"
+  },
+  {
+   "label": "Wegner, Schneider, Carter and White (1987), Paradoxical effects of thought suppression",
+   "url": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf"
+  },
+  {
+   "label": "American Psychological Association, Monitor (Oct 2011): Suppressing the white bears",
+   "url": "https://www.apa.org/monitor/2011/10/unwanted-thoughts"
+  },
+  {
+   "label": "Giurge and Bohns (2021), You don't need to answer right away! (London Business School)",
+   "url": "https://lbsresearch.london.edu/id/eprint/1928"
+  },
+  {
+   "label": "Cornell Chronicle: Set expectations to reduce email stress",
+   "url": "https://news.cornell.edu/node/322477"
+  },
+  {
+   "label": "Angus Reid survey of 1,000 full-time workers in Canada, May 29 to June 5, 2026 (news release)",
+   "url": "https://ca.finance.yahoo.com/news/vacation-interrupted-nearly-half-canadian-090000226.html"
+  },
+  {
+   "label": "Workplace telepressure and employee recovery, Journal of Occupational Health Psychology 20(2), 2015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25365629/"
+  },
+  {
+   "label": "Government of Ontario: Written policy on disconnecting from work",
+   "url": "https://ontario.ca/document/your-guide-employment-standards-act-0/written-policy-disconnecting-from-work"
+  },
+  {
+   "label": "Government of Nova Scotia, Labour Standards: Paid holidays and retail closing days chart",
+   "url": "https://novascotia.ca/lae/employmentrights/holidaychart.asp"
+  },
+  {
+   "label": "Government of Nova Scotia, Labour Standards: Holiday pay",
+   "url": "https://novascotia.ca/lae/employmentrights/holidaypay.asp"
+  },
+  {
+   "label": "Charles Dickens, A Christmas Carol (1843), Project Gutenberg",
+   "url": "https://gutenberg.org/cache/epub/24022/pg24022-images.html"
+  },
+  {
+   "label": "Masicampo and Baumeister (2011), Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals (abstract)",
+   "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_918752704"
+  },
+  {
+   "label": "Smit (2016), Successfully leaving work at work, Journal of Occupational and Organizational Psychology 89(3)",
+   "url": "https://experts.bentley.edu/en/publications/successfully-leaving-work-at-work-the-self-regulatory-underpinnin-8/"
+  },
+  {
+   "label": "ScienceDaily (Nov 2015) on the same study, Ball State University",
+   "url": "https://sciencedaily.com/releases/2015/11/151112055502.htm"
+  },
+  {
+   "label": "Scullin and colleagues (2018), The effects of bedtime writing on difficulty falling asleep (Baylor University sleep lab)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411"
+  },
+  {
+   "label": "Happy, healthy, and productive: the role of detachment from work during nonwork time, Journal of Applied Psychology 95(5), 2010 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20836591/"
+  },
+  {
+   "label": "Karabinski and colleagues (2021), Interventions for improving psychological detachment from work: a meta-analysis (abstract)",
+   "url": "https://pesquisa.bvsalud.org/ses/resource/pt/mdl-34096763"
+  },
+  {
+   "label": "I need a vacation: a meta-analysis of vacation and employee well-being, Journal of Applied Psychology 110(7), 2025 (abstract)",
+   "url": "https://ifp.nyu.edu/2025/journal-article-abstracts/apl0001262/"
+  },
+  {
+   "label": "British Psychological Society, Research Digest: Holiday benefits last longer than we thought",
+   "url": "https://www.bps.org.uk/research-digest/holiday-benefits-last-longer-we-thought"
+  },
+  {
+   "label": "Wendsche and Lohmann-Haislah (2017), A meta-analysis on antecedents and outcomes of detachment from work, Frontiers in Psychology 7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5233687/"
+  },
+  {
+   "label": "Government of Canada: Mental health support, get help (9-8-8 Suicide Crisis Helpline)",
+   "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html"
+  }
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "christmas dinner table",
+    "candles",
+    "snowy village",
+    "fireplace"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Most people think you can't stop thinking about work because you care too much, or because you're bad at relaxing. The research points somewhere much more ordinary. It's the thing you left half done, with no plan for when you'd get back to it.",
+     "card": {
+      "type": "point",
+      "text": "It isn't that you care too much. It's what you left half done."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "So picture it. It's Christmas dinner. The food is hot, everybody you love is at the table, and somebody says, are you even listening? And you weren't. You were writing an email in your head. To a person who is also at dinner."
+    },
+    {
+     "who": "host",
+     "text": "That's today. Why your head goes back to work when your body has left. And what five minutes with a pen can do about it. One sleep lab tested that, and the result is better than you'd think.",
+     "card": {
+      "type": "point",
+      "text": "Five minutes, a pen, and a quieter head"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Intro: a holiday special",
+   "visuals": [
+    "lighthouse",
+    "snowy street",
+    "mug of cocoa",
+    "notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Staffkin Podcast, the show about workplace psychology for people who manage people. I'm Eric, and this is our holiday special. Every study we mention is linked in the description."
+    },
+    {
+     "who": "host",
+     "text": "With me is Martin. Martin plays the manager of a repair garage and a parts counter in Nova Scotia, twenty one years in. Not a real person, and not a doctor or a lawyer. Every workplace story today is made up. Merry Christmas, Martin.",
+     "card": {
+      "type": "point",
+      "text": "Martin plays a garage manager. Not a real person."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Merry Christmas, Eric. And if you're listening to this on a walk, because the house got a bit loud, you're in good company."
+    },
+    {
+     "who": "host",
+     "text": "Here's where we're going. What your brain does the moment you stop. What a waiter taught psychology, and the part everyone still gets wrong. Why telling yourself not to think about work makes it worse. The message on your phone that isn't as urgent as it feels. And how to actually switch off, tonight, and for the rest of the holidays.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "Why work follows you home",
+       "The famous waiter, corrected",
+       "The phone on the table",
+       "How to switch off tonight"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And if you manage people, there's one sentence near the end that gives your whole team their evening back. It costs nothing. Almost nobody writes it."
+    }
+   ]
+  },
+  {
+   "heading": "Why your brain goes back to work when you stop",
+   "visuals": [
+    "frozen lake",
+    "bare trees",
+    "night sky",
+    "snowy field",
+    "armchair",
+    "window frost"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So let's start with the strange part. You finally sit down. There's nothing to do. And that's exactly when work shows up. Why then?"
+    },
+    {
+     "who": "guest",
+     "text": "Because sitting still isn't off, as far as your brain is concerned. For a long time, scientists who scanned people's brains noticed something odd. When people got busy with a task, certain areas went quiet. So they called those areas task negative. As if they were just the parts not doing anything."
+    },
+    {
+     "who": "host",
+     "text": "And they were doing something."
+    },
+    {
+     "who": "guest",
+     "text": "They were doing plenty. In two thousand and one, a neurologist named Marcus Raichle and his team reported on people lying in a scanner with nothing to do, just letting their minds drift. Those quiet areas were using more energy than the rest of the brain. He called it a default mode of brain function.",
+     "card": {
+      "type": "history",
+      "year": "2001",
+      "text": "Marcus Raichle describes a default mode: areas that are busy while you rest"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So what is it busy with?"
+    },
+    {
+     "who": "guest",
+     "text": "Researchers still argue about the details. But the list includes remembering things that happened, imagining things that haven't, and thinking about what other people think of you.",
+     "card": {
+      "type": "list",
+      "title": "What a resting mind does",
+      "items": [
+       "Replays the past",
+       "Rehearses the future",
+       "Wonders what people think"
+      ],
+      "source": "Quanta Magazine, 2024"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Replaying the past, rehearsing the future, and wondering what people think of you. Martin, that's just a description of worrying about work."
+    },
+    {
+     "who": "guest",
+     "text": "It really is. The meeting you had, the meeting you're going to have, and whether your boss is annoyed. Your brain isn't broken when it does that on the couch. It's doing what it does when nobody gives it a job.",
+     "card": {
+      "type": "point",
+      "text": "A quiet moment isn't empty. Your brain fills it."
+     }
+    },
+    {
+     "who": "host",
+     "text": "How often does this happen? Because I'd guess I drift off maybe one hour in ten."
+    },
+    {
+     "who": "guest",
+     "text": "Everybody guesses low. In twenty ten, two Harvard psychologists published a study of two thousand two hundred and fifty people. An app buzzed them at random moments and asked what they were doing, and what they were thinking about. Their minds were somewhere else almost forty seven percent of the time.",
+     "card": {
+      "type": "stat",
+      "big": "46.9%",
+      "label": "of waking hours, people's minds were on something other than what they were doing",
+      "source": "Harvard study, 2010"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Nearly half. So half of Christmas dinner is somewhere else, for everybody at the table."
+    },
+    {
+     "who": "guest",
+     "text": "That's one way to feel less guilty about it. But here's the part that matters. People were less happy when their minds had wandered off. And where the mind was explained more about how happy they felt than what they were doing."
+    },
+    {
+     "who": "host",
+     "text": "So you could be doing something lovely and still miss it."
+    },
+    {
+     "who": "guest",
+     "text": "You could. And you could be doing dishes with your sister, laughing about something from nineteen ninety eight, and be completely there. The people in that study were among their happiest while exercising, and while they were in conversation.",
+     "card": {
+      "type": "compare",
+      "left_title": "Where the mind was",
+      "left": "Explained more",
+      "right_title": "What they were doing",
+      "right": "Explained less"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. So the mind wanders. But it could wander anywhere. It could wander to a beach. Why does it keep picking work?"
+    },
+    {
+     "who": "guest",
+     "text": "For that, we need a waiter, a pile of puzzles, and a mistake that people have repeated for almost a hundred years."
+    }
+   ]
+  },
+  {
+   "heading": "Unfinished work: what the Zeigarnik effect gets right and wrong",
+   "visuals": [
+    "coffee cups",
+    "cafe chairs",
+    "jigsaw puzzle",
+    "unfinished knitting",
+    "picture frame wall",
+    "library shelves"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The waiter. Go on."
+    },
+    {
+     "who": "guest",
+     "text": "The story goes like this. A psychologist named Kurt Lewin noticed that a waiter could remember every order that hadn't been paid for. Once people had paid, it was gone. He couldn't tell you what they'd eaten. His student, Bluma Zeigarnik, turned that into experiments, and published them in nineteen twenty seven.",
+     "card": {
+      "type": "history",
+      "year": "1927",
+      "text": "Bluma Zeigarnik publishes her experiments on interrupted tasks"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "She gave people around twenty little tasks, and interrupted some of them partway through. Later, she asked what they remembered. They remembered the interrupted ones far better. So the famous lesson was, your memory holds on to what's unfinished."
+    },
+    {
+     "who": "host",
+     "text": "I've heard that one. It's in every productivity book."
+    },
+    {
+     "who": "guest",
+     "text": "It is. And here's the part nobody tells you. In twenty twenty five, two researchers in Switzerland pulled together fifty nine publications on this, going back to the nineteen twenties. The memory effect wasn't there. Across the studies, people remembered finished and unfinished tasks about equally.",
+     "card": {
+      "type": "compare",
+      "left_title": "The famous version",
+      "left": "We remember unfinished tasks better",
+      "right_title": "59 publications later",
+      "right": "Memory for both: about equal"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the waiter story is wrong?"
+    },
+    {
+     "who": "guest",
+     "text": "The memory part doesn't hold up. But something else did. A year after Zeigarnik, Maria Ovsiankina asked a different question. If you interrupt someone and then leave them alone, do they go back to it? And they do. Across the studies, about two thirds of the time, without being asked.",
+     "card": {
+      "type": "stat",
+      "big": "67%",
+      "label": "of interrupted tasks were picked up again, across studies",
+      "source": "Ghibellini and Meier, 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So it's not that you remember it better. It's that you want to go back and finish."
+    },
+    {
+     "who": "guest",
+     "text": "That's it. It's a pull. Think of a crooked picture frame. You don't have a better memory of it. You just can't sit across from it.",
+     "card": {
+      "type": "point",
+      "text": "Unfinished work isn't a memory. It's a pull."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Does that show up with real jobs? Or only with little puzzles in a lab?"
+    },
+    {
+     "who": "guest",
+     "text": "It shows up on weekends. One study followed fifty nine employees for twelve weeks. Every Friday, they reported what was left undone. Every Monday, they reported how they'd slept. In the weeks when more was left unfinished, they slept worse on the weekend.",
+     "card": {
+      "type": "stat",
+      "big": "12 weeks",
+      "label": "of Fridays and Mondays: more left undone, worse weekend sleep",
+      "source": "Journal of Occupational Health Psychology, 2017"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Because they were lying there going through the list."
+    },
+    {
+     "who": "guest",
+     "text": "Not quite the list, and this is the useful bit. The researchers split the thinking into two kinds. One is chewing on it. Feeling tense, annoyed, going round and round. The other is working on it. Turning a problem over, and getting somewhere.",
+     "card": {
+      "type": "compare",
+      "left_title": "Chewing on it",
+      "left": "Tense, going in circles",
+      "right_title": "Working on it",
+      "right": "Getting somewhere"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "It was the chewing that linked unfinished work to bad sleep. The problem solving kind didn't do that."
+    },
+    {
+     "who": "host",
+     "text": "That's going to be a relief to somebody. Because some people like thinking about their work."
+    },
+    {
+     "who": "guest",
+     "text": "And they're allowed to. A twenty twenty study by Sabine Sonnentag and Cornelia Niessen compared different ways of thinking about work after hours. Thinking about it in a positive way often did people as much good as switching off, and sometimes more. If you're in the bath, happily planning a new display for the front window, nobody needs to rescue you.",
+     "card": {
+      "type": "point",
+      "text": "Happy to think about it? Fine. Stuck in it? That's the one to fix."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the question isn't, am I thinking about work. It's, how does it feel while I'm doing it."
+    },
+    {
+     "who": "guest",
+     "text": "That's a much better question. And when it feels bad, most of us reach for the worst possible tool."
+    }
+   ]
+  },
+  {
+   "heading": "Why trying not to think about work makes it worse",
+   "visuals": [
+    "snowy mountain",
+    "arctic ice",
+    "red car vintage",
+    "pine forest snow",
+    "snow globe"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The worst possible tool. I'm guessing it's telling yourself to stop."
+    },
+    {
+     "who": "guest",
+     "text": "Try it. For the next few seconds, whatever you do, don't think about a white bear."
+    },
+    {
+     "who": "host",
+     "text": "Well, now there's a bear."
+    },
+    {
+     "who": "guest",
+     "text": "There's always a bear. In nineteen eighty seven, a psychologist named Daniel Wegner ran exactly that. People said whatever came into their heads for five minutes. They were told not to think of a white bear, and to ring a bell if they did. They rang it, or mentioned the bear, more than once a minute.",
+     "card": {
+      "type": "history",
+      "year": "1987",
+      "text": "Daniel Wegner asks people not to think of a white bear. It keeps coming back."
+     }
+    },
+    {
+     "who": "host",
+     "text": "More than once a minute, while trying not to."
+    },
+    {
+     "who": "guest",
+     "text": "And then it got worse. Afterwards, they were told, okay, now go ahead and think about the bear. They thought about it more than people who'd been allowed to think about it from the start. Pushing it down seemed to load the spring.",
+     "card": {
+      "type": "point",
+      "text": "Push a thought down and it tends to come back stronger"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So when I'm at the table telling myself, do not think about the Henderson invoice."
+    },
+    {
+     "who": "guest",
+     "text": "You're feeding the bear. You've made the invoice the most interesting thing in the room."
+    },
+    {
+     "who": "host",
+     "text": "What did work?"
+    },
+    {
+     "who": "guest",
+     "text": "Something else to hold on to. In a second experiment, some people were told that if the bear came up, they should think of a red Volkswagen instead. One specific thing. They didn't get the same rebound afterwards.",
+     "card": {
+      "type": "list",
+      "title": "Instead of, don't think about it",
+      "items": [
+       "Pick one other thing",
+       "Make it specific",
+       "Go back to it each time"
+      ],
+      "source": "Wegner and colleagues, 1987"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So not, clear your mind. More like, here's your red Volkswagen."
+    },
+    {
+     "who": "guest",
+     "text": "And at Christmas, you've got a house full of them. Ask your uncle how he met your aunt. Do the thousand piece puzzle. Take over the gravy. Your mind can't be told to go nowhere, but it can be given somewhere better to go.",
+     "card": {
+      "type": "point",
+      "text": "You can't send your mind nowhere. Give it somewhere better."
+     }
+    },
+    {
+     "who": "host",
+     "text": "I like that. Though there's one thing in the house that's pulling the other way. And it's usually face down beside the plate."
+    },
+    {
+     "who": "guest",
+     "text": "The phone. And there's a twist about the phone that made me feel a bit silly. We'll get to it right after this."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "notebook",
+    "candle flame",
+    "coffee mug",
+    "snowy window"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick word from the show. A lot of what follows a manager home is hiring. The job post that isn't written, the interview questions, the references nobody has called. Staffkin keeps those in one place. Hollis, the A I deskmate inside it, writes a first draft, and you decide what goes out."
+    },
+    {
+     "who": "host",
+     "text": "So on Friday, the hiring pile is a list with a next step, instead of a feeling. There's a free plan, and the link is in the description. Okay. The phone."
+    }
+   ]
+  },
+  {
+   "heading": "The phone on the table: after-hours messages and the urgency that isn't there",
+   "visuals": [
+    "old telephone",
+    "mailbox snow",
+    "alarm clock",
+    "envelopes",
+    "church bell",
+    "quiet harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So what's the twist?"
+    },
+    {
+     "who": "guest",
+     "text": "The person who sent it probably isn't waiting. Two researchers, Laura Giurge and Vanessa Bohns, ran eight experiments with just over four thousand people. They looked at work emails that weren't urgent, sent outside work hours. And the people who got them kept overestimating how fast the sender wanted an answer.",
+     "card": {
+      "type": "stat",
+      "big": "8 studies",
+      "label": "People overestimate how fast an after-hours email needs an answer",
+      "source": "Giurge and Bohns, 2021"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So I'm at the table feeling guilty about not replying."
+    },
+    {
+     "who": "guest",
+     "text": "To someone who sent it so they could stop thinking about it. They emptied their head into yours. The researchers call it the email urgency bias. The receiver feels more stress than the sender ever meant to cause.",
+     "card": {
+      "type": "point",
+      "text": "They sent it to clear their head. It landed in yours."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's almost funny. Two people, both trying to relax, passing the same worry back and forth."
+    },
+    {
+     "who": "guest",
+     "text": "And Canadians know this, in theory. In an Angus Reid survey from June, seventy percent of full time workers with paid time off said there's little or no expectation that they stay reachable on vacation.",
+     "card": {
+      "type": "stat",
+      "big": "70%",
+      "label": "of surveyed Canadian workers: little or no expectation to stay reachable on vacation",
+      "source": "Angus Reid survey, June 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. So seven in ten say nobody expects it. How many check anyway?"
+    },
+    {
+     "who": "guest",
+     "text": "Forty six percent. At least sometimes. And about a third do actual work on their time off.",
+     "card": {
+      "type": "compare",
+      "left_title": "Little or no expectation",
+      "left": "70%",
+      "right_title": "Check messages anyway",
+      "right": "46%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So for a lot of us, nobody's standing there with a whip. We picked up the phone ourselves."
+    },
+    {
+     "who": "guest",
+     "text": "Some of us. I'd be careful, because plenty of people really are expected to answer, and they know it. If that's you, it isn't a willpower problem. It's a job problem, and it deserves a real conversation in January."
+    },
+    {
+     "who": "host",
+     "text": "There's research on that pressure, isn't there?"
+    },
+    {
+     "who": "guest",
+     "text": "There is. It has a wonderful name. Workplace telepressure. It means being preoccupied with work messages, and feeling the urge to answer fast. In a twenty fifteen study, people who felt more of it reported worse sleep, more burnout and more missed work, even after other things about the person and the job were counted.",
+     "card": {
+      "type": "list",
+      "title": "More telepressure went with",
+      "items": [
+       "Worse sleep",
+       "More burnout",
+       "More missed work"
+      ],
+      "source": "J. of Occupational Health Psychology, 2015"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now, the rules. Because people ask whether an employer can even contact you over the holidays."
+    },
+    {
+     "who": "guest",
+     "text": "General information, as of December twenty twenty six. In Ontario, employers with twenty five or more employees need a written policy on disconnecting from work. But the province is clear that the law on its own doesn't give you a right to disconnect. It says there has to be a policy. What's in it is up to the employer.",
+     "card": {
+      "type": "rule",
+      "title": "Ontario",
+      "text": "25 or more employees: a written policy on disconnecting from work. The Act itself doesn't create a right to disconnect.",
+      "source": "Government of Ontario",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "In Nova Scotia, Christmas Day and New Year's Day are paid holidays. If you qualify and you work one of them, you generally get your regular day's pay, plus time and a half for the hours you worked. Boxing Day is a day when many stores have to close, but it isn't on the paid holiday list.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia",
+      "text": "Christmas and New Year's Day are paid holidays. Boxing Day is a retail closing day, not a paid holiday.",
+      "source": "NS Labour Standards",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "There are exceptions, so check what applies to you. This isn't legal advice. Now, a bit of history, because this argument is a lot older than email."
+    },
+    {
+     "who": "guest",
+     "text": "Eighteen forty three. A Christmas Carol. Bob Cratchit wants Christmas Day off, and Scrooge calls it a poor excuse for picking a man's pocket every twenty fifth of December.",
+     "card": {
+      "type": "history",
+      "year": "1843",
+      "text": "Scrooge gives Bob Cratchit Christmas Day off, and wants him in even earlier the next morning"
+     }
+    },
+    {
+     "who": "host",
+     "text": "But he gives it to him."
+    },
+    {
+     "who": "guest",
+     "text": "He does. And then he tells him to be in even earlier the next morning. So Bob gets the day, and he gets something to think about all through it. That's a non urgent email, a hundred and fifty years early."
+    },
+    {
+     "who": "host",
+     "text": "Don't be the Scrooge email. Alright. We've got the brain, the pull, the bear and the phone. Martin, how do you actually switch it off?"
+    }
+   ]
+  },
+  {
+   "heading": "How to switch off from work: five minutes with a pen",
+   "visuals": [
+    "pencil on paper",
+    "spiral notebook",
+    "bedside table",
+    "moon over snow",
+    "winter boots",
+    "snowy trail"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "You make a plan. That's the whole trick, and it's almost disappointing."
+    },
+    {
+     "who": "host",
+     "text": "A plan. On Christmas Eve."
+    },
+    {
+     "who": "guest",
+     "text": "A tiny one. In twenty eleven, two psychologists, E J Masicampo and Roy Baumeister, gave people unfinished goals. And the goals got in the way. They popped up while people were trying to read something else. Then some people were asked to make a specific plan for the goal. And the interruptions stopped.",
+     "card": {
+      "type": "history",
+      "year": "2011",
+      "text": "Masicampo and Baumeister: a specific plan quiets an unfinished goal"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Wait. They hadn't finished it. They'd only planned it."
+    },
+    {
+     "who": "guest",
+     "text": "Only planned it. That's the part I'd put on the fridge. Your brain isn't asking you to finish the thing on Christmas. It's asking, who's got this, and when? Give it a real answer, and it can let go.",
+     "card": {
+      "type": "point",
+      "text": "Your brain isn't asking, is it done? It's asking, when?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Does that work with an actual job?"
+    },
+    {
+     "who": "guest",
+     "text": "It's been tried. Brandon Smit, then at Ball State University, followed a hundred and three employees and more than eleven hundred work goals. The unfinished ones, especially the important ones, were the hardest to leave behind in the evening. Then he had people write down where, when and how they'd finish them.",
+     "card": {
+      "type": "list",
+      "title": "Write three things",
+      "items": [
+       "Where I'll do it",
+       "When I'll do it",
+       "How I'll start"
+      ],
+      "source": "Smit, 2016"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And they switched off better?"
+    },
+    {
+     "who": "guest",
+     "text": "They did. And mostly the ones who usually struggle to. So if you're the person who always takes it home, this one's for you."
+    },
+    {
+     "who": "host",
+     "text": "And you promised me a sleep lab."
+    },
+    {
+     "who": "guest",
+     "text": "Baylor University. Fifty seven young adults, one night each in the lab. Five minutes before lights out, half of them wrote down what they still had to do in the next few days. The other half wrote down what they'd already finished."
+    },
+    {
+     "who": "host",
+     "text": "I'd have bet on the second group. Look at everything I got done. Goodnight."
+    },
+    {
+     "who": "guest",
+     "text": "Everybody would. The to do list group fell asleep in about sixteen minutes. The finished list group took about twenty five.",
+     "card": {
+      "type": "compare",
+      "left_title": "Wrote what's left to do",
+      "left": "Asleep in 16 min",
+      "right_title": "Wrote what's done",
+      "right": "Asleep in 25 min"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Nine minutes, from writing down the thing you're worried about."
+    },
+    {
+     "who": "guest",
+     "text": "One small study, one night, healthy young people. So I wouldn't call it a cure for anything. But people who wrote more items fell asleep faster. Getting it out of your head and onto paper seemed to be the point."
+    },
+    {
+     "who": "host",
+     "text": "Okay. Make it something people can do tonight. Here's something you can use in the next ten minutes."
+    },
+    {
+     "who": "guest",
+     "text": "Get a piece of paper, not your phone, because the phone has the inbox in it. Write down every work thing that's circling. Don't tidy it. Then beside each one, write a day, and the very first step. Not, sort out payroll. Write, Monday, nine o'clock, open the payroll file. If it isn't yours, write whose it is. Then put the paper in a drawer. That's it. You haven't done the work. You've told your head who has it, and when.",
+     "card": {
+      "type": "list",
+      "title": "The five minute list",
+      "items": [
+       "Write what's circling",
+       "Beside each: a day",
+       "And the first small step",
+       "Put it in a drawer"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And when it comes back during dessert?"
+    },
+    {
+     "who": "guest",
+     "text": "It will, because it's a habit. So you say, that's in the drawer, Monday, nine o'clock. And then you go back to your red Volkswagen. Which tonight is probably cheesecake.",
+     "card": {
+      "type": "point",
+      "text": "It's in the drawer. Monday, nine o'clock."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Is it worth all this, though? A few days off, and then you're right back in it. People say the holiday wears off by the first Tuesday."
+    },
+    {
+     "who": "guest",
+     "text": "That's what I believed, too. But a twenty twenty five review pulled together thirty two studies of vacations. People's wellbeing did drop after they went back. But three weeks later, it was still above where it started.",
+     "card": {
+      "type": "stat",
+      "big": "21 days",
+      "label": "after returning to work, wellbeing was still above where it started",
+      "source": "Review of 32 studies, 2025"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What made the difference between a good break and a so so one?"
+    },
+    {
+     "who": "guest",
+     "text": "The strongest gains came with mentally letting go of work. For activities, moving your body came first, and being with people came next. Just lying there didn't do much by itself.",
+     "card": {
+      "type": "list",
+      "title": "What helped most on a break",
+      "items": [
+       "Letting go of work",
+       "Moving your body",
+       "Being with people"
+      ],
+      "source": "British Psychological Society digest"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the walk after dinner is doing more than the couch."
+    },
+    {
+     "who": "guest",
+     "text": "The walk with your cousin is doing two at once. And across ninety one groups of workers, people who could switch off after work were less tired, less worn out, and slept better. Those are links, not proof of what caused what. But they all point the same way."
+    },
+    {
+     "who": "host",
+     "text": "Now, there's a boss somewhere listening to this and getting nervous. If everybody switches off, doesn't the work suffer?"
+    },
+    {
+     "who": "guest",
+     "text": "It's a fair question, and somebody checked. In a twenty ten study, coworkers rated how well people did their jobs. The best ratings didn't go to the ones who never switched off. They went to people who switched off a moderate amount.",
+     "card": {
+      "type": "point",
+      "text": "Best rated by coworkers: people who switched off a moderate amount"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Moderate. So there's such a thing as too far?"
+    },
+    {
+     "who": "guest",
+     "text": "Maybe. The thinking is that if you go all the way out, it takes you longer to get going again. Which is another reason I like the paper in the drawer. You're not leaving the job in the woods. You're leaving yourself a trail back to it."
+    },
+    {
+     "who": "host",
+     "text": "And can you get better at this? Or are some people just built to worry?"
+    },
+    {
+     "who": "guest",
+     "text": "You can get better at it. A review of thirty four different programs, with more than thirty seven hundred people, found they helped people switch off. The effect was small to moderate, and the longer ones worked better. So if tonight goes badly, that isn't a verdict. It's one night of practice.",
+     "card": {
+      "type": "stat",
+      "big": "34 programs",
+      "label": "tested to help people switch off from work: small to moderate gains",
+      "source": "Meta-analysis, 2021"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's kinder than most advice I hear in January."
+    },
+    {
+     "who": "host",
+     "text": "One more thing, and I want to be careful here. For some people it isn't one invoice. It's heavy, and it's every night."
+    },
+    {
+     "who": "guest",
+     "text": "Then a list isn't the answer, and you're not failing at a list. Talk to someone. Your doctor, someone you trust, an employee assistance program if you have one. And in Canada, if you're having thoughts of suicide, or you're worried about somebody who is, call or text nine eight eight. It's open every hour of every day. Christmas too.",
+     "card": {
+      "type": "point",
+      "text": "In Canada, call or text 9-8-8, any hour, any day"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Five holiday situations, and the line that helps",
+   "visuals": [
+    "garage tools",
+    "wrapped presents",
+    "snowy driveway trees",
+    "bakery window",
+    "string lights",
+    "kettle"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's try it on some people. All made up. First one."
+    },
+    {
+     "who": "guest",
+     "text": "A bakery owner. It's the twenty sixth, the shop is shut, and she keeps thinking about a wedding cake order for the second week of January. She's told herself to stop about forty times."
+    },
+    {
+     "who": "host",
+     "text": "That's the bear."
+    },
+    {
+     "who": "guest",
+     "text": "So she stops arguing with it. She writes, Tuesday, ten o'clock, call the bride about the filling. Then she puts the paper in the drawer and goes sledding with her niece. The cake hasn't changed. It's got a time now, that's all.",
+     "card": {
+      "type": "point",
+      "text": "Don't argue with the thought. Give it a time."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Second. A manager, and this one's the sender."
+    },
+    {
+     "who": "guest",
+     "text": "He's up early on Boxing Day, he remembers something, and he writes to his whole team at seven in the morning. He isn't expecting anything. He just wants it off his mind. And six people open their phones in their pyjamas, and their stomachs drop."
+    },
+    {
+     "who": "host",
+     "text": "So what's the sentence? You promised us a sentence."
+    },
+    {
+     "who": "guest",
+     "text": "Put it in the first line. This can wait until you're back on the fourth, please don't answer before then. In those experiments, a short note about when you actually expect a reply took a lot of the false urgency away. Or better, write it now and schedule it to send on the morning they're back.",
+     "card": {
+      "type": "point",
+      "text": "This can wait until you're back. Please don't answer before then."
+     }
+    },
+    {
+     "who": "host",
+     "text": "One line, and six people get their Boxing Day."
+    },
+    {
+     "who": "guest",
+     "text": "And do it before the holidays next year. Say who's on call, and what counts as an emergency. Everyone who isn't on that list is off. Really off. People can't relax on a maybe.",
+     "card": {
+      "type": "list",
+      "title": "Before the next break",
+      "items": [
+       "Name who's on call",
+       "Say what's an emergency",
+       "Tell everyone else they're off"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Third. The one who has to work. A nurse, a tow truck driver, somebody at a gas station on Christmas night."
+    },
+    {
+     "who": "guest",
+     "text": "Same tool, different day. Your holiday might be the twenty ninth. So do your five minute list at the end of the last shift, wherever that falls. And if you manage that person, don't just say thanks for covering. Tell them, in writing, which day is theirs. Then protect it.",
+     "card": {
+      "type": "point",
+      "text": "If someone covers Christmas, give them a real day, in writing"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the fourth."
+    },
+    {
+     "who": "guest",
+     "text": "The fourth is the person who feels fine. They love what they do, they had an idea in the shower, and they want to write it down. Let them. Two lines, then back to the table. We said it earlier. It isn't about never thinking about work. It's about not being stuck in it."
+    },
+    {
+     "who": "host",
+     "text": "I think a lot of people needed to hear that one too. Is there a fifth?"
+    },
+    {
+     "who": "guest",
+     "text": "There's always a fifth. The first morning back. She opens her laptop, there are two hundred messages, and by ten o'clock the whole holiday is gone. So before she opens the inbox, she opens the drawer. The paper has three things on it, with a first step beside each one. She does the first step on the first one. Then the inbox.",
+     "card": {
+      "type": "point",
+      "text": "First morning back: open the drawer before the inbox"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the list isn't only for getting out. It's how you get back in."
+    },
+    {
+     "who": "guest",
+     "text": "And it was written by somebody who remembered exactly where things stood. You, on a good day."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: four things to keep",
+   "visuals": [
+    "sunrise snow",
+    "candles",
+    "notebook",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's bring it home. Four things."
+    },
+    {
+     "who": "guest",
+     "text": "One. A quiet mind wanders, and that's normal. Almost half of our waking hours, in that Harvard study. You're not bad at resting.",
+     "card": {
+      "type": "list",
+      "title": "Keep these four",
+      "items": [
+       "A quiet mind wanders",
+       "Unfinished things pull",
+       "Plan it, don't fight it",
+       "It can probably wait"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Two. Unfinished things pull at you. It isn't your memory, and it isn't a flaw. It's like that crooked picture frame."
+    },
+    {
+     "who": "guest",
+     "text": "Three. Don't fight the thought. Give it a day, a time and a first step, on paper. Then give your mind something better to hold."
+    },
+    {
+     "who": "guest",
+     "text": "Four. The message can probably wait. And if you're the one sending it, say so in the first line."
+    },
+    {
+     "who": "host",
+     "text": "And what do you get for all that?"
+    },
+    {
+     "who": "guest",
+     "text": "Somebody at the table says, are you listening? And you are."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "snowy village",
+    "fireplace",
+    "city lights night",
+    "beach pebbles"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's our holiday special. Every study and rule is linked in the description. If somebody you love is at the table with that faraway look, send them this. Gently."
+    },
+    {
+     "who": "host",
+     "text": "And when you're back, and the hiring pile is waiting, you can try Staffkin free at staffkin dot com. New episodes on Thursdays. Thanks, Martin.",
+     "card": {
+      "type": "point",
+      "text": "Try it free at staffkin.com"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Eric. Now go eat something."
+    },
+    {
+     "who": "host",
+     "text": "From all of us, a quiet head, and a very happy holiday."
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Can't stop thinking about work? It's not you",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    1
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "It isn't that you care too much. It's the thing you left half done, with no plan for when.\n#worklifebalance #workstress #christmas"
+  },
+  {
+   "title": "That late email probably isn't urgent",
+   "from": [
+    6,
+    1
+   ],
+   "to": [
+    6,
+    3
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "Eight experiments, about 4,000 people: we overestimate how fast an after-hours email needs an answer.\n#workemail #worklifebalance #management"
+  },
+  {
+   "title": "Don't think about a white bear",
+   "from": [
+    4,
+    1
+   ],
+   "to": [
+    4,
+    5
+   ],
+   "hook": "You vs Problem",
+   "caption": "Telling yourself to stop thinking about work can bring it back stronger.\n#psychology #overthinking #workstress"
+  },
+  {
+   "title": "Write this list before bed tonight",
+   "from": [
+    7,
+    10
+   ],
+   "to": [
+    7,
+    13
+   ],
+   "hook": "Unexpected Truth",
+   "caption": "One small sleep lab study: listing what's left to do beat listing what's done.\n#sleep #todolist #worklifebalance"
+  },
+  {
+   "title": "A five minute list to switch off",
+   "from": [
+    7,
+    16
+   ],
+   "to": [
+    7,
+    18
+   ],
+   "hook": "Fast Reward",
+   "caption": "Write what's circling, give each one a day and a first step, then put it in a drawer.\n#productivity #worklifebalance #managertips"
+  }
+ ]
+}
