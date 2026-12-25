@@ -34,7 +34,7 @@ Backups: imposter syndrome at work; people-pleasing at work; quiet quitting.
 | Wed Dec 16 (bonus) | keegix-ep07b-cleaning | Vacation rental cleaning: the turnover checklist, timing between guests, hiring a cleaner vs doing it yourself, and what guests notice first. Owner asked for this bonus episode on Nov 17. Make it on Sat Dec 5 or Sat Dec 12 (whichever run has it 3-12 days out first). Episode YouTube 10:00. Its Shorts don't follow the usual 5 days in a row (every day Dec 17-20 already has 2 brand YouTube uploads): post them Dec 21, Dec 23, Dec 28, Dec 30 and Jan 4 (at 15:00 where a Keegix Short already holds 12:00; recheck the 2-a-day cap for Jan 4 once January is planned) | made Dec 6, scheduled (Chatterbox voices; Shorts Dec 21-25 to avoid stacking with ep 7 Shorts) |
 | Fri Dec 25, 3 PM (Christmas special) | keegix-ep07c-christmas-guests | Guests at Christmas and New Year's: how hosts keep the phone quiet (late arrivals, the fridge, refunds, damage). Extra episode outside the monthly list, script already written; see the ONE-TIME block at the top of NIGHTLY.md | made 2026-12-25, scheduled (Chatterbox voices: Kaggle output rate limited) |
 | Dec 22 | keegix-ep08-registries-canada | Moved to Feb 2, 2027 (see February 2027 below) | moved |
-| Dec 29 | keegix-ep09-automation | Short-term rental automation for small hosts (messages, check-in, cleaning turnovers) without losing the personal touch. Cleaning itself is covered on Dec 16, so keep turnovers to scheduling tools and link back to that episode | to do |
+| Dec 29 | keegix-ep09-automation | Short-term rental automation for small hosts (messages, check-in, cleaning turnovers) without losing the personal touch. Cleaning itself is covered on Dec 16, so keep turnovers to scheduling tools and link back to that episode | script ready, to do (Sat Dec 26 run, see the ONE-TIME block in NIGHTLY.md) |
 Backups: short-term rental insurance; Airbnb hosting for beginners in Canada. (Vacation rental cleaning moved up to the Dec 16 bonus.)
 ### Staffkin Podcast (Thursdays 10:00 Halifax)
 | Air date | Slug | Topic | Status |
@@ -44,7 +44,7 @@ Backups: short-term rental insurance; Airbnb hosting for beginners in Canada. (V
 | Dec 17 | staffkin-ep07-work-stress | Work stress: where it comes from, the early signs, and what actually helps (kind, no diagnosing, 9-8-8 when relevant) | made Dec 7, scheduled (Chatterbox voices; Kaggle queued) |
 | Dec 24 | staffkin-ep08-motivation | What actually motivates employees (Herzberg's hygiene factors, self-determination theory, the bonus myth) | made Dec 14, scheduled |
 | Fri Dec 25, 3 PM (Christmas special) | staffkin-ep08b-switching-off | Why we can't stop thinking about work on days off, and what helps (open loops, email urgency bias, the five-minute list). Extra episode outside the monthly list, script already written; see the ONE-TIME block at the top of NIGHTLY.md | made 2026-12-25, scheduled (Chatterbox voices: Kaggle output rate limited) |
-| Dec 31 | staffkin-ep09-communication | Why workplace messages go wrong, and how small teams fix it | to do |
+| Dec 31 | staffkin-ep09-communication | Why workplace messages go wrong, and how small teams fix it | script ready, to do (Sat Dec 26 run, see the ONE-TIME block in NIGHTLY.md) |
 Backups: imposter syndrome at work; people-pleasing at work; quiet quitting.
 
 ## January 2027 (approved by Vatsal Dec 24, 2026: "1 should be made tonight")

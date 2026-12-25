@@ -1,0 +1,1125 @@
+{
+ "brand": "staffkin",
+ "episode": 9,
+ "slug": "staffkin-ep09-communication",
+ "air_date": "2026-12-31",
+ "title": "Why Workplace Messages Go Wrong, and How Small Teams Fix It | Staffkin Podcast",
+ "card_title": "Why workplace messages go wrong",
+ "thumb_title": "You typed \"Fine.\" They heard \"Furious.\"",
+ "guest": {
+  "name": "Desmond",
+  "role": "Diner and plumbing crew manager, 20 years",
+  "voice": "am_adam"
+ },
+ "description": "Why texts, emails and group chats at work get misread, and four habits a small team can start on the next shift.\nThe research: tone over email (2005), the tapping study (1990), the illusion of transparency (1998), requests sent to a crowd (2005), and safer hospital handovers (2014).\nThe history: the joke that gave us the smiley, the Charge of the Light Brigade, and a spacecraft lost to mixed up units.\nHosts and guests on this show are AI voices. Facts are sourced below.",
+ "tags": [
+  "workplace communication",
+  "miscommunication at work",
+  "communication skills for managers",
+  "tone in text messages",
+  "curse of knowledge",
+  "group chat at work",
+  "shift handover",
+  "closed loop communication",
+  "how to communicate with your team",
+  "small business management",
+  "illusion of transparency",
+  "workplace psychology"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "rotary phone",
+    "diner booth",
+    "coin toss",
+    "night window"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In one study, people sent each other short typed messages. Some were sarcastic and some were serious. The senders expected the other person to catch the tone about seventy eight percent of the time. The real number was fifty six. You'd get fifty by flipping a coin.",
+     "card": {
+      "type": "stat",
+      "big": "56%",
+      "label": "of the time, readers caught the tone. Senders expected about 78%.",
+      "source": "APA Monitor, on Kruger and Epley"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "I believe it. A cook once asked me for a Saturday off, for her sister's birthday, and I typed back one word. Fine. With a period after it. I meant, fine, enjoy yourself. She read, fine, and I'll remember this."
+    },
+    {
+     "who": "host",
+     "text": "One word, and it went wrong."
+    },
+    {
+     "who": "guest",
+     "text": "It went wrong for a whole weekend, and I had no idea. I'll tell you how it ended. But first I'd like to know why my head does this, because yours does it too."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "diner counter",
+    "pipe wrench",
+    "winter harbour",
+    "blank notepad"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Staffkin Podcast, the show about workplace psychology for people who manage people. I'm Eric. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "Today, why messages at work go wrong, and how small teams fix it. We've got a joke about an elevator, a song nobody could guess, a famous order that sent people the wrong way, and four habits you can start on your next shift.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "Why tone gets lost",
+       "The song in your head",
+       "Type it or phone it?",
+       "Four habits that fix it"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "My guest is Desmond. Desmond plays a manager who ran a family diner for years, and now runs a plumbing and heating crew. Not a real person, and not a lawyer. Every workplace story today is a made up example. Welcome, Desmond."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Eric. I've had a kitchen where everybody shouted and a crew where everybody texts. I can tell you the shouting was clearer."
+    },
+    {
+     "who": "host",
+     "text": "And it's New Year's Eve, so some of you are about to send a message to your whole team."
+    },
+    {
+     "who": "guest",
+     "text": "Wish them a happy new year. Then stop typing. Don't put the January schedule underneath it."
+    }
+   ]
+  },
+  {
+   "heading": "Why tone gets lost in text messages",
+   "visuals": [
+    "elevator doors",
+    "tape recorder",
+    "green computer screen",
+    "elevator buttons",
+    "mercury drops",
+    "library stairs",
+    "typewriter keys"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's go back to that study, because the gap is bigger than I'd have guessed. What did they do?"
+    },
+    {
+     "who": "guest",
+     "text": "Two psychologists, Justin Kruger and Nicholas Epley, with their colleagues. They paired up students, and gave them a set of statements to pass on. Some to be said seriously, some sarcastically. Half the senders recorded their voice. The other half sent an email."
+    },
+    {
+     "who": "host",
+     "text": "Same words, two ways of sending them."
+    },
+    {
+     "who": "guest",
+     "text": "And both groups were just as confident. The people using their voices were about right. Their partners got the tone roughly three times out of four. The people typing thought they'd do just as well, and their partners were close to guessing.",
+     "card": {
+      "type": "compare",
+      "left_title": "Heard it",
+      "left": "Tone caught about 75% of the time",
+      "right_title": "Read it",
+      "right": "Tone caught about 56% of the time"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the typing didn't dent their confidence at all."
+    },
+    {
+     "who": "guest",
+     "text": "Not a bit. And the ones reading were just as bad. They thought they'd got the tone right nine times out of ten. So you've got a sender who's sure, and a reader who's sure, and they're holding two different messages."
+    },
+    {
+     "who": "host",
+     "text": "That's the part that worries me. Nobody goes back to check, because nobody feels confused."
+    },
+    {
+     "who": "guest",
+     "text": "That's it exactly. If somebody looks lost, you explain. But a wrong message doesn't look lost. It looks fine. It looks like my word, fine.",
+     "card": {
+      "type": "point",
+      "text": "A misread message doesn't feel like confusion. It feels like certainty."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Why does the sender miss it, though? You wrote it. You can read it back."
+    },
+    {
+     "who": "guest",
+     "text": "Because when I read it back, I hear me. I can hear my own voice, being cheerful. And they tested that, which I love. They had some people read their messages out loud in the wrong tone. The sarcastic ones said seriously, and the serious ones said sarcastically."
+    },
+    {
+     "who": "host",
+     "text": "And that did what?"
+    },
+    {
+     "who": "guest",
+     "text": "It cured the overconfidence. Once they'd heard the words come out the other way, they stopped assuming everybody would hear it their way. So that's a free trick. Before you send something touchy, read it out loud in the grumpiest voice you've got. If it sounds rude in that voice, somebody could hear it that way.",
+     "card": {
+      "type": "point",
+      "text": "Read it out loud in your grumpiest voice. Then decide."
+     }
+    },
+    {
+     "who": "host",
+     "text": "I'm going to do that in the car. Now, you'd think people would've noticed this problem as soon as they started typing to each other."
+    },
+    {
+     "who": "guest",
+     "text": "They did. And that's how we got the smiley face."
+    },
+    {
+     "who": "host",
+     "text": "In nineteen eighty two, on an online bulletin board at Carnegie Mellon University, somebody asked what would happen to a drop of mercury in a falling elevator. Just a physics puzzle. Then somebody else posted a pretend warning, saying an elevator had been contaminated with mercury.",
+     "card": {
+      "type": "history",
+      "year": "1982",
+      "text": "A joke about mercury in an elevator is taken seriously on a university bulletin board."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And people took it seriously. Somebody had to post that night to say it wasn't a real problem. They'd had a real mercury spill the year before, so of course people were upset."
+    },
+    {
+     "who": "host",
+     "text": "Three days later, a computer scientist named Scott Fahlman suggested a fix. Put a little sideways face, typed out in punctuation, on anything meant as a joke."
+    },
+    {
+     "who": "guest",
+     "text": "So that smiley wasn't there to be cute. It was there because some very clever people had missed a joke."
+    },
+    {
+     "who": "host",
+     "text": "Which should make the rest of us feel better. So does a smiley fix it?"
+    },
+    {
+     "who": "guest",
+     "text": "It helps with a joke, maybe. It won't rescue bad news. You can't tell somebody they've lost their Saturday shifts and put a yellow face on the end. That's worse. That's much worse."
+    },
+    {
+     "who": "host",
+     "text": "Okay. So that's tone. But plenty of messages have no tone in them at all, and they still go wrong. Why?"
+    },
+    {
+     "who": "guest",
+     "text": "Because of the song in your head. And this one has the best numbers of the lot."
+    }
+   ]
+  },
+  {
+   "heading": "The curse of knowledge: the song only you can hear",
+   "visuals": [
+    "piano keys",
+    "sheet music",
+    "wooden table",
+    "metronome",
+    "vinyl record",
+    "two armchairs",
+    "kitchen shelves"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Nineteen ninety. A graduate student at Stanford, Elizabeth Newton, sets up a little game. One person picks a song everybody knows, and taps it out on the table with a finger. The other person has to name it.",
+     "card": {
+      "type": "history",
+      "year": "1990",
+      "text": "Elizabeth Newton asks people to tap out well known songs for a listener."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Only the tapping. No humming."
+    },
+    {
+     "who": "guest",
+     "text": "No humming. And the tappers guessed that listeners would get about half of them. They tapped a hundred and twenty songs. The listeners got three.",
+     "card": {
+      "type": "stat",
+      "big": "3 of 120",
+      "label": "tapped songs were named by listeners. Tappers expected about half.",
+      "source": "Heath and Heath, on Newton's 1990 study"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three. Out of a hundred and twenty."
+    },
+    {
+     "who": "guest",
+     "text": "Because when you're tapping, the whole band is playing in your head. You can't not hear it. All the other person gets is a knock on a table. And the tapper sits there thinking, how can you not get this? It's so obvious."
+    },
+    {
+     "who": "host",
+     "text": "I've had that look from a boss."
+    },
+    {
+     "who": "guest",
+     "text": "I've given that look. Many times. It has a name, the curse of knowledge. Once you know a thing, it's very hard to remember what it was like not to know it.",
+     "card": {
+      "type": "point",
+      "text": "Once you know something, it's hard to imagine not knowing it."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So give me a message like that. One where the band's playing in your head."
+    },
+    {
+     "who": "guest",
+     "text": "Say I text a new fellow on the crew. Do the Miller job like last time, and grab the part from the usual place. To me, that's a perfect message. I can see the house. I can see the shelf the part's on."
+    },
+    {
+     "who": "host",
+     "text": "And he's been there three weeks."
+    },
+    {
+     "who": "guest",
+     "text": "He wasn't there last time. He doesn't know there's a usual place. He's got tap, tap, tap. And here's what really costs you. He won't say so. He'll say, okay, and he'll go and guess."
+    },
+    {
+     "who": "host",
+     "text": "Why won't he ask?"
+    },
+    {
+     "who": "guest",
+     "text": "Because it was written as if he should know. If I say, like last time, then asking me which last time feels like admitting something. So I've sent a riddle, and I've made it embarrassing to say it's a riddle."
+    },
+    {
+     "who": "host",
+     "text": "Does it get better with people you know well? I'd expect so. You've worked together ten years, you finish each other's sentences."
+    },
+    {
+     "who": "guest",
+     "text": "That's what everybody expects. Some researchers sat twenty four married couples back to back, and had them say everyday phrases that could mean more than one thing. The listener had to work out what was meant. Sometimes it was their husband or wife talking, and sometimes it was a stranger."
+    },
+    {
+     "who": "host",
+     "text": "And the couples won."
+    },
+    {
+     "who": "guest",
+     "text": "They tied. The accuracy was the same with a stranger as with the person they'd married. The only thing that went up was how sure they were.",
+     "card": {
+      "type": "compare",
+      "left_title": "With a stranger",
+      "left": "Same accuracy",
+      "right_title": "With a spouse",
+      "right": "Same accuracy, more confidence"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's a small study, but it's a humbling one."
+    },
+    {
+     "who": "guest",
+     "text": "It is. Epley was on that one too, and he calls it an illusion of insight. So the person you're most likely to leave a half finished message for is the one you trust most. Your right hand. The one you say, you know what I mean, to."
+    },
+    {
+     "who": "host",
+     "text": "And there's one more piece of this. It isn't only facts we think people can see. It's feelings."
+    },
+    {
+     "who": "guest",
+     "text": "Yes. In nineteen ninety eight, some psychologists looked at what they called the illusion of transparency. People telling lies thought they were easier to catch than they really were. People who felt disgusted thought it showed more than it did. We feel like we're made of glass."
+    },
+    {
+     "who": "host",
+     "text": "So at work, that sounds like, they can see I'm swamped."
+    },
+    {
+     "who": "guest",
+     "text": "They can't. That's me taking the idea into a kitchen, the study didn't go there. But I've been the one going round and round thinking, they can all see I need a hand. And they thought I was in a mood. If you need something, it has to come out of your mouth.",
+     "card": {
+      "type": "point",
+      "text": "If you need help, say it. It doesn't show as much as you think."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That sentence might save somebody's Friday night. After this, we'll look at the most famous misread message there is. And the man who got it actually asked the right question."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "paper tray",
+    "office plant",
+    "desk window",
+    "blank envelope"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick word from us. A job post is a message too, and it goes to somebody who can't hear the tune in your head. Staffkin helps small teams with that part. Hollis, the A I hiring deskmate inside it, drafts job descriptions, interview guides and onboarding steps from the details you type in. You change what's wrong, and you decide what gets used.",
+     "card": {
+      "type": "point",
+      "text": "Hollis drafts. You decide."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So a new person starts with something clear in their hand, and you're not explaining it again at closing time. Okay, Desmond. The famous one."
+    }
+   ]
+  },
+  {
+   "heading": "Famous misread messages: the wrong guns and a lost spacecraft",
+   "visuals": [
+    "mountain valley",
+    "old map",
+    "quill pen",
+    "planet mars",
+    "wooden ruler",
+    "rocket launch pad",
+    "misty hills"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "It's a sad story, so we'll tell it plainly. October, eighteen fifty four, the Crimean War. A British commander, Lord Raglan, can see the enemy hauling away some captured guns. He sends an order down to his cavalry.",
+     "card": {
+      "type": "history",
+      "year": "1854",
+      "text": "A vague order at Balaklava sends the Light Brigade toward the wrong guns."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And the order says, try to prevent the enemy carrying away the guns. The guns. Which guns? Raglan could see them. He was looking right at them. The band was playing in his head."
+    },
+    {
+     "who": "host",
+     "text": "The man who got the order was Lord Lucan, and from where he was, he couldn't see those guns at all."
+    },
+    {
+     "who": "guest",
+     "text": "So he did the right thing. People forget this. He asked. He turned to the officer who'd brought the message, Captain Nolan, and he asked what it meant. And Nolan lost his temper. He said, there, my lord, is your enemy, there are your guns. And he waved at a different set of guns, at the far end of a valley."
+    },
+    {
+     "who": "host",
+     "text": "The wrong ones. And the Light Brigade went toward them. Six hundred and seventy three men went, and about two hundred and sixty were killed, wounded or captured. Nolan was the first to die. And no one's ever been sure what he meant."
+    },
+    {
+     "who": "guest",
+     "text": "I think about that a lot, and not as a war story. Because every piece of it happens at work, only smaller, thank goodness. The person at the top can see something you can't. The message leaves out the one word that matters. And somebody asks a fair question, and gets snapped at.",
+     "card": {
+      "type": "list",
+      "title": "How a message goes wrong",
+      "items": [
+       "The sender can see it",
+       "The reader can't",
+       "The key word is missing",
+       "The question gets a sharp answer"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "That last one's the one that gets me. The question was the chance to fix it."
+    },
+    {
+     "who": "guest",
+     "text": "It was the last chance. So when somebody comes back to you and says, sorry, which one do you mean? That isn't them being slow. That's the system working. If you roll your eyes, you'll never hear that question again. You'll only hear about it afterwards.",
+     "card": {
+      "type": "point",
+      "text": "\"Which one do you mean?\" is the system working."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now, there's another one, and it had nobody shouting. A lost spacecraft."
+    },
+    {
+     "who": "guest",
+     "text": "In nineteen ninety nine, the American space agency lost a spacecraft called the Mars Climate Orbiter. Two teams were working on it, in two different states. They passed numbers back and forth. And one team was using English units, pounds and feet, and the other team was using metric.",
+     "card": {
+      "type": "history",
+      "year": "1999",
+      "text": "NASA loses the Mars Climate Orbiter after two teams use different units."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And nobody noticed."
+    },
+    {
+     "who": "guest",
+     "text": "Not in time. It came in too close to Mars and it was gone. Now, these are some of the most careful people on earth. And what I like is what the agency said about it. One of its senior people said the error wasn't really the problem. The problem was that the checks they had in place didn't catch it."
+    },
+    {
+     "who": "host",
+     "text": "Because people will always make errors."
+    },
+    {
+     "who": "guest",
+     "text": "Always. I'll make four before lunch. You can't build a team that never sends a bad message. You can build one that catches it on the same day."
+    },
+    {
+     "who": "host",
+     "text": "How does that one look in a small business? Most of us don't have a spacecraft."
+    },
+    {
+     "who": "guest",
+     "text": "You've got next Friday. Somebody says it on a Wednesday. Half the crew hears the day after tomorrow, and the other half hears the week after. Same words, two units. Or, bring the big ladder. Or, a couple of cases. I once got two cases of lemons, and I'd meant about ten."
+    },
+    {
+     "who": "host",
+     "text": "What did you do with two cases, when you needed ten?"
+    },
+    {
+     "who": "guest",
+     "text": "I bought very expensive lemons from the corner shop. And I started writing numbers. Friday the eighth. Ten cases. The six metre ladder. It takes three more seconds.",
+     "card": {
+      "type": "compare",
+      "left_title": "Two meanings",
+      "left": "Next Friday, a couple of cases",
+      "right_title": "One meaning",
+      "right": "Friday the 8th, 10 cases"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So before we get to the habits, there's a choice that comes first. Should you be typing it at all?"
+    }
+   ]
+  },
+  {
+   "heading": "Group chat, phone call or face to face: which one to use",
+   "visuals": [
+    "telephone booth",
+    "park bench",
+    "village mailbox",
+    "garden chairs",
+    "padlock gate",
+    "cork board",
+    "quiet corner table"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Most of us pick whatever's in our hand. And people have been thinking about this one since before texting. In nineteen eighty six, two professors, Richard Daft and Robert Lengel, put ways of talking in order, by how well they clear up confusion. Face to face came first. Then the telephone. Then letters and memos.",
+     "card": {
+      "type": "list",
+      "title": "Best for clearing up confusion",
+      "items": [
+       "Face to face",
+       "Telephone",
+       "A personal note",
+       "A general notice"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Because face to face, you can see it land."
+    },
+    {
+     "who": "guest",
+     "text": "You can see the eyebrows. You find out in one second that it went wrong, and you fix it in the next second. A note can't see eyebrows. But they weren't against writing. If the message is simple and everybody understands it the same way, writing's fine. It's when it could mean two things that you want a voice."
+    },
+    {
+     "who": "host",
+     "text": "So the question isn't, is this important? It's, could this be taken two ways?"
+    },
+    {
+     "who": "guest",
+     "text": "That's the one. The delivery's coming at nine. Type it. I'm a bit worried about how Tuesday went. Don't you dare type that.",
+     "card": {
+      "type": "compare",
+      "left_title": "Type it",
+      "left": "The delivery comes at nine",
+      "right_title": "Say it",
+      "right": "I'm worried about how Tuesday went"
+     }
+    },
+    {
+     "who": "host",
+     "text": "People will tell you they hate the phone, though."
+    },
+    {
+     "who": "guest",
+     "text": "I'm one of them. But listen to this. Two researchers asked people to imagine getting back in touch with an old friend, by phone or by email. People thought the phone would feel closer, but they'd still sooner write, because the call would be awkward. Then the researchers picked at random who'd phone and who'd write, and they actually did it."
+    },
+    {
+     "who": "host",
+     "text": "And was it awkward?"
+    },
+    {
+     "who": "guest",
+     "text": "No more than the email. The people who phoned felt closer to their friend. And it took about the same amount of time.",
+     "card": {
+      "type": "point",
+      "text": "The awkward phone call may not be as awkward as you expect."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That was old friends, not a boss and an electrician. But I think a lot of us are avoiding a four minute call by writing for twenty."
+    },
+    {
+     "who": "guest",
+     "text": "And rewriting it. And then checking if it's been read. Which brings us to the group chat."
+    },
+    {
+     "who": "host",
+     "text": "Go on. I can feel the shoulders tightening out there."
+    },
+    {
+     "who": "guest",
+     "text": "I like a group chat. Somebody's dog, somebody's new baby, a photo of a terrible pipe. Lovely. The trouble starts when I need something from somebody.",
+     "card": "clear"
+    },
+    {
+     "who": "host",
+     "text": "And you ask the whole chat."
+    },
+    {
+     "who": "guest",
+     "text": "Can anyone cover Sunday? I throw it in the group chat, and nobody answers. Lazy lot, I think. But they're not. A study from two thousand and five sent an email to four hundred graduate students, asking where to find the library's website. Some were told they were the only one asked, or one of two. Others were in a crowd of fifteen, or fifty."
+    },
+    {
+     "who": "host",
+     "text": "And the crowd went quiet."
+    },
+    {
+     "who": "guest",
+     "text": "When it was one or two people, about thirty six percent wrote back. When it was a crowd, fourteen percent. It's easy to think somebody else has it.",
+     "card": {
+      "type": "stat",
+      "big": "36% to 14%",
+      "label": "Share who replied when a request went to a crowd, not one or two people",
+      "source": "Blair, Thompson and Wuensch, 2005"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So asking everyone is a bit like asking nobody."
+    },
+    {
+     "who": "guest",
+     "text": "It's not far off. So ask Sam. Can you do Sunday, ten to four? If Sam can't, ask Priya. It feels slower. I don't think it is."
+    },
+    {
+     "who": "host",
+     "text": "What about just the noise of it? The buzzing."
+    },
+    {
+     "who": "guest",
+     "text": "There's a cost there. In one lab study, forty eight people, most of them students, answered emails in a pretend office while somebody kept interrupting them. They still got it done. They even went faster, and it was just as good. But they felt more stressed, more frustrated and more rushed."
+    },
+    {
+     "who": "host",
+     "text": "So the work looks fine, and the person's paying for it."
+    },
+    {
+     "who": "guest",
+     "text": "And from the outside, all I'd see is that everything got done. So we keep the chat for things that can wait, and if it can't wait, we ring."
+    },
+    {
+     "who": "host",
+     "text": "And what never goes in there?"
+    },
+    {
+     "who": "guest",
+     "text": "Three things for me. Anybody's mistake. Anybody's health. Anybody's pay. If I'd close the door to say it, it doesn't go in the chat. Not even as a joke, and not even if they brought it up first.",
+     "card": {
+      "type": "list",
+      "title": "Never in the group chat",
+      "items": [
+       "Somebody's mistake",
+       "Somebody's health",
+       "Somebody's pay"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Not even, feel better soon, hope the back's okay?"
+    },
+    {
+     "who": "guest",
+     "text": "That's the one that catches nice people. You're being kind. But you've just told eleven people about her back. Say, Ana's off today, Sam's covering. That's all the team needs. Then send Ana your kind words on her own."
+    },
+    {
+     "who": "host",
+     "text": "That's a good rule. Kind words in private, and only the plan in public. So let's build the plan. Four habits, and the last one comes from a hospital."
+    }
+   ]
+  },
+  {
+   "heading": "How small teams fix communication: four habits",
+   "visuals": [
+    "airport control tower",
+    "airplane cockpit",
+    "runway lights",
+    "hospital corridor",
+    "whiteboard marker",
+    "restaurant kitchen",
+    "ladder wall",
+    "stairwell light"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Habit one. One place where the schedule lives. One. It can be a sheet of paper on the wall, I don't mind. But if a change isn't there, it hasn't happened.",
+     "card": {
+      "type": "point",
+      "text": "If it isn't on the schedule, it hasn't changed."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Because at the moment, it's in a text, and a chat, and something somebody said by the back door."
+    },
+    {
+     "who": "guest",
+     "text": "And then on Saturday two people turn up, or nobody does, and everybody's right. Everybody's got proof. I've stood in a kitchen with three people holding up three phones. So now, you can agree a swap anywhere you like. In the parking lot, I don't care. But one of you writes it in the one place, and that's what counts."
+    },
+    {
+     "who": "host",
+     "text": "The chat's for talking. The board's for deciding."
+    },
+    {
+     "who": "guest",
+     "text": "I might paint that on the wall. Habit two. Put the ask first, then the reason. Here's how I used to write. Hi, so I was looking at next week, and with Priya away, and the big job moved, I'm a bit short, so I was wondering."
+    },
+    {
+     "who": "host",
+     "text": "I've already stopped reading, and I'm worried."
+    },
+    {
+     "who": "guest",
+     "text": "You're worried, and you don't know what I want. So flip it. Sam, can you work Saturday, eight to two? Priya's away. Let me know by Thursday noon. That's it. That's the whole thing.",
+     "card": {
+      "type": "list",
+      "title": "A clear request",
+      "items": [
+       "A name: \"Sam\"",
+       "The ask: \"Saturday, eight to two?\"",
+       "The reason: \"Priya's away\"",
+       "The time: \"by Thursday noon\""
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "A name, the ask, the reason, and a time."
+    },
+    {
+     "who": "guest",
+     "text": "And people drop the last one. They write, let me know soon. Soon is tonight for me, and next week for Sam. Then I'm cross with Sam, and Sam hasn't done anything. By Thursday noon. Now we've both got the same clock."
+    },
+    {
+     "who": "host",
+     "text": "Does the reason matter? If you're the boss, you could just ask."
+    },
+    {
+     "who": "guest",
+     "text": "You could. But there's an old study from nineteen seventy eight, where somebody asked to cut in at a copy machine. For a small favour, with no reason, sixty percent said yes. When a reason was added, it was over ninety. And this is the silly bit. It worked even when the reason was, because I have to make copies."
+    },
+    {
+     "who": "host",
+     "text": "That's not a reason. That's just what a copier is for."
+    },
+    {
+     "who": "guest",
+     "text": "It got them through, though. But only for a small favour. When they asked for a big one, the silly reason did nothing, and a real one helped. The groups were tiny, so don't bet the shop on it. But a Saturday's a big favour. So give Sam a real reason, in two words. Priya's away.",
+     "card": {
+      "type": "point",
+      "text": "Big favour? Give a real reason, and keep it short."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Habit three. And this is the one from the cockpit."
+    },
+    {
+     "who": "guest",
+     "text": "Read back. A controller tells a pilot to climb to a certain height. The pilot doesn't say, okay. The pilot says the height. Then the controller hears it, and if it's wrong, they can fix it right there."
+    },
+    {
+     "who": "host",
+     "text": "How often does it go wrong?"
+    },
+    {
+     "who": "guest",
+     "text": "Hardly ever, and somebody counted. A report for the American aviation authorities went through forty seven hours of tape, back in the nineteen nineties. When pilots read the whole thing back, less than one percent of them had a mistake in it. And in all those hours, only three mistakes got past a controller.",
+     "card": {
+      "type": "stat",
+      "big": "Under 1%",
+      "label": "of full readbacks from pilots contained an error",
+      "source": "Cardosi, 1993, U.S. aviation report"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three. In forty seven hours."
+    },
+    {
+     "who": "guest",
+     "text": "And there's another thing in there for anybody who sends long texts. The long instructions, with five or more bits of information in them, were only four percent of the total. They had about a quarter of the errors."
+    },
+    {
+     "who": "host",
+     "text": "Four percent of the instructions, a quarter of the mistakes."
+    },
+    {
+     "who": "guest",
+     "text": "So one message, one job. If I've got five things, I write five lines, or I ring.",
+     "card": {
+      "type": "point",
+      "text": "One message, one job."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now, how do you ask a grown adult to repeat what you said, without sounding like a school teacher?"
+    },
+    {
+     "who": "guest",
+     "text": "You put it on yourself. I say, I talk fast, tell me what you've got, so I know I said it right. And then I listen for the bit that's missing. If he says, Miller house, new valve, and he leaves out, turn the water off first, well, I'm very glad I asked."
+    },
+    {
+     "who": "host",
+     "text": "So it's a test of you, not of him."
+    },
+    {
+     "who": "guest",
+     "text": "And it honestly is. If he's got it wrong, I probably tapped it. The other half is what you do if it comes back wrong. You say, good, glad we checked. Nothing else. No sigh. Remember Nolan."
+    },
+    {
+     "who": "host",
+     "text": "Then habit four. The hospital."
+    },
+    {
+     "who": "guest",
+     "text": "The handover note. Every place with more than one shift has a gap in the middle, where things fall down. Hospitals have it too, only it matters more. So nine hospitals tried a set way of handing patients over. They taught it, they practised it, and it ran in the same order every time."
+    },
+    {
+     "who": "host",
+     "text": "What happened?"
+    },
+    {
+     "who": "guest",
+     "text": "They looked at more than ten thousand admissions. After the change, medical errors were down by twenty three percent. And it didn't add any time to the handover. It was a whole program, training and all, not just a form. But I like where it ends. The last step is that the person taking over says it back.",
+     "card": {
+      "type": "stat",
+      "big": "23% fewer",
+      "label": "medical errors after nine hospitals changed how they hand patients over",
+      "source": "I-PASS study, 2014, via Harvard"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Read back again."
+    },
+    {
+     "who": "guest",
+     "text": "Read back again. So for a diner, or a shop, or a van crew, I shrink it down to three lines. What's done. What isn't. What to watch. So, freezer's been cleaned. The bread order isn't in. Watch table six's birthday, there's a nut allergy. Ninety seconds. And the next person says it back.",
+     "card": {
+      "type": "list",
+      "title": "The three line handover",
+      "items": [
+       "What's done",
+       "What isn't",
+       "What to watch",
+       "Then they say it back"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And what's it like, once that's running? Because this could sound like more admin."
+    },
+    {
+     "who": "guest",
+     "text": "It's quiet. That's what I noticed. I used to get home, and the phone would start. Where's the key? Did you order bread? Who's on tomorrow? Now it's written down, and people know where. I sat through a whole supper. I didn't know what to do with my hands."
+    },
+    {
+     "who": "host",
+     "text": "That's worth a pen and a bit of paper."
+    },
+    {
+     "who": "guest",
+     "text": "And it's kinder. When a message goes wrong, we decide things about people. He's careless. She's rude. Half the time nobody was careless, and nobody was rude. Somebody was tapping on a table."
+    },
+    {
+     "who": "host",
+     "text": "So, your cook. She asked for a Saturday off, and you typed one word. Fine.",
+     "card": "clear"
+    },
+    {
+     "who": "guest",
+     "text": "And on the Monday she sent me a very polite message. Too polite. I nearly typed something back. Then I thought, no, ring her. So I rang, and I said, have I done something? And she said, you were angry about Saturday."
+    },
+    {
+     "who": "host",
+     "text": "And you weren't."
+    },
+    {
+     "who": "guest",
+     "text": "I'd forgotten about it. I was up a ladder, changing a bulb, when I typed it. It took four minutes to sort out. She'd had a rotten weekend over one word, on her sister's birthday. So now, if somebody asks me for a day off, I write, yes, have a great time. It's four more words. I can afford it.",
+     "card": {
+      "type": "compare",
+      "left_title": "What I typed",
+      "left": "\"Fine.\"",
+      "right_title": "What I type now",
+      "right": "\"Yes, have a great time.\""
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Recap: five things to remember about messages at work",
+   "visuals": [
+    "chalkboard menu",
+    "kettle steam",
+    "morning harbour",
+    "checklist paper"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's pull it together. Five things to take into the new year.",
+     "card": {
+      "type": "list",
+      "title": "On your next shift",
+      "items": [
+       "Ask first, then the reason",
+       "A name and a time",
+       "Hear it back",
+       "Write a three line handover"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "One. You can hear your own voice in your message. They can't. If it's touchy, read it out loud in a grumpy voice before you send it."
+    },
+    {
+     "who": "host",
+     "text": "Two. If it could mean two things, pick up the phone. It probably won't be as awkward as you think."
+    },
+    {
+     "who": "guest",
+     "text": "Three. Ask one person, by name, for one thing, by a certain time. A crowd will leave it for somebody else."
+    },
+    {
+     "who": "host",
+     "text": "Four. One place for the schedule, and three lines at handover. Done, not done, and what to watch."
+    },
+    {
+     "who": "guest",
+     "text": "And five. When somebody asks which one you mean, say thank you. They've just saved you a drive back."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "fireworks harbour",
+    "city lights night",
+    "snowy rooftops",
+    "mantel clock"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's our show for this week, and for this year. Every study and story we used is linked in the description. Thank you to Desmond, and to a cook who picked up the phone."
+    },
+    {
+     "who": "guest",
+     "text": "Happy new year, Eric. That's all I'm typing tonight."
+    },
+    {
+     "who": "host",
+     "text": "Next week, why job interviews feel right and get it wrong. The people answering were giving random answers, and the interviewers never noticed. And if one of your resolutions is a clearer start for the next person you hire, try it free at staffkin dot com. Now go put the phone down. Happy new year.",
+     "card": {
+      "type": "point",
+      "text": "Try it free at staffkin.com"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "APA Monitor on Psychology: E-mails and egos (Kruger and Epley's tone studies, 2006)",
+   "url": "https://www.apa.org/monitor/feb06/egos"
+  },
+  {
+   "label": "Kruger, Epley, Parker and Ng: Egocentrism over e-mail, can we communicate as well as we think? (2005)",
+   "url": "https://scispace.com/pdf/egocentrism-over-e-mail-can-we-communicate-as-well-as-we-48pyfu8jzs.pdf"
+  },
+  {
+   "label": "Carnegie Mellon University: the original 1982 bulletin board thread",
+   "url": "https://www.cs.cmu.edu/~sef/Orig-Smiley.htm"
+  },
+  {
+   "label": "Scott Fahlman: Smiley lore",
+   "url": "https://www.cs.cmu.edu/~sef/sefSmiley.htm"
+  },
+  {
+   "label": "Chip Heath and Dan Heath: The curse of knowledge (describes Elizabeth Newton's 1990 tapping study)",
+   "url": "https://www.lectio.dk/lectio/265//lc/70391411001/res/70391411003/The%20Curse%20of%20Knowledge%20-%20Chip%20Heath%20and%20Dan%20Heath.pdf"
+  },
+  {
+   "label": "Temple University: Tappers and the curse of knowledge",
+   "url": "https://law.temple.edu/aer/2021/03/02/brain-lessons-tappers-and-the-curse-of-knowledge/"
+  },
+  {
+   "label": "University of Chicago: Couples sometimes communicate no better than strangers",
+   "url": "https://news.uchicago.edu/story/couples-sometimes-communicate-no-better-strangers-study-finds"
+  },
+  {
+   "label": "Gilovich, Savitsky and Medvec: The illusion of transparency (1998)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9731312/"
+  },
+  {
+   "label": "National Army Museum: In their own words, Captain Louis Nolan",
+   "url": "https://www.nam.ac.uk/explore/their-own-words-captain-louis-nolan"
+  },
+  {
+   "label": "National Army Museum: Battle of Balaklava",
+   "url": "https://nam.ac.uk/explore/battle-balaklava"
+  },
+  {
+   "label": "NASA: Mars Climate Orbiter",
+   "url": "https://science.nasa.gov/mission/mars-climate-orbiter"
+  },
+  {
+   "label": "NASA JPL: Mars Climate Orbiter team finds likely cause of loss",
+   "url": "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/"
+  },
+  {
+   "label": "Daft and Lengel: Organizational information requirements, media richness and structural design (1986)",
+   "url": "https://collablab.northwestern.edu//CollabolabDistro/nucmc/DaftAndLengel-OrgInfoReq-MediaRichnessAndStructuralDesign-MngmtSci-1986.pdf"
+  },
+  {
+   "label": "University of Texas at Austin: Phone calls create stronger bonds than text based communications (Kumar and Epley)",
+   "url": "https://news.utexas.edu/phone-calls-create-stronger-bonds-than-text-based-communications"
+  },
+  {
+   "label": "Blair, Thompson and Wuensch: Electronic helping behavior (2005)",
+   "url": "https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Blair-Thompson-Wuensch-2005.pdf"
+  },
+  {
+   "label": "Mark, Gudith and Klocke: The cost of interrupted work, more speed and stress (2008)",
+   "url": "https://interruptions.net/literature/Mark-CHI08.pdf"
+  },
+  {
+   "label": "Langer, Blank and Chanowitz: The copy machine study (1978)",
+   "url": "https://jamesclear.com/wp-content/uploads/2015/03/copy-machine-study-ellen-langer.pdf?x83440"
+  },
+  {
+   "label": "Cardosi: An analysis of en route controller pilot voice communications (1993)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/8659/dot_8659_DS1.pdf"
+  },
+  {
+   "label": "AHRQ TeamSTEPPS: Check back, or repeat back",
+   "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+  },
+  {
+   "label": "AHRQ TeamSTEPPS: I-PASS handoff tool",
+   "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html"
+  },
+  {
+   "label": "Starmer and colleagues: Changes in medical errors after implementation of a handoff program (NEJM, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25372088/"
+  },
+  {
+   "label": "Harvard Medical School: Safer patient handoffs (I-PASS)",
+   "url": "https://hms.harvard.edu/news/safer-patient-handoffs"
+  },
+  {
+   "label": "Staffkin (what Hollis does, and the free plan)",
+   "url": "https://staffkin.com/"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "How a missed joke gave us the smiley",
+   "from": [
+    2,
+    14
+   ],
+   "to": [
+    2,
+    17
+   ],
+   "caption": "A joke about an elevator, and the face that came after it.\n#communication #history #workplace"
+  },
+  {
+   "title": "120 songs. They guessed three.",
+   "from": [
+    3,
+    0
+   ],
+   "to": [
+    3,
+    4
+   ],
+   "caption": "Why your message made perfect sense to you.\n#curseofknowledge #psychology #managers"
+  },
+  {
+   "title": "Two teams, two units, one lost spacecraft",
+   "from": [
+    5,
+    9
+   ],
+   "to": [
+    5,
+    11
+   ],
+   "caption": "Everybody was careful. The message still went wrong.\n#space #history #communication"
+  },
+  {
+   "title": "Asked everyone? You asked no one.",
+   "from": [
+    6,
+    14
+   ],
+   "to": [
+    6,
+    18
+   ],
+   "caption": "Why nobody answers in the group chat.\n#groupchat #psychology #smallbusiness"
+  },
+  {
+   "title": "One word ruined the whole weekend",
+   "from": [
+    7,
+    35
+   ],
+   "to": [
+    7,
+    38
+   ],
+   "caption": "He typed \"Fine.\" She heard something else.\n#communication #managers #workplace"
+  }
+ ]
+}

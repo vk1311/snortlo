@@ -15,7 +15,7 @@ night and Snortlo retries Kaggle once after 15 minutes; Kaggle down twice in a r
 this machine (same voice clips), then Kokoro as the last resort. `voices` prints a JSON decision and writes
 VOICE_ENGINE for `render` into .voice_engine.
 """
-import json, os, subprocess, sys, time
+import json, os, re, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -62,13 +62,33 @@ def lines_for(path):
     return k, out
 
 
+def recover_unfetched():
+    """Voices Kaggle finished on an earlier night but wouldn't let us download (429): fetch them now, before any new run."""
+    st = VB._state(); left = []
+    for v in st.get("unfetched_versions", [])[-3:]:
+        r = subprocess.run([sys.executable, os.path.join(HERE, "kaggle_tts.py"), "recover", str(v), VB.CACHE], capture_output=True, text=True)
+        VB.log("recover version", v, "->", (r.stdout + r.stderr).strip()[-160:])
+        if r.returncode != 0 and "429" in r.stdout + r.stderr or "rate limit" in (r.stdout + r.stderr).lower(): left.append(v)
+    if st.get("unfetched_versions", []) != left:
+        st["unfetched_versions"] = left; json.dump(st, open(VB.STATE, "w"), indent=1)
+
+
+def remember_unfetched(msg):
+    m = re.search(r"version (\d+) is finished", msg)
+    if m:
+        st = VB._state(); st["unfetched_versions"] = sorted({*st.get("unfetched_versions", []), int(m.group(1))})
+        json.dump(st, open(VB.STATE, "w"), indent=1)
+
+
 def cmd_voices(paths):
+    recover_unfetched()
     kinds, lines = {}, []
     for p in paths:
         k, ls = lines_for(p); kinds[p] = k; lines += ls
     t0 = time.time()
     ok, msg, fails = VB.prefetch(lines)
     decision = {"kaggle_ok": ok, "kaggle_message": msg, "consecutive_kaggle_failures": fails, "lines": len(lines)}
+    if not ok: remember_unfetched(msg)
     if ok:
         engine, defer = "auto", []
     elif fails >= 2:

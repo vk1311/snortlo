@@ -1,5 +1,23 @@
 # Nightly task schedule (UPDATED Oct 27, 2026; the live prompt is in the scheduled task "All channels nightly")
 
+## ONE-TIME: four podcast episodes on the Sat Dec 26, 2026 run (written Dec 25, 5:15 PM by a chat session)
+All four scripts are finished. **Don't write or rewrite them** (change only `visuals`, if photo review needs it), no news segment to add. Make them in this order, soonest air date first:
+
+| # | Script | Render to | Full episode (YouTube only, 10:00) |
+|---|---|---|---|
+| 1 | podcasts/keegix/keegix-ep09-automation.json | media/pod-keegix-ep09-automation.mp4 | Keegix, Tue Dec 29 |
+| 2 | podcasts/staffkin/staffkin-ep09-communication.json | media/pod-staffkin-ep09-communication.mp4 | Staffkin, Thu Dec 31 (moved up from Monday's run so a bad night can't cost it) |
+| 3 | podcasts/keegix/keegix-ep10-guest-reviews.json | see the January block below | Keegix, Tue Jan 5 |
+| 4 | podcasts/staffkin/staffkin-ep10-interviews-feel-right.json | see the January block below | Staffkin, Thu Jan 7 |
+
+1. **Voices:** all four plus the night's Snortlo scripts in ONE `voices` call (the four are 1,854 lines, about 65 min on Kaggle). Start it as soon as the Snortlo scripts exist.
+2. **If the Kaggle queue stalls or the download is refused,** episodes 1 and 2 don't wait: render them the same night on Chatterbox, in order. Episodes 3 and 4 wait for the next night.
+   Before falling back for 3 and 4, try last night's voices: Kaggle keeps every version, and the Dec 25 run voiced both. If tonight's push prints "pushed version N", try
+   `python3 kaggle_tts.py recover <N-2> /tmp/snortlo-voice`, then N-1 and N-3. It needs no GPU. Then rerun `voices` (recovered lines count as cached).
+3. **Push and schedule each episode as soon as it passes photo review and qc,** before rendering the next one, so a restart can't cost a finished one. Never schedule a broken one (rule 4 of the January block).
+4. **Shorts** for 1 and 2: the usual one a day at 12:00 for five days after air (YouTube + Facebook, never Instagram; 15:00 if 12:00 is taken). Counted Dec 25: this stays inside the upload limits (4 a day through Dec 30, then 2).
+5. Any still "to do" after tonight go first on the next run, any weekday, soonest air date first. This block expires after the Jan 4, 2027 run.
+
 ## ONE-TIME: two January podcast episodes (first run on or after Fri Dec 25, 2026)
 Vatsal approved both scripts, their air dates and the January topics on Dec 24, 2026, and wants these two made on the Dec 25 run
 ("1 should be made tonight"), ahead of the usual 3-to-12-day window. If both rows in podcasts/TOPICS.md (January 2027) already say "made",
@@ -24,7 +42,7 @@ ignore this. It expires after the Jan 4, 2027 run.
    - Staffkin, shorts 1 to 5: Jan 8 at 12:00, Jan 9 at 15:00, then Jan 10, 11 and 12 at 12:00.
    Keegix + Staffkin YouTube stays at 2 a day combined. If a slot is taken, use the next free one and keep the order.
 6. Keep the pod-* files in media/ until their last Short is published (Jan 12), past the 8-day clean-up.
-7. The regular rows carry on as normal: Keegix ep 9 (Dec 29) on Saturday's run, Staffkin ep 9 (Dec 31) on Monday's.
+7. Keegix ep 9 and Staffkin ep 9 are in the block above, made on the Dec 26 run.
 8. Log it, set the two rows to "made <date>, scheduled", and leave this block for history.
 
 **Dec 25 run:** both January episodes DEFERRED (Kaggle down: the night's Kaggle output couldn't be downloaded, 429 for 8+ h). Make both on the next run (Sat Dec 26), Keegix first, alongside Keegix ep 9.

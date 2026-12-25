@@ -1,0 +1,1183 @@
+{
+ "brand": "keegix",
+ "episode": 9,
+ "slug": "keegix-ep09-automation",
+ "air_date": "2026-12-29",
+ "title": "Airbnb Automation for Small Hosts: What to Automate and What Never To | Keegix Podcast",
+ "card_title": "What small hosts should automate",
+ "thumb_title": "The message you should never automate",
+ "guest": {
+  "name": "Leon",
+  "role": "Host with three small places",
+  "voice": "bm_daniel"
+ },
+ "description": "What a small host can safely automate, what should always come from you, and how to keep it sounding like a person.\nScheduled messages that skip tonight's guest, the calendar gap behind double bookings, the smart lock battery that takes the backup code with it, and what to tell guests about thermostats and noise monitors.\nPlus the research on robot apologies and angry customers, a 1983 paper every host should know, and an undertaker who reinvented the telephone.\nHosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.",
+ "tags": [
+  "airbnb automation",
+  "short term rental automation",
+  "airbnb scheduled messages",
+  "airbnb calendar sync",
+  "airbnb double booking",
+  "airbnb smart lock",
+  "self check in airbnb",
+  "airbnb noise monitor rules",
+  "vrbo host tips",
+  "airbnb host tips",
+  "small host",
+  "vacation rental tips"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "antique telephone",
+    "telephone wires",
+    "cobblestone street",
+    "oak door"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "In the late eighteen hundreds, an undertaker in Kansas City was sure that the telephone operators were sending his customers to somebody else. So he invented a telephone system without them.",
+     "card": {
+      "type": "history",
+      "year": "1891",
+      "text": "Undertaker Almon Strowger patents an automatic telephone exchange."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And it worked. Switches built on his idea ran telephone networks around the world for much of the next century. But there's one awkward detail. By some accounts, the operators were never the problem."
+    },
+    {
+     "who": "host",
+     "text": "So what was?"
+    },
+    {
+     "who": "guest",
+     "text": "Something he'd hung on the wall himself. We'll get to it, because it's the best warning I know for any host who's about to automate everything."
+    },
+    {
+     "who": "host",
+     "text": "So that's today. What a small host can safely hand to a machine, what should always come from you, and three ways it goes wrong at the worst possible moment. The prize is a quiet phone, and guests who still feel looked after."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "bread loaves",
+    "village street",
+    "cottage garden",
+    "coffee pot"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Keegix Podcast, the show about running a bed and breakfast or a short term rental, wherever you are. I'm Nicole. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "My guest is Leon. Leon plays a host with three small places, two apartments over a bakery and a cottage up the road. Not a real person, not a lawyer, and not a locksmith. The guest stories today are made up examples, unless we say a host told one on a forum. Welcome, Leon."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. My guests over the bakery wake up to the smell of bread at five in the morning. I can't automate that, and it does more for me than anything I can."
+    },
+    {
+     "who": "host",
+     "text": "That might be the whole episode. But let's do it properly. Messages, calendars, front doors, the cleaner and the gadgets. Then the things a machine should never touch.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "Messages and calendars",
+       "Doors, cleaners and gadgets",
+       "What never to automate",
+       "What was on the wall"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And one test to sort them all, so nobody has to remember a list. If the answer's the same for every guest, a machine can send it. If the answer depends on how that guest is feeling, it's yours.",
+     "card": {
+      "type": "compare",
+      "left_title": "Same for every guest",
+      "left": "A machine can send it",
+      "right_title": "Depends how they feel",
+      "right": "That one's yours"
+     }
+    },
+    {
+     "who": "host",
+     "text": "I like that. So where does it go wrong first?"
+    },
+    {
+     "who": "guest",
+     "text": "In the place that looks easiest."
+    }
+   ]
+  },
+  {
+   "heading": "Airbnb scheduled messages: what to automate first",
+   "visuals": [
+    "typewriter",
+    "airplane wing",
+    "alarm clock",
+    "country cottage",
+    "garden path",
+    "teacup saucer"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So somebody has two or three places and a phone that won't stop. Where do they start?"
+    },
+    {
+     "who": "guest",
+     "text": "With their last ten guests. Open the messages and count the questions. The ones you've answered so often your thumb knows the way. Where do I park? When can I get in? When do I have to be out?"
+    },
+    {
+     "who": "host",
+     "text": "And those get written once."
+    },
+    {
+     "who": "guest",
+     "text": "Written once, on a good day, with a cup of tea. You're writing to every guest you'll ever have, so don't do it in a lineup at the pharmacy. And you may not need to buy anything. As of December twenty twenty six, Airbnb, Vrbo and Booking dot com all let hosts schedule messages themselves, around moments like a new booking or the days before check in.",
+     "card": {
+      "type": "point",
+      "text": "Airbnb, Vrbo and Booking.com can all send scheduled messages themselves."
+     }
+    },
+    {
+     "who": "host",
+     "text": "How many is right, though? Because I've been the guest who gets nine."
+    },
+    {
+     "who": "guest",
+     "text": "There's a thread about that on a hosts' forum. A guest wrote in, fed up, because hosts kept checking in about every little thing. One host had a guess at the reason. A new messaging tool had come out, and somebody had probably filled in every box."
+    },
+    {
+     "who": "host",
+     "text": "Because the boxes were there."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. I use three. One when they book, so they know it's gone through. One a day or two before they come, with how to get in. And one the evening before they leave. Airbnb's own tips land on the same three moments.",
+     "card": {
+      "type": "list",
+      "title": "Three is plenty",
+      "items": [
+       "When they book",
+       "A day or two before",
+       "The evening before they leave"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And what about the first evening? Did you get in all right, have you got everything?"
+    },
+    {
+     "who": "guest",
+     "text": "That one I write by hand, every time. They've just walked into a stranger's house, and they'd like to know somebody's there. That's the first reason. The second one surprised me, so I'll save it."
+    },
+    {
+     "who": "host",
+     "text": "Okay, I'm holding you to that. So what goes wrong with the automatic ones?"
+    },
+    {
+     "who": "guest",
+     "text": "The right message finds the wrong moment. Say you've written a lovely one. Welcome, hope you're settling in, the bread's from downstairs. It's set for five o'clock. And your guest is on the floor of an airport, because the flight's been cancelled, reading that you hope they're settling in."
+    },
+    {
+     "who": "host",
+     "text": "Oh, that's painful."
+    },
+    {
+     "who": "guest",
+     "text": "And nobody did anything wrong. The machine knows what time it is. It doesn't know what happened.",
+     "card": {
+      "type": "point",
+      "text": "The machine knows what time it is. It doesn't know what happened."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So how do you write around that?"
+    },
+    {
+     "who": "guest",
+     "text": "Write it so it's still true on a bad day. Not, hope you're settling in. Try, here's how to get in and where to park, and if today's gone sideways, write to me. That's kind on the sofa, and it's kind on the airport floor."
+    },
+    {
+     "who": "guest",
+     "text": "Here's a guest your scheduled messages might be ignoring. The one who books at four in the afternoon, for tonight."
+    },
+    {
+     "who": "host",
+     "text": "Ignoring? That's the person who needs directions the most."
+    },
+    {
+     "who": "guest",
+     "text": "I know. But say your directions go out two days before check in. For tonight's guest, that moment's gone. As of December twenty twenty six, Airbnb's help page says a message like that is skipped by default. There's a switch called send for last minute bookings and short stays.",
+     "card": {
+      "type": "compare",
+      "left_title": "Books today, switch off",
+      "left": "Your directions are skipped",
+      "right_title": "Books today, switch on",
+      "right": "They go out at booking"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So turn it on, and we're done?"
+    },
+    {
+     "who": "guest",
+     "text": "For the directions, yes. But if your checkout message is set for two days before they leave, and they're only staying one night, it goes out at check in time instead."
+    },
+    {
+     "who": "host",
+     "text": "So they've just opened the door, and you're telling them how to leave."
+    },
+    {
+     "who": "guest",
+     "text": "Welcome, here's how to go away. So switch it on for the directions, think twice about the goodbye, and read both as if you'd booked for tonight."
+    },
+    {
+     "who": "host",
+     "text": "I'd bet a few people are opening their settings right now."
+    },
+    {
+     "who": "guest",
+     "text": "Good. While you're in there, look for one more thing. Airbnb used to have a shortcut that dropped the guest's phone number into a saved message. It's gone, and the help page says any quick reply that still uses it will no longer be sent.",
+     "card": {
+      "type": "point",
+      "text": "Check for the old guest phone shortcut. Those quick replies no longer send."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So it doesn't go out wrong. It just doesn't go out."
+    },
+    {
+     "who": "guest",
+     "text": "Silence. And that's the hardest kind of failure to notice, because nobody writes to thank you for the message they didn't get. So once a season, read every one of them, start to finish, like a stranger."
+    },
+    {
+     "who": "host",
+     "text": "Next, the gap that can put two families on the same doorstep. And it isn't a fault. It's how the thing is built."
+    }
+   ]
+  },
+  {
+   "heading": "Airbnb calendar sync: the gap that causes double bookings",
+   "visuals": [
+    "calendar page",
+    "pocket watch",
+    "sundial",
+    "two doors",
+    "ferry dock",
+    "ledger book"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "You link the calendars on your two booking sites, it says connected, and you sleep well. But that link isn't a wire. It's more like a neighbour who walks over now and then to see if anything's changed."
+    },
+    {
+     "who": "host",
+     "text": "How often is now and then?"
+    },
+    {
+     "who": "guest",
+     "text": "As of this fall, Airbnb says its calendar updates by itself every three hours. Vrbo says every thirty minutes in its app. Booking dot com's community team has said a few minutes to a few hours.",
+     "card": {
+      "type": "stat",
+      "big": "Every 3 hours",
+      "label": "how often Airbnb updates a linked calendar by itself",
+      "source": "Airbnb Help Centre, fall 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three hours is a long time on a Friday in July."
+    },
+    {
+     "who": "guest",
+     "text": "It's plenty. A family books your cottage on one site at six. At seven, a couple finds it still open on the other. They both get a cheerful confirmation, and you're at the movies."
+    },
+    {
+     "who": "host",
+     "text": "Two confirmations and one set of beds."
+    },
+    {
+     "who": "guest",
+     "text": "It happens to careful people. One host on a forum had linked two sites for over a year. Then a five day booking landed on top of another one. The host asked the second guest to cancel. The guest couldn't. They couldn't get a refund on their flights, and they couldn't find anywhere else for four people."
+    },
+    {
+     "who": "host",
+     "text": "What did the host do?"
+    },
+    {
+     "who": "guest",
+     "text": "Found them another place and sent the link, and the guest booked it. That's about as well as it can end, and the host still described it as great anxiety."
+    },
+    {
+     "who": "host",
+     "text": "And if you have to be the one who cancels?"
+    },
+    {
+     "who": "guest",
+     "text": "Then there's a bill. As of this fall, if an Airbnb host cancels in the last thirty days before check in, the fee is a quarter of the reservation. In the last two days, it's half, for the nights not stayed. There are exceptions. But Airbnb's policy names double booking as something the host answers for.",
+     "card": {
+      "type": "rule",
+      "title": "If the host cancels",
+      "text": "25% within 30 days of check-in. 50% of unstayed nights within 48 hours.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Fall 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So nobody sends the bill to the calendar."
+    },
+    {
+     "who": "guest",
+     "text": "Sadly not. But you can close most of that gap with four habits, and they're all free. One. The minute a booking lands, open the other site and refresh it, or block the dates by hand. Airbnb has a refresh button for exactly this. Two. Let people book instantly on one site only. Everywhere else, they ask first.",
+     "card": {
+      "type": "list",
+      "title": "Close the gap",
+      "items": [
+       "Refresh after every booking",
+       "Instant booking on one site",
+       "Match your blocked nights",
+       "Compare calendars every Sunday"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Three. Check your blocked nights. Airbnb says nights you've blocked on another calendar, like the gap you leave for cleaning, may or may not come across. And four. Every Sunday, put both calendars side by side and read them like you're looking for a spelling mistake."
+    },
+    {
+     "who": "host",
+     "text": "That's a bit of fuss for two places."
+    },
+    {
+     "who": "guest",
+     "text": "It's a coffee's worth. And now you know exactly when the machine isn't looking, which is what lets you enjoy the movie."
+    },
+    {
+     "who": "host",
+     "text": "And if you're only on one site?"
+    },
+    {
+     "who": "guest",
+     "text": "Then skip the lot. The best automation is the kind you don't need."
+    },
+    {
+     "who": "host",
+     "text": "Coming up, a front door at eleven at night, and a backup plan that dies at the same moment as the thing it's backing up."
+    },
+    {
+     "who": "guest",
+     "text": "Every site changes its fees and its timings, so read the page for yours before you count on any of this. This isn't legal advice."
+    }
+   ]
+  },
+  {
+   "heading": "Smart locks and self check-in: the battery nobody planned for",
+   "visuals": [
+    "blue front door",
+    "old key",
+    "snowy street night",
+    "brass door handle",
+    "snowy doorstep",
+    "porch steps"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Front doors. I'll admit it, I love a keypad. No key to hand over, no waiting up for a late flight."
+    },
+    {
+     "who": "guest",
+     "text": "Me too. It might be the kindest thing you can automate. They get in when they get in. Nobody has to make small talk at midnight with a bag on their foot. But the code should be theirs alone, and it should be new for every stay."
+    },
+    {
+     "who": "host",
+     "text": "Can that part look after itself?"
+    },
+    {
+     "who": "guest",
+     "text": "It can. As of this fall, Airbnb can link to certain smart locks in Canada and the United States. Each guest gets their own code, and it stops working thirty minutes after checkout. With any other keypad, changing it is your job, so put it on the turnover list.",
+     "card": {
+      "type": "stat",
+      "big": "30 minutes",
+      "label": "after checkout, the guest's code expires on a lock linked to Airbnb",
+      "source": "Airbnb Resource Centre, fall 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So where does it go wrong?"
+    },
+    {
+     "who": "guest",
+     "text": "In the cold. A host told this one on a forum. It's minus twenty five and snowing. It's eleven at night. The guests come back from a late dinner, and the door won't open. The batteries were done."
+    },
+    {
+     "who": "host",
+     "text": "Eleven at night, in their good shoes."
+    },
+    {
+     "who": "guest",
+     "text": "And winter doesn't help. One of the big battery makers says ordinary alkaline batteries perform worse as the temperature drops. The energy's still in there. It's just harder to get at."
+    },
+    {
+     "who": "host",
+     "text": "But you'd have a backup code, wouldn't you?"
+    },
+    {
+     "who": "guest",
+     "text": "Here's the part nobody tells you about smart locks. The backup code can die at the same moment as the lock."
+    },
+    {
+     "who": "host",
+     "text": "At the same moment? How?"
+    },
+    {
+     "who": "guest",
+     "text": "On a lock linked to Airbnb, the backup code is there for when the lock goes offline. As of this fall, the help page says it only works if the lock is powered on. So when the battery goes, both codes go with it."
+    },
+    {
+     "who": "host",
+     "text": "So a second code isn't a second way in."
+    },
+    {
+     "who": "guest",
+     "text": "It's the same tired battery. You want something that doesn't need electricity. A real key, in a box with its own dial. Airbnb asks for a backup way in as well, and it's only shown to a confirmed guest who can't get through the door.",
+     "card": {
+      "type": "point",
+      "text": "A second code isn't a second way in. A real key is."
+     }
+    },
+    {
+     "who": "host",
+     "text": "I'm going to go and check where my spare key is."
+    },
+    {
+     "who": "guest",
+     "text": "Everybody should. If it's in the kitchen drawer, inside the locked house, it's a very safe key."
+    },
+    {
+     "who": "host",
+     "text": "So what's the routine for the batteries?"
+    },
+    {
+     "who": "guest",
+     "text": "That same host now changes them all once a year, on the same day as the smoke alarms. And every guest is told what the blinking light means, and to call if they see it. I'd add one thing. Do it in the fall, before the cold does it for you."
+    },
+    {
+     "who": "host",
+     "text": "But say it's already happened. There's somebody on the step right now."
+    },
+    {
+     "who": "guest",
+     "text": "Then they get you, not a message. As of this fall, Airbnb expects hosts to answer within an hour, in local daytime hours, when it's close to check in or something urgent comes up. That's the rule. But on a doorstep in January, an hour's a very long time. So somebody has to pick up, you or a person you trust.",
+     "card": {
+      "type": "rule",
+      "title": "When it's urgent",
+      "text": "Hosts are expected to respond within 1 hour during local daytime hours.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Fall 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about the instructions for the door? Because every keypad seems to want something different."
+    },
+    {
+     "who": "guest",
+     "text": "One photo in daylight and one in the dark. Then the steps, in order, in the fewest words you can manage. And test it with your gloves on. If you can't press the buttons in gloves, neither can they."
+    },
+    {
+     "who": "host",
+     "text": "With gloves on. That's the most Canadian advice we've ever given."
+    },
+    {
+     "who": "guest",
+     "text": "I'm very proud of it. Now, read the page for your own lock and your own booking site, because they won't all work this way. This isn't legal advice."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "doormat",
+    "kettle stove",
+    "round thermostat",
+    "window seat"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "A quick word from us, because it fits here. Keegix makes the welcome book your messages can point to. Check in, parking, the heat, trash day and local picks sit on one page, and guests open it from a link or a sign they scan. No app and no account. So your automatic message can stay short. One hello, and one link."
+    },
+    {
+     "who": "host",
+     "text": "When something changes, you edit the page, and the link stays the same. It's free for one property, at keegix dot com, slash start. Now, Leon, tell me about the cleaner who finds out about Saturday on Saturday.",
+     "card": {
+      "type": "point",
+      "text": "Free for one property at keegix.com/start"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Cleaner schedules, smart thermostats and noise monitors: what to tell guests",
+   "visuals": [
+    "laundry line",
+    "tin bucket",
+    "bicycle basket",
+    "cast iron radiator",
+    "rooftops at night",
+    "broken glass"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Everybody has met that cleaner. A guest adds a night. You see it, you're pleased, you go back to your lunch. And on Saturday the cleaner walks in on two people in bathrobes."
+    },
+    {
+     "who": "host",
+     "text": "So the weak link is the host."
+    },
+    {
+     "who": "guest",
+     "text": "The host is a very tired piece of software. So take yourself out of it. On Airbnb you can add your cleaner with calendar access only. They can see when guests check in and check out. They can't message your guests or edit anything. You're just both reading the same calendar.",
+     "card": {
+      "type": "compare",
+      "left_title": "Your cleaner can",
+      "left": "See check-in and checkout dates",
+      "right_title": "Your cleaner can't",
+      "right": "Message guests or edit the calendar"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And that's it? Nobody has to say anything?"
+    },
+    {
+     "who": "guest",
+     "text": "Ah, no. A calendar can tell your cleaner. It can't hear them say yes. So a person still sends one line, the day before. Out at eleven, next guests at four, are you all right for that? Then wait for the yes. If it doesn't come, you've still got a day to fix it.",
+     "card": {
+      "type": "point",
+      "text": "A calendar can tell your cleaner. It can't hear a yes."
+     }
+    },
+    {
+     "who": "host",
+     "text": "I like that. And if you want the turnover itself, room by room, that's our December sixteenth episode. Now, gadgets. You've told me there's one thing a host can do with a smart thermostat that makes a house feel haunted."
+    },
+    {
+     "who": "guest",
+     "text": "There is. Natural Resources Canada says a smart thermostat lets you control the temperature from your phone. For an empty cottage in winter, that's real peace of mind. But once somebody's in there, take your hands off it."
+    },
+    {
+     "who": "host",
+     "text": "Really? What's the harm in one degree?"
+    },
+    {
+     "who": "guest",
+     "text": "Be the guest for a second. You're in a strange house. You're chilly, so you turn the heat up. And a minute later, by itself, the number goes down. To you, that's one degree. To them, it's a ghost."
+    },
+    {
+     "who": "host",
+     "text": "And the ghost is watching the gas bill."
+    },
+    {
+     "who": "guest",
+     "text": "So tell them it's there, and tell them who controls it. As of this fall, Airbnb encourages hosts to mention smart devices and to let guests unplug them. Vrbo goes further. They're allowed if you disclose them, and guests have to be able to turn them off.",
+     "card": {
+      "type": "rule",
+      "title": "Smart devices",
+      "text": "Airbnb encourages telling guests. Vrbo requires it, and guests must be able to switch them off.",
+      "source": "Airbnb and Vrbo policies",
+      "as_of": "Fall 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What about noise monitors? People hear that and think somebody's listening."
+    },
+    {
+     "who": "guest",
+     "text": "So answer that fear before they have it. The kind that's allowed measures how loud it is, and for how long. It doesn't record what anybody says. On Airbnb you have to disclose it, and it can't be in a bedroom, a bathroom or anywhere people sleep. On Vrbo it has to be in the listing before they book, and it can't record or send any audio.",
+     "card": {
+      "type": "rule",
+      "title": "Noise monitors",
+      "text": "Disclose them. No audio recording. On Airbnb, never in bedrooms, bathrooms or sleeping areas.",
+      "source": "Airbnb and Vrbo policies",
+      "as_of": "Fall 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So it goes off at midnight. What does the machine send?"
+    },
+    {
+     "who": "guest",
+     "text": "To the guest? Nothing. It tells me, and I write to them. Because I don't know what that noise is. It might be a party. It might be a baby. It might be somebody who's just dropped a tray of glasses and is standing very still in their socks. An automatic warning treats all three like a party."
+    },
+    {
+     "who": "host",
+     "text": "So what do you write?"
+    },
+    {
+     "who": "guest",
+     "text": "Hi, it's Leon. It's sounding a bit loud over there. Is everybody all right? If it's a party, they know I know. If it's the tray of glasses, I've just offered to help."
+    },
+    {
+     "who": "host",
+     "text": "It starts with, are you all right. That's a neighbour, not an alarm."
+    },
+    {
+     "who": "guest",
+     "text": "That's the voice you want. And it brings us to the short list I'd tape to the wall, the things no machine should ever say for you. Before that, some towns and provinces add their own rules on devices like these, so check where you are. This isn't legal advice."
+    }
+   ]
+  },
+  {
+   "heading": "What never to automate: trouble, complaints and apologies",
+   "visuals": [
+    "pressure gauge",
+    "railway signal",
+    "shower head",
+    "umbrella",
+    "desk bell",
+    "telephone booth"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay, the list. What never gets automated at your place?"
+    },
+    {
+     "who": "guest",
+     "text": "Three things. A guest in trouble. A complaint. And an apology. When one of those turns up, a person answers, even if it's only to say, I've seen this, give me ten minutes.",
+     "card": {
+      "type": "list",
+      "title": "Never automate",
+      "items": [
+       "A guest in trouble",
+       "A complaint",
+       "An apology"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Start with trouble. What's the very first thing you do?"
+    },
+    {
+     "who": "guest",
+     "text": "When something goes wrong in a stay, switch off the cheerful messages first. Everybody forgets. You're ringing the plumber, you're finding a heater, and meanwhile there's a message sitting in the queue that says, hope you're having a wonderful time.",
+     "card": {
+      "type": "point",
+      "text": "When something goes wrong, skip the cheerful messages first."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And it's going to land while they've got no hot water."
+    },
+    {
+     "who": "guest",
+     "text": "At breakfast. With a smiley face. So go to that one booking, find the messages that haven't gone yet, and skip them. Airbnb lets you do that for a single reservation, and everybody else still gets theirs."
+    },
+    {
+     "who": "host",
+     "text": "Nobody wants to be asked about the lovely local walks from inside a cold shower."
+    },
+    {
+     "who": "guest",
+     "text": "They really don't. After that, you write to them yourself. What's happened, what you're doing, and when they'll hear from you next."
+    },
+    {
+     "who": "host",
+     "text": "Now, you told me there's an old research paper that every host with a smart lock should know about."
+    },
+    {
+     "who": "guest",
+     "text": "Nineteen eighty three. A psychologist called Lisanne Bainbridge was writing about people who look after big automated systems. She called it Ironies of Automation. And one of the ironies is this. When you take away the easy parts of somebody's job, you can make the hard parts harder.",
+     "card": {
+      "type": "history",
+      "year": "1983",
+      "text": "Lisanne Bainbridge publishes Ironies of Automation, about the work machines leave for people."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Harder? You'd think they'd have more time."
+    },
+    {
+     "who": "guest",
+     "text": "More time, and less practice. Skills fade when you don't use them. Now think about your own phone. You've automated the parking and the checkout. Lovely. So the only messages that still reach you are the awful ones. And you haven't had an ordinary chat with a guest in weeks."
+    },
+    {
+     "who": "host",
+     "text": "So the quiet phone has a catch."
+    },
+    {
+     "who": "guest",
+     "text": "A small one, and here's the second reason I promised you. I write that first evening message by hand to stay in practice. One ordinary, friendly exchange with every guest. So when the bad night comes, I'm not a stranger to them, and I haven't forgotten how to talk."
+    },
+    {
+     "who": "host",
+     "text": "Oh, that's good. The first reason is for them, and the second one's for you."
+    },
+    {
+     "who": "guest",
+     "text": "She had something for hosts who can't stop checking the app, too. She pointed to research which found that even a very motivated person can't keep a close watch on something where almost nothing happens for more than about half an hour. So don't guard it. Let it ring when it needs you, and put it in a drawer when it doesn't."
+    },
+    {
+     "who": "host",
+     "text": "That's permission to stop looking, and I'll take it. Now, apologies. Why can't sorry be automatic? Sorry is sorry."
+    },
+    {
+     "who": "guest",
+     "text": "It turns out it might not be. Researchers asked people to imagine arriving at a hotel, and the front desk can't find the reservation. When a human receptionist said sorry, people were more willing to come back than when nobody apologized. When a robot said sorry, there was no such effect.",
+     "card": {
+      "type": "compare",
+      "left_title": "A person says sorry",
+      "left": "More willing to come back",
+      "right_title": "A robot says sorry",
+      "right": "No such effect"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Is that true for everybody?"
+    },
+    {
+     "who": "guest",
+     "text": "Fair question, and no. Their second experiment was more mixed. Older travellers were actually more satisfied when the robot apologized. And by older, they meant around forty six, so thank you very much. I won't call it a law of nature. But if I've let somebody down, I know who's saying it."
+    },
+    {
+     "who": "host",
+     "text": "What if you just make the machine sound more human? Give it a name, and a bit of charm."
+    },
+    {
+     "who": "guest",
+     "text": "That can backfire, and it's worst when you need it most. Researchers at Oxford looked at nearly thirty five thousand real chats with a customer service bot, and ran experiments as well. With angry customers, the more human the bot seemed, the less satisfied they were.",
+     "card": {
+      "type": "stat",
+      "big": "Nearly 35,000",
+      "label": "real chats studied. Angry customers were less satisfied with humanlike bots",
+      "source": "Crolic and colleagues, Journal of Marketing"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Because it seemed like a person, so they expected a person's help."
+    },
+    {
+     "who": "guest",
+     "text": "And they didn't get it. But the same study found something you can use. When the bot lowered expectations at the start, angry customers stopped reacting so badly. So my booking message says, this is my automatic hello, so you've got the details right away. Write back any time, and you'll get me."
+    },
+    {
+     "who": "host",
+     "text": "And then it has to be true."
+    },
+    {
+     "who": "guest",
+     "text": "That's the whole trick, really."
+    },
+    {
+     "who": "host",
+     "text": "So, two things left. How to make the automatic ones sound like you. And what on earth was hanging on that undertaker's wall."
+    }
+   ]
+  },
+  {
+   "heading": "How to sound like a person, and what the undertaker missed",
+   "visuals": [
+    "cinnamon buns",
+    "candlestick telephone",
+    "rusty sign",
+    "telegraph pole",
+    "water faucet",
+    "brick wall"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "The sound of it first. What are your rules?"
+    },
+    {
+     "who": "guest",
+     "text": "Three. Read it out loud, and cut anything you'd never say to somebody's face. We hope this message finds you well. Nobody has ever said that on a doorstep. Two, one message, one job. If it's about getting in, it's only about getting in. And three, put in one detail that nobody else could have written.",
+     "card": {
+      "type": "list",
+      "title": "Sound like a person",
+      "items": [
+       "Read it out loud",
+       "One message, one job",
+       "One detail only you know"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Give me yours, then."
+    },
+    {
+     "who": "guest",
+     "text": "The bread's ready at seven, and the cinnamon buns go first. Every single guest gets that line, and it still doesn't sound like a form letter, because it could only have come from here."
+    },
+    {
+     "who": "host",
+     "text": "So the sending's automatic. The sentence isn't."
+    },
+    {
+     "who": "guest",
+     "text": "That's the difference. Right. The undertaker."
+    },
+    {
+     "who": "host",
+     "text": "Finally. Go on."
+    },
+    {
+     "who": "guest",
+     "text": "An undertaker helped to invent automatic telephone calls because he was sure the operators were stealing his customers. His name was Almon Strowger. He complained, again and again. Repair crews came out, and they never found a fault."
+    },
+    {
+     "who": "host",
+     "text": "So he got rid of the operators."
+    },
+    {
+     "who": "guest",
+     "text": "He got rid of the need for them. His automatic exchange opened in La Porte, Indiana, in eighteen ninety two. But the way one museum tells it, he'd hung his rusty old shop sign on the wall, right over his own telephone.",
+     "card": {
+      "type": "history",
+      "year": "1892",
+      "text": "The first automatic telephone exchange opens in La Porte, Indiana."
+     }
+    },
+    {
+     "who": "host",
+     "text": "No."
+    },
+    {
+     "who": "guest",
+     "text": "When a draft came in, the sign swung and shorted the line. Then the repair crew opened the door, the sign shifted, and the phone was fine. He reinvented the telephone, and it was the sign."
+    },
+    {
+     "who": "host",
+     "text": "That's wonderful. Is it true?"
+    },
+    {
+     "who": "guest",
+     "text": "It's been told a few different ways, so hold it lightly. But I ask myself the question every time. Is this really a job for a machine? Or is there a sign on the wall?",
+     "card": {
+      "type": "point",
+      "text": "Before you automate it, look for the sign on the wall."
+     }
+    },
+    {
+     "who": "host",
+     "text": "What does that look like in a rental?"
+    },
+    {
+     "who": "guest",
+     "text": "Made up one, but you'll recognize it. Every week, somebody asks how to get hot water. So the host sets up an automatic message about the hot water. Then a reminder. Then a photo. And the real trouble is that somebody put the taps on the wrong way round. Hot on the right, cold on the left. A plumber sorts it out in one visit, and nobody asks again."
+    },
+    {
+     "who": "host",
+     "text": "So the best message is the one you never have to send."
+    },
+    {
+     "who": "guest",
+     "text": "Always. First, fix what's making them ask. Then write down what's left. Then let the machine send it. Most of us start at the end, because the end's the fun part.",
+     "card": {
+      "type": "list",
+      "title": "In this order",
+      "items": [
+       "Fix what makes them ask",
+       "Write down what's left",
+       "Let the machine send it"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And that's how you get the evening back. Not by hiding from your guests."
+    },
+    {
+     "who": "guest",
+     "text": "No. By sorting things out, so that when the phone does ring, you're glad to pick it up."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: what to automate, and what to keep",
+   "visuals": [
+    "bread oven",
+    "stone path",
+    "garden bench",
+    "evening window"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's pull it together. One. If the answer's the same for every guest, a machine can send it. If it depends on how they're feeling, it's yours.",
+     "card": {
+      "type": "list",
+      "title": "Remember these",
+      "items": [
+       "Same answer? Automate it",
+       "Refresh linked calendars",
+       "Keep a real key",
+       "Apologize in person"
+      ]
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Two. Three messages is plenty. And check what happens to the guest who books at four o'clock for tonight."
+    },
+    {
+     "who": "host",
+     "text": "Three. Linked calendars have a gap. Refresh after every booking, and let people book instantly on one site only."
+    },
+    {
+     "who": "guest",
+     "text": "Four. Change the lock batteries in the fall, and keep a real key outside the house. The backup code runs on the same battery."
+    },
+    {
+     "who": "host",
+     "text": "Five. Tell guests about the thermostat and the noise monitor, and when one goes off, let a person do the writing."
+    },
+    {
+     "who": "guest",
+     "text": "And when it all goes wrong, skip the cheerful messages and say sorry yourself. Then go and look for the sign on the wall."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "harbour lights",
+    "snowy rooftops",
+    "bakery bread",
+    "armchair"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's the show for this week. The rules, the studies and the forum stories are all linked in the description. If it's the cleaning you're stuck on, our December sixteenth episode has the whole turnover. Thank you to Leon, and to the bakery."
+    },
+    {
+     "who": "host",
+     "text": "If you'd like check in, parking and the heat on one page that your messages can link to, start free with one property at keegix dot com, slash start. Next Tuesday, how to get more good guest reviews, and what to write under a bad one. Until then, happy New Year. I hope your phone's very quiet.",
+     "card": {
+      "type": "point",
+      "text": "Start free at keegix.com/start"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Airbnb Help Centre: Create scheduled quick replies (triggers, last-minute bookings, skipping a message)",
+   "url": "https://www.airbnb.ca/help/article/2897"
+  },
+  {
+   "label": "Airbnb Resource Centre: Using scheduled messages to save time (three key moments)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/using-scheduled-messages-to-save-time-275"
+  },
+  {
+   "label": "Vrbo Help: How do I use the Inbox (scheduled templates)",
+   "url": "https://help.vrbo.com/articles/How-do-I-use-the-Inbox"
+  },
+  {
+   "label": "Booking.com Partner Help: Templates, automatic replies and message notifications",
+   "url": "https://partner.booking.com/en-us/help/reservations/contact-extranet/setting-templates-automatic-replies-and-message-notifications"
+  },
+  {
+   "label": "Air Hosts Forum: Excessive messages from hosts (retold)",
+   "url": "https://airhostsforum.com/t/excessive-messages-from-hosts-and-abnb/57353"
+  },
+  {
+   "label": "Airbnb Help Centre: How temporary phone numbers work (guest phone shortcut removed)",
+   "url": "https://www.airbnb.ca/help/article/3764"
+  },
+  {
+   "label": "Airbnb Help Centre: Connect your Airbnb calendar to other websites (three-hour updates, refresh, blocked nights)",
+   "url": "https://www.airbnb.com/help/article/99"
+  },
+  {
+   "label": "Vrbo Help: Import an iCal or Google calendar (sync timing)",
+   "url": "https://help.vrbo.com/articles/How-do-I-import-my-iCal-or-Google-calendar"
+  },
+  {
+   "label": "Booking.com Partner Community: What you need to know about the sync calendar feature",
+   "url": "https://partner.booking.com/en-us/community/bookingcom-updates-and-announcements/what-you-need-know-about-sync-calendar-feature-your"
+  },
+  {
+   "label": "Air Hosts Forum: Calendar sync issue caused a double booking (retold)",
+   "url": "https://airhostsforum.com/t/calendar-sync-issue-between-airbnb-and-bdc-caused-double-booking-and-great-anxiety-to-me/43707"
+  },
+  {
+   "label": "Airbnb Help Centre: Host cancellation policy (fees, double booking)",
+   "url": "https://www.airbnb.ca/help/article/990"
+  },
+  {
+   "label": "Airbnb Resource Centre: Connect a smart lock to Airbnb (unique codes, 30 minutes after checkout)",
+   "url": "https://www.airbnb.com/resources/hosting-homes/a/connect-a-smart-lock-to-airbnb-for-smoother-check-ins-667"
+  },
+  {
+   "label": "Airbnb Help Centre: Smart lock backup codes (only work if the lock has power)",
+   "url": "https://www.airbnb.com/help/article/3486"
+  },
+  {
+   "label": "Airbnb Help Centre: Connecting a smart lock (US and Canada, backup entry method)",
+   "url": "https://www.airbnb.com/help/article/3478"
+  },
+  {
+   "label": "Air Hosts Forum: Reliable house access (guests locked out in the cold, retold)",
+   "url": "https://airhostsforum.com/t/reliable-house-access/61997?page=2"
+  },
+  {
+   "label": "Energizer: Alkaline battery application manual (cold temperatures)",
+   "url": "https://data.energizer.com/pdfs/alkaline_appman.pdf"
+  },
+  {
+   "label": "Airbnb Help Centre: Ground rules for home hosts (one-hour response)",
+   "url": "https://www.airbnb.com/help/article/2895"
+  },
+  {
+   "label": "Airbnb Help Centre: Co-host permissions (calendar access)",
+   "url": "https://www.airbnb.com/help/article/1534"
+  },
+  {
+   "label": "Natural Resources Canada: Is your thermostat smart enough?",
+   "url": "https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/your-thermostat-smart-enough"
+  },
+  {
+   "label": "Airbnb Help Centre: Security cameras, noise decibel monitors and smart home devices",
+   "url": "https://www.airbnb.com/help/article/3061"
+  },
+  {
+   "label": "Expedia Group: Use of surveillance policy (applies to Vrbo rentals)",
+   "url": "https://expediagroup.com/en-us/marketplace-policies/use-of-surveillance-policy"
+  },
+  {
+   "label": "Wikipedia: Ironies of Automation (author, year and journal)",
+   "url": "https://en.wikipedia.org/wiki/Ironies_of_Automation"
+  },
+  {
+   "label": "Lisanne Bainbridge: Ironies of Automation, Automatica 19(6), 1983",
+   "url": "https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf"
+  },
+  {
+   "label": "Wang, Hwang and Guchait: When robot (vs. human) employees say sorry following service failure (2021)",
+   "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/93113/1/Wang_Robot_Vs._Human.pdf"
+  },
+  {
+   "label": "EurekAlert: When humanlike chatbots miss the mark (Crolic, Thomaz, Hadi and Stephen, Journal of Marketing)",
+   "url": "https://www.eurekalert.org/news-releases/932151"
+  },
+  {
+   "label": "Oxford Said Business School: Chatbots get blame if they look too human",
+   "url": "https://sbs.ox.ac.uk/news/chatbots-get-blame-if-they-look-too-human"
+  },
+  {
+   "label": "MIT Technology Review: No Operator, Please (Strowger, 1891 patent, 1892 exchange)",
+   "url": "https://www.technologyreview.com/2000/01/01/41433/no-operator-please/"
+  },
+  {
+   "label": "National Inventors Hall of Fame: Almon Brown Strowger",
+   "url": "https://www.invent.org/inductees/almon-brown-strowger"
+  },
+  {
+   "label": "Aurora Regional Fire Museum: The Strowger telephone and the war against telephone operators (the sign)",
+   "url": "https://www.auroraregionalfiremuseum.org/news/2026/4/8/from-the-collection-the-strowger-telephone-and-the-war-against-telephone-operators"
+  },
+  {
+   "label": "Tom Farley's Landline Telephone History, Part 5 (another telling of the sign story)",
+   "url": "https://telephoneworld.org/landline-telephone-history/tom-farleys-landline-telephone-history-part-5/"
+  },
+  {
+   "label": "Keegix: features and Free plan",
+   "url": "https://keegix.com/"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Are your messages skipping tonight's guest?",
+   "from": [
+    2,
+    16
+   ],
+   "to": [
+    2,
+    21
+   ],
+   "caption": "The guest who booked for tonight may never see your scheduled directions. One switch changes that.\n#airbnbhost #hosttips #shorttermrental"
+  },
+  {
+   "title": "Two bookings. One set of beds.",
+   "from": [
+    3,
+    0
+   ],
+   "to": [
+    3,
+    5
+   ],
+   "caption": "Linked calendars don't talk all day. They check in with each other.\n#airbnbhost #vrbohost #hosttips"
+  },
+  {
+   "title": "Your smart lock's backup can die too",
+   "from": [
+    4,
+    9
+   ],
+   "to": [
+    4,
+    13
+   ],
+   "caption": "A second code isn't a second way in. Go and find your spare key.\n#airbnbhost #smartlock #selfcheckin"
+  },
+  {
+   "title": "Something broke? Do this first",
+   "from": [
+    7,
+    3
+   ],
+   "to": [
+    7,
+    7
+   ],
+   "caption": "Somewhere in the queue is a message that says hope you're having a wonderful time.\n#airbnbhost #guestexperience #hosttips"
+  },
+  {
+   "title": "He reinvented the phone. It was the sign.",
+   "from": [
+    8,
+    7
+   ],
+   "to": [
+    8,
+    11
+   ],
+   "caption": "Before you automate it, look for the sign on the wall.\n#history #automation #smallbusiness"
+  }
+ ]
+}
