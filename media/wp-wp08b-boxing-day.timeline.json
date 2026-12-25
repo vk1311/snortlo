@@ -1,0 +1,5456 @@
+{
+"slug": "wp08b-boxing-day",
+"brand": "waypoint",
+"duration": 746.734833333334,
+"res": [
+1280,
+720
+],
+"shots": [
+{
+"start": 0.0,
+"end": 7.749875,
+"img": "/home/claude/snortlo/waypoint/assets/2d9394bc35-1.jpg",
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 7.749875,
+"end": 16.632458333333336,
+"img": "/home/claude/snortlo/waypoint/assets/2d9394bc35-2.jpg",
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+},
+"motion": 1,
+"seg": 0
+},
+{
+"start": 16.632458333333336,
+"end": 35.34008333333333,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-0.jpg",
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 2,
+"seg": 0
+},
+{
+"start": 35.34008333333333,
+"end": 41.93837500000001,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-1.jpg",
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 3,
+"seg": 0
+},
+{
+"start": 41.93837500000001,
+"end": 50.09395833333335,
+"img": "/home/claude/snortlo/waypoint/assets/2d9394bc35-1.jpg",
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 50.09395833333335,
+"end": 61.416041666666686,
+"img": "/home/claude/snortlo/waypoint/assets/2d9394bc35-2.jpg",
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 61.416041666666686,
+"end": 72.20662500000003,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-0.jpg",
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 72.20662500000003,
+"end": 81.87770833333337,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-1.jpg",
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 81.87770833333337,
+"end": 92.8631666666667,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-2.jpg",
+"credit": {
+"title": "Chicken fillet baguette (in paper wrapping) from spar liffey street dublin 2023 public domain documented by alan butler",
+"creator": "ALANBUTLERcommons",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Chicken_fillet_baguette_(in_paper_wrapping)_from_spar_liffey_street_dublin_2023_public_domain_documented_by_alan_butler.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 92.8631666666667,
+"end": 102.4941666666667,
+"img": "/home/claude/snortlo/waypoint/assets/a54bdbfa44-0.jpg",
+"credit": {
+"title": "Snowbank Oulu Market Square 20210225",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Snowbank_Oulu_Market_Square_20210225.jpg",
+"via": "Wikimedia Commons",
+"query": "snowbank"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 102.4941666666667,
+"end": 110.60862500000003,
+"img": "/home/claude/snortlo/waypoint/assets/2d9394bc35-1.jpg",
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 110.60862500000003,
+"end": 118.25662500000004,
+"img": "/home/claude/snortlo/waypoint/assets/2d9394bc35-2.jpg",
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 118.25662500000004,
+"end": 128.43937500000004,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-0.jpg",
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 128.43937500000004,
+"end": 138.35600000000002,
+"img": "/home/claude/snortlo/waypoint/assets/be6a3680ed-1.jpg",
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 138.35600000000002,
+"end": 147.42958333333337,
+"img": "/home/claude/snortlo/waypoint/assets/5ef0fb517f-0.jpg",
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 147.42958333333337,
+"end": 158.06658333333337,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 158.06658333333337,
+"end": 167.12295833333334,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 167.12295833333334,
+"end": 175.25825,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 175.25825,
+"end": 186.77866666666665,
+"img": "/home/claude/snortlo/waypoint/assets/5ef0fb517f-0.jpg",
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 186.77866666666665,
+"end": 201.17366666666666,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 201.17366666666666,
+"end": 210.7865,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 210.7865,
+"end": 223.2711666666666,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 223.2711666666666,
+"end": 232.76749999999993,
+"img": "/home/claude/snortlo/waypoint/assets/5ef0fb517f-0.jpg",
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 232.76749999999993,
+"end": 245.68149999999994,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 245.68149999999994,
+"end": 254.13895833333325,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 254.13895833333325,
+"end": 261.85895833333325,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 261.85895833333325,
+"end": 270.8021666666666,
+"img": "/home/claude/snortlo/waypoint/assets/e31c3cf5d4-0.jpg",
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 270.8021666666666,
+"end": 278.79483333333326,
+"img": "/home/claude/snortlo/waypoint/assets/e31c3cf5d4-1.jpg",
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 278.79483333333326,
+"end": 289.46504166666654,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 289.46504166666654,
+"end": 297.1619166666665,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 297.1619166666665,
+"end": 306.2609583333332,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 306.2609583333332,
+"end": 313.66899999999987,
+"img": "/home/claude/snortlo/waypoint/assets/e31c3cf5d4-0.jpg",
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 313.66899999999987,
+"end": 321.0842499999999,
+"img": "/home/claude/snortlo/waypoint/assets/e31c3cf5d4-1.jpg",
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 321.0842499999999,
+"end": 328.91429166666654,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 328.91429166666654,
+"end": 341.8166249999998,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 341.8166249999998,
+"end": 350.38424999999984,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 350.38424999999984,
+"end": 357.5352083333332,
+"img": "/home/claude/snortlo/waypoint/assets/e31c3cf5d4-0.jpg",
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 357.5352083333332,
+"end": 365.52058333333315,
+"img": "/home/claude/snortlo/waypoint/assets/e31c3cf5d4-1.jpg",
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 365.52058333333315,
+"end": 377.27016666666646,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 377.27016666666646,
+"end": 384.7253333333331,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 384.7253333333331,
+"end": 394.01208333333307,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 394.01208333333307,
+"end": 402.23920833333307,
+"img": "/home/claude/snortlo/waypoint/assets/7273483f86-0.jpg",
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 402.23920833333307,
+"end": 410.1107916666664,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-0.jpg",
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 410.1107916666664,
+"end": 418.4930416666664,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-2.jpg",
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 418.4930416666664,
+"end": 424.82441666666637,
+"img": "/home/claude/snortlo/waypoint/assets/1b2a99945c-0.jpg",
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 424.82441666666637,
+"end": 436.445458333333,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-0.jpg",
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 436.445458333333,
+"end": 445.67204166666636,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-1.jpg",
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 445.67204166666636,
+"end": 454.8467916666663,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-2.jpg",
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 454.8467916666663,
+"end": 463.82154166666635,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 463.82154166666635,
+"end": 475.0363749999996,
+"img": "/home/claude/snortlo/waypoint/assets/970d3f84d9-0.jpg",
+"credit": {
+"title": "Canadian law books (31460630695)",
+"creator": "David Whelan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Canadian_law_books_(31460630695).jpg",
+"via": "Wikimedia Commons",
+"query": "law books"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 475.0363749999996,
+"end": 485.7227916666663,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-0.jpg",
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 485.7227916666663,
+"end": 493.4942916666663,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-1.jpg",
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 493.4942916666663,
+"end": 502.7322083333329,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-2.jpg",
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 502.7322083333329,
+"end": 510.2362499999996,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 510.2362499999996,
+"end": 517.4794166666663,
+"img": "/home/claude/snortlo/waypoint/assets/970d3f84d9-0.jpg",
+"credit": {
+"title": "Canadian law books (31460630695)",
+"creator": "David Whelan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Canadian_law_books_(31460630695).jpg",
+"via": "Wikimedia Commons",
+"query": "law books"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 517.4794166666663,
+"end": 526.782083333333,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-0.jpg",
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 526.782083333333,
+"end": 533.9532499999998,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-1.jpg",
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 533.9532499999998,
+"end": 541.9351666666664,
+"img": "/home/claude/snortlo/waypoint/assets/f0775f6143-2.jpg",
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 541.9351666666664,
+"end": 550.5474166666665,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 550.5474166666665,
+"end": 561.0408749999999,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 561.0408749999999,
+"end": 570.3330416666666,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 570.3330416666666,
+"end": 579.7726250000001,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 579.7726250000001,
+"end": 588.944375,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 588.944375,
+"end": 596.1219166666668,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 596.1219166666668,
+"end": 612.5749166666667,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 612.5749166666667,
+"end": 622.8082500000002,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 622.8082500000002,
+"end": 629.9616666666668,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 629.9616666666668,
+"end": 638.8767500000001,
+"img": "/home/claude/snortlo/waypoint/assets/c0bbc3b2f4-0.jpg",
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 638.8767500000001,
+"end": 653.7390000000004,
+"img": "/home/claude/snortlo/waypoint/assets/aabd702a6e-0.jpg",
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 653.7390000000004,
+"end": 665.7102916666671,
+"img": "/home/claude/snortlo/waypoint/assets/aabd702a6e-1.jpg",
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+},
+"motion": 1,
+"seg": 7
+},
+{
+"start": 665.7102916666671,
+"end": 674.1316666666672,
+"img": "/home/claude/snortlo/waypoint/assets/aabd702a6e-2.jpg",
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+},
+"motion": 2,
+"seg": 7
+},
+{
+"start": 674.1316666666672,
+"end": 685.8675833333339,
+"img": "/home/claude/snortlo/waypoint/assets/c8a17eb52b-0.jpg",
+"credit": {
+"title": "Tudor fireplace in Westgate Museum 2026-07-12",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tudor_fireplace_in_Westgate_Museum_2026-07-12.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+},
+"motion": 3,
+"seg": 7
+},
+{
+"start": 685.8675833333339,
+"end": 693.6864166666675,
+"img": "/home/claude/snortlo/waypoint/assets/c8a17eb52b-1.jpg",
+"credit": {
+"title": "Fireplace, Armada Room, Effingham Golf Club, Effingham, Surrey - September 2025 - 02",
+"creator": "Mertbiol",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Fireplace,_Armada_Room,_Effingham_Golf_Club,_Effingham,_Surrey_-_September_2025_-_02.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 693.6864166666675,
+"end": 703.3842083333342,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 1,
+"seg": 7
+},
+{
+"start": 703.3842083333342,
+"end": 710.4083750000008,
+"img": "/home/claude/snortlo/waypoint/assets/aabd702a6e-0.jpg",
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+},
+"motion": 2,
+"seg": 7
+},
+{
+"start": 710.4083750000008,
+"end": 719.5201666666674,
+"img": "/home/claude/snortlo/waypoint/assets/aabd702a6e-1.jpg",
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+},
+"motion": 3,
+"seg": 7
+},
+{
+"start": 719.5201666666674,
+"end": 728.869458333334,
+"img": "/home/claude/snortlo/waypoint/assets/aabd702a6e-2.jpg",
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 728.869458333334,
+"end": 737.3856666666674,
+"img": "/home/claude/snortlo/waypoint/assets/c8a17eb52b-0.jpg",
+"credit": {
+"title": "Tudor fireplace in Westgate Museum 2026-07-12",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tudor_fireplace_in_Westgate_Museum_2026-07-12.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+},
+"motion": 1,
+"seg": 7
+},
+{
+"start": 737.3856666666674,
+"end": 746.734833333334,
+"img": "/home/claude/snortlo/waypoint/assets/c8a17eb52b-1.jpg",
+"credit": {
+"title": "Fireplace, Armada Room, Effingham Golf Club, Effingham, Surrey - September 2025 - 02",
+"creator": "Mertbiol",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Fireplace,_Armada_Room,_Effingham_Golf_Club,_Effingham,_Surrey_-_September_2025_-_02.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+},
+"motion": 2,
+"seg": 7
+}
+],
+"events": [
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Here's an unexpected truth.",
+"card": {
+"type": "point",
+"text": "Boxing Day: less than half of Black Friday"
+},
+"start": 2.6,
+"end": 4.136166666666667,
+"shot": 0,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Boxing Day is supposed to be Canada's big bargain day.",
+"card": {
+"type": "point",
+"text": "Boxing Day: less than half of Black Friday"
+},
+"start": 4.336166666666667,
+"end": 7.549875,
+"shot": 0,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "At the till, it now sees less than half the transactions of Black Friday.",
+"card": {
+"type": "point",
+"text": "Boxing Day: less than half of Black Friday"
+},
+"start": 7.749875,
+"end": 12.0185,
+"shot": 1,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "Moneris, the payments company that counted, says the trend is still heading down.",
+"card": {
+"type": "point",
+"text": "Boxing Day: less than half of Black Friday"
+},
+"start": 12.3185,
+"end": 16.332458333333335,
+"shot": 1,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "So who's actually making money when the red signs go up?",
+"card": null,
+"start": 16.632458333333336,
+"end": 19.322583333333334,
+"shot": 2,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "And should a small shop hang one at all?",
+"card": null,
+"start": 19.522583333333333,
+"end": 21.620166666666666,
+"shot": 2,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "By the end, you'll know why thirty percent off can wipe out most of a small shop's profit, why the law in one part of Canada has strong opinions about the whole day, and what an owner can do with the quietest week of the year instead.",
+"card": null,
+"start": 21.920166666666667,
+"end": 35.040083333333335,
+"shot": 2,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "Quick note.",
+"card": null,
+"start": 35.34008333333333,
+"end": 36.098416666666665,
+"shot": 3,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "This is general information as of December twenty twenty six.",
+"card": null,
+"start": 36.29841666666667,
+"end": 39.474583333333335,
+"shot": 3,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 0,
+"line": 4,
+"who": "host",
+"text": "This isn't legal or tax advice.",
+"card": null,
+"start": 39.67458333333334,
+"end": 41.43837500000001,
+"shot": 3,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Where does the name come from?",
+"card": {
+"type": "point",
+"text": "Where did Boxing Day come from?"
+},
+"start": 42.68837500000001,
+"end": 44.19587500000001,
+"shot": 4,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "It has nothing to do with boxing up gifts to return.",
+"card": {
+"type": "point",
+"text": "Where did Boxing Day come from?"
+},
+"start": 44.39587500000001,
+"end": 47.23237500000001,
+"shot": 4,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Past that, even the experts disagree.",
+"card": {
+"type": "point",
+"text": "Where did Boxing Day come from?"
+},
+"start": 47.432375000000015,
+"end": 49.79395833333335,
+"shot": 4,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "The Canadian Encyclopedia says the origin isn't definitively known.",
+"card": {
+"type": "list",
+"title": "Three theories, no final answer",
+"items": [
+"Church donation boxes",
+"Tips for tradespeople",
+"Servants' day off, with gifts"
+],
+"source": "National Geographic"
+},
+"start": 50.09395833333335,
+"end": 54.02683333333335,
+"shot": 5,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "National Geographic lists the main theories.",
+"card": {
+"type": "list",
+"title": "Three theories, no final answer",
+"items": [
+"Church donation boxes",
+"Tips for tradespeople",
+"Servants' day off, with gifts"
+],
+"source": "National Geographic"
+},
+"start": 54.22683333333335,
+"end": 56.807041666666684,
+"shot": 5,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "One is church donation boxes, with the money going to the poor the day after Christmas.",
+"card": {
+"type": "list",
+"title": "Three theories, no final answer",
+"items": [
+"Church donation boxes",
+"Tips for tradespeople",
+"Servants' day off, with gifts"
+],
+"source": "National Geographic"
+},
+"start": 57.00704166666669,
+"end": 61.21604166666668,
+"shot": 5,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "Another is the Christmas box, a tip that working people collected from the customers they'd served all year.",
+"card": {
+"type": "list",
+"title": "Three theories, no final answer",
+"items": [
+"Church donation boxes",
+"Tips for tradespeople",
+"Servants' day off, with gifts"
+],
+"source": "National Geographic"
+},
+"start": 61.416041666666686,
+"end": 67.80662500000003,
+"shot": 6,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "A third is servants getting the day off, with leftovers and gifts.",
+"card": null,
+"start": 68.00662500000003,
+"end": 71.90662500000003,
+"shot": 6,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The paper trail is a bit clearer.",
+"card": {
+"type": "history",
+"year": "1743",
+"text": "Earliest known use of the words Boxing Day, in a London trial"
+},
+"start": 72.20662500000003,
+"end": 74.04837500000004,
+"shot": 7,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The word history site Wordorigins finds the earliest known use of the name in a London trial, in January seventeen forty three.",
+"card": {
+"type": "history",
+"year": "1743",
+"text": "Earliest known use of the words Boxing Day, in a London trial"
+},
+"start": 74.24837500000004,
+"end": 81.67770833333337,
+"shot": 7,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The record reads, it was the day after Boxing Day.",
+"card": {
+"type": "history",
+"year": "1743",
+"text": "Earliest known use of the words Boxing Day, in a London trial"
+},
+"start": 81.87770833333337,
+"end": 85.24916666666671,
+"shot": 8,
+"credit": {
+"title": "Chicken fillet baguette (in paper wrapping) from spar liffey street dublin 2023 public domain documented by alan butler",
+"creator": "ALANBUTLERcommons",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Chicken_fillet_baguette_(in_paper_wrapping)_from_spar_liffey_street_dublin_2023_public_domain_documented_by_alan_butler.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "Notice the direction.",
+"card": null,
+"start": 85.54916666666671,
+"end": 86.8036666666667,
+"shot": 8,
+"credit": {
+"title": "Chicken fillet baguette (in paper wrapping) from spar liffey street dublin 2023 public domain documented by alan butler",
+"creator": "ALANBUTLERcommons",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Chicken_fillet_baguette_(in_paper_wrapping)_from_spar_liffey_street_dublin_2023_public_domain_documented_by_alan_butler.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "In all three theories, money or gifts go out, to people who worked or people in need.",
+"card": null,
+"start": 87.0036666666667,
+"end": 92.6631666666667,
+"shot": 8,
+"credit": {
+"title": "Chicken fillet baguette (in paper wrapping) from spar liffey street dublin 2023 public domain documented by alan butler",
+"creator": "ALANBUTLERcommons",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Chicken_fillet_baguette_(in_paper_wrapping)_from_spar_liffey_street_dublin_2023_public_domain_documented_by_alan_butler.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "The sale came later.",
+"card": null,
+"start": 92.8631666666667,
+"end": 94.01437500000003,
+"shot": 9,
+"credit": {
+"title": "Snowbank Oulu Market Square 20210225",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Snowbank_Oulu_Market_Square_20210225.jpg",
+"via": "Wikimedia Commons",
+"query": "snowbank"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "Here's an early Canadian one.",
+"card": {
+"type": "history",
+"year": "1913",
+"text": "A general store in Vernon, BC runs a December 26 sale to clear stock"
+},
+"start": 94.31437500000003,
+"end": 95.7677916666667,
+"shot": 9,
+"credit": {
+"title": "Snowbank Oulu Market Square 20210225",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Snowbank_Oulu_Market_Square_20210225.jpg",
+"via": "Wikimedia Commons",
+"query": "snowbank"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "On December twenty sixth, nineteen thirteen, a general store in Vernon, British Columbia advertised an economy sale.",
+"card": {
+"type": "history",
+"year": "1913",
+"text": "A general store in Vernon, BC runs a December 26 sale to clear stock"
+},
+"start": 95.9677916666667,
+"end": 102.2941666666667,
+"shot": 9,
+"credit": {
+"title": "Snowbank Oulu Market Square 20210225",
+"creator": "Estormiz",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Snowbank_Oulu_Market_Square_20210225.jpg",
+"via": "Wikimedia Commons",
+"query": "snowbank"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "The ad said profits, costs and values had all been disregarded.",
+"card": {
+"type": "history",
+"year": "1913",
+"text": "A general store in Vernon, BC runs a December 26 sale to clear stock"
+},
+"start": 102.4941666666667,
+"end": 106.32395833333337,
+"shot": 10,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "Then it admitted the real goal.",
+"card": null,
+"start": 106.52395833333337,
+"end": 108.06537500000003,
+"shot": 10,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "They wanted less stock on the shelves.",
+"card": null,
+"start": 108.26537500000003,
+"end": 110.30862500000003,
+"shot": 10,
+"credit": {
+"title": "Starbucks xingqing mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingqing_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Then governments stepped in.",
+"card": {
+"type": "history",
+"year": "1996",
+"text": "Ontario stops treating Boxing Day as a restricted shopping holiday"
+},
+"start": 110.60862500000003,
+"end": 112.09537500000003,
+"shot": 11,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Ontario's ban on Boxing Day shopping took effect in nineteen seventy five.",
+"card": {
+"type": "history",
+"year": "1996",
+"text": "Ontario stops treating Boxing Day as a restricted shopping holiday"
+},
+"start": 112.29537500000004,
+"end": 116.2782916666667,
+"shot": 11,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Some stores opened anyway.",
+"card": {
+"type": "history",
+"year": "1996",
+"text": "Ontario stops treating Boxing Day as a restricted shopping holiday"
+},
+"start": 116.4782916666667,
+"end": 118.05662500000004,
+"shot": 11,
+"credit": {
+"title": "Starbucks xingyue mooncake gift box",
+"creator": "Fumikas Sagisavas",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Starbucks_xingyue_mooncake_gift_box.jpg",
+"via": "Wikimedia Commons",
+"query": "gift box"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "In nineteen eighty five, the Toronto Star reported that a hundred and fifty four of them had been charged.",
+"card": {
+"type": "history",
+"year": "1996",
+"text": "Ontario stops treating Boxing Day as a restricted shopping holiday"
+},
+"start": 118.25662500000004,
+"end": 123.67108333333337,
+"shot": 12,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "Ontario only took Boxing Day off its restricted list in nineteen ninety six.",
+"card": null,
+"start": 123.87108333333337,
+"end": 128.13937500000003,
+"shot": 12,
+"credit": {
+"title": "Christmas wrapping paper display",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Christmas_wrapping_paper_display.jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "So in Ontario, the sale people call a tradition was against the law into the nineties.",
+"card": null,
+"start": 128.43937500000004,
+"end": 133.4889166666667,
+"shot": 13,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 1,
+"line": 6,
+"who": "host",
+"text": "And about a decade after it became legal there, a rival crossed the border.",
+"card": null,
+"start": 133.6889166666667,
+"end": 137.85600000000002,
+"shot": 13,
+"credit": {
+"title": "Holiday Paper Gift Wrapping (Unsplash)",
+"creator": "Nathan Lemon processrepeat",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Holiday_Paper_Gift_Wrapping_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "wrapping paper"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "Black Friday spread to Canada around two thousand and five.",
+"card": {
+"type": "point",
+"text": "Did Black Friday beat Boxing Day?"
+},
+"start": 139.10600000000002,
+"end": 142.32187500000003,
+"shot": 14,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "Did it really beat Boxing Day?",
+"card": {
+"type": "point",
+"text": "Did Black Friday beat Boxing Day?"
+},
+"start": 142.52187500000002,
+"end": 144.26412500000004,
+"shot": 14,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "Start with what people do, not what they say.",
+"card": {
+"type": "point",
+"text": "Did Black Friday beat Boxing Day?"
+},
+"start": 144.46412500000002,
+"end": 147.12958333333336,
+"shot": 14,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Moneris processes card payments.",
+"card": {
+"type": "stat",
+"big": "46%",
+"label": "Boxing Day's transaction volume compared with Black Friday, 2024 holidays",
+"source": "Moneris, via Retail Insider"
+},
+"start": 147.42958333333337,
+"end": 149.44437500000004,
+"shot": 15,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Over the twenty twenty four holidays, it ranked Boxing Day among the quietest shopping days of the season, at forty six percent of Black Friday's volume.",
+"card": {
+"type": "stat",
+"big": "46%",
+"label": "Boxing Day's transaction volume compared with Black Friday, 2024 holidays",
+"source": "Moneris, via Retail Insider"
+},
+"start": 149.64437500000003,
+"end": 157.76658333333336,
+"shot": 15,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "In twenty twenty five, it was under half again.",
+"card": {
+"type": "compare",
+"left_title": "Dec 23, 2025",
+"left": "95% of Black Friday",
+"right_title": "Boxing Day, 2025",
+"right": "Under half"
+},
+"start": 158.06658333333337,
+"end": 160.69112500000003,
+"shot": 16,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "And here's the number worth taping to the wall.",
+"card": {
+"type": "compare",
+"left_title": "Dec 23, 2025",
+"left": "95% of Black Friday",
+"right_title": "Boxing Day, 2025",
+"right": "Under half"
+},
+"start": 160.89112500000002,
+"end": 162.97237500000003,
+"shot": 16,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "That year, December twenty third reached ninety five percent of Black Friday.",
+"card": {
+"type": "compare",
+"left_title": "Dec 23, 2025",
+"left": "95% of Black Friday",
+"right_title": "Boxing Day, 2025",
+"right": "Under half"
+},
+"start": 163.17237500000002,
+"end": 166.92295833333336,
+"shot": 16,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "December twenty second reached ninety four.",
+"card": {
+"type": "compare",
+"left_title": "Dec 23, 2025",
+"left": "95% of Black Friday",
+"right_title": "Boxing Day, 2025",
+"right": "Under half"
+},
+"start": 167.12295833333334,
+"end": 169.42829166666667,
+"shot": 17,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Someone shopping on December twenty third needs a gift now.",
+"card": {
+"type": "compare",
+"left_title": "Dec 23, 2025",
+"left": "95% of Black Friday",
+"right_title": "Boxing Day, 2025",
+"right": "Under half"
+},
+"start": 169.72829166666668,
+"end": 172.74537500000002,
+"shot": 17,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Waiting for half off isn't an option.",
+"card": null,
+"start": 172.945375,
+"end": 175.05825000000002,
+"shot": 17,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "So for a small shop, the days before Christmas often matter more than the day after.",
+"card": null,
+"start": 175.25825,
+"end": 180.25275,
+"shot": 18,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "One fair warning.",
+"card": null,
+"start": 180.55275,
+"end": 181.66508333333334,
+"shot": 18,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Those are national figures, and some provinces keep most stores closed on Boxing Day.",
+"card": null,
+"start": 181.86508333333333,
+"end": 186.57866666666666,
+"shot": 18,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "That likely explains part of the gap, and we'll get to it.",
+"card": null,
+"start": 186.77866666666665,
+"end": 190.07254166666667,
+"shot": 19,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Surveys point the same way.",
+"card": {
+"type": "stat",
+"big": "88%",
+"label": "Canadians ranking Black Friday a top-three shopping day (2026 survey of 2,500)",
+"source": "Retail Council of Canada, Leger"
+},
+"start": 190.37254166666668,
+"end": 192.19116666666667,
+"shot": 19,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "In twenty eighteen, the Retail Council of Canada found forty percent of Canadians planned to shop on Black Friday, and thirty five percent on Boxing Day.",
+"card": {
+"type": "stat",
+"big": "88%",
+"label": "Canadians ranking Black Friday a top-three shopping day (2026 survey of 2,500)",
+"source": "Retail Council of Canada, Leger"
+},
+"start": 192.39116666666666,
+"end": 200.97366666666667,
+"shot": 19,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "In its twenty twenty six survey, eighty eight percent put Black Friday in their top three shopping days.",
+"card": {
+"type": "stat",
+"big": "88%",
+"label": "Canadians ranking Black Friday a top-three shopping day (2026 survey of 2,500)",
+"source": "Retail Council of Canada, Leger"
+},
+"start": 201.17366666666666,
+"end": 206.73208333333332,
+"shot": 20,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Different questions, and both are intentions, not receipts.",
+"card": null,
+"start": 206.9320833333333,
+"end": 210.48649999999998,
+"shot": 20,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "Now the official count.",
+"card": {
+"type": "list",
+"title": "Retail sales, unadjusted",
+"items": [
+"Nov 2023: $69.2 billion",
+"Dec 2023: $69.1 billion",
+"Nov 2024: $71.0 billion",
+"Dec 2024: $72.0 billion"
+],
+"source": "Statistics Canada"
+},
+"start": 210.7865,
+"end": 212.04945833333332,
+"shot": 21,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "Statistics Canada measures months, not single days.",
+"card": {
+"type": "list",
+"title": "Retail sales, unadjusted",
+"items": [
+"Nov 2023: $69.2 billion",
+"Dec 2023: $69.1 billion",
+"Nov 2024: $71.0 billion",
+"Dec 2024: $72.0 billion"
+],
+"source": "Statistics Canada"
+},
+"start": 212.2494583333333,
+"end": 215.3905833333333,
+"shot": 21,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "In twenty twenty three, November retail sales edged past December, sixty nine point two billion dollars to sixty nine point one.",
+"card": {
+"type": "list",
+"title": "Retail sales, unadjusted",
+"items": [
+"Nov 2023: $69.2 billion",
+"Dec 2023: $69.1 billion",
+"Nov 2024: $71.0 billion",
+"Dec 2024: $72.0 billion"
+],
+"source": "Statistics Canada"
+},
+"start": 215.59058333333329,
+"end": 223.0711666666666,
+"shot": 21,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 6,
+"who": "host",
+"text": "In twenty twenty four, December took the lead back, seventy two billion to seventy one.",
+"card": null,
+"start": 223.2711666666666,
+"end": 228.04524999999992,
+"shot": 22,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "That's basically a tie.",
+"card": null,
+"start": 228.34524999999994,
+"end": 229.68024999999994,
+"shot": 22,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "In two thousand and six, there was a clear gap.",
+"card": null,
+"start": 229.88024999999993,
+"end": 232.56749999999994,
+"shot": 22,
+"credit": {
+"title": "Kassa PRIM 07K",
+"creator": "MSDN.WhiteKnight",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Kassa_PRIM_07K.jpg",
+"via": "Wikimedia Commons",
+"query": "cash register"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "December had nine point nine percent of the year's retail sales, and November had eight point four.",
+"card": null,
+"start": 232.76749999999993,
+"end": 237.91320833333327,
+"shot": 23,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 7,
+"who": "host",
+"text": "For electronics and appliances, Statistics Canada said Black Friday appeared to have shifted some sales from December to November.",
+"card": null,
+"start": 238.11320833333326,
+"end": 245.38149999999993,
+"shot": 23,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "Boxing Day isn't dead, though.",
+"card": null,
+"start": 245.68149999999994,
+"end": 247.25233333333327,
+"shot": 24,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "The research firm Vividata expected about eight point six million Canadians to shop Boxing Week in twenty twenty five.",
+"card": null,
+"start": 247.45233333333326,
+"end": 253.93895833333326,
+"shot": 24,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 8,
+"who": "host",
+"text": "That's roughly one adult in four.",
+"card": null,
+"start": 254.13895833333325,
+"end": 256.07316666666657,
+"shot": 25,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "So plenty of people still want the deal.",
+"card": null,
+"start": 256.3731666666666,
+"end": 258.3204999999999,
+"shot": 25,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 2,
+"line": 9,
+"who": "host",
+"text": "The real question is who can afford to give it to them.",
+"card": null,
+"start": 258.5204999999999,
+"end": 261.35895833333325,
+"shot": 25,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "Thirty percent off doesn't cost a shop thirty percent.",
+"card": {
+"type": "point",
+"text": "30% off can cost 75% of the profit"
+},
+"start": 262.60895833333325,
+"end": 265.35804166666657,
+"shot": 26,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "It can cost three quarters of the profit on the item.",
+"card": {
+"type": "point",
+"text": "30% off can cost 75% of the profit"
+},
+"start": 265.55804166666655,
+"end": 268.47195833333325,
+"shot": 26,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "Here's the math, with a made up jacket.",
+"card": {
+"type": "point",
+"text": "30% off can cost 75% of the profit"
+},
+"start": 268.67195833333324,
+"end": 270.5021666666666,
+"shot": 26,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "A small shop buys the jacket for sixty dollars and sells it for a hundred.",
+"card": {
+"type": "point",
+"text": "30% off can cost 75% of the profit"
+},
+"start": 270.8021666666666,
+"end": 274.75612499999994,
+"shot": 27,
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "That leaves forty dollars to cover rent, wages and the owner.",
+"card": null,
+"start": 274.95612499999993,
+"end": 278.49483333333325,
+"shot": 27,
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "Now take thirty percent off.",
+"card": {
+"type": "compare",
+"left_title": "Example, full price",
+"left": "$40 left",
+"right_title": "30% off",
+"right": "$10 left"
+},
+"start": 278.79483333333326,
+"end": 280.52245833333325,
+"shot": 28,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "The customer pays seventy.",
+"card": {
+"type": "compare",
+"left_title": "Example, full price",
+"left": "$40 left",
+"right_title": "30% off",
+"right": "$10 left"
+},
+"start": 280.72245833333324,
+"end": 282.2921249999999,
+"shot": 28,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "The jacket still cost sixty.",
+"card": {
+"type": "compare",
+"left_title": "Example, full price",
+"left": "$40 left",
+"right_title": "30% off",
+"right": "$10 left"
+},
+"start": 282.4921249999999,
+"end": 284.2499999999999,
+"shot": 28,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "Ten dollars left.",
+"card": {
+"type": "compare",
+"left_title": "Example, full price",
+"left": "$40 left",
+"right_title": "30% off",
+"right": "$10 left"
+},
+"start": 284.4499999999999,
+"end": 285.46429166666655,
+"shot": 28,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "So the shop has to sell four jackets to bring home what one used to.",
+"card": {
+"type": "compare",
+"left_title": "Example, full price",
+"left": "$40 left",
+"right_title": "30% off",
+"right": "$10 left"
+},
+"start": 285.76429166666657,
+"end": 289.26504166666655,
+"shot": 28,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "Four times the customers and four times the stock, just to stand still.",
+"card": {
+"type": "compare",
+"left_title": "Example, full price",
+"left": "$40 left",
+"right_title": "30% off",
+"right": "$10 left"
+},
+"start": 289.46504166666654,
+"end": 293.4492916666665,
+"shot": 29,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "Before you hang a sale sign, do that sum on one item.",
+"card": null,
+"start": 293.6492916666665,
+"end": 296.9619166666665,
+"shot": 29,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "It takes a minute, and it's cheaper than finding out in January.",
+"card": null,
+"start": 297.1619166666665,
+"end": 300.45099999999985,
+"shot": 30,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "Now the big chain.",
+"card": {
+"type": "compare",
+"left_title": "Small shop at $70",
+"left": "$10 left",
+"right_title": "Big chain at $70",
+"right": "$25 left"
+},
+"start": 300.75099999999986,
+"end": 301.8867083333332,
+"shot": 30,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "Same made up jacket, but it orders thousands, so say it pays forty five.",
+"card": {
+"type": "compare",
+"left_title": "Small shop at $70",
+"left": "$10 left",
+"right_title": "Big chain at $70",
+"right": "$25 left"
+},
+"start": 302.0867083333332,
+"end": 306.0609583333332,
+"shot": 30,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "At seventy dollars, it still keeps twenty five.",
+"card": {
+"type": "compare",
+"left_title": "Small shop at $70",
+"left": "$10 left",
+"right_title": "Big chain at $70",
+"right": "$25 left"
+},
+"start": 306.2609583333332,
+"end": 308.6372083333332,
+"shot": 31,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "Same sign in the window.",
+"card": {
+"type": "compare",
+"left_title": "Small shop at $70",
+"left": "$10 left",
+"right_title": "Big chain at $70",
+"right": "$25 left"
+},
+"start": 308.8372083333332,
+"end": 310.33233333333317,
+"shot": 31,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "Very different day.",
+"card": {
+"type": "compare",
+"left_title": "Small shop at $70",
+"left": "$10 left",
+"right_title": "Big chain at $70",
+"right": "$25 left"
+},
+"start": 310.53233333333316,
+"end": 311.64099999999985,
+"shot": 31,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "That buying edge is real.",
+"card": {
+"type": "compare",
+"left_title": "Small shop at $70",
+"left": "$10 left",
+"right_title": "Big chain at $70",
+"right": "$25 left"
+},
+"start": 311.94099999999986,
+"end": 313.4689999999999,
+"shot": 31,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "A report published by Agriculture Canada says independent grocers don't have the same leverage with suppliers as large grocers do.",
+"card": null,
+"start": 313.66899999999987,
+"end": 320.8842499999999,
+"shot": 32,
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "It also describes payments that suppliers make to many retailers, just to get products on the shelf.",
+"card": null,
+"start": 321.0842499999999,
+"end": 326.3969999999999,
+"shot": 33,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "That report is only about food.",
+"card": null,
+"start": 326.59699999999987,
+"end": 328.71429166666655,
+"shot": 33,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "But it shows how a big store's price can have help behind it.",
+"card": null,
+"start": 328.91429166666654,
+"end": 332.23449999999985,
+"shot": 34,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "And big doesn't mean rich on every sale.",
+"card": {
+"type": "stat",
+"big": "6.1%",
+"label": "Profit margin, general merchandise retailers in Canada, 2024",
+"source": "Statistics Canada"
+},
+"start": 332.53449999999987,
+"end": 334.6697916666665,
+"shot": 34,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "Statistics Canada put the profit margin for general merchandise retailers at six point one percent in twenty twenty four.",
+"card": {
+"type": "stat",
+"big": "6.1%",
+"label": "Profit margin, general merchandise retailers in Canada, 2024",
+"source": "Statistics Canada"
+},
+"start": 334.8697916666665,
+"end": 341.61662499999983,
+"shot": 34,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "About six cents on the dollar.",
+"card": {
+"type": "stat",
+"big": "6.1%",
+"label": "Profit margin, general merchandise retailers in Canada, 2024",
+"source": "Statistics Canada"
+},
+"start": 341.8166249999998,
+"end": 343.5021249999998,
+"shot": 35,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "School teaches that a lower price sells more units.",
+"card": {
+"type": "stat",
+"big": "6.1%",
+"label": "Profit margin, general merchandise retailers in Canada, 2024",
+"source": "Statistics Canada"
+},
+"start": 343.8021249999998,
+"end": 346.90212499999984,
+"shot": 35,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "What it doesn't teach is to ask who's paying for the discount.",
+"card": null,
+"start": 347.10212499999983,
+"end": 350.18424999999985,
+"shot": 35,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "For a chain, a supplier may be helping.",
+"card": null,
+"start": 350.38424999999984,
+"end": 352.5831666666665,
+"shot": 36,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "For a small shop, it's usually the owner.",
+"card": null,
+"start": 352.7831666666665,
+"end": 355.2478333333332,
+"shot": 36,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "Shoppers are suspicious too.",
+"card": {
+"type": "rule",
+"title": "Your \"regular price\" has to be real",
+"text": "Over half of sales at that price or higher, or honestly offered at it for a substantial period",
+"source": "Competition Bureau",
+"as_of": "Dec 2026"
+},
+"start": 355.5478333333332,
+"end": 357.3352083333332,
+"shot": 36,
+"credit": {
+"title": "FEMA - 42140 - Cost U Less store in American Samoa",
+"creator": "Casey Deshong",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_42140_-_Cost_U_Less_store_in_American_Samoa.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "After Black Friday in twenty twenty six, Angus Reid found that sixty four percent of buyers had questioned whether the discounts were genuine.",
+"card": {
+"type": "rule",
+"title": "Your \"regular price\" has to be real",
+"text": "Over half of sales at that price or higher, or honestly offered at it for a substantial period",
+"source": "Competition Bureau",
+"as_of": "Dec 2026"
+},
+"start": 357.5352083333332,
+"end": 365.32058333333316,
+"shot": 37,
+"credit": {
+"title": "FEMA - 37526 - Florida Logisitics Response center",
+"creator": "Barry Bahler",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:FEMA_-_37526_-_Florida_Logisitics_Response_center.jpg",
+"via": "Wikimedia Commons",
+"query": "warehouse shelves"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "And faking one is illegal.",
+"card": {
+"type": "rule",
+"title": "Your \"regular price\" has to be real",
+"text": "Over half of sales at that price or higher, or honestly offered at it for a substantial period",
+"source": "Competition Bureau",
+"as_of": "Dec 2026"
+},
+"start": 365.52058333333315,
+"end": 366.9377499999998,
+"shot": 38,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "The Competition Bureau says a regular price has to be real.",
+"card": {
+"type": "rule",
+"title": "Your \"regular price\" has to be real",
+"text": "Over half of sales at that price or higher, or honestly offered at it for a substantial period",
+"source": "Competition Bureau",
+"as_of": "Dec 2026"
+},
+"start": 367.1377499999998,
+"end": 370.52741666666645,
+"shot": 38,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 8,
+"who": "host",
+"text": "Either more than half of sales were at that price or higher, or the item was honestly offered at it for a substantial period.",
+"card": null,
+"start": 370.72741666666644,
+"end": 376.97016666666644,
+"shot": 38,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "So a deep discount mostly pays for the seller with the cheapest stock.",
+"card": null,
+"start": 377.27016666666646,
+"end": 380.94904166666646,
+"shot": 39,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "But in Atlantic Canada, there's a question that comes first.",
+"card": null,
+"start": 381.14904166666645,
+"end": 384.5253333333331,
+"shot": 39,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "Is a store even allowed to open on Boxing Day?",
+"card": null,
+"start": 384.7253333333331,
+"end": 387.41537499999976,
+"shot": 40,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "In Nova Scotia, the maximum fine is fifty thousand dollars.",
+"card": null,
+"start": 387.61537499999974,
+"end": 391.44641666666644,
+"shot": 40,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 3,
+"line": 9,
+"who": "host",
+"text": "And in some cases, it's more.",
+"card": null,
+"start": 391.6464166666664,
+"end": 393.51208333333307,
+"shot": 40,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "That answer is next.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 394.76208333333307,
+"end": 395.93399999999974,
+"shot": 41,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "First, a word from the people behind this video.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 396.13399999999973,
+"end": 398.7569999999997,
+"shot": 41,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "We're Waypoint Software, in Kentville, Nova Scotia.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 398.9569999999997,
+"end": 401.93920833333306,
+"shot": 41,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "We make websites for small service businesses in Atlantic Canada, along with the booking, quoting and invoicing tools that work behind them.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 402.23920833333307,
+"end": 409.9107916666664,
+"shot": 42,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "So while your door is locked for the holidays, a customer can still ask for a quote or pick a time in January, and it's there when you get back.",
+"card": null,
+"start": 410.1107916666664,
+"end": 418.2930416666664,
+"shot": 43,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "We start from how you already work.",
+"card": null,
+"start": 418.4930416666664,
+"end": 420.2644999999997,
+"shot": 44,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "Have a look at waypointns dot ca.",
+"card": null,
+"start": 420.4644999999997,
+"end": 422.4423749999997,
+"shot": 44,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "Now, about that locked door.",
+"card": null,
+"start": 422.6423749999997,
+"end": 424.32441666666637,
+"shot": 44,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "In all four Atlantic provinces, the law keeps most stores closed on Boxing Day.",
+"card": {
+"type": "list",
+"title": "Boxing Day: most stores closed by law",
+"items": [
+"Nova Scotia",
+"New Brunswick",
+"Prince Edward Island",
+"Newfoundland and Labrador"
+],
+"source": "Provincial closing laws, Dec 2026"
+},
+"start": 425.57441666666637,
+"end": 429.90620833333304,
+"shot": 45,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "Nova Scotia, New Brunswick, Prince Edward Island, and Newfoundland and Labrador each name it as a closing day.",
+"card": {
+"type": "list",
+"title": "Boxing Day: most stores closed by law",
+"items": [
+"Nova Scotia",
+"New Brunswick",
+"Prince Edward Island",
+"Newfoundland and Labrador"
+],
+"source": "Provincial closing laws, Dec 2026"
+},
+"start": 430.10620833333303,
+"end": 436.145458333333,
+"shot": 45,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "In Nova Scotia, the penalty has teeth.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia: opening when you can't",
+"text": "Fine up to $50,000 or the store's gross sales that day, whichever is greater",
+"source": "Retail Business Designated Day Closing Act",
+"as_of": "Dec 2026"
+},
+"start": 436.445458333333,
+"end": 439.46366666666637,
+"shot": 46,
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "The fine can go up to fifty thousand dollars, or the store's gross sales for that day, whichever is greater.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia: opening when you can't",
+"text": "Fine up to $50,000 or the store's gross sales that day, whichever is greater",
+"source": "Retail Business Designated Day Closing Act",
+"as_of": "Dec 2026"
+},
+"start": 439.66366666666636,
+"end": 445.37204166666635,
+"shot": 46,
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "There are exceptions.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia: opening when you can't",
+"text": "Fine up to $50,000 or the store's gross sales that day, whichever is greater",
+"source": "Retail Business Designated Day Closing Act",
+"as_of": "Dec 2026"
+},
+"start": 445.67204166666636,
+"end": 446.9229999999997,
+"shot": 47,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "Restaurants can open.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia: opening when you can't",
+"text": "Fine up to $50,000 or the store's gross sales that day, whichever is greater",
+"source": "Retail Business Designated Day Closing Act",
+"as_of": "Dec 2026"
+},
+"start": 447.1229999999997,
+"end": 448.40891666666636,
+"shot": 47,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "So can gas stations, bookstores, used clothing stores, and grocery stores of four thousand square feet or less.",
+"card": null,
+"start": 448.60891666666635,
+"end": 454.64679166666633,
+"shot": 47,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "But for most shops here, the Boxing Day question isn't how deep to cut.",
+"card": null,
+"start": 454.8467916666663,
+"end": 458.84987499999966,
+"shot": 48,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "It's that the door stays shut.",
+"card": null,
+"start": 459.04987499999964,
+"end": 460.90599999999966,
+"shot": 48,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "The other provinces have their own exceptions.",
+"card": null,
+"start": 461.2059999999997,
+"end": 463.62154166666636,
+"shot": 48,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "New Brunswick's include stores that mostly sell things like food and magazines, and normally have no more than three people working.",
+"card": null,
+"start": 463.82154166666635,
+"end": 470.32449999999966,
+"shot": 49,
+"credit": {
+"title": "Canadian law books (31460630695)",
+"creator": "David Whelan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Canadian_law_books_(31460630695).jpg",
+"via": "Wikimedia Commons",
+"query": "law books"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Newfoundland and Labrador's include pharmacies and neighbourhood convenience stores.",
+"card": null,
+"start": 470.52449999999965,
+"end": 474.83637499999963,
+"shot": 49,
+"credit": {
+"title": "Canadian law books (31460630695)",
+"creator": "David Whelan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Canadian_law_books_(31460630695).jpg",
+"via": "Wikimedia Commons",
+"query": "law books"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "So check your own province's list before you plan anything.",
+"card": null,
+"start": 475.0363749999996,
+"end": 478.0314166666663,
+"shot": 50,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "And if you sell a service, don't assume you're outside this.",
+"card": null,
+"start": 478.3314166666663,
+"end": 481.16604166666633,
+"shot": 50,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Nova Scotia's law covers services sold by retail, not only goods.",
+"card": null,
+"start": 481.3660416666663,
+"end": 485.5227916666663,
+"shot": 50,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Emergency work is exempt.",
+"card": null,
+"start": 485.7227916666663,
+"end": 487.39570833333295,
+"shot": 51,
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "If your business has a front door and you're unsure, call the province's Labour Standards office and ask.",
+"card": null,
+"start": 487.59570833333294,
+"end": 493.1942916666663,
+"shot": 51,
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Now the part that catches owners out.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic provinces",
+"left": "Most stores closed, not a paid holiday",
+"right_title": "Ontario",
+"right": "Off the closing list, is a public holiday"
+},
+"start": 493.4942916666663,
+"end": 495.6872916666663,
+"shot": 52,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Closed doesn't mean paid.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic provinces",
+"left": "Most stores closed, not a paid holiday",
+"right_title": "Ontario",
+"right": "Off the closing list, is a public holiday"
+},
+"start": 495.8872916666663,
+"end": 497.6780416666663,
+"shot": 52,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Boxing Day isn't on the list of paid holidays in any of the four Atlantic provinces.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic provinces",
+"left": "Most stores closed, not a paid holiday",
+"right_title": "Ontario",
+"right": "Off the closing list, is a public holiday"
+},
+"start": 497.87804166666626,
+"end": 502.5322083333329,
+"shot": 52,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Ontario is the other way around.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic provinces",
+"left": "Most stores closed, not a paid holiday",
+"right_title": "Ontario",
+"right": "Off the closing list, is a public holiday"
+},
+"start": 502.7322083333329,
+"end": 504.83437499999957,
+"shot": 53,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Boxing Day came off the closing list there, but it's a public holiday under employment law.",
+"card": {
+"type": "compare",
+"left_title": "Atlantic provinces",
+"left": "Most stores closed, not a paid holiday",
+"right_title": "Ontario",
+"right": "Off the closing list, is a public holiday"
+},
+"start": 505.03437499999956,
+"end": 509.9362499999996,
+"shot": 53,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "What about staff?",
+"card": {
+"type": "list",
+"title": "Nova Scotia: staff of closed stores",
+"items": [
+"Can be scheduled behind closed doors",
+"Can refuse the shift",
+"Can't sign that right away",
+"Union staff: check your agreement"
+],
+"source": "NS Labour Standards"
+},
+"start": 510.2362499999996,
+"end": 511.27366666666626,
+"shot": 54,
+"credit": {
+"title": "Canadian law books (31460630695)",
+"creator": "David Whelan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Canadian_law_books_(31460630695).jpg",
+"via": "Wikimedia Commons",
+"query": "law books"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "In Nova Scotia, an owner can still schedule people to stock shelves or clean behind the locked door.",
+"card": {
+"type": "list",
+"title": "Nova Scotia: staff of closed stores",
+"items": [
+"Can be scheduled behind closed doors",
+"Can refuse the shift",
+"Can't sign that right away",
+"Union staff: check your agreement"
+],
+"source": "NS Labour Standards"
+},
+"start": 511.47366666666625,
+"end": 517.2794166666663,
+"shot": 54,
+"credit": {
+"title": "Canadian law books (31460630695)",
+"creator": "David Whelan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Canadian_law_books_(31460630695).jpg",
+"via": "Wikimedia Commons",
+"query": "law books"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "But employees of those closed stores have the right to refuse.",
+"card": {
+"type": "list",
+"title": "Nova Scotia: staff of closed stores",
+"items": [
+"Can be scheduled behind closed doors",
+"Can refuse the shift",
+"Can't sign that right away",
+"Union staff: check your agreement"
+],
+"source": "NS Labour Standards"
+},
+"start": 517.4794166666663,
+"end": 520.7311249999997,
+"shot": 55,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "They give seven days' notice.",
+"card": {
+"type": "list",
+"title": "Nova Scotia: staff of closed stores",
+"items": [
+"Can be scheduled behind closed doors",
+"Can refuse the shift",
+"Can't sign that right away",
+"Union staff: check your agreement"
+],
+"source": "NS Labour Standards"
+},
+"start": 520.9311249999997,
+"end": 522.6909166666663,
+"shot": 55,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 6,
+"who": "host",
+"text": "If the schedule comes later than that, they have two days to answer.",
+"card": null,
+"start": 522.8909166666664,
+"end": 526.4820833333331,
+"shot": 55,
+"credit": {
+"title": "Detail lion head wooden door Vienna",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Detail_lion_head_wooden_door_Vienna.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "That right can't be signed away, and the law protects people who use it.",
+"card": null,
+"start": 526.782083333333,
+"end": 530.6659166666664,
+"shot": 56,
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "Staff under a union agreement follow different rules.",
+"card": null,
+"start": 530.8659166666664,
+"end": 533.7532499999998,
+"shot": 56,
+"credit": {
+"title": "Stucco, wooden door, mosaics, wall Alhambra, Granada, Spain",
+"creator": "Jebulon",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Stucco,_wooden_door,_mosaics,_wall_Alhambra,_Granada,_Spain.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 7,
+"who": "host",
+"text": "An owner can also agree to make it a paid day, and Labour Standards could enforce that promise.",
+"card": null,
+"start": 533.9532499999998,
+"end": 539.3310416666665,
+"shot": 57,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "So the store is dark for two days.",
+"card": null,
+"start": 539.6310416666664,
+"end": 541.7351666666664,
+"shot": 57,
+"credit": {
+"title": "Wooden door 03",
+"creator": "Shams948",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wooden_door_03.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden door"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "But money is still moving, through two things already sitting on kitchen tables.",
+"card": null,
+"start": 541.9351666666664,
+"end": 546.0074166666665,
+"shot": 58,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "One is the sweater that didn't fit.",
+"card": null,
+"start": 546.2074166666665,
+"end": 548.2305833333331,
+"shot": 58,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 5,
+"line": 8,
+"who": "host",
+"text": "The other is thinner, and trickier.",
+"card": null,
+"start": 548.4305833333332,
+"end": 550.0474166666665,
+"shot": 58,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "A gift card isn't a finished sale.",
+"card": {
+"type": "point",
+"text": "A gift card is a promise"
+},
+"start": 551.2974166666665,
+"end": 553.4293333333333,
+"shot": 59,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "It's a promise, and in Nova Scotia, that promise can't expire.",
+"card": {
+"type": "point",
+"text": "A gift card is a promise"
+},
+"start": 553.6293333333333,
+"end": 557.2462499999999,
+"shot": 59,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "A business here can't sell a gift card with an expiry date.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia gift cards",
+"text": "No expiry date and no inactivity fees on cards people paid for",
+"source": "NS Gift Card Regulations",
+"as_of": "Dec 2026"
+},
+"start": 557.5462499999999,
+"end": 560.8408749999999,
+"shot": 59,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "If one gets printed anyway, the card still works as if the date wasn't there.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia gift cards",
+"text": "No expiry date and no inactivity fees on cards people paid for",
+"source": "NS Gift Card Regulations",
+"as_of": "Dec 2026"
+},
+"start": 561.0408749999999,
+"end": 564.8913749999999,
+"shot": 60,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "And you can't charge a fee because it sat in a drawer.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia gift cards",
+"text": "No expiry date and no inactivity fees on cards people paid for",
+"source": "NS Gift Card Regulations",
+"as_of": "Dec 2026"
+},
+"start": 565.091375,
+"end": 567.688375,
+"shot": 60,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Promotional cards you give away are different.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia gift cards",
+"text": "No expiry date and no inactivity fees on cards people paid for",
+"source": "NS Gift Card Regulations",
+"as_of": "Dec 2026"
+},
+"start": 567.888375,
+"end": 570.0330416666667,
+"shot": 60,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "The tax waits too.",
+"card": null,
+"start": 570.3330416666666,
+"end": 571.6481666666666,
+"shot": 61,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "Under C R A policy, selling a gift certificate doesn't attract H S T.",
+"card": null,
+"start": 571.8481666666667,
+"end": 576.7004166666667,
+"shot": 61,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "The tax can apply later, when someone spends it.",
+"card": null,
+"start": 576.9004166666667,
+"end": 579.4726250000001,
+"shot": 61,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "So gift card cash in December is money for work you still owe.",
+"card": null,
+"start": 579.7726250000001,
+"end": 583.3190416666667,
+"shot": 62,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Keep a list of every card that hasn't been used, and don't spend that money like the job is done.",
+"card": null,
+"start": 583.5190416666668,
+"end": 588.6443750000001,
+"shot": 62,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "It adds up.",
+"card": {
+"type": "stat",
+"big": "16%",
+"label": "Gift cards' share of planned holiday budgets, 2026 survey",
+"source": "Retail Council of Canada, Leger"
+},
+"start": 588.944375,
+"end": 589.8095416666667,
+"shot": 63,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "In the Retail Council's twenty twenty six survey, gift cards were sixteen percent of holiday budgets.",
+"card": {
+"type": "stat",
+"big": "16%",
+"label": "Gift cards' share of planned holiday budgets, 2026 survey",
+"source": "Retail Council of Canada, Leger"
+},
+"start": 590.0095416666668,
+"end": 595.9219166666668,
+"shot": 63,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "With an average plan of nine hundred and eleven dollars, that's about a hundred and forty six dollars a person.",
+"card": {
+"type": "stat",
+"big": "16%",
+"label": "Gift cards' share of planned holiday budgets, 2026 survey",
+"source": "Retail Council of Canada, Leger"
+},
+"start": 596.1219166666668,
+"end": 601.4670833333334,
+"shot": 64,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Then the sweater.",
+"card": null,
+"start": 601.7670833333334,
+"end": 602.5815416666667,
+"shot": 64,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Omnisend, an email marketing company, reported that order returns in Canada in the week after Christmas ran thirty nine percent above an average week in twenty twenty five.",
+"card": null,
+"start": 602.7815416666667,
+"end": 612.2749166666667,
+"shot": 64,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "Here's what surprises people on both sides of the counter.",
+"card": {
+"type": "rule",
+"title": "Returns in Canada",
+"text": "No duty to take an item back unless it's defective; otherwise the store's policy applies",
+"source": "Office of Consumer Affairs",
+"as_of": "Dec 2026"
+},
+"start": 612.5749166666667,
+"end": 615.5748333333333,
+"shot": 65,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "The federal Office of Consumer Affairs says businesses in Canada don't have to accept a return unless the item is defective.",
+"card": {
+"type": "rule",
+"title": "Returns in Canada",
+"text": "No duty to take an item back unless it's defective; otherwise the store's policy applies",
+"source": "Office of Consumer Affairs",
+"as_of": "Dec 2026"
+},
+"start": 615.7748333333334,
+"end": 622.6082500000001,
+"shot": 65,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "After that, it's the store's own policy.",
+"card": {
+"type": "rule",
+"title": "Returns in Canada",
+"text": "No duty to take an item back unless it's defective; otherwise the store's policy applies",
+"source": "Office of Consumer Affairs",
+"as_of": "Dec 2026"
+},
+"start": 622.8082500000002,
+"end": 625.3895833333335,
+"shot": 66,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Which means the policy only helps if it's written down before the lineup.",
+"card": null,
+"start": 625.6895833333334,
+"end": 629.7616666666668,
+"shot": 66,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "How many days, receipt or no receipt, refund or exchange.",
+"card": null,
+"start": 629.9616666666668,
+"end": 633.5217083333334,
+"shot": 67,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Put it on the wall and on the website, and nobody has to argue on December twenty seventh.",
+"card": null,
+"start": 633.7217083333335,
+"end": 638.3767500000001,
+"shot": 67,
+"credit": {
+"title": "1976 Campaign binder",
+"creator": "Unknown authorUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:1976_Campaign_binder.JPG",
+"via": "Wikimedia Commons",
+"query": "binder"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "So what do you do with the dead week, if the answer isn't a panic sale?",
+"card": {
+"type": "list",
+"title": "Your quiet week, in order",
+"items": [
+"Post your dates, count stock",
+"Then decide on a sale",
+"Fill January",
+"List what you owe"
+]
+},
+"start": 639.6267500000001,
+"end": 643.0370416666668,
+"shot": 68,
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "The pressure is real.",
+"card": {
+"type": "list",
+"title": "Your quiet week, in order",
+"items": [
+"Post your dates, count stock",
+"Then decide on a sale",
+"Fill January",
+"List what you owe"
+]
+},
+"start": 643.2370416666669,
+"end": 644.4576666666669,
+"shot": 68,
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "In a C F I B survey from October twenty twenty six, forty one percent of small businesses called the holidays important or critical to their finances.",
+"card": {
+"type": "list",
+"title": "Your quiet week, in order",
+"items": [
+"Post your dates, count stock",
+"Then decide on a sale",
+"Fill January",
+"List what you owe"
+]
+},
+"start": 644.657666666667,
+"end": 653.5390000000003,
+"shot": 68,
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "Among retailers, it was sixty seven percent.",
+"card": null,
+"start": 653.7390000000004,
+"end": 656.4484583333337,
+"shot": 69,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "Here are five steps.",
+"card": null,
+"start": 656.6484583333338,
+"end": 657.9964583333337,
+"shot": 69,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "One.",
+"card": null,
+"start": 658.2964583333337,
+"end": 658.7862083333337,
+"shot": 69,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "Post your dates.",
+"card": null,
+"start": 658.9862083333337,
+"end": 659.9508750000003,
+"shot": 69,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "The day you closed and the day you're back, on the door, the website and the voicemail.",
+"card": null,
+"start": 660.1508750000004,
+"end": 665.5102916666671,
+"shot": 69,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "Now nobody's waiting on you, and you can stop checking.",
+"card": null,
+"start": 665.7102916666671,
+"end": 668.8693750000004,
+"shot": 70,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Two.",
+"card": null,
+"start": 669.1693750000004,
+"end": 669.6226250000004,
+"shot": 70,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Count.",
+"card": null,
+"start": 669.8226250000005,
+"end": 670.4296250000004,
+"shot": 70,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "The C R A says you need to do an annual inventory.",
+"card": null,
+"start": 670.6296250000005,
+"end": 673.9316666666672,
+"shot": 70,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "If your year ends on December thirty first, a quiet shop is the best time you'll get.",
+"card": null,
+"start": 674.1316666666672,
+"end": 679.1479583333339,
+"shot": 71,
+"credit": {
+"title": "Tudor fireplace in Westgate Museum 2026-07-12",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tudor_fireplace_in_Westgate_Museum_2026-07-12.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "One accepted way is to value each item at its cost or its fair market value, whichever is lower.",
+"card": null,
+"start": 679.347958333334,
+"end": 685.5675833333339,
+"shot": 71,
+"credit": {
+"title": "Tudor fireplace in Westgate Museum 2026-07-12",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tudor_fireplace_in_Westgate_Museum_2026-07-12.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Three.",
+"card": null,
+"start": 685.8675833333339,
+"end": 686.3392916666672,
+"shot": 72,
+"credit": {
+"title": "Fireplace, Armada Room, Effingham Golf Club, Effingham, Surrey - September 2025 - 02",
+"creator": "Mertbiol",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Fireplace,_Armada_Room,_Effingham_Golf_Club,_Effingham,_Surrey_-_September_2025_-_02.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Only then, decide on a sale.",
+"card": null,
+"start": 686.5392916666673,
+"end": 688.5026666666673,
+"shot": 72,
+"credit": {
+"title": "Fireplace, Armada Room, Effingham Golf Club, Effingham, Surrey - September 2025 - 02",
+"creator": "Mertbiol",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Fireplace,_Armada_Room,_Effingham_Golf_Club,_Effingham,_Surrey_-_September_2025_-_02.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Mark down the few things the count says are stuck, and run the jacket math on each one.",
+"card": null,
+"start": 688.7026666666674,
+"end": 693.4864166666674,
+"shot": 72,
+"credit": {
+"title": "Fireplace, Armada Room, Effingham Golf Club, Effingham, Surrey - September 2025 - 02",
+"creator": "Mertbiol",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Fireplace,_Armada_Room,_Effingham_Golf_Club,_Effingham,_Surrey_-_September_2025_-_02.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Leave the rest at full price.",
+"card": null,
+"start": 693.6864166666675,
+"end": 695.5512916666675,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Four.",
+"card": null,
+"start": 695.8512916666674,
+"end": 696.344458333334,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "If you sell a service, you've got no shelf to clear.",
+"card": null,
+"start": 696.5444583333341,
+"end": 699.9160000000007,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Discounting January just sells the same hours for less.",
+"card": null,
+"start": 700.1160000000008,
+"end": 703.1842083333341,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Send the quotes and invoices you never got to, and offer past customers first pick of your January dates.",
+"card": null,
+"start": 703.3842083333342,
+"end": 709.3070416666675,
+"shot": 74,
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Five.",
+"card": null,
+"start": 709.6070416666674,
+"end": 710.2083750000007,
+"shot": 74,
+"credit": {
+"title": "NORTHWEST (FRONT) ELEVATION - Captain John Lowe Jr. House, 620 Southard Street, Key West, Monroe County, FL HABS FLA,44-KEY-21-1",
+"creator": "unknown",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:NORTHWEST_(FRONT)_ELEVATION_-_Captain_John_Lowe_Jr._House,_620_Southard_Street,_Key_West,_Monroe_County,_FL_HABS_FLA,44-KEY-21-1.tif",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Write down what you owe.",
+"card": null,
+"start": 710.4083750000008,
+"end": 711.5779166666674,
+"shot": 75,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Unused gift cards, deposits, jobs you promised.",
+"card": null,
+"start": 711.7779166666675,
+"end": 715.0422083333341,
+"shot": 75,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "One page.",
+"card": null,
+"start": 715.2422083333341,
+"end": 716.0326666666674,
+"shot": 75,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "Do that once, and next Christmas Eve feels different.",
+"card": {
+"type": "point",
+"text": "Turn the key. Nothing follows you home."
+},
+"start": 716.3326666666674,
+"end": 719.3201666666673,
+"shot": 75,
+"credit": {
+"title": "House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "You turn the key and nothing follows you home.",
+"card": {
+"type": "point",
+"text": "Turn the key. Nothing follows you home."
+},
+"start": 719.5201666666674,
+"end": 722.1969166666673,
+"shot": 76,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "The dates are posted.",
+"card": {
+"type": "point",
+"text": "Turn the key. Nothing follows you home."
+},
+"start": 722.3969166666674,
+"end": 723.6076250000007,
+"shot": 76,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "The promises are on paper.",
+"card": {
+"type": "point",
+"text": "Turn the key. Nothing follows you home."
+},
+"start": 723.8076250000007,
+"end": 725.3362500000007,
+"shot": 76,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "Somewhere a red sign says half off, and it isn't your problem.",
+"card": {
+"type": "point",
+"text": "Turn the key. Nothing follows you home."
+},
+"start": 725.5362500000008,
+"end": 728.5694583333341,
+"shot": 76,
+"credit": {
+"title": "Pink and Blue House in Key West, Florida",
+"creator": "Julian Lupyan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pink_and_Blue_House_in_Key_West,_Florida.jpg",
+"via": "Wikimedia Commons",
+"query": "house key"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "If the old stories are right, Boxing Day began as a day to give something back to the people who'd worked all year.",
+"card": null,
+"start": 728.869458333334,
+"end": 734.6182916666673,
+"shot": 77,
+"credit": {
+"title": "Tudor fireplace in Westgate Museum 2026-07-12",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tudor_fireplace_in_Westgate_Museum_2026-07-12.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "If you own the place, that includes you.",
+"card": null,
+"start": 734.8182916666674,
+"end": 737.0856666666674,
+"shot": 77,
+"credit": {
+"title": "Tudor fireplace in Westgate Museum 2026-07-12",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tudor_fireplace_in_Westgate_Museum_2026-07-12.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+},
+{
+"seg": 7,
+"line": 8,
+"who": "host",
+"text": "This is Waypoint Software, at waypointns dot ca.",
+"card": null,
+"start": 737.3856666666674,
+"end": 740.834833333334,
+"shot": 78,
+"credit": {
+"title": "Fireplace, Armada Room, Effingham Golf Club, Effingham, Surrey - September 2025 - 02",
+"creator": "Mertbiol",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Fireplace,_Armada_Room,_Effingham_Golf_Club,_Effingham,_Surrey_-_September_2025_-_02.jpg",
+"via": "Wikimedia Commons",
+"query": "fireplace"
+}
+}
+]
+}

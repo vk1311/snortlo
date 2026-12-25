@@ -40,7 +40,7 @@
     "wooden manger",
     "stone stable",
     "hay bales",
-    "olive trees",
+    "pine branches",
     "old wooden door"
    ],
    "lines": [
@@ -76,7 +76,7 @@
     "snowy cottage",
     "candle in window",
     "dinner table setting",
-    "evergreen garland"
+    "wreath on door"
    ],
    "lines": [
     {
@@ -119,14 +119,14 @@
   {
    "heading": "No room at the inn? What the word meant, and a very old rule about late guests",
    "visuals": [
-    "olive trees",
+    "pine branches",
     "stone steps",
     "clay oil jug",
     "stone abbey",
     "monastery cloister",
-    "abbey gate",
+    "wooden gate",
     "iron cooking pot",
-    "large pie"
+    "pie crust"
    ],
    "lines": [
     {
@@ -471,9 +471,9 @@
     "brass bell",
     "dinner plates",
     "water tap",
-    "snowy mailbox",
+    "snow covered fence",
     "stone gatehouse",
-    "copper pipes",
+    "pipe wrench",
     "notebook"
    ],
    "lines": [
@@ -796,12 +796,12 @@
    "heading": "New Year's Eve at a rental: noise, extra guests and house rules set kindly",
    "visuals": [
     "fireworks",
-    "champagne glasses",
+    "champagne flute",
     "old clock tower",
     "snowy neighbourhood",
     "record player",
     "porch at night",
-    "wine glass"
+    "crystal goblet"
    ],
    "lines": [
     {
@@ -936,7 +936,7 @@
     "snowy cottage at dusk",
     "dinner table setting",
     "brass bell",
-    "evergreen garland"
+    "wreath on door"
    ],
    "lines": [
     {

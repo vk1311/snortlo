@@ -75,7 +75,7 @@
     "gift box",
     "wooden chest",
     "church steeple",
-    "old book",
+    "leather notebook",
     "general store",
     "snowbank"
    ],
@@ -422,7 +422,7 @@
   {
    "heading": "What about returns and gift cards?",
    "visuals": [
-    "gift card",
+    "gift tag",
     "wrapping paper",
     "folded sweater",
     "gift box",
