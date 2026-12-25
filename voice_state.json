@@ -1,3 +1,8 @@
 {
- "kaggle_failures": []
+ "kaggle_failures": [
+  {
+   "at": "2026-12-25 02:04",
+   "note": "You have been rate limited. Wait a little while before retrying."
+  }
+ ]
 }
