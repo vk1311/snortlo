@@ -179,7 +179,7 @@
     },
     {
      "who": "guest",
-     "text": "Every time. Three years of turning up, beaten by one sentence. And here's the part that got me. In the same research, people said they'd rather have a random interview than no interview at all. They knew it was nonsense and still wanted it."
+     "text": "Every time. Three years of turning up, beaten by one sentence. And here's the part that got me. In the same research, more than half the people asked said they'd rather have a random interview than no interview at all. They knew it was nonsense and still wanted it."
     },
     {
      "who": "host",
@@ -331,7 +331,7 @@
     },
     {
      "who": "guest",
-     "text": "One in three, before the second question. And two things moved it. Chatty warm ups went with quicker decisions. Asking everyone the same questions went with slower ones. Hold on to that second one, because it's most of the fix."
+     "text": "Yes. And two things moved it. Chatty warm ups went with quicker decisions. Asking everyone the same questions tended to go with slower ones. Hold on to that second one, because it's most of the fix."
     },
     {
      "who": "host",
@@ -870,6 +870,10 @@
   {
    "label": "British Psychological Society: Do interviewers really make a hiring decision in the first four minutes? (Frieder and colleagues)",
    "url": "https://bps.org.uk/research-digest/do-interviewers-really-make-hiring-decision-first-four-minutes"
+  },
+  {
+   "label": "Frieder and colleagues: How quickly do interviewers reach decisions? (study summary, University of Iowa)",
+   "url": "https://iro.uiowa.edu/esploro/outputs/journalArticle/How-quickly-do-interviewers-reach-decisions/9984380498702771"
   },
   {
    "label": "Rivera: Hiring as cultural matching (2012)",

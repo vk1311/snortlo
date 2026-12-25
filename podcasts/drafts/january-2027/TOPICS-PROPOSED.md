@@ -41,6 +41,23 @@ None of these repeat a topic or backup already listed in `podcasts/TOPICS.md` or
 ## Notes on the two scripts
 
 - Both follow `PODCAST_FORMAT.md`. The optional news segment is left out, because news from December would be stale by the air dates. Add one when you make the episode.
-- Rules were checked in December 2026 and are worded "as of December 2026". Re-check the Airbnb pages and the Nova Scotia guide before recording.
+- Rules were checked in December 2026 and are worded "as of December 2026". The three Airbnb help pages were read again live on December 24, 2026 and all match the script.
 - Episode number 10 assumes the two December 29 and December 31 episodes stay as number 9.
-- Two sources were read through summaries: the interviewer timing study (British Psychological Society article) and the hiring for similarity study (Kellogg article). Each is linked in the script.
+- Two sources were read through summaries: the interviewer timing study (British Psychological Society article and the study's own abstract) and the hiring for similarity study (Kellogg article). Each is linked in the script.
+
+## When each script has to be on `main` (added December 24, 2026)
+
+The nightly job writes its own episode unless it's told the script is ready, so each approved script needs its file in `podcasts/<brand>/`, its row in `podcasts/TOPICS.md`, and a note at the top of `NIGHTLY.md` saying the script is approved and must not be rewritten.
+
+| Episode | Nightly run that makes it | On `main` by |
+|---|---|---|
+| Keegix, Jan 5 | Saturday, January 2, 12:55 AM | Friday, January 1, evening |
+| Staffkin, Jan 7 | Monday, January 4, 12:55 AM | Sunday, January 3, evening |
+
+- Waypoint needs no January topics. Its approved list runs to number 20 on January 29.
+- Proposed new dates for approved topics whose day passed without an episode: Keegix 8 (registries across Canada) on February 2, and Waypoint 9, 10 and 11 on February 1, 5 and 8.
+
+## Fixed on December 24, 2026
+
+- Keegix: the hotel reply study is now described the way its own summary does, and the card for the ratings study shows the years of its data.
+- Staffkin: "people said" is now "more than half the people asked said", the line on asking everyone the same questions has its own source, and a loose line about timing is gone.

@@ -43,7 +43,7 @@
       "type": "stat",
       "big": "Nearly 95%",
       "label": "of the Airbnb homes in one study averaged 4.5 or 5 stars",
-      "source": "Zervas, Proserpio and Byers"
+      "source": "Zervas, Proserpio and Byers, 2015 and 2018 data"
      }
     },
     {
@@ -623,7 +623,7 @@
     },
     {
      "who": "guest",
-     "text": "There's good evidence from hotels. Two researchers compared hotels on a site where managers reply with a site where they almost never do. When hotels started replying, they got twelve percent more reviews, and the average went up by about an eighth of a star.",
+     "text": "There's good evidence from hotels. Two researchers used a simple fact: hotels reply far more on some review sites than on others. When hotels started replying, they got twelve percent more reviews, and the average went up by about an eighth of a star.",
      "card": {
       "type": "stat",
       "big": "12% more reviews",
