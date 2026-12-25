@@ -27,6 +27,8 @@ ignore this. It expires after the Jan 4, 2027 run.
 7. The regular rows carry on as normal: Keegix ep 9 (Dec 29) on Saturday's run, Staffkin ep 9 (Dec 31) on Monday's.
 8. Log it, set the two rows to "made <date>, scheduled", and leave this block for history.
 
+**Dec 25 run:** both January episodes DEFERRED (Kaggle down: the night's Kaggle output couldn't be downloaded, 429 for 8+ h). Make both on the next run (Sat Dec 26), Keegix first, alongside Keegix ep 9.
+
 ## ONE-TIME: Christmas specials (first run on or after Fri Dec 25, 2026)
 Vatsal approved the three scripts, the times and the upload exception below on Dec 24, 2026. If the
 three rows marked "Christmas special" in podcasts/TOPICS.md and waypoint/TOPICS.md already say "made", ignore it. It
