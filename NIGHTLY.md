@@ -1,5 +1,32 @@
 # Nightly task schedule (UPDATED Oct 27, 2026; the live prompt is in the scheduled task "All channels nightly")
 
+## ONE-TIME: two January podcast episodes (first run on or after Fri Dec 25, 2026)
+Vatsal approved both scripts, their air dates and the January topics on Dec 24, 2026, and wants these two made on the Dec 25 run
+("1 should be made tonight"), ahead of the usual 3-to-12-day window. If both rows in podcasts/TOPICS.md (January 2027) already say "made",
+ignore this. It expires after the Jan 4, 2027 run.
+
+**The scripts are written and approved. Don't rewrite or swap them** (change only `visuals`, if photo review needs it). No news segment.
+
+| Script | Render to | Full episode (YouTube only) |
+|---|---|---|
+| podcasts/keegix/keegix-ep10-guest-reviews.json | media/pod-keegix-ep10-guest-reviews.mp4 | Keegix YouTube, Tue Jan 5, 10:00 |
+| podcasts/staffkin/staffkin-ep10-interviews-feel-right.json | media/pod-staffkin-ep10-interviews-feel-right.mp4 | Staffkin YouTube, Thu Jan 7, 10:00 |
+
+1. **Christmas specials come first** (block below), then everything else that posts in the next days. These two are rendered and scheduled last, Keegix first.
+2. **Voices:** add both to the same `nightly.py voices` call as the Christmas scripts (about 7,600 words more).
+   **Normal podcast fail-safe here:** if Kaggle is down, defer these two to the next night; the Christmas exception does not cover them.
+3. If the night runs out of time, do as many as fit and make the rest on the next run, any weekday. Log which one was left and why. Push and schedule
+   the Christmas episodes before starting these renders, so a restart can't cost them.
+4. **Render, photo review, `block`, qc:** as usual. Never schedule a broken one (missing or garbled audio, blank frames, under 19 min, a photo with people or
+   logos that a re-render didn't fix): mark its row "made, HELD: <why>" and carry on.
+5. **Shorts** (YouTube + Facebook, never Instagram; usual captions). Approved brand posts already sit at 12:00 on Keegix Facebook Jan 6 and Staffkin Facebook Jan 9:
+   - Keegix, shorts 1 to 5: Jan 6 at 15:00, then Jan 7, 8, 9 and 10 at 12:00.
+   - Staffkin, shorts 1 to 5: Jan 8 at 12:00, Jan 9 at 15:00, then Jan 10, 11 and 12 at 12:00.
+   Keegix + Staffkin YouTube stays at 2 a day combined. If a slot is taken, use the next free one and keep the order.
+6. Keep the pod-* files in media/ until their last Short is published (Jan 12), past the 8-day clean-up.
+7. The regular rows carry on as normal: Keegix ep 9 (Dec 29) on Saturday's run, Staffkin ep 9 (Dec 31) on Monday's.
+8. Log it, set the two rows to "made <date>, scheduled", and leave this block for history.
+
 ## ONE-TIME: Christmas specials (first run on or after Fri Dec 25, 2026)
 Vatsal approved the three scripts, the times and the upload exception below on Dec 24, 2026. If the
 three rows marked "Christmas special" in podcasts/TOPICS.md and waypoint/TOPICS.md already say "made", ignore it. It

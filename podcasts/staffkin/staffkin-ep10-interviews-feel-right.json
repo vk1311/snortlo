@@ -1,0 +1,965 @@
+{
+ "brand": "staffkin",
+ "episode": 10,
+ "slug": "staffkin-ep10-interviews-feel-right",
+ "air_date": "2027-01-07",
+ "title": "Why Job Interviews Feel Right and Get It Wrong: The Halo Effect | Staffkin Podcast",
+ "card_title": "Why job interviews get it wrong",
+ "thumb_title": "They gave random answers. Nobody noticed.",
+ "guest": {
+  "name": "Kofi",
+  "role": "Café, bakery and catering manager, 17 years",
+  "voice": "am_adam"
+ },
+ "description": "Why job interviews feel so convincing, what the halo effect does to a hiring decision, and how to run a structured interview in a small business.\nThe research: the random answer experiment (2013), Thorndike's halo (1920), how fast interviewers decide, hiring people like ourselves (2012), and a 2022 review of hiring methods.\nThe rules: questions to leave out, from Nova Scotia's Human Rights Commission guide.\nHosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.",
+ "tags": [
+  "job interview tips for managers",
+  "structured interview",
+  "halo effect",
+  "how to interview someone",
+  "interview questions to ask candidates",
+  "hiring mistakes",
+  "unconscious bias in hiring",
+  "culture fit",
+  "interview questions you cannot ask",
+  "small business hiring",
+  "workplace psychology",
+  "nova scotia employer"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "two chairs",
+    "office door",
+    "wooden stool",
+    "coffee table"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Researchers once ran friendly, get to know you interviews where the person answering was secretly giving random answers. The interviewers came away feeling they'd learned something useful.",
+     "card": {
+      "type": "point",
+      "text": "Random answers. Same confidence."
+     }
+    },
+    {
+     "who": "guest",
+     "text": "They didn't spot it. The conversations went along like any other. And the interviewers were just as sure of their impressions as the ones who'd heard real answers."
+    },
+    {
+     "who": "host",
+     "text": "Then it got worse. When people used those interviews to make a prediction, they did worse than they'd have done by looking at one plain number on a page."
+    },
+    {
+     "who": "guest",
+     "text": "So if you've ever said, I knew in the first five minutes, this one's for you. I've said it. I've hired on it. By the end of this I'll tell you what I do instead, and it fits on one sheet of paper."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "cafe counter",
+    "notebook pen",
+    "morning street",
+    "apron hook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Staffkin Podcast, the show about workplace psychology for people who manage people. I'm Eric. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "Today, why job interviews feel so right and get it wrong so often. We'll look at the halo effect, the squash player who jumped the queue, a famous inventor with a very strange quiz, and a way to interview that holds up better.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "Why we feel so sure",
+       "The halo effect",
+       "What to do instead",
+       "Questions to leave out"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "My guest is Kofi. Kofi plays a manager who's run a café, a bakery and a small catering crew for seventeen years. Not a real person, and not a lawyer. Every workplace story today is a made up example. Welcome, Kofi."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Eric. I should say, I like interviews. I like people. That's the trouble. I've had wonderful chats with people who then couldn't open a bakery at five in the morning."
+    },
+    {
+     "who": "host",
+     "text": "And the other way round?"
+    },
+    {
+     "who": "guest",
+     "text": "Oh, yes. The quiet one who looked at her shoes the whole time. I nearly didn't call her. I'll tell you how that ended later on."
+    }
+   ]
+  },
+  {
+   "heading": "Why job interviews feel right: the random answer experiment",
+   "visuals": [
+    "university hall",
+    "dice",
+    "exam desk",
+    "lecture room",
+    "puzzle pieces",
+    "report card"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's go back to those random answers, because it sounds like a prank. What was going on?"
+    },
+    {
+     "who": "guest",
+     "text": "Three researchers, Dana, Dawes and Peterson, published it in twenty thirteen. Students were asked to predict how other students would do that term. They got some solid background, like past grades. And for one of the students, they also got to run an interview, asking whatever they wanted."
+    },
+    {
+     "who": "host",
+     "text": "And in some of those interviews, the person was using a system that made the answers random."
+    },
+    {
+     "who": "guest",
+     "text": "Right. Yes or no, this or that, with nothing to do with the truth. You'd think it would fall apart after three questions. It didn't. The interviewer hears an odd answer, and the brain goes to work. Oh, she studies at night but gets up early. She must be very disciplined.",
+     "card": {
+      "type": "point",
+      "text": "We can build a story out of nearly anything."
+     }
+    },
+    {
+     "who": "host",
+     "text": "The researchers have a word for that, don't they?"
+    },
+    {
+     "who": "guest",
+     "text": "Sensemaking. We're so good at making a story out of bits that we'll do it when the bits mean nothing. And the story comes with a feeling. The feeling is, I get this person now."
+    },
+    {
+     "who": "host",
+     "text": "So how did the predictions turn out?"
+    },
+    {
+     "who": "guest",
+     "text": "Past grades on their own did better than the people who'd had the grades and the interview. They had more information, and it made them worse. The researchers called that dilution. The interesting stuff watered down the useful stuff.",
+     "card": {
+      "type": "compare",
+      "left_title": "Past grades alone",
+      "left": "Predicted better",
+      "right_title": "Past grades plus a chat",
+      "right": "Predicted worse"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Watered down is a good way to say it. Like a sauce."
+    },
+    {
+     "who": "guest",
+     "text": "Just like a sauce. You had something strong. Then you kept adding a splash of this and a splash of that, because it was sitting there on the counter. At the end there's more of it, and it tastes of nothing."
+    },
+    {
+     "who": "host",
+     "text": "That's hard to hear, because more information should help."
+    },
+    {
+     "who": "guest",
+     "text": "It should. But picture a made up case. Somebody's applying to run your kitchen. You've got two references who say they were never late in three years. Then in the interview they mention they're not a morning person. What do you remember that night?"
+    },
+    {
+     "who": "host",
+     "text": "Not a morning person."
+    },
+    {
+     "who": "guest",
+     "text": "Every time. Three years of turning up, beaten by one sentence. And here's the part that got me. In the same research, more than half the people asked said they'd rather have a random interview than no interview at all. They knew it was nonsense and still wanted it."
+    },
+    {
+     "who": "host",
+     "text": "Because it feels like doing your homework."
+    },
+    {
+     "who": "guest",
+     "text": "It feels responsible. And I understand it. If you skip the chat and the hire goes wrong, you feel foolish. If you have the chat and it goes wrong, at least you tried. The chat protects the person asking. Now, that was students guessing grades, not a boss filling a shift. So fair question. Does it happen with real stakes? There's a medical school in Texas that found out by accident."
+    },
+    {
+     "who": "host",
+     "text": "By accident?"
+    },
+    {
+     "who": "guest",
+     "text": "In nineteen seventy nine, a new law told the school to take fifty more students, late in the season. So they went back to people they'd turned down, mostly because of how the interviews had felt.",
+     "card": {
+      "type": "history",
+      "year": "1979",
+      "text": "A Texas medical school must admit fifty more students, many first turned down after interviews."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And everybody braced for trouble."
+    },
+    {
+     "who": "guest",
+     "text": "And nothing happened. By the end of training, plus a year on the job, there was no meaningful difference between the two groups. Not in grades, not in how they were with patients, not in who dropped out. The interviews had taken all that time and told them very little."
+    },
+    {
+     "who": "host",
+     "text": "So the no pile was as good as the yes pile."
+    },
+    {
+     "who": "guest",
+     "text": "Which means I have to wonder about my own no pile. That's not a comfortable thought. But it's the next bit that really explains it, and it starts with airplanes."
+    },
+    {
+     "who": "host",
+     "text": "I imagine a lot of managers are thinking about one particular name right now."
+    },
+    {
+     "who": "guest",
+     "text": "I've got two. One of them runs a very good sandwich shop across the road from me. In this story, anyway."
+    }
+   ]
+  },
+  {
+   "heading": "The halo effect in hiring",
+   "visuals": [
+    "vintage biplane",
+    "chalkboard",
+    "old classroom",
+    "brass scale",
+    "spotlight stage",
+    "old filing cabinet"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Airplanes. Go on."
+    },
+    {
+     "who": "guest",
+     "text": "Nineteen twenty. A psychologist called Edward Thorndike looks at how officers rated aviation cadets. One very careful officer had rated a hundred and thirty seven of them, on separate things. Physique. Intelligence. Leadership. Character.",
+     "card": {
+      "type": "history",
+      "year": "1920",
+      "text": "Edward Thorndike describes the \"halo\" in ratings of aviation cadets."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which shouldn't have much to do with each other."
+    },
+    {
+     "who": "guest",
+     "text": "Not that much. How you stand and how you think are different things. But the scores moved together, far more than he thought made sense. If an officer liked a cadet, everything went up. Thorndike called it a halo. One good impression, and it lights up the rest."
+    },
+    {
+     "who": "host",
+     "text": "And he found it in other places too."
+    },
+    {
+     "who": "guest",
+     "text": "Teachers were my favourite. Their bosses had scored them on all sorts, and the score for a teacher's voice went up and down with the score for intelligence. Her voice! He reckoned the general impression had leaked into everything.",
+     "card": {
+      "type": "point",
+      "text": "One strong impression leaks into every other score."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let's bring that into a small business. How does a halo walk through your door?"
+    },
+    {
+     "who": "guest",
+     "text": "On time, in a nice coat, with a firm hello. That's it. The first thirty seconds go well, and now I'm grading everything on a curve. They give a vague answer and I think, ah, modest. Somebody I didn't warm to gives the same vague answer and I think, hiding something."
+    },
+    {
+     "who": "host",
+     "text": "Same words, two verdicts."
+    },
+    {
+     "who": "guest",
+     "text": "Same words. And you never catch yourself doing it, because it doesn't feel like bias. It feels like being a good judge of people."
+    },
+    {
+     "who": "host",
+     "text": "Does it run the other way as well? One bad thing, and everything dims?"
+    },
+    {
+     "who": "guest",
+     "text": "It does with me. Somebody comes in eight minutes late, soaked, and I'm already half finished with them. Then I find out the bus didn't come. Now, if the job starts at five in the morning, I do need to know how they'll get there. So I should ask about that. What I shouldn't do is decide their knife skills are bad because their coat's wet."
+    },
+    {
+     "who": "host",
+     "text": "So the late arrival is one fact, and it gets one line on the page."
+    },
+    {
+     "who": "guest",
+     "text": "One line. It doesn't get to answer the other questions for them.",
+     "card": {
+      "type": "compare",
+      "left_title": "One fact",
+      "left": "Arrived eight minutes late",
+      "right_title": "Not a fact",
+      "right": "Probably careless about everything"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Do we really decide that early, though? Everyone says you've got a few seconds."
+    },
+    {
+     "who": "guest",
+     "text": "This one surprised me, because the popular version isn't quite right. A team looked at interviewers seeing nearly seven hundred applicants. About five percent of decisions came in the first minute. Around thirty percent came inside five minutes. So most people did take longer than the legend says.",
+     "card": {
+      "type": "stat",
+      "big": "About 30%",
+      "label": "of interviewers' decisions came within the first five minutes",
+      "source": "Frieder and colleagues, via BPS"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's still nearly one in three, settled before the coffee's cooled."
+    },
+    {
+     "who": "guest",
+     "text": "Yes. And two things moved it. Chatty warm ups went with quicker decisions. Asking everyone the same questions tended to go with slower ones. Hold on to that second one, because it's most of the fix."
+    },
+    {
+     "who": "host",
+     "text": "And there's another halo, isn't there? The one where they remind you of you."
+    },
+    {
+     "who": "guest",
+     "text": "Ah. The squash player."
+    }
+   ]
+  },
+  {
+   "heading": "Culture fit: when we hire people like ourselves",
+   "visuals": [
+    "squash racket",
+    "board game",
+    "guitar case",
+    "hiking boots",
+    "mirror hallway",
+    "dinner table"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Tell the squash story, because I think about it a lot."
+    },
+    {
+     "who": "guest",
+     "text": "A sociologist, Lauren Rivera, spent time with people who hire for big American banks, law firms and consulting firms. A hundred and twenty interviews, and she sat in with a hiring committee too. One of them picks up a resume, sees the person plays squash, lights up, and puts her first.",
+     "card": {
+      "type": "stat",
+      "big": "120",
+      "label": "interviews with people who hire at elite U.S. firms",
+      "source": "Lauren Rivera, 2012"
+     }
+    },
+    {
+     "who": "host",
+     "text": "For squash."
+    },
+    {
+     "who": "guest",
+     "text": "For squash. And you can laugh, but swap it for something you love. Fishing. The same hometown. The same band. I once gave somebody extra credit in my head because they knew what a proofing basket was. They were applying to drive the van."
+    },
+    {
+     "who": "host",
+     "text": "What did she find across all of it?"
+    },
+    {
+     "who": "guest",
+     "text": "That people who hire were often looking for someone like themselves. The same hobbies, the same way of talking, the same sort of life. They called it fit. And she thought they weren't hiding it. They used themselves as the picture of a good hire."
+    },
+    {
+     "who": "host",
+     "text": "So is culture fit always a bad idea?"
+    },
+    {
+     "who": "guest",
+     "text": "No. You do need people who can work the way you work. But most of us mean, would I enjoy a long drive with this person? That's a fine way to pick a friend. It's a poor way to pick a closer.",
+     "card": {
+      "type": "compare",
+      "left_title": "What we often mean",
+      "left": "Would I enjoy a long drive with them?",
+      "right_title": "What the job needs",
+      "right": "Will they lock up properly on a Friday?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "How do you tell the difference in the moment?"
+    },
+    {
+     "who": "guest",
+     "text": "Say it as something you could see. If fit means, tells me early when something's gone wrong, then I can ask about that. Tell me about a time you made a mistake at work. Who did you tell, and when? If I can't turn fit into a question, it's probably just a feeling with a nice name."
+    },
+    {
+     "who": "host",
+     "text": "That's a good test. If you can't ask about it, you can't use it."
+    },
+    {
+     "who": "guest",
+     "text": "And it's kinder. The person who didn't get the job can be told something true. Not, you weren't the right fit. That's a sentence that keeps people awake."
+    },
+    {
+     "who": "host",
+     "text": "What would you say instead?"
+    },
+    {
+     "who": "guest",
+     "text": "Something short, that's about the job. We went with somebody who's already closed a shop alone. That's true, it's kind, and they can do something with it. You can only say that if you know why you chose. If your reason is a feeling, you end up hiding behind the word fit."
+    },
+    {
+     "who": "host",
+     "text": "Before we get to the fix, I want to say one thing for the nervous people listening. None of this means you're a bad judge."
+    },
+    {
+     "who": "guest",
+     "text": "No. It means you're a person. The best interviewer you know has the same brain. What helps is a bit of paper between the feeling and the decision. And I'll tell you what goes on it, right after this."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "stapler",
+    "notebook stack",
+    "laptop table",
+    "window desk"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Quick word from us. Staffkin keeps hiring in one place for small teams. There are ready written interview questions for over a hundred jobs, and your notes sit beside each answer, so you're not trying to remember who said what. It doesn't score people and it doesn't rank them. You read the notes, and you decide.",
+     "card": {
+      "type": "point",
+      "text": "Your notes beside each answer. You decide."
+     }
+    },
+    {
+     "who": "host",
+     "text": "There's a free plan, and it's at staffkin dot com. Now, Kofi, the piece of paper."
+    }
+   ]
+  },
+  {
+   "heading": "Structured interviews: how to do one in a small business",
+   "visuals": [
+    "blank paper",
+    "kitchen timer",
+    "bakery oven",
+    "index cards",
+    "key ring",
+    "cash register",
+    "shop counter",
+    "bread shelf"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "The piece of paper has a boring name. A structured interview. All it means is, you decide the questions before you meet anybody, and everybody gets the same ones."
+    },
+    {
+     "who": "host",
+     "text": "And does it work better? Because it sounds stiff."
+    },
+    {
+     "who": "guest",
+     "text": "It does better, and that's not one small study. In twenty twenty two a team went back over decades of research on ways to pick people. Tests, experience, references, interviews, all of it. They thought a lot of the old numbers were too rosy, and marked them down. And after all that, structured interviews came out on top.",
+     "card": {
+      "type": "stat",
+      "big": "Ranked first",
+      "label": "structured interviews, of the hiring methods compared",
+      "source": "Sackett and colleagues, 2022"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the ordinary chatty kind?"
+    },
+    {
+     "who": "guest",
+     "text": "Well below. Less than half as strong at telling you how someone would do on the job. And be honest about it, the best method still misses plenty. Nobody has a crystal ball. You're only trying to be wrong less often."
+    },
+    {
+     "who": "host",
+     "text": "That's oddly comforting. So build me one. I run a small café. I need somebody who can close up alone."
+    },
+    {
+     "who": "guest",
+     "text": "Good. Step one, before you write any question, finish this sentence. In three months, I'll be glad I hired them because. And you're not allowed to say nice.",
+     "card": {
+      "type": "point",
+      "text": "\"In three months, I'll be glad I hired them because...\""
+     }
+    },
+    {
+     "who": "host",
+     "text": "Okay. Because the till balances, the doors are locked, and nobody phones me at ten at night."
+    },
+    {
+     "who": "guest",
+     "text": "Look at that. You've just written the interview. Three things that matter. Careful with money, finishes the job, copes alone. Now one question for each, and ask for something that happened."
+    },
+    {
+     "who": "host",
+     "text": "So not, are you careful with money?"
+    },
+    {
+     "who": "guest",
+     "text": "Never. Everybody's careful with money when you ask like that. You say, tell me about a time the cash didn't match. What did you do first? Then you stop talking. Which, for me, is the hardest skill in the whole business."
+    },
+    {
+     "who": "host",
+     "text": "And if they've never handled cash? A first job, or somebody changing trades, or new to the country?"
+    },
+    {
+     "who": "guest",
+     "text": "Then give them the situation. It's nine at night, you're alone, the drawer's twenty dollars short, and your bus is in ten minutes. What do you do? You're not looking for the right words. You want to hear what they'd do first.",
+     "card": {
+      "type": "list",
+      "title": "Two kinds of question",
+      "items": [
+       "\"Tell me about a time when...\"",
+       "\"What would you do first if...\""
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's fairer, too. It doesn't punish somebody for not having had the job yet."
+    },
+    {
+     "who": "guest",
+     "text": "Step two is the one everybody skips, and it's the one that matters most. Before you meet anyone, write down what a good answer sounds like. For the short drawer, mine says, counts again, writes it down, tells me that night."
+    },
+    {
+     "who": "host",
+     "text": "Before you meet anyone. Why before?"
+    },
+    {
+     "who": "guest",
+     "text": "Because after, I'll shape it around whoever I liked. If I love somebody and they say, oh, I'd put in my own twenty, I'll think, how generous. But my paper says, tells me. And now I've got to look at that."
+    },
+    {
+     "who": "host",
+     "text": "So the paper argues with you."
+    },
+    {
+     "who": "guest",
+     "text": "That's its whole job. Step three, take notes while they talk. Words they said, not what I thought of them. Not, seemed honest. Write, said she'd recount and text me.",
+     "card": {
+      "type": "compare",
+      "left_title": "A feeling",
+      "left": "Seemed honest",
+      "right_title": "Evidence",
+      "right": "Said she'd recount and text me"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Which is close to what Thorndike asked for, a hundred years ago."
+    },
+    {
+     "who": "guest",
+     "text": "It's right at the end of his paper. He wanted people to report the evidence, not a rating. We've had the answer since nineteen twenty, and we're still writing, great energy, with two exclamation marks."
+    },
+    {
+     "who": "host",
+     "text": "And step four?"
+    },
+    {
+     "who": "guest",
+     "text": "Go down the page one question at a time, across everybody. All the answers to question one. Then all the answers to question two. Don't do person by person, because that's how the halo gets back in.",
+     "card": {
+      "type": "list",
+      "title": "The one page interview",
+      "items": [
+       "Name what good looks like",
+       "Same questions for everyone",
+       "Write what they said",
+       "Compare one question at a time"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "I want to push on something. If I ask everybody the same thing in the same order, don't I sound like a robot?"
+    },
+    {
+     "who": "guest",
+     "text": "You can still be warm. Make the tea. Tell them how long it'll take, and tell them you'll be writing things down so you don't forget. You can ask, and then what happened, as much as you like. You just don't swap the main questions because one person's fun."
+    },
+    {
+     "who": "host",
+     "text": "Would you send the questions ahead of time?"
+    },
+    {
+     "who": "guest",
+     "text": "I've come round to it. I used to think it was cheating. But the job isn't a pop quiz. If I'm hiring somebody to plan a week of orders, I'd like to see what they do when they've had a night to think. And nervous people can actually show you what they know."
+    },
+    {
+     "who": "host",
+     "text": "What about a second person in the room?"
+    },
+    {
+     "who": "guest",
+     "text": "If you've got one, yes. But here's the rule, and people break it constantly. Write your notes first, separately, and then talk. If I walk out and say, wasn't she great, I've just handed you my halo. Whatever you saw on your own is gone.",
+     "card": {
+      "type": "point",
+      "text": "Write your notes first, separately. Then talk."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So no chatting in the corridor."
+    },
+    {
+     "who": "guest",
+     "text": "Not a word. Not even a face. Ten minutes, two pens, then compare. And the useful bit is where you don't agree. If you wrote, never said who she told, and I didn't notice, that's worth more than us both nodding."
+    },
+    {
+     "who": "host",
+     "text": "What if it's a hands on job? A question can only tell you so much about bread."
+    },
+    {
+     "who": "guest",
+     "text": "Then let them show you, and keep it short and the same for everyone. Say, talk me through setting up this counter for the morning rush. Give each person the same counter and the same ten minutes. And don't let it turn into a free shift. If they're doing real work, pay them. Check the rules where you live on that as well."
+    },
+    {
+     "who": "host",
+     "text": "So a small sample of the job, not a day of free labour."
+    },
+    {
+     "who": "guest",
+     "text": "That's it. And decide what good looks like before they pick up a tray, the same as you do with the questions."
+    },
+    {
+     "who": "host",
+     "text": "And you said you'd tell us about the quiet one. The one who looked at her shoes."
+    },
+    {
+     "who": "guest",
+     "text": "Yes. So, made up, but every manager has one of these. My notes said nothing about her smile. They said, when the oven failed she phoned the two biggest orders first, then found another oven. The charming fellow before her said he'd stay positive. If I'd gone on the chat, he'd have had it. On paper, it wasn't close."
+    },
+    {
+     "who": "host",
+     "text": "I'd like to stay on that for a second, because it's easy to miss. You're not saying charm is bad."
+    },
+    {
+     "who": "guest",
+     "text": "No. If I'm hiring for the front counter, being easy with strangers is part of the job, so it gets its own question and its own line. What I'm saying is that charm should only count once. It shouldn't sneak in and answer the one about the oven."
+    },
+    {
+     "who": "host",
+     "text": "She got the job."
+    },
+    {
+     "who": "guest",
+     "text": "She got the job. And I'd have told you the other fellow interviewed better. He did. He interviewed better. That wasn't the job."
+    }
+   ]
+  },
+  {
+   "heading": "Interview questions you can't ask in Nova Scotia",
+   "visuals": [
+    "courthouse steps",
+    "halifax waterfront",
+    "question mark sign",
+    "old light bulb",
+    "library shelves"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So far it's been questions to ask. Let's do the ones to leave out, because friendly chats wander. And you'd be surprised which harmless one catches people."
+    },
+    {
+     "who": "guest",
+     "text": "How old are your kids? That's the one. You're being nice. There's a photo on their phone, you've got kids too. But now you've asked about family, and if they don't get the job, they'll wonder."
+    },
+    {
+     "who": "host",
+     "text": "Nova Scotia's Human Rights Commission has a guide for employers on this. As of December twenty twenty six, it says hiring decisions should rest only on things that relate to doing the job. And before someone's hired, it lists areas where you don't ask any questions at all.",
+     "card": {
+      "type": "rule",
+      "title": "Before you hire",
+      "text": "Don't ask about age, marital status, disability, religion or source of income.",
+      "source": "Nova Scotia Human Rights Commission guide",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "Age is one. Marital status. Disability. Religion. Where their income comes from. And childcare or number of children is off the list before and after."
+    },
+    {
+     "who": "host",
+     "text": "But you might really need somebody on Saturdays."
+    },
+    {
+     "who": "guest",
+     "text": "So ask about Saturdays. This shift is every Saturday, seven to three. Can you do that? The guide says you can ask whether someone can meet the needs of the job, like shift work. You don't need the reason. If you ask everyone the same way, you're asking about the job, not about their life.",
+     "card": {
+      "type": "compare",
+      "left_title": "Leave this out",
+      "left": "Do you have kids?",
+      "right_title": "Ask this",
+      "right": "This shift is Saturdays, 7 to 3. Can you do that?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Rules are different in other provinces and other countries, so look up your own. This isn't legal advice."
+    },
+    {
+     "who": "guest",
+     "text": "And notice the paper helps here too. If the questions are written down, you don't wander."
+    },
+    {
+     "who": "host",
+     "text": "And if somebody tells you something personal without being asked?"
+    },
+    {
+     "who": "guest",
+     "text": "It happens a lot, because people are nervous and they're trying to be honest. They'll say, I've got twins, by the way. I say thanks, and I go back to the page. I don't write it down, and I don't ask a follow up. It was theirs to say. It isn't mine to use."
+    },
+    {
+     "who": "host",
+     "text": "Now, I promised a famous inventor. Because written questions can go badly wrong as well."
+    },
+    {
+     "who": "guest",
+     "text": "Thomas Edison. In nineteen twenty one he was fed up with the people applying to work for him, so he wrote a quiz. A hundred and forty six questions. And it was mostly trivia.",
+     "card": {
+      "type": "history",
+      "year": "1921",
+      "text": "Thomas Edison's 146 question quiz for job applicants leaks to the newspapers."
+     }
+    },
+    {
+     "who": "host",
+     "text": "What sort of thing?"
+    },
+    {
+     "who": "guest",
+     "text": "Who discovered how to vulcanize rubber. Where do we get toys from. An applicant remembered a pile of them and gave them to the New York Times, and it turned into a public row. One man called it a silly examination."
+    },
+    {
+     "who": "host",
+     "text": "To be fair to Edison, everybody got the same questions."
+    },
+    {
+     "who": "guest",
+     "text": "They did! So he had half of it. But he skipped the first step. He never asked what the job needed. He asked what he knew. It's squash again, only with rubber."
+    },
+    {
+     "who": "host",
+     "text": "So the same questions for everyone isn't enough. They've got to be the job's questions, not yours."
+    },
+    {
+     "who": "guest",
+     "text": "That's the whole episode, right there. If you can't say which part of the job a question is about, cross it out. Yes, even the one about what kind of animal they'd be."
+    },
+    {
+     "who": "host",
+     "text": "Somebody listening just quietly deleted that one."
+    },
+    {
+     "who": "guest",
+     "text": "Good. I had it for two years. Everybody says dolphin."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: how to run a fairer interview",
+   "visuals": [
+    "ring binder",
+    "tidy desk",
+    "sunrise bakery",
+    "door key"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's pull it together. Five things to take with you.",
+     "card": {
+      "type": "list",
+      "title": "Before your next interview",
+      "items": [
+       "Finish the three month sentence",
+       "Three questions, same for all",
+       "Write their words down",
+       "Compare answer by answer"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Feeling sure isn't the same as being right. People felt just as sure after random answers."
+    },
+    {
+     "who": "guest",
+     "text": "Two. Watch for the halo. One good thing, a coat, a handshake, a hobby you share, will light up everything after it."
+    },
+    {
+     "who": "host",
+     "text": "Three. Before you meet anybody, finish the sentence. In three months I'll be glad I hired them because. Then write a question for each part of it."
+    },
+    {
+     "who": "guest",
+     "text": "Four. Write down what they said, not how you felt. And decide what a good answer sounds like before you hear one."
+    },
+    {
+     "who": "host",
+     "text": "And five. Compare one question at a time, across everyone. Then you choose, because it's still your call."
+    },
+    {
+     "who": "guest",
+     "text": "And if you've got a no pile from last year, be a bit humble about it. There's probably somebody good in there."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "evening street",
+    "office lamp",
+    "coffee cup",
+    "closed shop"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's the Staffkin Podcast for this week. Every study we talked about is linked in the description. Thank you to Kofi, and to the quiet one with the oven."
+    },
+    {
+     "who": "host",
+     "text": "If you've got interviews coming up, try writing just three questions first. And if you'd like them written for you, with a place for your notes, try it free at staffkin dot com. Send this to somebody who says they can tell in five minutes. See you next week.",
+     "card": {
+      "type": "point",
+      "text": "Try it free at staffkin.com"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dana, Dawes and Peterson: Belief in the unstructured interview, the persistence of an illusion (2013; also describes the 1979 Texas medical school case)",
+   "url": "https://dlab.sauder.ubc.ca/sjdm/journal/12/121130a/jdm121130a.html"
+  },
+  {
+   "label": "Thorndike: A constant error in psychological ratings (1920)",
+   "url": "https://www.gwern.net/doc/psychology/personality/1920-thorndike.pdf"
+  },
+  {
+   "label": "British Psychological Society: Do interviewers really make a hiring decision in the first four minutes? (Frieder and colleagues)",
+   "url": "https://bps.org.uk/research-digest/do-interviewers-really-make-hiring-decision-first-four-minutes"
+  },
+  {
+   "label": "Frieder and colleagues: How quickly do interviewers reach decisions? (study summary, University of Iowa)",
+   "url": "https://iro.uiowa.edu/esploro/outputs/journalArticle/How-quickly-do-interviewers-reach-decisions/9984380498702771"
+  },
+  {
+   "label": "Rivera: Hiring as cultural matching (2012)",
+   "url": "https://journals.sagepub.com/doi/10.1177/0003122412463213"
+  },
+  {
+   "label": "Kellogg Insight: Hirable like me (the squash example)",
+   "url": "https://insight.kellogg.northwestern.edu/article/hirable_like_me/amp"
+  },
+  {
+   "label": "Sackett, Zhang, Berry and Lievens: Revisiting meta-analytic estimates of validity in personnel selection (2022)",
+   "url": "https://ink.library.smu.edu.sg/lkcsb_research/6894"
+  },
+  {
+   "label": "Nova Scotia Human Rights Commission: A guide for drafting job application forms and interview questions",
+   "url": "https://workplaceinitiatives.novascotia.ca/sites/default/files/editor-uploads/guidedraftingjobapplicationformsandinterviewquestions.pdf"
+  },
+  {
+   "label": "Mental Floss: Thomas Edison's impossible employment test",
+   "url": "https://www.mentalfloss.com/history/thomas-edisons-impossible-employment-test"
+  },
+  {
+   "label": "HISTORY: Thomas Edison's job interview test",
+   "url": "https://history.com/articles/thomas-edison-test-job-interview"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Random answers fooled the interviewers",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    2
+   ],
+   "caption": "The answers were random. The confidence wasn't.\n#hiring #managers #psychology"
+  },
+  {
+   "title": "The no pile was just as good",
+   "from": [
+    2,
+    16
+   ],
+   "to": [
+    2,
+    19
+   ],
+   "caption": "A medical school had to go back to the people it turned down.\n#hiring #interviewtips #leadership"
+  },
+  {
+   "title": "Same words, two verdicts",
+   "from": [
+    3,
+    6
+   ],
+   "to": [
+    3,
+    9
+   ],
+   "caption": "The halo effect, in a nice coat.\n#haloeffect #hiring #smallbusiness"
+  },
+  {
+   "title": "You just wrote the interview",
+   "from": [
+    6,
+    5
+   ],
+   "to": [
+    6,
+    8
+   ],
+   "caption": "Finish one sentence before you write any question.\n#hiringtips #smallbusiness #managers"
+  },
+  {
+   "title": "Edison's strange job quiz",
+   "from": [
+    7,
+    11
+   ],
+   "to": [
+    7,
+    15
+   ],
+   "caption": "146 questions, and hardly any about the job.\n#history #hiring #interviewquestions"
+  }
+ ]
+}
