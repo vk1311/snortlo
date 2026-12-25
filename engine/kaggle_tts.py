@@ -99,7 +99,9 @@ def run(cfg, out_dir):
     # so a stuck queue falls back sooner while a slow but running batch still gets its full time.
     t0 = t_run = time.time(); status = ""; queued = True
     while True:
-        time.sleep(20)
+        # Dec 25, 2026: polling every 20 s for a 65-min run (~200 status calls) got the output download rate limited (429),
+        # so poll every 20 s only while queued and every 60 s once it runs
+        time.sleep(20 if queued else 60)
         code, status = kaggle("kernels", "status", f"{USER}/{SLUG}")
         s = status.lower()
         if queued and "queued" not in s:
@@ -113,8 +115,12 @@ def run(cfg, out_dir):
         if not queued and time.time() - t_run > wait:
             return False, f"timed out after {wait}s of running ({status[-120:]})"
     dl = tempfile.mkdtemp(prefix="kgout-")
-    code, out = kaggle("kernels", "output", f"{USER}/{SLUG}", "-p", dl, timeout=1800)
     zp = os.path.join(dl, "tts_out.zip")
+    for attempt in range(8):  # Dec 25, 2026: a 429 here lost a finished 1,950-line run; wait it out instead of failing
+        code, out = kaggle("kernels", "output", f"{USER}/{SLUG}", "-p", dl, timeout=1800)
+        if os.path.exists(zp) or not ("429" in out or "rate limit" in out.lower()): break
+        print(f"[kaggle] output download rate limited, waiting 10 min (try {attempt + 1}/8)", file=sys.stderr, flush=True)
+        time.sleep(600)
     if not os.path.exists(zp):
         return False, "no output zip: " + out[-300:]
     os.makedirs(out_dir, exist_ok=True)

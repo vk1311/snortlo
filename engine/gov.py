@@ -59,6 +59,12 @@ def find(day, n=8):
         window = " ".join(x["t"] for x in cues[max(0, i - 2): i + 3])
         for pat, w in TRIGGERS:
             if w > 0 and re.search(pat, c["t"] + " " + window): hits.append((c["s"], w)); break
+    # Dec 25, 2026: mid-sentence waits (the chair stops and waits 6+ s for the room to quiet, e.g. Dec 15
+    # 'FOR WHAT PURPOSE ... [12 s] ... DOES THE GENTLEMAN') are a joke of their own, even with no trigger word
+    def _waits(cs):
+        return [round(b["s"] - a["s"], 1) for a, b in zip(cs, cs[1:]) if b["s"] - a["s"] > 8 and not re.search(r"[.?!]\s*$", a["t"])]
+    for a, b in zip(cues, cues[1:]):
+        if b["s"] - a["s"] > 8 and not re.search(r"[.?!]\s*$", a["t"]): hits.append((a["s"], 4))
     cands = []
     for t, _ in hits:
         s, e = t - 22, t + 12
@@ -67,7 +73,9 @@ def find(day, n=8):
         text = " ".join(c["t"] for c in inwin)
         score = sum(w * len(re.findall(p, text)) for p, w in TRIGGERS)
         if len(re.findall(r"\b[A-Z']{2,}\b", re.sub(r"\[[A-Z ]+\]", "", text))) < 10: score -= 8  # Dec 11: applause-only windows (few spoken words) can't be caption-aligned at render; push them down
-        cands.append({"day": day, "start": round(inwin[0]["s"], 2), "end": round(inwin[-1]["e"], 2), "score": score, "text": text})
+        w8 = _waits(inwin)
+        if w8: score += 4
+        cands.append({"day": day, "start": round(inwin[0]["s"], 2), "end": round(inwin[-1]["e"], 2), "score": score, "text": text, **({"wait_s": max(w8)} if w8 else {})})
     cands.sort(key=lambda c: -c["score"]); keep = []
     for c in cands:  # no overlapping picks
         if all(abs(c["start"] - k["start"]) > 40 for k in keep): keep.append(c)

@@ -156,7 +156,7 @@
    "cast": [
     {
      "who": "me",
-     "x": 260,
+     "x": 200,
      "facing": 1,
      "pose": "facepalm",
      "face": {
@@ -166,7 +166,7 @@
     },
     {
      "who": "co3",
-     "x": 660,
+     "x": 520,
      "facing": -1,
      "pose": "celebrate",
      "face": {
