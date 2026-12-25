@@ -1,0 +1,16 @@
+{
+ "day": "20261215",
+ "start": 38678.0,
+ "end": 38702.8,
+ "end_on_word": "objection",
+ "end_on_last": true,
+ "tail": 0.4,
+ "top_text": "My teacher when she stops mid-sentence|and waits for us to be quiet:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "floor", "name": "tick", "delay": 0.3},
+  {"at_word": "purpose", "name": "crickets", "delay": 0.4},
+  {"at_word": "order", "last": true, "name": "bruh", "delay": 0.2}
+ ],
+ "hold_end": 1.8
+}

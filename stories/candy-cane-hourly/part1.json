@@ -1,0 +1,359 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "customers",
+ "title": "a man bought 41 candy canes from my gas station on christmas morning. one at a time #shorts",
+ "hook": {
+  "pillars": "headline text 41 CANDY|CANES + recordscratch + slow zoom",
+  "formula": "shock_statement (Unexpected Truth-style: he wasn't shopping, he was hiding)"
+ },
+ "pack_sounds": [
+  "relhy pack 'tadaah' -> pk_tadaah"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR IN-LAWS",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "41 CANDY|CANES",
+    "bg1": "#FFE8E8",
+    "bg2": "#8A1C1C"
+   },
+   "text": "Between midnight and seven on Christmas morning, one man bought forty one candy canes from my gas station. One at a time.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 220,
+     "to": 560,
+     "facing": 1,
+     "pose": "hold",
+     "hold": "paper",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Twelve oh one. He walks in, puts one candy cane on the counter, pays with exact change, and says, we forgot something.",
+   "sfx": "ding",
+   "speaker": "co1"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS",
+    "clock": "1:00"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 560,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "worried",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "One a.m. Same guy. Same candy cane. Same line. We forgot something.",
+   "sfx": "pop",
+   "speaker": "co1"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "2 AM: 1 CANE",
+     "3 AM: 1 CANE",
+     "4 AM: 1 CANE"
+    ]
+   },
+   "text": "Two a.m. Three. Four. By five, I've stopped scanning it, and I'm just holding out my open hand like a tired toll booth.",
+   "sfx": "tick"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 520,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "bubble": {
+    "text": "SIR. WHAT ARE|YOU BUILDING?",
+    "x": 760,
+    "y": 480,
+    "tail": 40
+   },
+   "text": "At six I finally ask him. Sir, what are you building over there?",
+   "speaker": "me",
+   "sfx": "hmm"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 620,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "worried",
+      "mouth": "wavy"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.4,
+    "on": "co1"
+   },
+   "text": "He leans in and whispers. I'm not building anything. My in-laws are staying over. Every hour I say we forgot something, and I get ten minutes of peace.",
+   "speaker": "co1",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "HIDING FROM|HIS IN-LAWS",
+    "bg1": "#E8F4FF",
+    "bg2": "#1C3F8A"
+   },
+   "text": "This grown man has been hiding from his in-laws in my gas station since midnight.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "wide",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 620,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 160,
+     "to": 380,
+     "facing": 1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "Seven a.m. The door chimes. An older lady in a fuzzy bathrobe walks straight up to him.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "wide",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 620,
+     "facing": -1,
+     "pose": "slump",
+     "face": {
+      "eyes": "worried",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 380,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "bubble": {
+    "text": "THAT'S FORTY|ONE, SWEETHEART",
+    "x": 360,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "She says, that's forty one, sweetheart. Exactly enough for the tree. Now come home, the turkey's done.",
+   "speaker": "co3",
+   "sfx": "ooh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SHE SENT|HIM OUT",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A4B00"
+   },
+   "text": "Turns out every Christmas she sends him out on purpose, so she can cook without him touching anything.",
+   "sfx": "reveal",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "laugh",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 620,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 380,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "He thought he was escaping. He was the one being managed.",
+   "sfx": "clownhorn"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "GAS AND GO|OPEN 24 HRS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "On the way out, he bought one more candy cane. For me. Merry Christmas from aisle three.",
+   "sfx": "pk_tadaah"
+  }
+ ]
+}

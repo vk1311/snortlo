@@ -34,3 +34,4 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-13 | backup/pc-memes/school & math/753340a.png (finished meme, copied as memes/templates/finished/flip-the-page.png) | flip-the-page (finished) |
 | 2026-12-14 | backup/pc-memes/me irl/71fb806.gif (finished meme, middle frame copied as memes/templates/finished/forget-why-room.png) | forget-why-room (finished) |
 | 2026-12-14 | backup/pc-memes/me irl/8d44fab.jpg (finished meme, copied as memes/templates/finished/mom-meme-orangutans.jpg) | mom-meme-orangutans (finished) |
+| 2026-12-25 | backup/meme-templates-hd/ Are You Going To Sleep_ Empty Template - Full - Cerveau Brain Dormir.jpg (copied as memes/templates/brain-are-you-sleeping.jpg) | cranberry-sauce-forever |

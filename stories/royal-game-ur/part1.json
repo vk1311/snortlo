@@ -1,0 +1,184 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "series": "Lo Explains #22",
+ "format": "concept",
+ "theme": "ancient",
+ "title": "The oldest board game you can still play \ud83c\udfb2 #shorts",
+ "sources": [
+  {
+   "label": "British Museum blog: Top 10 historical board games",
+   "url": "https://www.britishmuseum.org/blog/top-10-historical-board-games"
+  },
+  {
+   "label": "Guinness World Records: First board game with surviving rules",
+   "url": "https://www.guinnessworldrecords.com/world-records/776335-first-board-game-with-surviving-rules"
+  },
+  {
+   "label": "Wikipedia: Royal Game of Ur",
+   "url": "https://en.wikipedia.org/wiki/Royal_Game_of_Ur"
+  }
+ ],
+ "hook": {
+  "pillars": "headline text 4,600 YEARS|OF GAME NIGHT + whoosh + slow zoom",
+  "formula": "Unexpected Truth (it's thousands of years old, and the rule book survived)"
+ },
+ "pack_sounds": [
+  "relhy pack 'kidscheer' -> pk_kidscheer"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR GAME NIGHT CREW",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "4,600 YEARS|OF GAME NIGHT",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A4B00"
+   },
+   "text": "What's the oldest board game you can still play by its real rules? Hint. Your great great grandparents weren't even close.",
+   "sfx": "whoosh",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "GAME|NIGHT"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "worried",
+      "mouth": "wavy"
+     }
+    }
+   ],
+   "text": "It's called the Royal Game of Ur. It comes from ancient Mesopotamia, in what's now Iraq, about four thousand six hundred years ago.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "ROYAL CEMETERY",
+     "OF UR",
+     "FOUND 1920S"
+    ]
+   },
+   "text": "An archaeologist named Leonard Woolley dug up five game boards in the Royal Cemetery of Ur, in the nineteen twenties.",
+   "sfx": "ding"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "7 PIECES|EACH"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "Two players, seven pieces each, racing across the board. Instead of normal dice, you roll little four sided pyramids.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "THE RULES|WERE LOST",
+    "bg1": "#E8F4FF",
+    "bg2": "#1C3F8A"
+   },
+   "text": "But for thousands of years, nobody knew how to play it. Then a British Museum curator, Irving Finkel, cracked a clay tablet a Babylonian astronomer wrote in one seventy seven B C. It was the rule book.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "WAIT|WHAT"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.25,
+    "on": "me"
+   },
+   "text": "And here's the wild part. Someone scratched a board for this game into a giant stone statue guarding an Assyrian king's palace. Probably with a dagger. Because waiting was boring.",
+   "sfx": "waitwhat"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "KOCHI, INDIA",
+     "STILL PLAYING",
+     "IN THE 1950S"
+    ]
+   },
+   "text": "It never fully died, either. The Jewish community of Kochi, in India, was still playing a version of it in the nineteen fifties.",
+   "sfx": "pop"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "MOM|WINS"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 660,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "So this Christmas, when your family fights over the rules, just know. People have been doing that for four thousand years.",
+   "sfx": "pk_kidscheer",
+   "meme": "shake",
+   "pause": 0.6
+  }
+ ]
+}

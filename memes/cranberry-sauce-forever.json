@@ -1,0 +1,83 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #128",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "sleep",
+ "voiced": false,
+ "template": true,
+ "meme_source": "template",
+ "template_path": "backup/meme-templates-hd/ Are You Going To Sleep_ Empty Template - Full - Cerveau Brain Dormir.jpg",
+ "hook": {
+  "pillars": "caption + pop on the 'asleep in 2 minutes' card + slide to the template",
+  "formula": "n/a (meme, x_years_later)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR SISTER",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 1.4,
+   "top_text": "Me at 7, Christmas night:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "ASLEEP IN|2 MINUTES",
+    "bg1": "#E8F4FF",
+    "bg2": "#1C3F8A"
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "",
+   "hold": 1.7,
+   "top_text": "Me, 20 years later,|Christmas night:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/brain-are-you-sleeping.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "align": "top",
+    "zoom_speed": 0.0
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "",
+   "hold": 3.7,
+   "top_text": "Me, 20 years later,|Christmas night:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/brain-are-you-sleeping.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02,
+    "labels": [
+     {
+      "text": "YOU SAID YOU LOVE|CRANBERRY SAUCE.|NOW IT'S YOUR JOB.|FOREVER.",
+      "x": 0.25,
+      "y": 0.588,
+      "size": 35,
+      "color": "#111111",
+      "outline": false
+     }
+    ]
+   },
+   "sfx": "metalpipe",
+   "meme": "shake"
+  }
+ ]
+}

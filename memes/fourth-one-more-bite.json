@@ -1,0 +1,98 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "series": "Lo vs Life #127",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "theme": "food",
+ "template": false,
+ "meme_source": "drawn",
+ "hook": {
+  "pillars": "POV caption + squeak on the fridge sneak + fridge-open scene with Lo sneaking in",
+  "formula": "n/a (meme)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR MOM",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Just one more bite of stuffing. Then I'm done.",
+   "top_text": "POV: Christmas dinner was 4 hours ago|and you're \"not even hungry\"",
+   "set": "night",
+   "state": {
+    "fridge_open": true,
+    "fridge_contents": [
+     "lunch",
+     "cup"
+    ]
+   },
+   "speaker": "me",
+   "sfx": "squeak",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ]
+  },
+  {
+   "text": "That's your fourth one more bite, sweetie.",
+   "voice": "af_nicole",
+   "top_text": "My mom, from the dark hallway:",
+   "set": "night",
+   "state": {
+    "fridge_open": true,
+    "fridge_contents": [
+     "lunch",
+     "cup"
+    ]
+   },
+   "speaker": "co3",
+   "sfx": "dundun",
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 220,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     }
+    }
+   ]
+  },
+  {
+   "text": "",
+   "hold": 2.2,
+   "top_text": "Me, holding the whole pan:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "4TH PLATE|NO REGRETS",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A4B00"
+   },
+   "sfx": "metalpipe",
+   "meme": "deepfry"
+  }
+ ]
+}
