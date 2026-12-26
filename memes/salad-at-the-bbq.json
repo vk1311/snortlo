@@ -1,0 +1,71 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #130",
+ "theme": "food",
+ "template_path": "backup/meme-templates-hd/BBQ Dog Template - Waiting, Food, Man.jpg",
+ "hook": {
+  "pillars": "caption + pop on the EXPECTATION card + cut to the template, metal pipe + deepfry on the reveal",
+  "formula": "n/a (meme, expectation_reality, template_bbq_dog)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR DAD",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "This year I'm only having salad at the barbecue.",
+   "top_text": "Expectation: me telling my mom|I'm eating healthy this year:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "JUST|SALAD",
+    "bg1": "#E8FFE8",
+    "bg2": "#1C6B2A"
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "First burger's ready. Who wants it?",
+   "voice": "am_adam",
+   "top_text": "Reality: my dad|flipping the first burger:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/bbq-dog.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02,
+    "labels": [
+     {
+      "text": "ME",
+      "x": 0.17,
+      "y": 0.3,
+      "size": 56,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "MY DAD",
+      "x": 0.52,
+      "y": 0.12,
+      "size": 50,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "metalpipe",
+   "meme": "deepfry",
+   "pause": 2.6
+  }
+ ]
+}

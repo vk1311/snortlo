@@ -45,3 +45,4 @@
 20261211 whole-house-message ?
 20260609 signed-the-petition D
 20261215 waits-for-quiet ?
+20261217 stomp-when-necessary D

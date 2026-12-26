@@ -1,0 +1,15 @@
+{
+ "day": "20261217",
+ "start": 8333.0,
+ "end": 8346.5,
+ "end_on_word": "necessary",
+ "tail": 0.4,
+ "top_text": "Me briefing my wife on the plan|for the spider in the bathroom:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "vigilant", "name": "dundun", "delay": 0.2},
+  {"at_word": "vehicle", "name": "tick", "delay": 0.2},
+  {"at_word": "necessary", "name": "vineboom", "delay": 0.3}
+ ],
+ "hold_end": 1.8
+}

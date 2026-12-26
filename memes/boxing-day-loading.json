@@ -1,0 +1,54 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #129",
+ "theme": "sleep",
+ "template_path": "backup/meme-templates-hd/Loading Cat _ Buffering Cat Template - Buffering, Loading Icon, Searching, Reboot - Chat.jpg",
+ "hook": {
+  "pillars": "caption + pop on the AWAKE AT 5 AM card + cut to the template, metal pipe + deepfry on the reveal",
+  "formula": "n/a (meme, x_years_later, template_loading_cat)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR SISTER",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Is it morning? Can we open stuff? Wake up! Wake up!",
+   "top_text": "Me at 7, the morning after Christmas:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "AWAKE AT|5 AM",
+    "bg1": "#E8F4FF",
+    "bg2": "#1C3F8A"
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "Hold on. Loading. Who am I?",
+   "top_text": "Me, 20 years later,|the morning after Christmas:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/loading-cat.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02
+   },
+   "sfx": "metalpipe",
+   "meme": "deepfry",
+   "pause": 2.6
+  }
+ ]
+}

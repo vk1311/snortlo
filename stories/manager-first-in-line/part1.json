@@ -1,0 +1,288 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "customers",
+ "title": "the first guy in our boxing day line had been there since 9 pm. he was my manager #shorts",
+ "hook": {
+  "pillars": "headline text FIRST IN LINE|SINCE 9 PM + recordscratch + slow zoom",
+  "formula": "shock_statement (Unexpected Truth-style: the most dedicated shopper is the guy with the keys)"
+ },
+ "pack_sounds": [
+  "relhy pack 'kidscheer' -> pk_kidscheer"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR MANAGER",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "FIRST IN LINE|SINCE 9 PM",
+    "bg1": "#E8F4FF",
+    "bg2": "#1C3F8A"
+   },
+   "text": "The first guy in our Boxing Day line got there at nine p.m. the night before. With a lawn chair. And a thermos.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 260,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 520,
+     "facing": -1,
+     "pose": "cross",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 760,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "By five a.m. there are two hundred people behind him, all waiting for the same door crasher. Fifty inch TV, two hundred bucks.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "BOXING DAY|DOORS AT 6"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "worried",
+      "mouth": "flat"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "text": "I'm inside, in my vest, ready. Six o'clock comes. Nobody can open the doors. The manager has the only key, and he isn't here.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "6:01 CALL #1",
+     "6:03 CALL #7",
+     "6:05 VOICEMAIL"
+    ]
+   },
+   "text": "I call him seven times. Voicemail. Two hundred people are banging on the glass.",
+   "sfx": "textbuzz"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "hold",
+     "hold": "cup",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "me",
+     "x": 760,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.4,
+    "on": "co1"
+   },
+   "text": "Then I hear a phone ringing. Outside. Right at the front of the line. Coming out of the lawn chair guy's pocket.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "IT WAS|MY MANAGER",
+    "bg1": "#FFE8E8",
+    "bg2": "#8A1C1C"
+   },
+   "text": "The man who's been sitting outside our store for nine hours is my manager.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 300,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "angry",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "bubble": {
+    "text": "I'M NOT OPENING|TILL I'M FIRST",
+    "x": 300,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "I run out and ask why he isn't opening. He says, because the second I unlock that door, I'm not first anymore.",
+   "speaker": "co1",
+   "sfx": "hmm"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 300,
+     "to": 600,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 120,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "So he unlocks it, sprints past me, grabs the very first TV off the pallet, and pays for it at my register.",
+   "sfx": "pk_kidscheer"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "BOXING DAY|DOORS AT 6"
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 400,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "me",
+     "x": 820,
+     "facing": -1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Then he clips on his name tag, turns to the crowd and says, good morning, welcome to Boxing Day.",
+   "speaker": "co1",
+   "sfx": "ding"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "WE ONLY|HAD ONE",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A4B00"
+   },
+   "text": "We only had one TV. Two hundred people waited all night, and the winner was the guy who already had the keys.",
+   "sfx": "clownhorn"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "BOXING DAY|DOORS AT 6"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 600,
+     "facing": -1,
+     "pose": "hold",
+     "hold": "cup",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "Next year, I'm bringing a lawn chair. And I'm hiding his key.",
+   "sfx": "vineboom"
+  }
+ ]
+}

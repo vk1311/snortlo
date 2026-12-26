@@ -1,0 +1,107 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #131",
+ "theme": "sleep",
+ "template_path": "backup/meme-templates-hd/Choice button choix difficile bouton 01.png",
+ "hook": {
+  "pillars": "caption + pop on the SLEEP TILL NOON card + slide to the button panel, phonk + deepfry on the sweating reveal",
+  "formula": "n/a (meme, x_years_later, template_two_buttons)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BESTIE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Day off? I'm sleeping till noon.",
+   "top_text": "Me at 17 on a day off:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SLEEP TILL|NOON",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A4B00"
+   },
+   "sfx": "pop"
+  },
+  {
+   "text": "Sleep in. Or wake up at six for no reason.",
+   "top_text": "Me, 20 years later,|on a day off:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/two-buttons.png",
+    "crop": [
+     0,
+     0,
+     1,
+     0.48
+    ],
+    "align": "top",
+    "zoom_speed": 0.0,
+    "labels": [
+     {
+      "text": "SLEEP|IN",
+      "x": 0.3,
+      "y": 0.4,
+      "size": 40,
+      "color": "#111111",
+      "outline": false
+     },
+     {
+      "text": "WAKE UP|AT 6 AM|ANYWAY",
+      "x": 0.62,
+      "y": 0.3,
+      "size": 34,
+      "color": "#111111",
+      "outline": false
+     }
+    ]
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "My body already picked.",
+   "top_text": "Me, 20 years later,|on a day off:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/two-buttons.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02,
+    "labels": [
+     {
+      "text": "SLEEP|IN",
+      "x": 0.3,
+      "y": 0.19,
+      "size": 30,
+      "color": "#111111",
+      "outline": false
+     },
+     {
+      "text": "WAKE UP|AT 6 AM|ANYWAY",
+      "x": 0.62,
+      "y": 0.145,
+      "size": 26,
+      "color": "#111111",
+      "outline": false
+     }
+    ]
+   },
+   "sfx": "phonk",
+   "meme": "deepfry",
+   "pause": 2.4
+  }
+ ]
+}
