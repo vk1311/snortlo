@@ -167,6 +167,24 @@ def tracked(draw, xy, text, fnt, fill, track=0.08, anchor="l"):
         draw.text((x, y), ch, font=fnt, fill=fill, anchor="ls"); x += draw.textlength(ch, font=fnt) + sp
     return w
 
+def tracked_w(draw, text, fnt, track=0.08):
+    return sum(draw.textlength(ch, font=fnt) for ch in text) + fnt.size * track * max(0, len(text) - 1)
+
+def tracked_fit(draw, texts, spec, size, maxw, smallest=22):
+    """One font size and the line breaks so every kicker in `texts` stays inside maxw (long ones wrap to two lines)."""
+    for sz in range(size, 15, -1):
+        fnt = font(spec, sz); out = []
+        for t in texts:
+            lines, cur = [], ""
+            for w in t.split():
+                n = (cur + " " + w).strip()
+                if not cur or tracked_w(draw, n, fnt) <= maxw: cur = n
+                else: lines.append(cur); cur = w
+            out.append(lines + [cur])
+        fits = all(tracked_w(draw, l, fnt) <= maxw for ls in out for l in ls)
+        if fits and max(map(len, out)) <= (1 if sz > smallest else 2): return fnt, out
+    return fnt, out
+
 # ====================================================================== background loop
 def background_loop(B, w, h, path):
     if os.path.exists(path): return path
@@ -337,14 +355,16 @@ class Painter:
             for i, l in enumerate(lines): d.text((X + 50, ty + i * fnt.size * 1.12), l, font=fnt, fill=ink)
         elif t == "compare":
             cw = (W - 60) / 2
+            kf, kl = tracked_fit(d, [str(card.get(q) or "").upper() for q in ("left_title", "right_title")], B["ui_bold"], 26, cw)
             for k, (tt, body) in enumerate(((card.get("left_title"), card.get("left")), (card.get("right_title"), card.get("right")))):
                 cx = X + k * (cw + 60)
                 if k: d.line((cx - 30, y0 + 80, cx - 30, y1 - 80), fill=hexrgb(B["muted"], 70), width=3)
-                tracked(d, (cx, y0 + 120), str(tt or "").upper(), font(B["ui_bold"], 26), muted)
+                for j, l in enumerate(reversed(kl[k])): tracked(d, (cx, y0 + 120 - j * kf.size * 1.3), l, kf, muted)
                 d.rectangle((cx, y0 + 140, cx + 70, y0 + 147), fill=self.c("accent"))
                 text_block(d, (cx, y0 + 180), str(body or ""), font(B["head"], 50), ink, cw, 1.12, 6)
         elif t == "rule":
-            tracked(d, (X, y0 + 110), str(card.get("title", "")).upper(), font(B["ui_bold"], 28), muted)
+            kf, kl = tracked_fit(d, [str(card.get("title", "")).upper()], B["ui_bold"], 28, W)
+            for j, l in enumerate(reversed(kl[0])): tracked(d, (X, y0 + 110 - j * kf.size * 1.3), l, kf, muted)
             d.rectangle((X, y0 + 132, X + 90, y0 + 140), fill=self.c("accent"))
             text_block(d, (X, y0 + 180), card.get("text", ""), font(B["head"], 58), ink, W, 1.12, 5)
             foot = " · ".join(x for x in (f"As of {card['as_of']}" if card.get("as_of") else "", "Not legal advice") if x)
