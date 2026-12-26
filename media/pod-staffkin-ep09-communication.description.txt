@@ -1,0 +1,45 @@
+Why texts, emails and group chats at work get misread, and four habits a small team can start on the next shift.
+The research: tone over email (2005), the tapping study (1990), the illusion of transparency (1998), requests sent to a crowd (2005), and safer hospital handovers (2014).
+The history: the joke that gave us the smiley, the Charge of the Light Brigade, and a spacecraft lost to mixed up units.
+Hosts and guests on this show are AI voices. Facts are sourced below.
+
+Chapters
+0:00 Cold open
+0:44 Intro
+1:41 Why tone gets lost in text messages
+4:47 The curse of knowledge: the song only you can hear
+8:03 Brand break
+8:34 Famous misread messages: the wrong guns and a lost spacecraft
+11:47 Group chat, phone call or face to face: which one to use
+15:32 How small teams fix communication: four habits
+21:30 Recap: five things to remember about messages at work
+22:10 Outro
+
+Sources
+- APA Monitor on Psychology: E-mails and egos (Kruger and Epley's tone studies, 2006): https://www.apa.org/monitor/feb06/egos
+- Kruger, Epley, Parker and Ng: Egocentrism over e-mail, can we communicate as well as we think? (2005): https://scispace.com/pdf/egocentrism-over-e-mail-can-we-communicate-as-well-as-we-48pyfu8jzs.pdf
+- Carnegie Mellon University: the original 1982 bulletin board thread: https://www.cs.cmu.edu/~sef/Orig-Smiley.htm
+- Scott Fahlman: Smiley lore: https://www.cs.cmu.edu/~sef/sefSmiley.htm
+- Chip Heath and Dan Heath: The curse of knowledge (describes Elizabeth Newton's 1990 tapping study): https://www.lectio.dk/lectio/265//lc/70391411001/res/70391411003/The%20Curse%20of%20Knowledge%20-%20Chip%20Heath%20and%20Dan%20Heath.pdf
+- Temple University: Tappers and the curse of knowledge: https://law.temple.edu/aer/2021/03/02/brain-lessons-tappers-and-the-curse-of-knowledge/
+- University of Chicago: Couples sometimes communicate no better than strangers: https://news.uchicago.edu/story/couples-sometimes-communicate-no-better-strangers-study-finds
+- Gilovich, Savitsky and Medvec: The illusion of transparency (1998): https://pubmed.ncbi.nlm.nih.gov/9731312/
+- National Army Museum: In their own words, Captain Louis Nolan: https://www.nam.ac.uk/explore/their-own-words-captain-louis-nolan
+- National Army Museum: Battle of Balaklava: https://nam.ac.uk/explore/battle-balaklava
+- NASA: Mars Climate Orbiter: https://science.nasa.gov/mission/mars-climate-orbiter
+- NASA JPL: Mars Climate Orbiter team finds likely cause of loss: https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/
+- Daft and Lengel: Organizational information requirements, media richness and structural design (1986): https://collablab.northwestern.edu//CollabolabDistro/nucmc/DaftAndLengel-OrgInfoReq-MediaRichnessAndStructuralDesign-MngmtSci-1986.pdf
+- University of Texas at Austin: Phone calls create stronger bonds than text based communications (Kumar and Epley): https://news.utexas.edu/phone-calls-create-stronger-bonds-than-text-based-communications
+- Blair, Thompson and Wuensch: Electronic helping behavior (2005): https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Blair-Thompson-Wuensch-2005.pdf
+- Mark, Gudith and Klocke: The cost of interrupted work, more speed and stress (2008): https://interruptions.net/literature/Mark-CHI08.pdf
+- Langer, Blank and Chanowitz: The copy machine study (1978): https://jamesclear.com/wp-content/uploads/2015/03/copy-machine-study-ellen-langer.pdf?x83440
+- Cardosi: An analysis of en route controller pilot voice communications (1993): https://rosap.ntl.bts.gov/view/dot/8659/dot_8659_DS1.pdf
+- AHRQ TeamSTEPPS: Check back, or repeat back: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
+- AHRQ TeamSTEPPS: I-PASS handoff tool: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/ipass.html
+- Starmer and colleagues: Changes in medical errors after implementation of a handoff program (NEJM, 2014): https://pubmed.ncbi.nlm.nih.gov/25372088/
+- Harvard Medical School: Safer patient handoffs (I-PASS): https://hms.harvard.edu/news/safer-patient-handoffs
+- Staffkin (what Hollis does, and the free plan): https://staffkin.com/
+
+Photos: CC0 / public domain, credits at https://github.com/vk1311/snortlo/blob/main/podcasts/CREDITS.md
+
+Staffkin Podcast uses AI voices; the guest is a fictional character. Try it free at staffkin.com.
