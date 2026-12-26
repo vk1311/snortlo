@@ -16,6 +16,7 @@ All four scripts are finished. **Don't write or rewrite them** (change only `vis
    `python3 kaggle_tts.py recover <N-2> /tmp/snortlo-voice`, then N-1 and N-3. It needs no GPU. Then rerun `voices` (recovered lines count as cached).
 3. **Push and schedule each episode as soon as it passes photo review and qc,** before rendering the next one, so a restart can't cost a finished one. Never schedule a broken one (rule 4 of the January block).
 4. **Shorts** for 1 and 2: the usual one a day at 12:00 for five days after air (YouTube + Facebook, never Instagram; 15:00 if 12:00 is taken). Counted Dec 25: this stays inside the upload limits (4 a day through Dec 30, then 2).
+**Dec 26 run:** episodes 1 and 2 made on Chatterbox and scheduled. Episodes 3 and 4 DEFERRED: Kaggle version 60 (all four scripts) ran after the 60-min queue cap but its download was refused (429) all night; it's in voice_state.json `unfetched_versions`, so the next `voices` recovers it first (or `python3 kaggle_tts.py recover 60 /tmp/snortlo-voice`).
 5. Any still "to do" after tonight go first on the next run, any weekday, soonest air date first. This block expires after the Jan 4, 2027 run.
 
 ## ONE-TIME: two January podcast episodes (first run on or after Fri Dec 25, 2026)

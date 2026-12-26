@@ -44,7 +44,7 @@ Backups: short-term rental insurance; Airbnb hosting for beginners in Canada. (V
 | Dec 17 | staffkin-ep07-work-stress | Work stress: where it comes from, the early signs, and what actually helps (kind, no diagnosing, 9-8-8 when relevant) | made Dec 7, scheduled (Chatterbox voices; Kaggle queued) |
 | Dec 24 | staffkin-ep08-motivation | What actually motivates employees (Herzberg's hygiene factors, self-determination theory, the bonus myth) | made Dec 14, scheduled |
 | Fri Dec 25, 3 PM (Christmas special) | staffkin-ep08b-switching-off | Why we can't stop thinking about work on days off, and what helps (open loops, email urgency bias, the five-minute list). Extra episode outside the monthly list, script already written; see the ONE-TIME block at the top of NIGHTLY.md | made 2026-12-25, scheduled (Chatterbox voices: Kaggle output rate limited) |
-| Dec 31 | staffkin-ep09-communication | Why workplace messages go wrong, and how small teams fix it | script ready, to do (Sat Dec 26 run, see the ONE-TIME block in NIGHTLY.md) |
+| Dec 31 | staffkin-ep09-communication | Why workplace messages go wrong, and how small teams fix it | made 2026-12-26, scheduled (Chatterbox voices: Kaggle queued) |
 Backups: imposter syndrome at work; people-pleasing at work; quiet quitting.
 
 ## January 2027 (approved by Vatsal Dec 24, 2026: "1 should be made tonight")
