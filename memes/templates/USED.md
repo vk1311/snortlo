@@ -35,3 +35,6 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-14 | backup/pc-memes/me irl/71fb806.gif (finished meme, middle frame copied as memes/templates/finished/forget-why-room.png) | forget-why-room (finished) |
 | 2026-12-14 | backup/pc-memes/me irl/8d44fab.jpg (finished meme, copied as memes/templates/finished/mom-meme-orangutans.jpg) | mom-meme-orangutans (finished) |
 | 2026-12-25 | backup/meme-templates-hd/ Are You Going To Sleep_ Empty Template - Full - Cerveau Brain Dormir.jpg (copied as memes/templates/brain-are-you-sleeping.jpg) | cranberry-sauce-forever |
+| 2026-12-26 | backup/meme-templates-hd/Loading Cat _ Buffering Cat Template - Buffering, Loading Icon, Searching, Reboot - Chat.jpg (copied as memes/templates/loading-cat.jpg) | boxing-day-loading |
+| 2026-12-26 | backup/meme-templates-hd/BBQ Dog Template - Waiting, Food, Man.jpg (copied as memes/templates/bbq-dog.jpg) | salad-at-the-bbq |
+| 2026-12-26 | backup/meme-templates-hd/Choice button choix difficile bouton 01.png (copied as memes/templates/two-buttons.png) | day-off-6am |

@@ -49,16 +49,16 @@
      {
       "text": "SLEEP|IN",
       "x": 0.3,
-      "y": 0.4,
-      "size": 40,
+      "y": 0.25,
+      "size": 38,
       "color": "#111111",
       "outline": false
      },
      {
       "text": "WAKE UP|AT 6 AM|ANYWAY",
       "x": 0.62,
-      "y": 0.3,
-      "size": 34,
+      "y": 0.19,
+      "size": 30,
       "color": "#111111",
       "outline": false
      }
@@ -84,7 +84,7 @@
      {
       "text": "SLEEP|IN",
       "x": 0.3,
-      "y": 0.19,
+      "y": 0.12,
       "size": 30,
       "color": "#111111",
       "outline": false
@@ -92,8 +92,8 @@
      {
       "text": "WAKE UP|AT 6 AM|ANYWAY",
       "x": 0.62,
-      "y": 0.145,
-      "size": 26,
+      "y": 0.095,
+      "size": 24,
       "color": "#111111",
       "outline": false
      }

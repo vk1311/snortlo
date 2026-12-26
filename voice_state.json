@@ -3,6 +3,10 @@
   {
    "at": "2026-12-25 02:04",
    "note": "You have been rate limited. Wait a little while before retrying."
+  },
+  {
+   "at": "2026-12-26 02:02",
+   "note": "FAILED still queued after 3600s (vatsalthakkar1311/snortlo-tts/60 has status \"KernelWorkerStatus.QUEUED\")"
   }
  ]
 }
