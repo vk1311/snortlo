@@ -110,7 +110,7 @@
    "visuals": [
     "elevator doors",
     "tape recorder",
-    "green computer screen",
+    "computer mouse",
     "elevator buttons",
     "mercury drops",
     "library stairs",
@@ -515,7 +515,7 @@
     "village mailbox",
     "garden chairs",
     "padlock gate",
-    "cork board",
+    "push pins",
     "quiet corner table"
    ],
    "lines": [
@@ -677,7 +677,7 @@
     "airplane cockpit",
     "runway lights",
     "hospital corridor",
-    "whiteboard marker",
+    "marker pens",
     "restaurant kitchen",
     "ladder wall",
     "stairwell light"
@@ -898,7 +898,7 @@
    "visuals": [
     "chalkboard menu",
     "kettle steam",
-    "morning harbour",
+    "lighthouse",
     "checklist paper"
    ],
    "lines": [
@@ -941,9 +941,9 @@
   {
    "heading": "Outro",
    "visuals": [
-    "fireworks harbour",
+    "sparkler",
     "city lights night",
-    "snowy rooftops",
+    "icicles",
     "mantel clock"
    ],
    "lines": [
