@@ -201,6 +201,14 @@ def voice_lines(lines, tempo=DEFAULT_TEMPO, engine=None):
     order = ORDER[engine]
     lines = [(v, say(t)) for v, t in lines]
     result = [None] * len(lines)
+    # Dec 27, 2026: on a Chatterbox/Kokoro night, lines Kaggle already voiced (e.g. recovered from an earlier
+    # version) still come from the Qwen cache; before this fix a fully cached podcast was re-voiced on CPU.
+    if order[0] != "qwen3":
+        for i, (v, t) in enumerate(lines):
+            if _cached("qwen3", v, t):
+                result[i] = _tempo(_trim(_load(_cache_path("qwen3", v, t))), tempo)
+                LAST_ENGINE["qwen3"] = LAST_ENGINE.get("qwen3", 0) + 1
+        if lines and all(r is not None for r in result): return result
     for eng in order:
         # a line already voiced by a better engine earlier tonight is reused
         missing = [i for i, (v, t) in enumerate(lines) if result[i] is None and not _cached(eng, v, t)]
