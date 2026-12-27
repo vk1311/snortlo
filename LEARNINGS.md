@@ -20,6 +20,7 @@ The nightly run ("All channels nightly") **reads this file at the start** of eve
 - Anything that costs money or needs a new account or login.
 
 ## Stopped by Vatsal
+- **SNORTLO: PAUSED from Dec 26, 2026.** Write, voice, render, schedule, log and measure nothing for it (stories, memes, Lo Explains, Congress, full cuts, compilations, experiments, proposals), even where the nightly prompt or another doc says daily. The reflect step and the Sunday review cover the podcasts and Waypoint only. Keegix, Staffkin and Waypoint go on as planned. If nothing else is due, end the run early. Delete nothing of Snortlo's. Details: top of NIGHTLY.md. Snortlo lines below are kept for reference only.
 - **Sleep stories: STOPPED Dec 5, 2026** ("Stop the sleep stories effective immediately"). Never write, voice, render or schedule one, and never restart them as an experiment or proposal. Night-log lines that mention sleep stories are history.
 
 ## Active tests approved by Vatsal (follow these over anything older; don't remove before the end date)

@@ -1,5 +1,13 @@
 # Nightly task schedule (UPDATED Oct 27, 2026; the live prompt is in the scheduled task "All channels nightly")
 
+## SNORTLO IS PAUSED from Dec 26, 2026 (stopped by Vatsal; this overrides everything below, every other doc and the nightly prompt)
+**Make nothing for Snortlo until Vatsal asks for it again**, even where a line says "daily", "always on" or "Snortlo only":
+- No stories, memes (A, B, C), Lo Explains, Congress Moments, full cuts or Sunday compilations: don't write, voice, render, schedule or log any.
+- No Snortlo experiments, picks or scores (`pick.py`, `log_post.py`), no sound or template collecting (relhy, TikTok megapack, MyInstants), no Snortlo rules of thumb, proposals or Sit-Down List items, and no Sunday "Snortlo week" findings. `metrics.py` may still run, for the brand channels' numbers only.
+- **Everything else goes on as planned:** Keegix and Staffkin podcasts, Waypoint explainers, their Shorts, and the ONE-TIME blocks below. Where a step waits for the Snortlo scripts (voices, for example), start it right away without them.
+- If nothing else is due tonight, stop early: no filler work.
+- Delete nothing of Snortlo's: leave its files, engine code, channels and videos as they are, also in the 8-day clean-up, and leave anything already in Postiz alone. Don't replace it with another series or a new use of the channel.
+
 ## ONE-TIME: four podcast episodes on the Sat Dec 26, 2026 run (written Dec 25, 5:15 PM by a chat session)
 All four scripts are finished. **Don't write or rewrite them** (change only `visuals`, if photo review needs it), no news segment to add. Make them in this order, soonest air date first:
 
@@ -100,18 +108,18 @@ Owner approved on Oct 15, 2026 (after the first-week analytics review):
 
 Earlier schedule: Oct 8.
 
-## Stories (always on): 1 or 2 parts, never 3
+## Stories (PAUSED Dec 26, 2026, see the top; before that always on): 1 or 2 parts, never 3
 - **Nov 15, 2026 (Vatsal approved):** stories post at 9 AM or noon only; the 5 PM slot is dropped (5 PM 5.56, n=15 vs 9 AM 5.84, n=20 and noon 5.77, n=15).
 - pick.py's `parts` setting (1 or 2) is an experiment.
 - Part 1 (or the single part) posts at the picked `part1_hour`. In 2-part stories, Part 2 posts **30 minutes before** Part 1, so Part 1's "PART 2 IS UP" sticker is true and the two sit side by side on the profile.
 - On 1-part days Instagram gets the story plus memes A and B.
 
-## Memes: "Lo vs Life"
+## Memes: "Lo vs Life" (PAUSED Dec 26, 2026, see the top)
 - **Meme C (Vatsal approved Nov 15, 2026):** a third Lo vs Life meme fills the 5th Snortlo YouTube slot. YouTube ONLY (no Facebook, no Instagram), always at **20:00**. Make it only when a YouTube slot is still free after everything else in the fill order (usually Tue, Thu, Sat, Sun; Mon/Wed/Fri only if Congress or meme B didn't use a slot). Run `python3 engine/pick.py meme` a third time and follow it except `post_hour` (always 20); never repeat a joke from A or B. Series number continues (A, B, C in order), same share sticker and caption rules. Log it with `log_post.py meme <slug> C ...` with "post_hour": 20. If meme A or B would land within 1 h of 20:00, move that one, not meme C.
 Every meme is an episode of Lo vs Life. See STORY_FORMAT.md for the series tag, the snort sound logo and the #LoVsLife hashtag.
 - Every story still gets a full cut (`media/<slug>-full.mp4`). It's used for the Wednesday Facebook post and the Sunday Facebook compilation.
 
-## Daily posting grid (America/Halifax)
+## Daily posting grid (America/Halifax) (all Snortlo: PAUSED Dec 26, 2026, see the top)
 | Post | YouTube | Facebook | Instagram |
 |---|---|---|---|
 | Story Part 2 (part1_hour − 30 min) | yes | yes | yes |
