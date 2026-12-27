@@ -52,7 +52,7 @@ Ep 10 of each show already has a finished, approved script; see the ONE-TIME Jan
 ### Keegix Podcast (Tuesdays 10:00 Halifax)
 | Air date | Slug | Topic | Status |
 |---|---|---|---|
-| Jan 5 | keegix-ep10-guest-reviews | How to get more good guest reviews, and reply to a bad one | script ready, to do |
+| Jan 5 | keegix-ep10-guest-reviews | How to get more good guest reviews, and reply to a bad one | made Dec 27, scheduled |
 | Jan 12 | keegix-ep11-pet-friendly | Pet-friendly hosting: rules, fees, cleaning and the neighbours' cat. Open: the booking said one small dog; three got out of the car, and one of them was a pony with good manners | to do |
 | Jan 19 | keegix-ep12-cohosting | Co-hosting: how to split the work, the money and the 2 AM calls. Open: two friends buy a cottage; a year later it's doing great and they're not speaking, and it started with a laundry basket | to do |
 | Jan 26 | keegix-ep13-noise-neighbours | Noise, parties and neighbours: how to keep the street on your side. Open: the first complaint won't come from an app, it'll come from next door, in a dressing gown, holding a flashlight | to do |
@@ -60,7 +60,7 @@ Backups: accessible stays, small changes that let more people come; Superhost an
 ### Staffkin Podcast (Thursdays 10:00 Halifax)
 | Air date | Slug | Topic | Status |
 |---|---|---|---|
-| Jan 7 | staffkin-ep10-interviews-feel-right | Why job interviews feel right and get it wrong (the halo effect) | script ready, to do |
+| Jan 7 | staffkin-ep10-interviews-feel-right | Why job interviews feel right and get it wrong (the halo effect) | made Dec 27, scheduled |
 | Jan 14 | staffkin-ep11-blue-monday | Is Blue Monday real? January at work, and what helps (airs the week before Monday, Jan 18). Kind, no diagnosing, 9-8-8 mentioned. Open: the saddest day of the year showed up in a travel company's press release | to do |
 | Jan 21 | staffkin-ep12-feedback | Feedback that lands, and why some of it backfires. Open: a big review found feedback helps on average, and that more than a third of the time performance went down | to do |
 | Jan 28 | staffkin-ep13-new-manager | New manager, old friends: the first 90 days of leading people you used to sit with. Open: on Friday you complained about the boss together; on Monday you are the boss | to do |
