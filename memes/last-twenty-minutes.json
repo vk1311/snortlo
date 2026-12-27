@@ -49,16 +49,16 @@
     "labels": [
      {
       "text": "ME",
-      "x": 0.78,
-      "y": 0.66,
-      "size": 48,
+      "x": 0.56,
+      "y": 0.43,
+      "size": 60,
       "color": "#FFFFFF"
      },
      {
       "text": "THE LAST|20 MINUTES",
       "x": 0.33,
       "y": 0.12,
-      "size": 40,
+      "size": 50,
       "color": "#FFFFFF"
      }
     ]
@@ -83,16 +83,16 @@
     "labels": [
      {
       "text": "ME",
-      "x": 0.78,
-      "y": 0.66,
-      "size": 48,
+      "x": 0.56,
+      "y": 0.43,
+      "size": 60,
       "color": "#FFFFFF"
      },
      {
       "text": "THE LAST|20 MINUTES",
       "x": 0.33,
       "y": 0.12,
-      "size": 40,
+      "size": 50,
       "color": "#FFFFFF"
      }
     ]
