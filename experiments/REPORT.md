@@ -1,5 +1,5 @@
 # Snortlo experiment scoreboard
-_updated 2026-12-26 · score = average of log(1 + views_72h) x sqrt(% watched / 100) on YouTube (views AND watching, since Dec 1, 2026), higher is better_
+_updated 2026-12-27 · score = average of log(1 + views_72h) x sqrt(% watched / 100) on YouTube (views AND watching, since Dec 1, 2026), higher is better_
 _ret = average % of the video watched (YouTube Analytics, lifetime; capped at 150% in the score). Videos without retention yet use the series average._
 
 ## stories

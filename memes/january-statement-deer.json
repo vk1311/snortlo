@@ -1,0 +1,71 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #133",
+ "theme": "money",
+ "template_path": "backup/meme-templates-hd/Deer Afraid Of Hand Template - Biche faon Bambi peur.png",
+ "hook": {
+  "pillars": "caption + pop on the $20!!! card (zoom in), whoosh to the deer, bonecrack + deepfry on the recoil",
+  "formula": "n/a (meme, x_years_later, template_deer_afraid_of_hand)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR WIFE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Twenty dollars? I'm rich!",
+   "top_text": "Me at 10, when grandma|slips me a twenty:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "$20!!!",
+    "bg1": "#E9FFE6",
+    "bg2": "#1D6B2A"
+   },
+   "sfx": "pop",
+   "meme": "slowzoom"
+  },
+  {
+   "text": "Nope. Not opening that till February.",
+   "top_text": "Me, 25 years later, when the|credit card statement comes in:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/deer-afraid-hand.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02,
+    "labels": [
+     {
+      "text": "ME",
+      "x": 0.37,
+      "y": 0.32,
+      "size": 54,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "THE JANUARY|STATEMENT",
+      "x": 0.78,
+      "y": 0.36,
+      "size": 40,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "bonecrack",
+   "meme": "deepfry",
+   "pause": 2.6
+  }
+ ]
+}

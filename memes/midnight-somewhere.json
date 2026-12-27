@@ -1,0 +1,113 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": false,
+ "template": false,
+ "meme_source": "drawn",
+ "series": "Lo vs Life #132",
+ "theme": "sleep",
+ "hook": {
+  "pillars": "caption + pop on the bouncing 11:59 TV + Lo bouncing in mid-action, metalpipe + deepfry on the 8:02 bedtime",
+  "formula": "n/a (meme, x_years_later)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BESTIE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 3.0,
+   "top_text": "Me at 8, New Year's Eve:|BEGGING to stay up till midnight",
+   "set": "living",
+   "state": {
+    "tv": "11:59"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 560,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "text": "",
+   "hold": 3.0,
+   "top_text": "Me, 25 years later, at 8 PM,|watching London's fireworks:",
+   "set": "living",
+   "state": {
+    "tv": "UK|MIDNIGHT"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 560,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "text": "",
+   "hold": 2.6,
+   "top_text": "Me: \"It's midnight somewhere.|That counts.\"",
+   "set": "living",
+   "state": {
+    "tv": "UK|MIDNIGHT"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 560,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "sfx": "ding"
+  },
+  {
+   "text": "",
+   "hold": 4.0,
+   "top_text": "Me at 8:02 PM:",
+   "set": "bedroom",
+   "state": {
+    "dark": true,
+    "clock": "8:02"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 560,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "sfx": "metalpipe",
+   "meme": "deepfry"
+  }
+ ]
+}

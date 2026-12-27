@@ -1,0 +1,17 @@
+{
+ "day": "20261221",
+ "start": 17859.5,
+ "end": 17888.0,
+ "end_on_word": "chair",
+ "end_on_last": true,
+ "tail": 0.4,
+ "top_text": "Me at 4:59 PM on the last workday|before the holidays:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "postponed", "name": "tick", "delay": 0.2},
+  {"at_word": "go", "name": "rizz", "delay": 0.1},
+  {"at_word": "recess", "name": "crowdcheer", "delay": 0.2, "gain": 0.6},
+  {"at_word": "chair", "name": "vineboom", "delay": 0.3}
+ ],
+ "hold_end": 2.0
+}

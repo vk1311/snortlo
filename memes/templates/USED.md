@@ -38,3 +38,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-26 | backup/meme-templates-hd/Loading Cat _ Buffering Cat Template - Buffering, Loading Icon, Searching, Reboot - Chat.jpg (copied as memes/templates/loading-cat.jpg) | boxing-day-loading |
 | 2026-12-26 | backup/meme-templates-hd/BBQ Dog Template - Waiting, Food, Man.jpg (copied as memes/templates/bbq-dog.jpg) | salad-at-the-bbq |
 | 2026-12-26 | backup/meme-templates-hd/Choice button choix difficile bouton 01.png (copied as memes/templates/two-buttons.png) | day-off-6am |
+| 2026-12-27 | backup/meme-templates-hd/Deer Afraid Of Hand Template - Biche faon Bambi peur.png (copied as memes/templates/deer-afraid-hand.png) | january-statement-deer |
+| 2026-12-27 | backup/meme-templates-hd/Chameleon - Struggling Chameleon Template - Struggle, Holding On - Cameleon.jpg (copied as memes/templates/struggling-chameleon.jpg) | last-twenty-minutes |

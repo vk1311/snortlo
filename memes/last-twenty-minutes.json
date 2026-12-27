@@ -1,0 +1,105 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #134",
+ "theme": "sleep",
+ "template_path": "backup/meme-templates-hd/Chameleon - Struggling Chameleon Template - Struggle, Holding On - Cameleon.jpg",
+ "hook": {
+  "pillars": "caption + pop on the 4 AM EASY card + Lo bouncing mid-action, whoosh to the chameleon, metalpipe + deepfry on 'resting my eyes'",
+  "formula": "n/a (meme, x_years_later, template_struggling_chameleon)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR HUSBAND",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Sleep? Sleep is for the weak.",
+   "top_text": "Me at 16, up till 4 AM|for no reason:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "4 AM?|EASY",
+    "bg1": "#EAE6FF",
+    "bg2": "#3A1C8A"
+   },
+   "sfx": "pop",
+   "pause": 0.8
+  },
+  {
+   "text": "Twenty more minutes. I can make it. I am wide awake.",
+   "top_text": "Me, 20 years later, trying to|finish one movie on the couch:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/struggling-chameleon.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.015,
+    "labels": [
+     {
+      "text": "ME",
+      "x": 0.78,
+      "y": 0.66,
+      "size": 48,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "THE LAST|20 MINUTES",
+      "x": 0.33,
+      "y": 0.12,
+      "size": 40,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "pause": 1.4
+  },
+  {
+   "text": "I'm not sleeping. I'm just resting my eyes.",
+   "top_text": "Me, 20 years later, 4 minutes|into the last 20 minutes:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/struggling-chameleon.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.03,
+    "labels": [
+     {
+      "text": "ME",
+      "x": 0.78,
+      "y": 0.66,
+      "size": 48,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "THE LAST|20 MINUTES",
+      "x": 0.33,
+      "y": 0.12,
+      "size": 40,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "metalpipe",
+   "meme": "deepfry",
+   "pause": 3.0
+  }
+ ]
+}

@@ -9,3 +9,5 @@ Short sound effects from the Canada trending page (https://www.myinstants.com/en
 | huh-cat-meme | pk_huhcat | https://www.myinstants.com/media/sounds/huh-cat-meme.mp3 | 2026-12-13 |
 | capcut-explosion-sound | pk_explosion | https://www.myinstants.com/media/sounds/capcut-explosion-sound.mp3 | 2026-12-13 |
 | punch-gaming-sound-effect-hd | pk_gamepunch | https://www.myinstants.com/media/sounds/punch-gaming-sound-effect-hd_RzlG1GE.mp3 | 2026-12-13 |
+| bone-crack | pk_realcrack | https://www.myinstants.com/media/sounds/bone-crack.mp3 | 2026-12-27 |
+| ding-sound-effect_2 | pk_bigding | https://www.myinstants.com/media/sounds/ding-sound-effect_2.mp3 | 2026-12-27 |

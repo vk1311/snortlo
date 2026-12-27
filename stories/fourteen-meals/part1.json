@@ -1,0 +1,332 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "customers",
+ "title": "a man ordered 14 meals at my drive-through. he was alone in the car #shorts",
+ "hook": {
+  "pillars": "headline text 14 MEALS|1 GUY + recordscratch + slow zoom",
+  "formula": "shock_statement (Unexpected Truth-style)"
+ },
+ "pack_sounds": [
+  "MyInstants 'ding-sound-effect_2' -> pk_bigding",
+  "relhy pack MLG horns -> pk_mlghorns"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR FAMILY",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "14 MEALS|1 GUY",
+    "bg1": "#FFF4D6",
+    "bg2": "#8A1C1C"
+   },
+   "text": "A man ordered fourteen meals at my drive-through last night. He was the only person in the car.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "DRIVE THRU|OPEN LATE"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 700,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "And he wasn't guessing. He knew every order by heart. One for Brenda, no pickles. One for Big Tony, extra everything.",
+   "sfx": "ding"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "DRIVE THRU|OPEN LATE"
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 380,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "worried",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "me",
+     "x": 720,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "bubble": {
+    "text": "IMAGINARY|FRIENDS?",
+    "x": 380,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "My coworker whispers, that's the saddest thing I've ever heard. He's ordering for imaginary friends.",
+   "sfx": "hmm"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "BRENDA: NO PICKLE",
+     "BIG TONY: EXTRA",
+     "NANA: JUST FRIES"
+    ]
+   },
+   "text": "He pays two hundred and six dollars and says, the rest of the family will pick it up.",
+   "sfx": "pk_bigding"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 500,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "What family? It's eleven at night on a Sunday. The lot is empty.",
+   "sfx": "tick"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 860,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "me"
+   },
+   "text": "Then headlights. Thirteen sets of them. Thirteen cars pull in behind him, bumper to bumper.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "IT WAS|A CONVOY",
+    "bg1": "#E8F4FF",
+    "bg2": "#1C3F8A"
+   },
+   "text": "It's his whole family, driving home from Christmas at Nana's, and he insisted on paying for everybody.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "DRIVE THRU|OPEN LATE"
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 360,
+     "facing": 1,
+     "pose": "hips",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "me",
+     "x": 760,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "hold": "lunch"
+    }
+   ],
+   "speaker": "co2",
+   "bubble": {
+    "text": "THEN I PAY FOR|THE CAR BEHIND",
+    "x": 360,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "Car two pulls up. It's Brenda. No pickles. She hears it's paid and says, fine, then I'm paying for the car behind me.",
+   "sfx": "ooh"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co1",
+     "x": 200,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 500,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "frown"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 800,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "Car three pays for car four. Car four pays for car five. Now nobody will take their own food, and everybody is paying for somebody else.",
+   "sfx": "pk_mlghorns"
+  },
+  {
+   "set": "kitchen",
+   "state": {
+    "sign": "DRIVE THRU|OPEN LATE"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 620,
+     "facing": -1,
+     "pose": "slump",
+     "face": {
+      "eyes": "closed",
+      "mouth": "wavy"
+     },
+     "fx": {
+      "sweat": true
+     }
+    }
+   ],
+   "text": "By car thirteen I have fourteen bags, ninety dollars in tips and no idea whose food is whose.",
+   "sfx": "bruh"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co3",
+     "x": 420,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "me",
+     "x": 780,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "hold": "lunch"
+    }
+   ],
+   "text": "Then one more car rolls up. A tired nurse, coming off a twelve hour shift. Not with them. And the car in front already paid for her.",
+   "sfx": "aww"
+  },
+  {
+   "set": "street",
+   "state": {
+    "night": true
+   },
+   "cast": [
+    {
+     "who": "co3",
+     "x": 420,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "me",
+     "x": 780,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "speaker": "me",
+   "bubble": {
+    "text": "YOU'RE|BRENDA NOW",
+    "x": 780,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "She stares at the bag and asks, is this a prank? I hand her the last one and say, no ma'am. You're Brenda now.",
+   "sfx": "roast",
+   "meme": "shake",
+   "pause": 0.6
+  }
+ ]
+}
