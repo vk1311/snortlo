@@ -1,0 +1,36 @@
+How guest reviews really work, why happy guests go quiet, how to ask without breaking the rules, and what to write under a bad one.
+The research: ratings across Airbnb homes worldwide, the experiment that kept reviews sealed, the coupon experiment, and what changed when hotels started replying.
+Plus a bit of history: what a tire company's restaurant stars can teach a host with two rooms.
+Hosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.
+
+Chapters
+0:00 Cold open
+0:44 Intro
+1:42 How Airbnb reviews work: the fourteen day window
+4:40 Why happy guests don't leave reviews
+8:04 Setting expectations: the accuracy trap
+10:35 Brand break
+11:02 How to ask guests for a review without breaking the rules
+13:46 How to respond to a bad review
+18:14 What Michelin's anonymous inspectors can teach a host
+20:05 Recap: how to get more good reviews
+20:52 Outro
+
+Sources
+- Zervas, Proserpio and Byers: A first look at online reputation on Airbnb, where every stay is above average: https://open.bu.edu/items/8ec37d60-4f29-4b41-94c9-fe04bbf68885
+- Airbnb Help Centre: Reviews for homes (14 days, sealed reviews, three reviews before a rating shows): https://www.airbnb.ca/help/article/13
+- Airbnb Help Centre: How long you have to write a review: https://www.airbnb.ca/help/article/995
+- Airbnb Help Centre: Authentic and trustworthy reviews (trades, pressure, retaliation, removal): https://www.airbnb.ca/help/article/2673
+- Airbnb Resource Centre: Maintaining quality (the smaller rating categories): https://www.airbnb.ca/resources/hosting-homes/a/maintaining-quality-651
+- INFORMS: New research highlights motivations of reviewers (Fradkin, Grewal and Holtz, 2021): https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/New-Research-Highlights-Motivations-of-Reviewers
+- Fradkin and Holtz: Do incentives to review help the market? Evidence from a field experiment on Airbnb: https://arxiv.org/abs/2112.09783
+- Baumeister and colleagues: Bad is stronger than good (2001): https://experts.umn.edu/en/publications/bad-is-stronger-than-good/
+- INFORMS: Want to improve your business's online ratings? Respond to reviews (Proserpio and Zervas, 2017): https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/Want-to-improve-your-business-s-online-ratings-Make-sure-to-respond-to-reviews
+- Proserpio and Zervas: Online reputation management (full study): https://open.bu.edu/handle/2144/40312
+- Competition Bureau Canada: Online reviews posted by employees (January 2024): https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html
+- Norton Rose Fulbright: Competition Bureau warning on fake reviews (January 2024): https://www.nortonrosefulbright.com/en/insights/publications/2024/01/fake-reviews-competition-bureau-warns-businesses-of-stiff-penalties-associated-with-online-reviews
+- MICHELIN Guide: History of the MICHELIN Guide: https://guide.michelin.com/th/en/history-of-the-michelin-guide-th
+
+Photos: CC0 / public domain, credits at https://github.com/vk1311/snortlo/blob/main/podcasts/CREDITS.md
+
+Keegix Podcast uses AI voices; the guest is a fictional character. Free for one property at keegix.com.

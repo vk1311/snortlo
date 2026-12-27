@@ -64,7 +64,7 @@
     "cafe counter",
     "notebook pen",
     "morning street",
-    "apron hook"
+    "coat hook"
    ],
    "lines": [
     {
@@ -108,10 +108,10 @@
    "visuals": [
     "university hall",
     "dice",
-    "exam desk",
-    "lecture room",
+    "pencil eraser",
+    "wooden lectern",
     "puzzle pieces",
-    "report card"
+    "red pen"
    ],
    "lines": [
     {
@@ -235,7 +235,7 @@
     "chalkboard",
     "old classroom",
     "brass scale",
-    "spotlight stage",
+    "red velvet fabric",
     "old filing cabinet"
    ],
    "lines": [
@@ -349,8 +349,8 @@
     "squash racket",
     "board game",
     "guitar case",
-    "hiking boots",
-    "mirror hallway",
+    "pine cone",
+    "wall mirror",
     "dinner table"
    ],
    "lines": [
@@ -462,7 +462,7 @@
     "blank paper",
     "egg timer",
     "bakery oven",
-    "index cards",
+    "recipe box",
     "key ring",
     "cash register",
     "shop counter",
@@ -788,7 +788,7 @@
   {
    "heading": "Recap: how to run a fairer interview",
    "visuals": [
-    "ring binder",
+    "blue binder",
     "tidy desk",
     "sunrise bakery",
     "door key"
