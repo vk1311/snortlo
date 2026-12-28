@@ -459,7 +459,7 @@ class Painter:
         lines = wrap(d, self.ep["card_title"], font(B["head"], 96), 1500)
         for i, l in enumerate(lines[:3]):
             d.text((DW / 2, 540 + i * 104), l, font=font(B["head"], 96), fill=self.c("on_dark"), anchor="mm")
-        sub = "A Waypoint Software explainer" if B.get("solo") else f"with {B['host']['name']} and {self.guest['name']}"
+        sub = f"A {B['show']} explainer" if B.get("solo") else f"with {B['host']['name']} and {self.guest['name']}"
         d.text((DW / 2, 560 + len(lines[:3]) * 104), sub, font=font(B["ui"], 32), fill=self.c("on_dark_muted"), anchor="mm")
         self.corner(d)
         self.out(im, path)

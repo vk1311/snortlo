@@ -1,13 +1,15 @@
 # Waypoint YouTube explainers: format
 
 Approved by Vatsal on Nov 12, 2026. Made on Tuesday and Thursday nights by the "All channels nightly" run, posted on
-the **Waypoint Software YouTube channel only**, Mondays and Fridays at 10:00 Halifax. **Since Dec 1, 2026 (Vatsal approved) the 3 Shorts of each
+the **"Waypoint by Vatsal" YouTube channel only** (renamed from "Waypoint Software" on Dec 28, 2026; same id cmupws29m0005pj7qh21jrsms; Postiz may still list the old name, so match it by the id), Mondays and Fridays at 10:00 Halifax. **Since Dec 1, 2026 (Vatsal approved) the 3 Shorts of each
 episode ALSO go to the Waypoint Facebook page** (cmtwylfww0001mk7rtvmsaclc, post_type post), same day and slot as the YouTube Short (12:00; 15:00 if 12:00 is taken),
-same caption + "Full video on our YouTube channel: Waypoint Software". Full episodes stay YouTube only; Waypoint Instagram/Threads still need his OK. Topics: waypoint/TOPICS.md.
+same caption + "Full video on our YouTube channel: Waypoint by Vatsal". Full episodes stay YouTube only; Waypoint Instagram/Threads still need his OK. Topics: waypoint/TOPICS.md.
 
 ## Feedback from Vatsal
 (Chat sessions write his feedback on aired episodes here, newest first. It wins over everything below.)
 
+- Dec 28, 2026: the YouTube channel is now "Waypoint by Vatsal". Use that name on screen and in the Facebook captions of
+  the Shorts. The company is still Waypoint Software, so the spoken promo and the spoken last line stay as they are.
 - Dec 1, 2026: post the explainer Shorts to Waypoint's Facebook page too (the first 5 got 0 YouTube views in their first days).
 - (episode 1 aired Mon Nov 23, 2026)
 

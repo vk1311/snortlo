@@ -56,7 +56,7 @@ BRANDS = {
     # Waypoint Software YouTube explainers (approved Nov 12, 2026): ONE narrator, no guest, "chart" palette,
     # Manrope type, chart grid + bearing lines + coordinates, magenta bar, mark bottom-left, waypointns.ca bottom-right.
     "waypoint": {
-        "show": "Waypoint Software",
+        "show": "Waypoint by Vatsal",       # YouTube channel renamed Dec 28, 2026; the company is still Waypoint Software
         "solo": True,
         "host": {"name": "Waypoint", "role": "Narrator", "voice": "am_eric"},
         "guest_voice": None,
