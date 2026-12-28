@@ -40,3 +40,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-26 | backup/meme-templates-hd/Choice button choix difficile bouton 01.png (copied as memes/templates/two-buttons.png) | day-off-6am |
 | 2026-12-27 | backup/meme-templates-hd/Deer Afraid Of Hand Template - Biche faon Bambi peur.png (copied as memes/templates/deer-afraid-hand.png) | january-statement-deer |
 | 2026-12-27 | backup/meme-templates-hd/Chameleon - Struggling Chameleon Template - Struggle, Holding On - Cameleon.jpg (copied as memes/templates/struggling-chameleon.jpg) | last-twenty-minutes |
+| 2026-12-28 | backup/meme-templates-hd/Polite Cat _ He Looks Very Polite Template - Chat Troll.png (copied as memes/templates/polite-cat.png) | brain-fully-awake |
+| 2026-12-28 | backup/meme-templates-hd/I Should Buy a Boat Cat _ I Should Buy _X_ _ Sophisticated Cat _ Fancy Cat.png (copied as memes/templates/boat-cat.png) | matching-readers |
