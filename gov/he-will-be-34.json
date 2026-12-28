@@ -1,0 +1,16 @@
+{
+ "day": "20261214",
+ "start": 27997.4,
+ "end": 28006.5,
+ "end_on_word": "now",
+ "end_on_last": true,
+ "tail": 0.4,
+ "top_text": "Me working out how old I'll be|when my mortgage is paid off:",
+ "sfx": [
+  {"t": 0.2, "name": "whoosh", "gain": 0.7},
+  {"at_word": "four", "name": "ding", "delay": 0.1},
+  {"at_word": "actually", "name": "recordscratch", "delay": 0.1},
+  {"at_word": "now", "name": "vineboom", "delay": 0.3}
+ ],
+ "hold_end": 2.2
+}

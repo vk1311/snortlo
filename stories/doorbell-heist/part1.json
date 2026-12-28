@@ -1,0 +1,336 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "pets",
+ "title": "our doorbell rang 47 times yesterday. it was our dog. he lives inside #shorts",
+ "hook": {
+  "pillars": "headline text 47 RINGS|1 DOG + recordscratch + slow zoom",
+  "formula": "shock_statement (Unexpected Truth-style)"
+ },
+ "pack_sounds": [
+  "relhy pack dad snore -> pk_dadsnore",
+  "relhy/TikTok tadaah -> pk_tadaah",
+  "MLG wow -> pk_mlgwow"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR DOG PERSON",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "47 RINGS|1 DOG",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A3B12"
+   },
+   "text": "Our doorbell rang forty seven times yesterday. Every single time, it was our dog. He lives inside.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "HOCKEY"
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 300,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "dog",
+     "x": 780,
+     "y": 1180,
+     "s": 1.15,
+     "dir": -1,
+     "eyes": "happy"
+    }
+   ],
+   "text": "This is Pickles. And this is Dad, in his recliner, the only chair he has ever loved.",
+   "sfx": "pop"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "HOCKEY"
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 640,
+     "facing": 1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "text": "Monday. Ding dong. Dad gets up, opens the door. Nobody there. Ding dong. Nobody. Ding dong. Nobody.",
+   "sfx": "ding"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 520,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "bubble": {
+    "text": "I KNOW IT'S|YOU, TYLER",
+    "x": 520,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "By noon he's checking the bushes with a flashlight, yelling at the neighbour kids. I know it's you, Tyler.",
+   "sfx": "hmm"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "HOCKEY"
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 260,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "angry",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "dog",
+     "x": 760,
+     "y": 1180,
+     "s": 1.15,
+     "dir": -1,
+     "eyes": "happy"
+    }
+   ],
+   "text": "And every time he comes back, his recliner is warm. And Pickles is in it. Snoring.",
+   "sfx": "pk_dadsnore"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "DOORBELL CAM",
+     "3:14 PM",
+     "1 SUSPECT"
+    ]
+   },
+   "text": "So I check the doorbell camera. Three fourteen PM. A small brown shape walks up to the door.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 260,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "dog",
+     "x": 700,
+     "y": 1180,
+     "s": 1.25,
+     "dir": -1,
+     "eyes": "wide"
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "at": [
+     700,
+     1000
+    ]
+   },
+   "text": "It's Pickles. Out the dog flap, up on the flower pot, boop, nose on the button, then he sprints back in and steals the chair.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "NOT A BUG.|A HEIST.",
+    "bg1": "#E8F4FF",
+    "bg2": "#1F3A5F"
+   },
+   "text": "Forty seven times. He wasn't playing with the doorbell. He was running a heist.",
+   "sfx": "vineboom"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "HOCKEY"
+   },
+   "cast": [
+    {
+     "who": "boss",
+     "x": 300,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "dog",
+     "x": 820,
+     "y": 1180,
+     "s": 1.15,
+     "dir": -1,
+     "eyes": "sad"
+    }
+   ],
+   "text": "So Dad locks the dog flap. He sits down in his recliner. Finally, peace.",
+   "sfx": "pk_tadaah"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 360,
+     "facing": 1,
+     "pose": "point",
+     "face": {
+      "eyes": "angry",
+      "mouth": "o"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "bubble": {
+    "text": "NOT TODAY,|PICKLES!",
+    "x": 360,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "Six AM. Ding dong. Dad storms out in his robe. Not today, Pickles!",
+   "sfx": "tick"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 300,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 720,
+     "facing": -1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "props": [
+    {
+     "type": "dog",
+     "x": 820,
+     "y": 1180,
+     "s": 0.9,
+     "dir": -1,
+     "eyes": "happy"
+    }
+   ],
+   "text": "It's Mrs. Holloway from next door. Holding Pickles. He climbed out the bathroom window.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 300,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co3",
+     "x": 720,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    }
+   ],
+   "speaker": "co3",
+   "bubble": {
+    "text": "19 TIMES.",
+    "x": 720,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "She looks exhausted. He rang my bell nineteen times last night, she says. I found him asleep in my husband's chair.",
+   "sfx": "ooh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "HE HAS|A ROUTE",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A3B12"
+   },
+   "text": "Pickles doesn't have a doorbell problem. He has a recliner route.",
+   "sfx": "pk_mlgwow",
+   "meme": "shake"
+  }
+ ]
+}

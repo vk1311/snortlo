@@ -1,0 +1,190 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 45,
+ "series": "Lo Explains #23",
+ "format": "concept",
+ "theme": "history",
+ "title": "The con man who sold the Eiffel Tower \ud83d\uddfc #shorts",
+ "sources": [
+  {
+   "label": "Tour Eiffel (official site): Who sold the Eiffel Tower?",
+   "url": "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower"
+  },
+  {
+   "label": "Smithsonian Magazine: The Smoothest Con Man That Ever Lived",
+   "url": "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/"
+  }
+ ],
+ "hook": {
+  "pillars": "headline text HE SOLD THE|EIFFEL TOWER + recordscratch + slow zoom",
+  "formula": "Unexpected Truth (most people think you can't sell it)"
+ },
+ "pack_sounds": [
+  "relhy pack 'sike' -> pk_sike"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR HISTORY NERD",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "HE SOLD THE|EIFFEL TOWER",
+    "bg1": "#E8F4FF",
+    "bg2": "#1F3A5F"
+   },
+   "text": "Most people think you can't sell the Eiffel Tower. In nineteen twenty five, a con man did. And the buyer never called the police.",
+   "sfx": "recordscratch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "desk",
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "His name was Victor Lustig. He read in the paper that the tower was rusting and cost a fortune to keep up.",
+   "sfx": "pop"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "OFFICIAL LETTER",
+     "TOWER FOR SCRAP",
+     "TOP SECRET"
+    ]
+   },
+   "text": "So he posed as a government official and sent fake official letters to the biggest scrap metal dealers in Paris.",
+   "sfx": "typebell"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "7,000 TONS|OF IRON"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 620,
+     "facing": -1,
+     "pose": "point",
+     "face": {
+      "eyes": "smug",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co2",
+     "x": 260,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "text": "He met them at a fancy hotel and said the city was quietly selling the tower for scrap. Over seven thousand tons of iron.",
+   "sfx": "ding"
+  },
+  {
+   "set": "office",
+   "state": {
+    "table": true,
+    "whiteboard": "SOLD!"
+   },
+   "cast": [
+    {
+     "who": "co2",
+     "x": 300,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "One dealer, Andre Poisson, wanted it badly. He handed over a pile of cash, plus a bribe to make sure he won.",
+   "sfx": "cashregister"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "WAIT,|WHAT?",
+    "bg1": "#FFF4D6",
+    "bg2": "#8A1C1C"
+   },
+   "text": "Here's the wild part. When Poisson realized he'd been tricked, he was so embarrassed he didn't report it.",
+   "sfx": "waitwhat",
+   "meme": "shake"
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "me",
+     "x": 500,
+     "facing": 1,
+     "pose": "sneak",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "text": "So Lustig came back and tried to sell it again. This time, he suspected someone tipped off the police, and he ran.",
+   "sfx": "whoosh"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "1935: ARRESTED",
+     "ALCATRAZ",
+     "DIED 1947"
+    ]
+   },
+   "text": "He kept scamming in America until his arrest in nineteen thirty five, and he died at Alcatraz in nineteen forty seven.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "living",
+   "state": {
+    "tv": "FOR SALE|$5"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "flat",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "Meanwhile I can't even sell my old couch online without three people asking, is this still available?",
+   "sfx": "pk_sike"
+  }
+ ]
+}

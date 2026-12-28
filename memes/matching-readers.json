@@ -1,0 +1,71 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #136",
+ "theme": "friends",
+ "template_path": "backup/meme-templates-hd/I Should Buy a Boat Cat _ I Should Buy _X_ _ Sophisticated Cat _ Fancy Cat.png",
+ "hook": {
+  "pillars": "caption + pop on the TATTOOS card (slow zoom), whoosh to the fancy cat, metalpipe on the punch",
+  "formula": "n/a (meme, x_years_later, template_boat_cat)"
+ },
+ "pack_sounds": [],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR BESTIE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Matching tattoos. Tonight. No regrets.",
+   "top_text": "Me and my friends at 18:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "MATCHING|TATTOOS!!",
+    "bg1": "#FFE9E6",
+    "bg2": "#8A1C3A"
+   },
+   "sfx": "pop",
+   "meme": "slowzoom"
+  },
+  {
+   "text": "We should get matching reading glasses. For the menus.",
+   "top_text": "Me and my friends, 20 years later,|at brunch:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/boat-cat.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.015,
+    "labels": [
+     {
+      "text": "MATCHING|READERS?",
+      "x": 0.33,
+      "y": 0.18,
+      "size": 64,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "ME",
+      "x": 0.8,
+      "y": 0.62,
+      "size": 64,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "metalpipe",
+   "pause": 2.8
+  }
+ ]
+}

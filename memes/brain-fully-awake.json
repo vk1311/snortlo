@@ -1,0 +1,71 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #135",
+ "theme": "sleep",
+ "template_path": "backup/meme-templates-hd/Polite Cat _ He Looks Very Polite Template - Chat Troll.png",
+ "hook": {
+  "pillars": "Nobody: caption + pop on a dark bedroom (slow zoom), cut to the wide-eyed cat, metalpipe + deepfry",
+  "formula": "n/a (meme, nobody_me, template_polite_cat)"
+ },
+ "pack_sounds": [],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR WIFE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "",
+   "hold": 1.6,
+   "top_text": "Nobody:",
+   "set": "bedroom",
+   "state": {
+    "dark": true,
+    "clock": "11:02"
+   },
+   "sfx": "pop",
+   "meme": "slowzoom"
+  },
+  {
+   "text": "Hi! Should we rethink every choice we've ever made? Right now?",
+   "top_text": "My brain, the second my head hits|the pillow after yawning all day:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/polite-cat.png",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02,
+    "labels": [
+     {
+      "text": "FULLY|AWAKE",
+      "x": 0.5,
+      "y": 0.17,
+      "size": 80,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "MY BRAIN",
+      "x": 0.5,
+      "y": 0.8,
+      "size": 60,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "metalpipe",
+   "meme": "deepfry",
+   "pause": 2.8
+  }
+ ]
+}
