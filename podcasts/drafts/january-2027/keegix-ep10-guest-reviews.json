@@ -1,0 +1,1016 @@
+{
+ "brand": "keegix",
+ "episode": 10,
+ "slug": "keegix-ep10-guest-reviews",
+ "air_date": "2027-01-05",
+ "title": "How to Get More Good Airbnb Reviews (and Reply to a Bad One) | Keegix Podcast",
+ "card_title": "How to get good guest reviews",
+ "thumb_title": "The one thing not to say at checkout",
+ "guest": {
+  "name": "Arjun",
+  "role": "Guesthouse host, 11 years",
+  "voice": "bm_daniel"
+ },
+ "description": "How guest reviews really work, why happy guests go quiet, how to ask without breaking the rules, and what to write under a bad one.\nThe research: ratings across Airbnb homes worldwide, the experiment that kept reviews sealed, the coupon experiment, and what changed when hotels started replying.\nPlus a bit of history: what a tire company's restaurant stars can teach a host with two rooms.\nHosts and guests on this show are AI voices. Facts are sourced below. Not legal advice.",
+ "tags": [
+  "how to get airbnb reviews",
+  "airbnb reviews",
+  "how to respond to a bad review",
+  "airbnb 5 star reviews",
+  "airbnb host tips",
+  "ask guests for a review",
+  "airbnb review policy",
+  "retaliatory review airbnb",
+  "bed and breakfast reviews",
+  "short term rental host",
+  "vacation rental tips",
+  "guest experience"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open",
+   "visuals": [
+    "five stars",
+    "guest book",
+    "hotel bell",
+    "cottage porch"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "On most report cards, four out of five is a good mark. On a short term rental page, it can look like something went wrong.",
+     "card": {
+      "type": "stat",
+      "big": "Nearly 95%",
+      "label": "of the Airbnb homes in one study averaged 4.5 or 5 stars",
+      "source": "Zervas, Proserpio and Byers, 2015 and 2018 data"
+     }
+    },
+    {
+     "who": "guest",
+     "text": "And the researchers who counted found out why it feels that way. They looked at Airbnb homes around the world, and nearly ninety five percent of them averaged four and a half stars or five. Almost nobody sat below three and a half."
+    },
+    {
+     "who": "host",
+     "text": "So if nearly everyone is excellent, how does a guest tell two places apart? And how does a new host with no reviews get started?"
+    },
+    {
+     "who": "guest",
+     "text": "The answer isn't begging for stars. It's what happens in the two days before a guest writes anything. And there's one sentence that plenty of hosts say at checkout that can put them on the wrong side of the rules."
+    }
+   ]
+  },
+  {
+   "heading": "Intro",
+   "visuals": [
+    "cottage kitchen",
+    "coffee cup",
+    "front door",
+    "harbour morning"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Welcome to the Keegix Podcast, the show about running a bed and breakfast or a short term rental, wherever you are. I'm Nicole. Every fact we use is sourced in the description."
+    },
+    {
+     "who": "host",
+     "text": "Today it's reviews. How the system works, why good guests go quiet, what to say, what never to say, and what to do on the morning a bad one lands.",
+     "card": {
+      "type": "list",
+      "title": "Today",
+      "items": [
+       "How reviews really work",
+       "Why good guests stay quiet",
+       "How to ask, fairly",
+       "Replying to a bad one"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "My guest is Arjun. Arjun plays a guesthouse host with eleven years behind the desk. Not a real person, and not a lawyer. Every guest story today is a made up example. Welcome, Arjun."
+    },
+    {
+     "who": "guest",
+     "text": "Thanks, Nicole. I'll start with a confession on behalf of hosts everywhere. We say we don't check our reviews. Then we check them before we've put the kettle on."
+    },
+    {
+     "who": "host",
+     "text": "And we can quote the one bad one from years ago, word for word."
+    },
+    {
+     "who": "guest",
+     "text": "Word for word, with the date. There's a reason for that, by the way, and it isn't that hosts are fragile. We'll get to the research on it later, because once you know it, you'll write better replies."
+    }
+   ]
+  },
+  {
+   "heading": "How Airbnb reviews work: the fourteen day window",
+   "visuals": [
+    "calendar page",
+    "sealed envelope",
+    "hourglass",
+    "laptop desk",
+    "mailbox"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's start with the mechanics, because a lot of worry comes from not knowing them. A guest checks out on Sunday. What happens next?"
+    },
+    {
+     "who": "guest",
+     "text": "Both sides get a chance to review. The guest reviews the stay, and the host reviews the guest. As of December twenty twenty six, Airbnb gives both of you fourteen days after checkout, and its help page says there are no exceptions after that.",
+     "card": {
+      "type": "rule",
+      "title": "The review window",
+      "text": "Guest and host each have 14 days after checkout to write a review.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And can I read theirs before I write mine?"
+    },
+    {
+     "who": "guest",
+     "text": "No, and that's the clever part. Neither review shows until both are in, or until the fourteen days are up, whichever comes first. So nobody can see a harsh review coming and write a harsher one back."
+    },
+    {
+     "who": "host",
+     "text": "Has it always worked like that?"
+    },
+    {
+     "who": "guest",
+     "text": "No. It was tested first. Researchers ran a large experiment on Airbnb where both reviews stayed hidden until the two sides had written them. The hidden version brought in more reviews, and the researchers said they were more accurate too.",
+     "card": {
+      "type": "point",
+      "text": "Reviews stay sealed until both sides write, or the window closes."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That makes sense. If I can't see yours, I may as well be honest in mine."
+    },
+    {
+     "who": "guest",
+     "text": "And curious. If you want to read what they said about you, the quickest way is to write yours. Which gives every host a small, free habit. Review your guest the day they leave. They get told a review is waiting, and curiosity does the rest."
+    },
+    {
+     "who": "host",
+     "text": "Now, stars. What does a guest actually score?"
+    },
+    {
+     "who": "guest",
+     "text": "There's one overall rating, and then six smaller ones. Cleanliness, accuracy, check in, communication, location and value. And here's the part nobody tells you. The number beside your listing title isn't an average of those six. It's the average of the overall scores.",
+     "card": {
+      "type": "list",
+      "title": "The six smaller ratings",
+      "items": [
+       "Cleanliness and accuracy",
+       "Check-in and communication",
+       "Location and value"
+      ],
+      "source": "Airbnb"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So somebody could give me five for clean and five for check in, and then a four overall?"
+    },
+    {
+     "who": "guest",
+     "text": "Yes, and it happens. The public sees the overall. The smaller scores from each guest go to you and Airbnb. So treat the small ones as a letter to yourself. If check in keeps slipping while the rest holds, you don't have a review problem. You have a front door problem."
+    },
+    {
+     "who": "host",
+     "text": "How many reviews before a rating shows at all?"
+    },
+    {
+     "who": "guest",
+     "text": "Three. As of December twenty twenty six, your rating appears beside the title once the home has at least three reviews. Before that, a new host has no number.",
+     "card": {
+      "type": "stat",
+      "big": "3 reviews",
+      "label": "before a home's star rating shows beside its title",
+      "source": "Airbnb Help Centre, Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Three doesn't sound like a lot, unless you've just opened in January."
+    },
+    {
+     "who": "guest",
+     "text": "Then it feels like a mountain. So the early question isn't how do I get five stars. It's how do I get three people to write anything at all. And that turns out to be harder than getting them to like the place."
+    },
+    {
+     "who": "host",
+     "text": "What would you tell a brand new host who's stuck at zero?"
+    },
+    {
+     "who": "guest",
+     "text": "Make the first few stays easy to describe. People don't write about fine. They write about the one thing they told somebody on the phone. A jar of something from the farm down the road. A hand drawn map to the beach with no sign. It doesn't have to cost much. It has to be yours."
+    },
+    {
+     "who": "host",
+     "text": "So you're giving them a first sentence."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly. Most people don't leave a blank page because they're unkind. They leave it blank because they can't think how to start.",
+     "card": {
+      "type": "point",
+      "text": "Give guests a first sentence, and the rest is easier to write."
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Why happy guests don't leave reviews",
+   "visuals": [
+    "suitcase hallway",
+    "train window",
+    "kitchen table",
+    "unread mail",
+    "snowy cottage",
+    "washing line"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay, so why? Say a couple stays two nights. They hug you at the door. They tell you it was the best sleep they've had all year. Then nothing. Not a word."
+    },
+    {
+     "who": "guest",
+     "text": "Because the feeling was finished. They had a nice time, they said thank you, and in their heads the thank you was the review. Meanwhile they're home, there's laundry, and somebody needs a packed lunch by eight tomorrow."
+    },
+    {
+     "who": "host",
+     "text": "Whereas the guest who stood outside in the rain looking for the right door still has something to say."
+    },
+    {
+     "who": "guest",
+     "text": "They've got unfinished business. And that fits something psychologists found when they pulled together a huge pile of studies. Bad events hit harder than good ones. Bad impressions form faster, and they're harder to undo. The paper has a wonderful, blunt title. Bad is stronger than good.",
+     "card": {
+      "type": "history",
+      "year": "2001",
+      "text": "A major research review argues that bad events weigh more than good ones."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So that's why you can recite your one bad review."
+    },
+    {
+     "who": "guest",
+     "text": "And why the guest remembers the ten minutes in the rain over the two lovely days. It's not that they're difficult. It's how people are built, hosts included."
+    },
+    {
+     "who": "host",
+     "text": "Does that mean quiet guests are secretly unhappy?"
+    },
+    {
+     "who": "guest",
+     "text": "Now that's the question, and there's an experiment that gives a clue. Airbnb took homes with no reviews yet and offered some guests a coupon to write one. More reviews came in. But those extra reviews were a bit more negative than the ones people write on their own."
+    },
+    {
+     "who": "host",
+     "text": "Wait, really? So the silent ones were less impressed?"
+    },
+    {
+     "who": "guest",
+     "text": "On average, a little. Silence isn't always a smile. Sometimes it's a polite person deciding not to mention the cold bathroom. And here's what surprised me more. Those extra early reviews brought some bookings sooner, but by the end, total nights sold didn't change in a way they could detect.",
+     "card": {
+      "type": "compare",
+      "left_title": "What the extra reviews changed",
+      "left": "More bookings, for fewer nights each",
+      "right_title": "What they didn't change",
+      "right": "Total nights sold, as far as the study could tell"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So chasing a review for its own sake doesn't fill the calendar."
+    },
+    {
+     "who": "guest",
+     "text": "Not by itself. The review is a receipt for the stay. If you want better receipts, fix what's being bought. Which brings us to the most useful half hour a host can spend, and it happens before the guest arrives."
+    },
+    {
+     "who": "host",
+     "text": "Go on then. The half hour."
+    },
+    {
+     "who": "guest",
+     "text": "Walk in as the guest. Park where they'd park. Come up the path with a bag in each hand. Pretend it's dark. Every time you have to stop and think, write that down. Which gate. Which door. Which way the key turns. Where the light is."
+    },
+    {
+     "who": "host",
+     "text": "And I know my own house too well to see it."
+    },
+    {
+     "who": "guest",
+     "text": "Everybody does. So borrow somebody. A friend, a neighbour, a cousin who's never been. Hand them the address and the message you send to guests, then say nothing. Watch where they stop. You'll want to help. Don't.",
+     "card": {
+      "type": "point",
+      "text": "Every place a guest stops to think is a place a review starts."
+     }
+    },
+    {
+     "who": "host",
+     "text": "I love that, and I'd find it painful."
+    },
+    {
+     "who": "guest",
+     "text": "It is painful. It's also free, and it's kinder to hear it from your cousin than to read it in a review."
+    },
+    {
+     "who": "host",
+     "text": "And I'd guess most of those stops aren't about the house at all. They're about not knowing something."
+    },
+    {
+     "who": "guest",
+     "text": "Almost always. The heat works, but nobody said which dial. There's parking, but it's round the back. The kettle's there, behind the big pan. Nothing's broken. The guest just had to feel silly for a minute. And people don't forget feeling silly."
+    },
+    {
+     "who": "host",
+     "text": "Can I add one? Checkout lists. I've stayed in places where I had to strip the beds, run the dishwasher, take out three kinds of rubbish and sign something."
+    },
+    {
+     "who": "guest",
+     "text": "And the last thing you felt in that house was homework. Think about where that sits. It's the final hour. It's what they've got in their hands when the review request turns up. If you need four things done, fine, ask for four. If you've got eleven, I'd ask which ones you could do yourself."
+    }
+   ]
+  },
+  {
+   "heading": "Setting expectations: the accuracy trap",
+   "visuals": [
+    "listing photos",
+    "steep stairs",
+    "church bells",
+    "gravel road",
+    "small bathroom",
+    "window view"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's talk about accuracy, because that one stings. A guest gives you three stars for accuracy and you think, but it's all in the listing."
+    },
+    {
+     "who": "guest",
+     "text": "It might be. In paragraph nine. Accuracy isn't whether you wrote it down. It's whether the place they walked into matches the place they'd pictured on the train."
+    },
+    {
+     "who": "host",
+     "text": "So give me an example."
+    },
+    {
+     "who": "guest",
+     "text": "Made up one. A lovely old house with a steep staircase. The host writes, charming period staircase. A guest arrives with a sore knee and a big suitcase. They don't feel charmed. They feel tricked."
+    },
+    {
+     "who": "host",
+     "text": "And what should the listing say?"
+    },
+    {
+     "who": "guest",
+     "text": "The stairs are steep and there are fourteen of them. The bedroom is at the top. If that's hard for you, message me first. That's it. You'll lose a guest who would've been miserable. And you'll gain guests who read that and think, this person is straight with me.",
+     "card": {
+      "type": "compare",
+      "left_title": "Sounds nice",
+      "left": "Charming period staircase",
+      "right_title": "Sets the right picture",
+      "right": "Steep stairs, 14 steps, bedroom at the top"
+     }
+    },
+    {
+     "who": "host",
+     "text": "There's a fear there though. If I list the flaws, nobody books."
+    },
+    {
+     "who": "guest",
+     "text": "I know the fear. But think about what a flaw costs in each place. In the listing, it costs you one booking from the wrong person. In a review, every future guest reads it, and they hear it from a stranger, with feeling."
+    },
+    {
+     "who": "host",
+     "text": "What are the big ones people should say out loud?"
+    },
+    {
+     "who": "guest",
+     "text": "Noise, stairs, parking, pets on site, shared spaces, and anything odd about hot water. Oh, and what's outside. Church bells. A rooster. A road that gets busy at seven. I'd put them near the top in plain words, not at the bottom like a confession.",
+     "card": {
+      "type": "list",
+      "title": "Say these out loud",
+      "items": [
+       "Noise and neighbours",
+       "Stairs and steps",
+       "Parking and paths",
+       "Pets and shared spaces"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "And the rooster has fans, I'm sure."
+    },
+    {
+     "who": "guest",
+     "text": "The rooster will get his own reviews. Someone will drive four hours for that rooster. The trick isn't having no quirks. It's making sure the quirk was expected."
+    },
+    {
+     "who": "host",
+     "text": "That's a good line. A quirk you expected is a story. A quirk you didn't is a complaint."
+    },
+    {
+     "who": "guest",
+     "text": "That's the whole segment. And the same thing goes for what you tell them after they've booked. The listing sets the picture. The welcome guide keeps the promise."
+    },
+    {
+     "who": "host",
+     "text": "How often do you go back and read your own listing?"
+    },
+    {
+     "who": "guest",
+     "text": "Every season, and I read it out loud. You hear the fibs when you say them. It says steps from the beach. How many steps? It says quiet street. Quiet in February, or quiet in July when the ice cream van's parked outside? If I wince, I rewrite it."
+    },
+    {
+     "who": "host",
+     "text": "And if a guest gives you a low score for location? You can't move the house."
+    },
+    {
+     "who": "guest",
+     "text": "No, but you can say where it is. Ten minutes by car, twenty five on foot, no bus on Sundays. Nobody marks you down for a distance they'd already agreed to."
+    }
+   ]
+  },
+  {
+   "heading": "Brand break",
+   "visuals": [
+    "welcome book",
+    "kitchen counter",
+    "phone table",
+    "wall thermostat"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's a good spot for a quick word from us. Keegix makes the guest guide. Parking, check in, house notes and local spots go on one page, and guests open it from a link or a sign with a code they scan. If somebody's standing in the kitchen at eleven at night wondering about the heat, the answer's in their hand."
+    },
+    {
+     "who": "host",
+     "text": "It's free for one property, and you can start at keegix dot com, slash start. Now, back to the sentence you shouldn't say at checkout.",
+     "card": {
+      "type": "point",
+      "text": "Free for one property at keegix.com/start"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "How to ask guests for a review without breaking the rules",
+   "visuals": [
+    "thank you note",
+    "wooden desk",
+    "house keys",
+    "pen paper",
+    "garden gate",
+    "open door"
+   ],
+   "lines": [
+    {
+     "who": "guest",
+     "text": "Right, the sentence. Picture a host at the door, being friendly. They say, leave us five stars and we'll give you ten percent off next time. It sounds generous. And it's not allowed."
+    },
+    {
+     "who": "host",
+     "text": "Because it's an offer in exchange for the review."
+    },
+    {
+     "who": "guest",
+     "text": "Exactly that. As of December twenty twenty six, Airbnb's policy says reviews can't be given or held back in exchange for something of value. It names discounts, refunds, and swapping good reviews. It also says you can't pressure anybody.",
+     "card": {
+      "type": "rule",
+      "title": "No trades for reviews",
+      "text": "Reviews can't be given or withheld in exchange for discounts, refunds or a good review back.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Even the friendly swap? You leave me a good one, I'll leave you a good one?"
+    },
+    {
+     "who": "guest",
+     "text": "Even that one, and it's probably the one people say most. It feels like good manners. But the point of a review is that the next guest can trust it. Once it's a trade, they can't."
+    },
+    {
+     "who": "host",
+     "text": "And there's a Canadian angle too, isn't there? It's not only about one site's rules."
+    },
+    {
+     "who": "guest",
+     "text": "There is. Canada's Competition Bureau has warned businesses that anyone who writes or allows reviews that give people a false impression could be in trouble under the law. It's said that staff who review the place they work should be clear about the connection."
+    },
+    {
+     "who": "host",
+     "text": "So no reviews from your sister, your cleaner, or you on a different email."
+    },
+    {
+     "who": "guest",
+     "text": "Especially not you on a different email. Rules vary by country, so check yours. This isn't legal advice."
+    },
+    {
+     "who": "host",
+     "text": "So what can you say? Because surely you're allowed to ask."
+    },
+    {
+     "who": "guest",
+     "text": "You are. Ask for the truth, not for a score. Something like this. Thanks for staying with us. If you have two minutes, a review helps the next guest know what to expect. And if anything wasn't right, tell me, and I'll fix it.",
+     "card": {
+      "type": "point",
+      "text": "Ask for an honest review, not for a number."
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's short. And it doesn't mention stars."
+    },
+    {
+     "who": "guest",
+     "text": "Never mention stars. The minute you say five, you've made it about your score. Say the next guest, and you've made it about helping somebody. People like helping somebody."
+    },
+    {
+     "who": "host",
+     "text": "When do you send it?"
+    },
+    {
+     "who": "guest",
+     "text": "I'd send it the day they leave, once they're likely to be home. Not at six in the morning while they're looking for a sock. One message. If they don't write, let it go. A second nudge starts to feel like a bill."
+    },
+    {
+     "who": "host",
+     "text": "But the real trick is earlier, isn't it? You hinted at it at the top."
+    },
+    {
+     "who": "guest",
+     "text": "It is. The best review message goes out on the first evening, and it doesn't mention reviews at all. It says, did you get in all right, and is there anything you can't find?"
+    },
+    {
+     "who": "host",
+     "text": "Because then I hear about the cold bathroom on night one."
+    },
+    {
+     "who": "guest",
+     "text": "While you can still carry a heater up the stairs. A problem on Friday night is a favour you can do. The same problem on Monday morning is a review. That one message moves the complaint from the page to your phone, where you can do something about it.",
+     "card": {
+      "type": "compare",
+      "left_title": "Heard on Friday night",
+      "left": "You bring a heater up",
+      "right_title": "Heard on Monday morning",
+      "right": "You read about it"
+     }
+    },
+    {
+     "who": "host",
+     "text": "I think that's the most useful thing you've said so far."
+    },
+    {
+     "who": "guest",
+     "text": "Wait until you hear what to do when it goes wrong anyway. Because it will. And the reply you want to write at midnight is the wrong one, every time."
+    }
+   ]
+  },
+  {
+   "heading": "How to respond to a bad review",
+   "visuals": [
+    "rain window",
+    "laptop night",
+    "tea mug",
+    "notebook",
+    "lighthouse",
+    "morning light",
+    "hotel desk"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Okay. Bad review. It's midnight. There's a line in there that isn't even true. What do you do?"
+    },
+    {
+     "who": "guest",
+     "text": "Nothing. Close the lid. I mean it. Write the furious version on paper if you have to, enjoy it, and put it in the stove. Come back after breakfast."
+    },
+    {
+     "who": "host",
+     "text": "Why does it matter so much? The review's already up."
+    },
+    {
+     "who": "guest",
+     "text": "Because the reply isn't for the person who wrote it. They've gone home. The reply is for the next guest, the one reading it on their phone, deciding if you're somebody they'd want to be stuck with at eleven at night.",
+     "card": {
+      "type": "point",
+      "text": "You're not replying to the guest who left. You're replying to the next one."
+     }
+    },
+    {
+     "who": "host",
+     "text": "And do replies change anything? Is there evidence, or does it just feel better?"
+    },
+    {
+     "who": "guest",
+     "text": "There's good evidence from hotels. Two researchers used a simple fact: hotels reply far more on some review sites than on others. When hotels started replying, they got twelve percent more reviews, and the average went up by about an eighth of a star.",
+     "card": {
+      "type": "stat",
+      "big": "12% more reviews",
+      "label": "after hotels started replying, and ratings rose 0.12 stars",
+      "source": "Proserpio and Zervas, 2017"
+     }
+    },
+    {
+     "who": "host",
+     "text": "An eighth of a star sounds tiny."
+    },
+    {
+     "who": "guest",
+     "text": "It does, until you remember nearly everyone's squeezed into the same half star. But here's the twist, and it's my favourite bit. The hotels hadn't got better. What changed was who wrote. People were less likely to leave a short, careless swipe when they could see that somebody was reading."
+    },
+    {
+     "who": "host",
+     "text": "So a reply works a bit like a light in the window. Somebody's home."
+    },
+    {
+     "who": "guest",
+     "text": "Lovely way to put it. There's a trade though. The unhappy reviews that did come were longer, with more detail. Which stings more, and it's also far more useful. A careless swipe teaches you nothing. A long one is a repair list."
+    },
+    {
+     "who": "host",
+     "text": "So how do you actually write it? Give me the shape."
+    },
+    {
+     "who": "guest",
+     "text": "Four small steps. Thank them. Own the part that's yours. Say what you've changed. Stop. The stopping is the hard one.",
+     "card": {
+      "type": "list",
+      "title": "The four step reply",
+      "items": [
+       "Thank them",
+       "Own your part",
+       "Say what changed",
+       "Stop"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Let's try it. Pretend I've written this. The room was freezing and the host didn't care."
+    },
+    {
+     "who": "guest",
+     "text": "Okay. I'd write, thank you for telling us, and I'm sorry you were cold. The heater in that room has a second switch, and we hadn't explained it. There's now a photo of it in the guide and an extra blanket in the cupboard. I hope the rest of your trip was warmer."
+    },
+    {
+     "who": "host",
+     "text": "You didn't argue with the part about not caring."
+    },
+    {
+     "who": "guest",
+     "text": "No. And did you notice you stopped believing it? That's the thing. If you say, I do care, you sound hurt. If you fix the switch and put out a blanket, nobody needs telling."
+    },
+    {
+     "who": "host",
+     "text": "What about the guest who's just wrong? They say there was no parking, and there's a whole driveway."
+    },
+    {
+     "who": "guest",
+     "text": "One calm fact, no sarcasm. There's a driveway for two cars behind the house, and we've moved the photo of it to the top so it's easier to spot. You've corrected it, and you've also admitted that somebody missed it. Because if one person missed it, others did, and were too polite to say."
+    },
+    {
+     "who": "host",
+     "text": "Here's a harder one. The guest messages you on the last day. They say, give me half my money back, or I'll write a bad review."
+    },
+    {
+     "who": "guest",
+     "text": "Take a breath, and split it in two. If something really went wrong, put that right, because it's the decent thing to do. The threat's separate. As of December twenty twenty six, Airbnb's policy says you can't threaten a bad review to get a refund you're not owed. So keep it all in writing, stay polite, and report it.",
+     "card": {
+      "type": "rule",
+      "title": "No threats either",
+      "text": "A bad review can't be threatened to get a refund that isn't owed.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And should you reply to the good ones, or is that a bit much?"
+    },
+    {
+     "who": "guest",
+     "text": "Reply to some of them. One line, and make it about them, not you. Glad the kids found the crabs. It takes ten seconds, and the next person reading thinks, oh, this host remembers people."
+    },
+    {
+     "who": "host",
+     "text": "When can you actually get a review taken down?"
+    },
+    {
+     "who": "guest",
+     "text": "Less often than hosts hope. As of December twenty twenty six, Airbnb says disagreeing with a rating isn't enough. It looks at things like whether the review is about the stay at all, or whether there was a trade or a threat behind it.",
+     "card": {
+      "type": "rule",
+      "title": "What isn't enough",
+      "text": "Disagreeing with a star rating isn't grounds for removal.",
+      "source": "Airbnb Help Centre",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "And revenge reviews? Somebody breaks a rule, you report it, and then the review arrives."
+    },
+    {
+     "who": "guest",
+     "text": "That one has a name. Retaliatory. But the definition's narrow. The guest has to have broken a policy, been told about it, and then left a biased review because it was reported. So keep the conversation in the app, with dates and photos, because you'll be asked to show it. Every site sets its own rules, so read yours. This isn't legal advice."
+    },
+    {
+     "who": "host",
+     "text": "And if it stays up?"
+    },
+    {
+     "who": "guest",
+     "text": "Then it stays up, with a kind, short reply under it, and new reviews slowly walk it down the page. Which leads to a question I always ask hosts. Would you book a place with nothing but perfect reviews?"
+    },
+    {
+     "who": "host",
+     "text": "Honestly? I'd wonder who wrote them."
+    },
+    {
+     "who": "guest",
+     "text": "Well then. One grumpy review with a calm answer under it can do more for trust than another line saying lovely stay."
+    }
+   ]
+  },
+  {
+   "heading": "What Michelin's anonymous inspectors can teach a host",
+   "visuals": [
+    "restaurant table",
+    "vintage car",
+    "old guidebook",
+    "country road",
+    "dinner plate",
+    "road map"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "I promised a bit of history, because we didn't invent scoring each other. Stars have been causing sleepless nights for a hundred years."
+    },
+    {
+     "who": "guest",
+     "text": "And the most famous stars of all came from a tire company. Michelin made a guide for people driving around France. Later it sent inspectors out to eat, anonymously. In nineteen twenty six it started giving stars to restaurants, and at first there was only one.",
+     "card": {
+      "type": "history",
+      "year": "1926",
+      "text": "The Michelin Guide starts awarding stars, at first just a single one."
+     }
+    },
+    {
+     "who": "host",
+     "text": "So you had it or you didn't."
+    },
+    {
+     "who": "guest",
+     "text": "You had it or you didn't. Five years later they added two and three. But this is the part I'd steal if I were a host. In nineteen thirty six, they published what the stars meant. Before that, you had a mark. After that, you had a reason.",
+     "card": {
+      "type": "history",
+      "year": "1936",
+      "text": "Michelin publishes the criteria behind its stars."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Why does that matter for somebody with two rooms and a dog?"
+    },
+    {
+     "who": "guest",
+     "text": "Because a score you can't explain only makes you anxious. A score with a reason gives you something to do on Tuesday. So write your own criteria. One page. What does a good stay here mean? The guest found the door the first time. They were warm. They knew how the shower worked. They heard about one place to eat that isn't in every list."
+    },
+    {
+     "who": "host",
+     "text": "And then you inspect yourself."
+    },
+    {
+     "who": "guest",
+     "text": "Twice a year, sleep in your own guest room. Properly. Bring a bag. Use the lamp. Try to charge a phone from the bed. You'll find three things before midnight, I promise you, and none of them will cost much."
+    },
+    {
+     "who": "host",
+     "text": "Mine would be the lamp. I already know it's the lamp."
+    },
+    {
+     "who": "guest",
+     "text": "It's always the lamp. Or the one curtain that doesn't meet. Guests rarely mention it, because it feels petty. They just leave the number a little lower and go home."
+    },
+    {
+     "who": "host",
+     "text": "So the anonymous inspector is you, in your own pyjamas."
+    },
+    {
+     "who": "guest",
+     "text": "With a notebook. And that's how a small place earns a good review. Nobody gets talked into it. The questions get answered before they come up, so all that's left to write about is the view."
+    }
+   ]
+  },
+  {
+   "heading": "Recap: how to get more good reviews",
+   "visuals": [
+    "checklist paper",
+    "sunrise window",
+    "breakfast table",
+    "garden path"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Let's pull it together. If you only remember five things, here they are.",
+     "card": {
+      "type": "list",
+      "title": "Remember these",
+      "items": [
+       "Review your guest first",
+       "Ask for truth, not stars",
+       "Message on night one",
+       "Reply for the next guest"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Review your guest the day they leave. Reviews stay sealed until both are in, so yours gives them a reason to write theirs."
+    },
+    {
+     "who": "guest",
+     "text": "Two. Put the quirks near the top of the listing in plain words. A quirk they expected is a story."
+    },
+    {
+     "who": "host",
+     "text": "Three. Send a message on the first evening. Did you get in all right, and is there anything you can't find? You want to hear it while you can still fix it."
+    },
+    {
+     "who": "guest",
+     "text": "Four. Ask for an honest review, once, and never offer anything for it."
+    },
+    {
+     "who": "host",
+     "text": "And five. When a bad one lands, wait until morning. Thank them, own your part, say what changed, and stop. You're writing to the next guest."
+    },
+    {
+     "who": "guest",
+     "text": "And sleep in your own guest room. That's six, but it's free."
+    }
+   ]
+  },
+  {
+   "heading": "Outro",
+   "visuals": [
+    "harbour evening",
+    "porch light",
+    "guest book",
+    "empty chair"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's the Keegix Podcast for this week. All the studies and rules we mentioned are linked in the description. Thank you to Arjun for the rooster."
+    },
+    {
+     "who": "host",
+     "text": "If you'd like your check in, parking and house notes in one place, you can start free with one property at keegix dot com, slash start. And if you know a host who can recite their one bad review, send them this. See you next Tuesday.",
+     "card": {
+      "type": "point",
+      "text": "Start free at keegix.com/start"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Zervas, Proserpio and Byers: A first look at online reputation on Airbnb, where every stay is above average",
+   "url": "https://open.bu.edu/items/8ec37d60-4f29-4b41-94c9-fe04bbf68885"
+  },
+  {
+   "label": "Airbnb Help Centre: Reviews for homes (14 days, sealed reviews, three reviews before a rating shows)",
+   "url": "https://www.airbnb.ca/help/article/13"
+  },
+  {
+   "label": "Airbnb Help Centre: How long you have to write a review",
+   "url": "https://www.airbnb.ca/help/article/995"
+  },
+  {
+   "label": "Airbnb Help Centre: Authentic and trustworthy reviews (trades, pressure, retaliation, removal)",
+   "url": "https://www.airbnb.ca/help/article/2673"
+  },
+  {
+   "label": "Airbnb Resource Centre: Maintaining quality (the smaller rating categories)",
+   "url": "https://www.airbnb.ca/resources/hosting-homes/a/maintaining-quality-651"
+  },
+  {
+   "label": "INFORMS: New research highlights motivations of reviewers (Fradkin, Grewal and Holtz, 2021)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/New-Research-Highlights-Motivations-of-Reviewers"
+  },
+  {
+   "label": "Fradkin and Holtz: Do incentives to review help the market? Evidence from a field experiment on Airbnb",
+   "url": "https://arxiv.org/abs/2112.09783"
+  },
+  {
+   "label": "Baumeister and colleagues: Bad is stronger than good (2001)",
+   "url": "https://experts.umn.edu/en/publications/bad-is-stronger-than-good/"
+  },
+  {
+   "label": "INFORMS: Want to improve your business's online ratings? Respond to reviews (Proserpio and Zervas, 2017)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/Want-to-improve-your-business-s-online-ratings-Make-sure-to-respond-to-reviews"
+  },
+  {
+   "label": "Proserpio and Zervas: Online reputation management (full study)",
+   "url": "https://open.bu.edu/handle/2144/40312"
+  },
+  {
+   "label": "Competition Bureau Canada: Online reviews posted by employees (January 2024)",
+   "url": "https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html"
+  },
+  {
+   "label": "Norton Rose Fulbright: Competition Bureau warning on fake reviews (January 2024)",
+   "url": "https://www.nortonrosefulbright.com/en/insights/publications/2024/01/fake-reviews-competition-bureau-warns-businesses-of-stiff-penalties-associated-with-online-reviews"
+  },
+  {
+   "label": "MICHELIN Guide: History of the MICHELIN Guide",
+   "url": "https://guide.michelin.com/th/en/history-of-the-michelin-guide-th"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Four stars can feel like failing",
+   "from": [
+    0,
+    0
+   ],
+   "to": [
+    0,
+    3
+   ],
+   "caption": "Nearly everyone on Airbnb sits near the top. So how do guests tell two places apart?\n#airbnbhost #hosttips #bedandbreakfast"
+  },
+  {
+   "title": "Don't say this at checkout",
+   "from": [
+    6,
+    0
+   ],
+   "to": [
+    6,
+    4
+   ],
+   "caption": "It sounds generous. It's also a trade, and trades for reviews aren't allowed.\n#airbnbhost #airbnbreviews #hosttips"
+  },
+  {
+   "title": "Text this on the first night",
+   "from": [
+    6,
+    15
+   ],
+   "to": [
+    6,
+    18
+   ],
+   "caption": "One message moves the complaint from the page to your phone.\n#airbnbhost #guestexperience #hosttips"
+  },
+  {
+   "title": "The reply isn't for them",
+   "from": [
+    7,
+    0
+   ],
+   "to": [
+    7,
+    3
+   ],
+   "caption": "Close the laptop. Write it after breakfast.\n#airbnbhost #badreview #hospitality"
+  },
+  {
+   "title": "Hotels replied. Ratings moved.",
+   "from": [
+    7,
+    4
+   ],
+   "to": [
+    7,
+    7
+   ],
+   "caption": "The hotels hadn't got better. What changed was who wrote.\n#hospitality #onlinereviews #hosttips"
+  }
+ ]
+}
