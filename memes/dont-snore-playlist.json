@@ -1,0 +1,93 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": false,
+ "meme_source": "drawn",
+ "series": "Lo vs Life #139",
+ "theme": "sleep",
+ "hook": {
+  "pillars": "caption + pop, Lo talking mid-action in bed (slow zoom), cut to wife with phone, metalpipe + shake on the playlist card",
+  "formula": "n/a (meme, x_years_later)"
+ },
+ "end_card": {
+  "text": "SEND THIS TO|YOUR WIFE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "I don't snore. Never have.",
+   "speaker": "me",
+   "top_text": "Me at 20:",
+   "set": "bedroom",
+   "state": {
+    "clock": "11:30"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "cross",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "sfx": "pop",
+   "meme": "slowzoom"
+  },
+  {
+   "text": "Okay everyone, I made a playlist. Forty one minutes.",
+   "voice": "af_nicole",
+   "speaker": "co3",
+   "top_text": "10 years later, my wife|at Sunday dinner:",
+   "set": "living",
+   "state": {
+    "tv": "PLAY|LIST"
+   },
+   "cast": [
+    {
+     "who": "co3",
+     "x": 420,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "me",
+     "x": 800,
+     "facing": -1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    }
+   ],
+   "sfx": "textbuzz"
+  },
+  {
+   "text": "That's a leaf blower.",
+   "speaker": "me",
+   "top_text": "Track one:",
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SNORE|REMIX",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A3B12"
+   },
+   "sfx": "metalpipe",
+   "meme": "shake",
+   "pause": 2.8
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "brand": "waypoint",
+ "format": "waypoint-explainer",
+ "episode": 12,
+ "slug": "wp12-cant-keep-staff",
+ "air_date": "2027-01-01",
+ "topic": 12,
+ "title": "Why Small Businesses Can't Keep Staff (and What a 5-Person Shop Can Do)",
+ "card_title": "Why small businesses can't keep staff",
+ "thumb_title": "WHY STAFF QUIT",
+ "hook": {
+  "pillars": "text+sfx+movement: Replacing one worker: about 1/5 of a year's pay, tick, photo zoom",
+  "formula": "Unexpected Truth ('Most people think losing an employee costs one job ad... The opposite is true')"
+ },
+ "hook_sfx": "tick",
+ "description": "Why people leave small businesses, and what a small shop can do about it. What one quit really costs (a typical 21% of yearly pay in a review of 27 case studies; BDC says up to 200%), why year one is the riskiest stretch (new hires leave at almost 3x the rate), the pay and benefits gap between small and large employers in Nova Scotia, what school teaches (Maslow and Herzberg, explained simply) and what it doesn't: predictable schedules, a small health plan, stay conversations, a clear first 90 days, a path to grow, and asking why people leave. Then six steps.\nGeneral information as of December 2026. This isn't legal or tax advice.\nwaypointns.ca",
+ "tags": [
+  "employee retention",
+  "why employees quit",
+  "small business staff turnover",
+  "cost of employee turnover",
+  "how to keep employees",
+  "nova scotia small business",
+  "nova scotia labour standards",
+  "stay interview",
+  "employee onboarding first 90 days",
+  "health spending account canada",
+  "herzberg two factor theory",
+  "maslow hierarchy of needs at work",
+  "small business benefits canada",
+  "bdc",
+  "waypoint software"
+ ],
+ "segments": [
+  {
+   "heading": "Cold open: the quit nobody budgets for",
+   "visuals": [
+    "empty chair",
+    "time clock",
+    "key on hook",
+    "apple orchard",
+    "coffee mug",
+    "lighthouse"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "Most people think losing an employee costs a small business one job ad and a few awkward days. The opposite is true. In one review of twenty seven case studies, the typical cost of replacing a worker was about a fifth of their yearly pay.",
+     "card": {
+      "type": "point",
+      "text": "Replacing one worker: about 1/5 of a year's pay"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That matters here, because businesses with fewer than a hundred employees employ almost half of everyone in Canada's private sector.",
+     "card": {
+      "type": "stat",
+      "big": "46.6%",
+      "label": "Private-sector workers employed by small businesses (1 to 99 staff), 2024",
+      "source": "ISED Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So why do people leave small businesses, and why so fast? Pay is part of it, but only part. By the end, you'll know what one quit really costs, the stretch when people are most likely to go, what the textbooks say about motivation, and six things a tiny business can do that a big one often can't."
+    },
+    {
+     "who": "host",
+     "text": "Quick note. This is general information as of December twenty twenty six. It isn't legal or tax advice."
+    }
+   ]
+  },
+  {
+   "heading": "What does losing one person really cost?",
+   "visuals": [
+    "calculator",
+    "ledger book",
+    "empty stool",
+    "pencil",
+    "piggy bank",
+    "stopwatch",
+    "filing cabinet"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "What does it actually cost when someone quits? Most owners count the job ad. The real bill is mostly things that never show up on an invoice.",
+     "card": {
+      "type": "point",
+      "text": "What does losing one person really cost?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "In twenty twelve, the Center for American Progress, an American policy group, pulled together thirty case studies on the cost of replacing workers. Leaving out executives and doctors, the middle result was twenty one per cent of a worker's yearly pay. For jobs paying under thirty thousand dollars a year, it was about sixteen per cent.",
+     "card": {
+      "type": "stat",
+      "big": "21%",
+      "label": "Median cost of replacing a worker, as a share of yearly pay (27 case studies; 16% for jobs under US$30k)",
+      "source": "Center for American Progress, 2012"
+     }
+    },
+    {
+     "who": "host",
+     "text": "What goes into that number? The obvious costs are ads, screening, interviews and training. Then the hidden ones. Covering the empty shifts. The work that slows down before someone leaves. The new person's mistakes while they learn. And customers and know how that walk out the door with them.",
+     "card": {
+      "type": "list",
+      "title": "The hidden bill",
+      "items": [
+       "Covering empty shifts",
+       "Slow weeks before they leave",
+       "New-hire mistakes while learning",
+       "Lost customers and know-how"
+      ],
+      "source": "Center for American Progress"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Those were mostly American studies, and most are older. Canada's business bank, B D C, says estimates vary greatly, and can run as high as two hundred per cent of a departing employee's yearly salary. In the American review, costs that high showed up for senior, highly paid roles.",
+     "card": {
+      "type": "stat",
+      "big": "Up to 200%",
+      "label": "BDC: turnover is thought to cost as much as 200% of a departing employee's yearly salary",
+      "source": "BDC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now bring it home. In twenty twenty five, Stats Can's payroll data put average weekly earnings at Nova Scotia businesses with five to nineteen employees at about nine hundred and ninety five dollars. Over a year, that's roughly fifty one thousand seven hundred dollars. Twenty per cent, the typical figure for jobs under fifty thousand in that review, is about ten thousand dollars.",
+     "card": {
+      "type": "stat",
+      "big": "~$10,000",
+      "label": "Rough cost of one quit: 20% of a year at NS small-firm average weekly earnings ($994.55 x 52)",
+      "source": "Statistics Canada; Center for American Progress"
+     }
+    },
+    {
+     "who": "host",
+     "text": "That's a rough estimate, not a bill. But two quits a year in a five person shop is real money, spent on standing still. And the timing of when people leave might surprise you."
+    }
+   ]
+  },
+  {
+   "heading": "Who leaves, and when?",
+   "visuals": [
+    "calendar page",
+    "alarm clock",
+    "wall clock",
+    "frying pan",
+    "hard hat",
+    "hay bales"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So who leaves, and when? Here's the part nobody tells you. The riskiest stretch isn't year five. It's year one.",
+     "card": {
+      "type": "point",
+      "text": "Who leaves, and when?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Stats Can tracks how long people have been in their jobs. In twenty twenty three, about thirteen per cent of workers aged twenty five and up had been in their job for less than a year. For workers aged twenty five to thirty four, it was twenty two per cent.",
+     "card": {
+      "type": "compare",
+      "left_title": "All workers 25+",
+      "left": "13.2%",
+      "right_title": "Ages 25 to 34",
+      "right": "22.1%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "By industry, accommodation and food services had the most new faces. Twenty three per cent of its workers had been there under a year. Construction was at almost sixteen per cent. At the other end, nearly sixty per cent of workers in agriculture had been in the same job for ten years or more.",
+     "card": {
+      "type": "list",
+      "title": "Under a year in the job, 2023",
+      "items": [
+       "Accommodation and food: 23.2%",
+       "Business and support services: 18.6%",
+       "Construction: 15.7%",
+       "Farming, 10+ years: 59.6%"
+      ],
+      "source": "Statistics Canada"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Now the speed. Indeed's Hiring Lab looked at Canadian workers in the year to April twenty twenty six. Each month, two per cent of people with a year or less on the job left it, whether they quit or were let go. For people with more than a year, it was point seven per cent. New hires were almost three times as likely to be gone.",
+     "card": {
+      "type": "compare",
+      "left_title": "A year or less",
+      "left": "2.0%/month",
+      "right_title": "Over a year",
+      "right": "0.7%/month"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Most of that gap was layoffs and firings. But quits were higher too: point five per cent a month for new hires, against point two for everyone else."
+    },
+    {
+     "who": "host",
+     "text": "And here's the twist. Quitting by new hires is down. Their quit rate was thirty four per cent lower than the twenty seventeen to twenty nineteen average. So if your new people are still walking out in a market like this one, the market isn't the whole story. Something in the job is.",
+     "card": {
+      "type": "stat",
+      "big": "-34%",
+      "label": "Voluntary quits by new hires vs the 2017 to 2019 average (year to April 2026)",
+      "source": "Indeed Hiring Lab, via Canadian HR Reporter"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Is it really the pay?",
+   "visuals": [
+    "piggy bank",
+    "eyeglasses",
+    "toothbrush",
+    "first aid kit",
+    "calculator",
+    "red brick wall"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So is it the pay? Partly. But pay usually travels with two other reasons.",
+     "card": {
+      "type": "point",
+      "text": "Is it really the pay?"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Randstad's twenty twenty six employer brand research surveyed three thousand five hundred Canadians. Twenty three per cent of workers planned to leave their job. The top reasons: forty eight per cent said pay was too low. Forty per cent wanted better work life balance. Thirty four per cent saw no room to grow.",
+     "card": {
+      "type": "list",
+      "title": "Why Canadians plan to leave",
+      "items": [
+       "Pay too low: 48%",
+       "Better work-life balance: 40%",
+       "No room to grow: 34%"
+      ],
+      "source": "Randstad 2026, via Canadian HR Reporter"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Pay first, because the gap is real. In Stats Can's twenty twenty five payroll data, Nova Scotia businesses with five to nineteen employees paid about nine hundred and ninety five dollars a week on average. Businesses with five hundred or more paid about twelve hundred and seventy two. That's a gap of about two hundred and seventy seven dollars a week.",
+     "card": {
+      "type": "compare",
+      "left_title": "NS, 5 to 19 staff",
+      "left": "$994.55/wk",
+      "right_title": "NS, 500+ staff",
+      "right": "$1,272.05/wk"
+     }
+    },
+    {
+     "who": "host",
+     "text": "These are averages of weekly pay, so they include part timers, and the mix of jobs differs. Still, the direction is clear. Bigger employers pay more per week."
+    },
+    {
+     "who": "host",
+     "text": "Then benefits, where the gap gets wider. In twenty twenty four, about two thirds of Canadian employees had medical or dental coverage through work. In the private sector, it was sixty two per cent. For part time employees, it was about one in five.",
+     "card": {
+      "type": "compare",
+      "left_title": "Full-time",
+      "left": "76.1%",
+      "right_title": "Part-time",
+      "right": "20.7%"
+     }
+    },
+    {
+     "who": "host",
+     "text": "An older Stats Can survey, from twenty oh five, looked at it by workplace size. In workplaces with fewer than twenty people, about half of workers had no non wage benefits at all. In workplaces with five hundred or more, around ninety four per cent had access to them.",
+     "card": {
+      "type": "compare",
+      "left_title": "Under 20 staff",
+      "left": "Half: none",
+      "right_title": "500+ staff",
+      "right": "94% access"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Does that matter to the people you hire? A twenty twenty three study for Canadian Blue Cross, an insurer, so keep that in mind, surveyed small business owners and employees. Seventy six per cent of employees without a health plan said they'd leave for the same job and pay with one. The top reason owners gave for not offering a plan was cost, at thirty nine per cent.",
+     "card": {
+      "type": "stat",
+      "big": "76%",
+      "label": "Small-business employees without a health plan who'd leave for the same job and pay with one",
+      "source": "Blue Cross study, 2023 (insurer survey)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So the fix is a big raise and a full benefits plan? Here's the problem. Psychology has a well known explanation for why that alone often doesn't keep people. And the answer is something a five person shop can be better at than a big one."
+    }
+   ]
+  },
+  {
+   "heading": "A quick word from Waypoint (that's us)",
+   "promo": true,
+   "visuals": [
+    "apple orchard",
+    "closed laptop",
+    "coffee mug",
+    "notebook"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That answer is next. First, a quick word from the team behind this channel. Waypoint Software is based in Kentville, Nova Scotia.",
+     "card": {
+      "type": "point",
+      "text": "A quick word from Waypoint (that's us)"
+     }
+    },
+    {
+     "who": "host",
+     "text": "We build websites for small service businesses in Atlantic Canada, along with the booking, quoting and invoicing tools that run behind them. When the schedule and the jobs live in one place, a new hire has less to figure out on their own. The software is built around how you already work. You'll find us at waypointns dot ca. Now, the psychology."
+    }
+   ]
+  },
+  {
+   "heading": "What does school teach about why people stay?",
+   "visuals": [
+    "open textbook",
+    "stone pyramid",
+    "staircase",
+    "seedling",
+    "compass",
+    "wooden ladder"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "What does school actually teach about why people stay? Two old ideas, and they fit together.",
+     "card": {
+      "type": "point",
+      "text": "What school teaches: why people stay"
+     }
+    },
+    {
+     "who": "host",
+     "text": "First, Maslow. The psychologist Maslow described five levels of needs. Basic needs at the bottom, then safety, then belonging, then esteem, and growth at the top. Once a need is met, it matters less, and the next one up is more likely to motivate.",
+     "card": {
+      "type": "list",
+      "title": "Maslow's levels, at work",
+      "items": [
+       "Basic: pay and benefits",
+       "Safety: security, safe work",
+       "Belonging and esteem: recognition",
+       "Top: growth and learning"
+      ],
+      "source": "OpenStax, Introduction to Business"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Business textbooks put pay and benefits at that bottom level, and job security just above it. The same textbook adds a warning: research hasn't strictly proven Maslow's model. Treat it as a map, not a law."
+    },
+    {
+     "who": "host",
+     "text": "Here's why a raise often isn't enough. The psychologist Frederick Herzberg surveyed workers and split what mattered into two piles. Hygiene factors: pay, supervision, job security, policies, relationships and working conditions. Motivators: achievement, recognition, responsibility, promotion and growth.",
+     "card": {
+      "type": "compare",
+      "left_title": "Hygiene factors",
+      "left": "Pay, supervision, security",
+      "right_title": "Motivators",
+      "right": "Recognition, growth"
+     }
+    },
+    {
+     "who": "host",
+     "text": "The key idea is this. Fixing a hygiene factor can stop people being unhappy. It doesn't make them satisfied. For that, you need the motivators too. So a raise can fix a complaint and still not fix the job.",
+     "card": {
+      "type": "point",
+      "text": "Fixing pay stops unhappiness. It doesn't create a reason to stay."
+     }
+    },
+    {
+     "who": "host",
+     "text": "Notice where the manager sits. Quality of supervision is a hygiene factor. In a five person shop, the owner is the supervisor, every shift. That's the risk. It's also the advantage, because recognition, responsibility and growth come from the same person."
+    }
+   ]
+  },
+  {
+   "heading": "How does a five-person shop actually keep people?",
+   "visuals": [
+    "calendar page",
+    "wall clock",
+    "coffee mug",
+    "key on hook",
+    "seedling",
+    "wooden ladder",
+    "toolbox",
+    "harbour"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "That's where what school doesn't teach begins. So how does a five person shop in Nova Scotia actually keep people? Not by copying a big company. By doing the things a big company does slowly.",
+     "card": {
+      "type": "point",
+      "text": "What school doesn't teach: how a small shop keeps people"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Start with the schedule, because it's free. Here's a rule that surprises people. As of December twenty twenty six, Nova Scotia's Labour Standards Code doesn't set any requirement for posting schedules. It does require at least twenty four hours in a row off in every seven days, and a half hour break so nobody works more than five hours straight.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia schedules",
+      "text": "No Code rule on posting schedules. Required: 24 hours rest in 7 days; 30-min break per 5 hours",
+      "source": "NS Labour Standards",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "So a schedule that changes the night before is legal. It's also an easy way to lose someone with a kid, a second job or a long drive. In Randstad's twenty twenty six research, forty per cent of Canadians planning to leave wanted better work life balance. A schedule posted well ahead, that stays put, costs nothing."
+    },
+    {
+     "who": "host",
+     "text": "Next, benefits sized for a small shop. One option is a health spending account. Under C R A rules, medical expenses paid through a qualifying private health services plan aren't taxable for the employee, while money you hand an employee directly for medical costs is. A health spending account can qualify, but only if it's set up to meet the rules, so have a plan provider or your accountant set it up.",
+     "card": {
+      "type": "rule",
+      "title": "CRA: health plans",
+      "text": "Medical costs paid through a qualifying private health services plan aren't taxable to the employee; direct reimbursement is",
+      "source": "Canada Revenue Agency",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Third, stay conversations. B D C recommends stay interviews: a manager and a current employee talking about what keeps them there and what would make the job better. In a small shop, that's ten minutes over coffee a couple of times a year. Then fix one thing they said.",
+     "card": {
+      "type": "list",
+      "title": "Stay conversation questions",
+      "items": [
+       "What keeps you here?",
+       "What's bugging you lately?",
+       "What would make you leave?",
+       "What should we fix first?"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Fourth, the first ninety days, because that's when people go fastest. B D C's onboarding advice is concrete. Have a plan for the first weeks and months before day one. Give the new person a buddy for questions. Have their workspace ready. Check in every day the first week, do a deeper review in week two, then follow up at one, three, six and twelve months. Hold a formal review at ninety days.",
+     "card": {
+      "type": "list",
+      "title": "BDC: the first 90 days",
+      "items": [
+       "Plan before day one",
+       "Assign a buddy",
+       "Daily check-ins, week one",
+       "Formal review at 90 days"
+      ],
+      "source": "BDC"
+     }
+    },
+    {
+     "who": "host",
+     "text": "There's a Nova Scotia reason that mark matters too. Once someone has worked for you three months or more, ending the job generally takes at least one week's notice or pay instead, rising with years of service. So ninety days is a natural point to decide, together, whether it's working. This isn't legal or tax advice.",
+     "card": {
+      "type": "rule",
+      "title": "Nova Scotia notice",
+      "text": "Employer notice to end a job: 1 week after 3 months, 2 after 2 years, 4 after 5, 8 after 10",
+      "source": "NS Labour Standards",
+      "as_of": "Dec 2026"
+     }
+    },
+    {
+     "who": "host",
+     "text": "Fifth, a path, even in a tiny business. Thirty four per cent of would be leavers saw no room to grow. A five person shop can't make everyone a manager. But it can offer what B D C calls the small firm's edge: more responsibility sooner, more independence and real chances to learn. Write down what someone could be doing in a year, and the training that gets them there."
+    },
+    {
+     "who": "host",
+     "text": "And sixth, when someone does leave, ask why. B D C suggests tracking turnover and doing exit interviews. Turnover is simply how many people left in the past year, as a share of your team. In a five person shop, one quit is twenty per cent.",
+     "card": {
+      "type": "stat",
+      "big": "1 quit = 20%",
+      "label": "Turnover in a five-person shop when one person leaves in a year",
+      "source": "BDC turnover formula"
+     }
+    }
+   ]
+  },
+  {
+   "heading": "What to actually do",
+   "visuals": [
+    "lighthouse",
+    "sunrise harbour",
+    "calendar page",
+    "compass",
+    "notebook",
+    "apple orchard"
+   ],
+   "lines": [
+    {
+     "who": "host",
+     "text": "So here's what to actually do. Six steps.",
+     "card": {
+      "type": "list",
+      "title": "Steps 1 to 3",
+      "items": [
+       "Post schedules well ahead",
+       "Price a small health plan",
+       "Have stay conversations"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "One. Post the schedule at least two weeks ahead, and keep changes rare."
+    },
+    {
+     "who": "host",
+     "text": "Two. Price out a small group plan or a health spending account with a provider, and ask your accountant how it fits."
+    },
+    {
+     "who": "host",
+     "text": "Three. Have a ten minute stay conversation with each person this month. Fix one thing they tell you."
+    },
+    {
+     "who": "host",
+     "text": "Four. Write a first ninety days plan before your next hire starts. A buddy, daily check ins in week one, and a real review at ninety days.",
+     "card": {
+      "type": "list",
+      "title": "Steps 4 to 6",
+      "items": [
+       "Write a 90-day plan",
+       "Give a one-year path",
+       "Ask why people leave"
+      ]
+     }
+    },
+    {
+     "who": "host",
+     "text": "Five. Give each person a one year path. What they could be doing, and the training that gets them there."
+    },
+    {
+     "who": "host",
+     "text": "Six. When someone leaves, ask why, and write it down. Work out your turnover once a year."
+    },
+    {
+     "who": "host",
+     "text": "The reasons people give for leaving usually come as a bundle. The pay, plus the schedule, plus the feeling that nothing will change. A big company often wins on the first one. A small owner can win on the other two.",
+     "card": {
+      "type": "point",
+      "text": "The pay. The schedule. Nothing changing."
+     }
+    },
+    {
+     "who": "host",
+     "text": "This has been Waypoint Software. Find us at waypointns dot ca."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Center for American Progress (Nov 16, 2012): There Are Significant Business Costs to Replacing Employees (median 21%, 16% under $30k, up to 213%)",
+   "url": "https://www.americanprogress.org/article/there-are-significant-business-costs-to-replacing-employees/?id=155"
+  },
+  {
+   "label": "BDC: 5 secrets for reducing employee turnover (up to 200%, stay interviews, exit interviews, turnover rate, low-cost rewards)",
+   "url": "https://www.bdc.ca/en/articles-tools/employees/manage/secrets-for-reducing-employee-turnover"
+  },
+  {
+   "label": "BDC: New employee onboarding, steps you can't afford to miss (first 90 days, buddy, check-ins)",
+   "url": "https://bdc.ca/en/articles-tools/employees/recruit/new-employee-onboarding-steps-you-cant-afford-to-miss"
+  },
+  {
+   "label": "BDC: How to retain employees in a tight job market (responsibility, independence, chances to learn)",
+   "url": "https://bdc.ca/en/articles-tools/employees/manage/how-retain-employees-in-tight-job-market"
+  },
+  {
+   "label": "ISED Canada: Key Small Business Statistics 2025 (small businesses employ 46.6% of private-sector workers, 2024)",
+   "url": "https://ised-isde.canada.ca/site/sme-research-statistics/en/node/439"
+  },
+  {
+   "label": "Statistics Canada, Quality of Employment in Canada: Job tenure, 2023",
+   "url": "https://www150.statcan.gc.ca/n1/pub/14-28-0001/2024001/article/00007-eng.htm"
+  },
+  {
+   "label": "Canadian HR Reporter (July 7, 2026): 'Quick quitting' among new hires falls sharply in Canada (Indeed Hiring Lab data)",
+   "url": "https://www.hrreporter.com/focus-areas/recruitment-and-staffing/quick-quitting-among-new-hires-falls-sharply-in-canada-report/394640"
+  },
+  {
+   "label": "Canadian HR Reporter (July 8, 2026): Nearly 1 in 4 Canadian workers looking to switch jobs this year (Randstad 2026 research)",
+   "url": "https://www.hrreporter.com/focus-areas/recruitment-and-staffing/nearly-1-in-4-canadian-workers-looking-to-switch-jobs-this-year-survey/394645"
+  },
+  {
+   "label": "Statistics Canada Table 14-10-0217-01: Average weekly earnings by enterprise size, annual (NS 2025: 5-19 employees $994.55; 500+ $1,272.05)",
+   "url": "https://www150.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/labr83a-eng.htm"
+  },
+  {
+   "label": "Statistics Canada Table 14-10-0217-01, CSV download",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100217-eng.zip"
+  },
+  {
+   "label": "Statistics Canada, Quality of Employment in Canada: Workplace medical or dental coverage, 2021 to 2024",
+   "url": "https://www150.statcan.gc.ca/n1/pub/14-28-0001/2025001/article/00003-eng.htm"
+  },
+  {
+   "label": "Statistics Canada, Workplace and Employee Survey 2005, Section 4: Compensation practices (benefits by workplace size)",
+   "url": "https://www150.statcan.gc.ca/pub/71-585-x/2008001/sec4-eng.htm"
+  },
+  {
+   "label": "Canadian Blue Cross: 2023 Small Business Benefits Study (insurer-commissioned survey, 2,086 respondents)",
+   "url": "https://www.bluecross.ca/wp-content/uploads/2023/09/2023-Blue-Cross-Small-Business-Benefits-Study-Report.pdf"
+  },
+  {
+   "label": "OpenStax, Introduction to Business 2e: 9.3 Maslow's Hierarchy of Needs",
+   "url": "https://openstax.org/books/introduction-business-2e/pages/9-3-maslows-hierarchy-of-needs"
+  },
+  {
+   "label": "VCU Business Foundations: 9.3 Two Factor Theory (Herzberg)",
+   "url": "https://pressbooks.library.vcu.edu/businessfoundations201/chapter/9-3/"
+  },
+  {
+   "label": "Government of Nova Scotia, Employment Rights: Breaks, period of rest (no Code requirement to post schedules)",
+   "url": "https://novascotia.ca/lwd/employmentrights/hours.asp"
+  },
+  {
+   "label": "Government of Nova Scotia, Employment Rights: When the employer ends the employment (notice periods)",
+   "url": "https://novascotia.ca/lae/employmentrights/employernowork.asp"
+  },
+  {
+   "label": "Canada Revenue Agency: Medical expenses, including payments from a private health services plan",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/medical-expenses.html"
+  },
+  {
+   "label": "Canada Revenue Agency: Private health services plan premiums",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/private-health-services-plan-premiums.html"
+  },
+  {
+   "label": "TaxTips.ca: Private health services plans and health spending accounts",
+   "url": "https://www.taxtips.ca/smallbusiness/private-health-services-plans-and-health-spending-accounts.htm"
+  }
+ ],
+ "shorts": [
+  {
+   "title": "What one quit really costs you",
+   "from": [
+    1,
+    0
+   ],
+   "to": [
+    1,
+    2
+   ],
+   "sfx": "ding",
+   "hook": "text + ding + photo zoom; Unexpected Truth",
+   "caption": "In a review of 27 case studies, the typical cost of replacing a worker was 21% of their yearly pay. Most of it never shows up on an invoice. #smallbusiness #employeeretention"
+  },
+  {
+   "title": "Why a raise often isn't enough",
+   "from": [
+    5,
+    3
+   ],
+   "to": [
+    5,
+    5
+   ],
+   "sfx": "pop",
+   "hook": "text + pop + photo zoom; You vs Problem",
+   "caption": "Herzberg's two-factor theory in under a minute: pay stops people being unhappy, but recognition and growth are what make them stay. #smallbusiness #management"
+  },
+  {
+   "title": "The schedule rule that surprises Nova Scotia owners",
+   "from": [
+    6,
+    1
+   ],
+   "to": [
+    6,
+    2
+   ],
+   "sfx": "riser",
+   "hook": "text + riser + photo zoom; Fast Reward",
+   "caption": "As of December 2026, Nova Scotia's Labour Standards Code sets no requirement for posting schedules. A schedule that stays put costs nothing. Not legal advice. #novascotia #smallbusiness"
+  }
+ ]
+}

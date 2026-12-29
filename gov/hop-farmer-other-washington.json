@@ -1,0 +1,16 @@
+{
+ "day": "20261216",
+ "start": 4286.0,
+ "end": 4301.0,
+ "end_on_word": "washington",
+ "end_on_last": true,
+ "tail": 0.5,
+ "top_text": "Me on LinkedIn describing my journey|from the back of the class to 'Associate':",
+ "sfx": [
+  {"t": 0.2, "name": "riser", "gain": 0.6},
+  {"at_word": "farmer", "name": "pop", "delay": 0.1},
+  {"at_word": "elevating", "name": "sparkle", "delay": 0.1},
+  {"last": true, "at_word": "washington", "name": "phonk", "delay": 0.3}
+ ],
+ "hold_end": 2.2
+}

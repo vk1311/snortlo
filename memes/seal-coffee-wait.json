@@ -1,0 +1,84 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #137",
+ "theme": "sleep",
+ "template_path": "backup/meme-templates-hd/seal waiting phoque.jpg",
+ "hook": {
+  "pillars": "caption + pop on a dark bedroom at 11:00 (slow zoom), cut to the waiting seal, bruh + deepfry",
+  "formula": "n/a (meme, x_years_later, template_seal_waiting)"
+ },
+ "pack_sounds": [],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR COFFEE FRIEND",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Okay. Eyes closed. Asleep in five minutes.",
+   "top_text": "Me in bed after a 4 PM coffee:",
+   "set": "bedroom",
+   "state": {
+    "dark": true,
+    "clock": "11:00"
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 540,
+     "facing": 1,
+     "pose": "relax",
+     "face": {
+      "eyes": "closed",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "sfx": "pop",
+   "meme": "slowzoom"
+  },
+  {
+   "text": "Any second now.",
+   "top_text": "3 hours later:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/seal-waiting.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.02,
+    "labels": [
+     {
+      "text": "2:07 AM",
+      "x": 0.5,
+      "y": 0.1,
+      "size": 80,
+      "color": "#111111",
+      "outline": false
+     },
+     {
+      "text": "STILL|WAITING",
+      "x": 0.5,
+      "y": 0.83,
+      "size": 70,
+      "color": "#111111",
+      "outline": false
+     }
+    ]
+   },
+   "sfx": "bruh",
+   "meme": "deepfry",
+   "pause": 3.2
+  }
+ ]
+}

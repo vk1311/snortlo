@@ -1,0 +1,456 @@
+{
+ "channel": "Snortlo",
+ "voice": "am_puck",
+ "speed": 1.1,
+ "music": true,
+ "min_seconds": 61,
+ "theme": "customers",
+ "title": "this man signed up at our gym every january 2nd for 11 years. visits: 0 #shorts",
+ "hook": {
+  "pillars": "headline text JAN 2|AT THE GYM + pk_gamepunch + slow zoom",
+  "formula": "pov (You vs Problem-style)"
+ },
+ "pack_sounds": [
+  "relhy gaming punch -> pk_gamepunch",
+  "relhy kids cheer -> pk_kidscheer",
+  "MyInstants wrong answer -> pk_wronganswer",
+  "MyInstants huh cat -> pk_huhcat"
+ ],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR GYM BUDDY",
+  "secs": 2.5
+ },
+ "beats": [
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "JAN 2|AT THE GYM",
+    "bg1": "#E8F4FF",
+    "bg2": "#1F3A5F"
+   },
+   "text": "POV: you work the front desk at a gym, and it's January second. The line goes out the door.",
+   "sfx": "pk_gamepunch",
+   "meme": "slowzoom"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "hold",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     },
+     "hold": "paper"
+    }
+   ],
+   "text": "Everybody's signing up. New year, new me. I've printed four hundred key tags since breakfast.",
+   "sfx": "pop"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 800,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 640
+    }
+   ],
+   "text": "Then he walks in. Dennis. Same jacket, same smile, same question as every single year.",
+   "sfx": "hmm"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "bubble": {
+    "text": "THE ONE WHERE|I DON'T COME?",
+    "x": 640,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "Hi! Can I get the membership where I don't actually have to come?",
+   "sfx": "bruh"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.4,
+    "on": "me"
+   },
+   "text": "So I check the system. Dennis has signed up on January second, eleven years in a row.",
+   "sfx": "ding"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "DENNIS",
+     "SIGNUPS: 11",
+     "VISITS: 0"
+    ]
+   },
+   "text": "Eleven sign ups. Total visits? Zero. He has never seen the inside of this building.",
+   "sfx": "dundun"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "boss",
+     "x": 520,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "smug",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "speaker": "boss",
+   "text": "My manager leans over and whispers. He's our best customer. Pays for a whole year, never touches a towel.",
+   "sfx": "ooh"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "shocked",
+     "face": {
+      "eyes": "wide",
+      "mouth": "o"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 760,
+     "facing": -1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    }
+   ],
+   "cam": {
+    "zoom": 1.3,
+    "on": "co1"
+   },
+   "text": "But this year is different. January third, six AM, the door opens. It's Dennis. In shorts.",
+   "sfx": "busted",
+   "meme": "shake"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 220,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "bounce"
+    },
+    {
+     "who": "boss",
+     "x": 470,
+     "facing": 1,
+     "pose": "celebrate",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 780,
+     "facing": -1,
+     "pose": "shrug",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "text": "The whole staff freezes. Someone starts clapping. The spin class stops pedalling. My manager is crying a little.",
+   "sfx": "pk_kidscheer"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "notebig",
+    "note_lines": [
+     "WELCOME DENNIS",
+     "FIRST VISIT!",
+     "YEAR 11"
+    ]
+   },
+   "text": "We give him a towel, a free shake, and a little sign that says first visit.",
+   "sfx": "fanfare"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": -1,
+     "pose": "talk",
+     "face": {
+      "eyes": "dot",
+      "mouth": "smile"
+     }
+    }
+   ],
+   "speaker": "co1",
+   "bubble": {
+    "text": "I'M JUST HERE|TO CANCEL",
+    "x": 640,
+    "y": 470,
+    "tail": 30
+   },
+   "text": "He looks at us, confused. Oh, no. I'm just here to cancel.",
+   "sfx": "pk_wronganswer"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "boss",
+     "x": 520,
+     "facing": 1,
+     "pose": "slump",
+     "face": {
+      "eyes": "flat",
+      "mouth": "frown"
+     }
+    }
+   ],
+   "text": "The clapping stops. The spin class starts pedalling again. Very slowly.",
+   "sfx": "sadtrombone"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "stand",
+     "face": {
+      "eyes": "flat",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "co1",
+     "x": 640,
+     "facing": 1,
+     "pose": "talk",
+     "face": {
+      "eyes": "happy",
+      "mouth": "smile"
+     },
+     "to": 860
+    }
+   ],
+   "text": "So I cancel it. He thanks me, walks to the door, stops, and turns around.",
+   "sfx": "tick"
+  },
+  {
+   "set": "closeup",
+   "state": {
+    "show": "text",
+    "big": "SEE YOU|NEXT JAN 2",
+    "bg1": "#FFF4D6",
+    "bg2": "#7A3B12"
+   },
+   "text": "Same time next year? he asks. He's already booked his sign up for January second.",
+   "sfx": "pk_huhcat",
+   "meme": "shake"
+  },
+  {
+   "set": "office",
+   "state": {
+    "whiteboard": "NEW YEAR|NEW YOU",
+    "cooler": false,
+    "table": true
+   },
+   "cast": [
+    {
+     "who": "me",
+     "x": 300,
+     "facing": 1,
+     "pose": "facepalm",
+     "face": {
+      "eyes": "closed",
+      "mouth": "flat"
+     }
+    },
+    {
+     "who": "boss",
+     "x": 560,
+     "facing": 1,
+     "pose": "laugh",
+     "face": {
+      "eyes": "happy",
+      "mouth": "grin"
+     },
+     "act": "laugh"
+    }
+   ],
+   "text": "Dennis doesn't need a gym. He needs a tradition. And honestly? He's our most consistent member.",
+   "sfx": "vineboom"
+  }
+ ]
+}

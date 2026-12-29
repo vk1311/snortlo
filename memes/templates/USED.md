@@ -42,3 +42,5 @@ Don't reuse a template within 21 days. Columns: date | backup path | meme slug.
 | 2026-12-27 | backup/meme-templates-hd/Chameleon - Struggling Chameleon Template - Struggle, Holding On - Cameleon.jpg (copied as memes/templates/struggling-chameleon.jpg) | last-twenty-minutes |
 | 2026-12-28 | backup/meme-templates-hd/Polite Cat _ He Looks Very Polite Template - Chat Troll.png (copied as memes/templates/polite-cat.png) | brain-fully-awake |
 | 2026-12-28 | backup/meme-templates-hd/I Should Buy a Boat Cat _ I Should Buy _X_ _ Sophisticated Cat _ Fancy Cat.png (copied as memes/templates/boat-cat.png) | matching-readers |
+| 2026-12-29 | backup/meme-templates-hd/seal waiting phoque.jpg (copied as memes/templates/seal-waiting.jpg) | seal-coffee-wait |
+| 2026-12-29 | backup/meme-templates-hd/couple texting bed girl boy homme femme sms message lit v01.jpg (copied as memes/templates/couple-texting-bed.jpg) | raccoon-at-3am |

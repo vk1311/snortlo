@@ -1,0 +1,149 @@
+{
+ "channel": "Snortlo",
+ "format": "meme",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "music": false,
+ "voiced": true,
+ "template": true,
+ "meme_source": "template",
+ "series": "Lo vs Life #138",
+ "theme": "sleep",
+ "template_path": "backup/meme-templates-hd/couple texting bed girl boy homme femme sms message lit v01.jpg",
+ "hook": {
+  "pillars": "caption + pop on the top two panels (slow zoom), reveal the bottom panels, metalpipe + deepfry",
+  "formula": "n/a (meme, x_years_later, template_couple_texting_bed)"
+ },
+ "pack_sounds": [],
+ "end_card": {
+  "text": "SEND THIS TO|YOUR WIFE",
+  "secs": 2
+ },
+ "beats": [
+  {
+   "text": "Goodnight babe. I'm sleeping now. For real.",
+   "top_text": "Me, texting my wife at 11 PM:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/couple-texting-bed.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "align": "top",
+    "zoom_speed": 0.01,
+    "labels": [
+     {
+      "text": "11 PM:|'SLEEPING NOW'",
+      "x": 0.25,
+      "y": 0.86,
+      "size": 46,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "HER: AWW",
+      "x": 0.75,
+      "y": 0.86,
+      "size": 46,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "pop",
+   "pause": 0.5
+  },
+  {
+   "text": "Ha! Babe, this raccoon stole a whole pizza.",
+   "top_text": "4 hours later:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/couple-texting-bed.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.015,
+    "labels": [
+     {
+      "text": "11 PM:|'SLEEPING NOW'",
+      "x": 0.25,
+      "y": 0.43,
+      "size": 40,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "HER: AWW",
+      "x": 0.75,
+      "y": 0.43,
+      "size": 40,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "3 AM:|VIDEO #212",
+      "x": 0.25,
+      "y": 0.93,
+      "size": 40,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "whoosh",
+   "pause": 0.6
+  },
+  {
+   "text": "You're awake. At three AM. Watching raccoons. Without me?",
+   "voice": "af_nicole",
+   "top_text": "My wife, woken up by my laughing:",
+   "set": "image",
+   "state": {
+    "image": "memes/templates/couple-texting-bed.jpg",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "align": "top",
+    "zoom_speed": 0.03,
+    "labels": [
+     {
+      "text": "11 PM:|'SLEEPING NOW'",
+      "x": 0.25,
+      "y": 0.43,
+      "size": 40,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "HER: AWW",
+      "x": 0.75,
+      "y": 0.43,
+      "size": 40,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "3 AM:|VIDEO #212",
+      "x": 0.25,
+      "y": 0.93,
+      "size": 40,
+      "color": "#FFFFFF"
+     },
+     {
+      "text": "'WITHOUT|ME?'",
+      "x": 0.72,
+      "y": 0.6,
+      "size": 56,
+      "color": "#FFFFFF"
+     }
+    ]
+   },
+   "sfx": "metalpipe",
+   "meme": "deepfry",
+   "pause": 3.4
+  }
+ ]
+}
