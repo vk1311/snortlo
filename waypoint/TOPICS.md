@@ -20,7 +20,7 @@ unapproved topic.
 | 7 | Mon 2026-12-14 | How Big Companies Legally Pay Less Tax Than You | made 2026-12-08, scheduled |
 | 8 | Fri 2026-12-18 | "Nobody Wants to Work": The Owner's Side | made 2026-12-10, scheduled |
 | 8b | Sat 2026-12-26 (Christmas special) | Boxing Day Is Shrinking. Who Actually Makes Money? Extra episode outside the list of 20, script already written; see the ONE-TIME block at the top of NIGHTLY.md | made 2026-12-25, scheduled (Chatterbox voices: Kaggle output rate limited) |
-| 12 | Fri 2027-01-01 | Why Small Businesses Can't Keep Staff | to do |
+| 12 | Fri 2027-01-01 | Why Small Businesses Can't Keep Staff | made 2026-12-29, scheduled |
 | 13 | Mon 2027-01-04 | Business Myths Everyone Still Believes (e.g. "LLCs" in Canada) | to do |
 | 14 | Fri 2027-01-08 | Innocent Habits Quietly Killing Your Business | to do |
 | 15 | Mon 2027-01-11 | Businesses That Started by Accident | to do |

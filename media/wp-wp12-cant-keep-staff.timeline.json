@@ -1,0 +1,5143 @@
+{
+"slug": "wp12-cant-keep-staff",
+"brand": "waypoint",
+"duration": 700.1349166666669,
+"res": [
+1280,
+720
+],
+"shots": [
+{
+"start": 0.0,
+"end": 8.071041666666666,
+"img": "/home/claude/snortlo/waypoint/assets/b9f2a51e36-0.jpg",
+"credit": {
+"title": "Empty chairs..",
+"creator": "Amin",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/3756419f02/",
+"via": "Openverse / wordpress",
+"query": "empty chair"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 8.071041666666666,
+"end": 16.358083333333333,
+"img": "/home/claude/snortlo/waypoint/assets/fda6deb6ea-0.jpg",
+"credit": {
+"title": "World Time Clock, AlexanderPlatz, Berlin, Germany",
+"creator": "Michael Burridge",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/29661f3cc6/",
+"via": "Openverse / wordpress",
+"query": "time clock"
+},
+"motion": 1,
+"seg": 0
+},
+{
+"start": 16.358083333333333,
+"end": 24.117916666666666,
+"img": "/home/claude/snortlo/waypoint/assets/7273483f86-0.jpg",
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+},
+"motion": 2,
+"seg": 0
+},
+{
+"start": 24.117916666666666,
+"end": 41.30499999999999,
+"img": "/home/claude/snortlo/waypoint/assets/1b2a99945c-0.jpg",
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+},
+"motion": 3,
+"seg": 0
+},
+{
+"start": 41.30499999999999,
+"end": 48.18362499999999,
+"img": "/home/claude/snortlo/waypoint/assets/f3750e94ec-0.jpg",
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+},
+"motion": 0,
+"seg": 0
+},
+{
+"start": 48.18362499999999,
+"end": 57.48754166666666,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-0.jpg",
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 57.48754166666666,
+"end": 65.69179166666666,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-1.jpg",
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 65.69179166666666,
+"end": 76.64208333333332,
+"img": "/home/claude/snortlo/waypoint/assets/adcba4b2dc-2.jpg",
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 76.64208333333332,
+"end": 85.13408333333332,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-0.jpg",
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 85.13408333333332,
+"end": 93.23729166666666,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-1.jpg",
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 93.23729166666666,
+"end": 104.30595833333334,
+"img": "/home/claude/snortlo/waypoint/assets/9149c6c85e-2.jpg",
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 104.30595833333334,
+"end": 119.57625,
+"img": "/home/claude/snortlo/waypoint/assets/4d5eea90dc-1.jpg",
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+},
+"motion": 3,
+"seg": 1
+},
+{
+"start": 119.57625,
+"end": 129.97341666666668,
+"img": "/home/claude/snortlo/waypoint/assets/aedc067cc6-0.jpg",
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+},
+"motion": 0,
+"seg": 1
+},
+{
+"start": 129.97341666666668,
+"end": 137.37837499999998,
+"img": "/home/claude/snortlo/waypoint/assets/aedc067cc6-1.jpg",
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+},
+"motion": 1,
+"seg": 1
+},
+{
+"start": 137.37837499999998,
+"end": 140.80770833333332,
+"img": "/home/claude/snortlo/waypoint/assets/aedc067cc6-2.jpg",
+"credit": {
+"title": "Elektrische chronometer - INDUS V13063",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Elektrische_chronometer_-_INDUS_V13063.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+},
+"motion": 2,
+"seg": 1
+},
+{
+"start": 140.80770833333332,
+"end": 148.09012499999994,
+"img": "/home/claude/snortlo/waypoint/assets/9bbd5873ec-0.jpg",
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 148.09012499999994,
+"end": 160.0557916666666,
+"img": "/home/claude/snortlo/waypoint/assets/9bbd5873ec-1.jpg",
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 160.0557916666666,
+"end": 168.89774999999995,
+"img": "/home/claude/snortlo/waypoint/assets/0186700a2e-0.jpg",
+"credit": {
+"title": "Hard hats as flowerpots",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 168.89774999999995,
+"end": 181.60591666666662,
+"img": "/home/claude/snortlo/waypoint/assets/0186700a2e-1.jpg",
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 181.60591666666662,
+"end": 193.9491666666666,
+"img": "/home/claude/snortlo/waypoint/assets/4b9b973f26-0.jpg",
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 193.9491666666666,
+"end": 203.1931666666666,
+"img": "/home/claude/snortlo/waypoint/assets/9bbd5873ec-0.jpg",
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+},
+"motion": 0,
+"seg": 2
+},
+{
+"start": 203.1931666666666,
+"end": 210.85199999999995,
+"img": "/home/claude/snortlo/waypoint/assets/9bbd5873ec-1.jpg",
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+},
+"motion": 1,
+"seg": 2
+},
+{
+"start": 210.85199999999995,
+"end": 218.38195833333327,
+"img": "/home/claude/snortlo/waypoint/assets/0186700a2e-0.jpg",
+"credit": {
+"title": "Hard hats as flowerpots",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+},
+"motion": 2,
+"seg": 2
+},
+{
+"start": 218.38195833333327,
+"end": 225.66708333333327,
+"img": "/home/claude/snortlo/waypoint/assets/0186700a2e-1.jpg",
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+},
+"motion": 3,
+"seg": 2
+},
+{
+"start": 225.66708333333327,
+"end": 237.37195833333325,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-0.jpg",
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 237.37195833333325,
+"end": 244.4513749999999,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-2.jpg",
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 244.4513749999999,
+"end": 252.89549999999988,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-0.jpg",
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 252.89549999999988,
+"end": 262.04312499999986,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-1.jpg",
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 262.04312499999986,
+"end": 269.4832499999998,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-0.jpg",
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 269.4832499999998,
+"end": 276.86204166666647,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-2.jpg",
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 276.86204166666647,
+"end": 287.16537499999976,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-0.jpg",
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 287.16537499999976,
+"end": 298.21208333333306,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-1.jpg",
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 298.21208333333306,
+"end": 310.09983333333304,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-0.jpg",
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 310.09983333333304,
+"end": 320.6457499999997,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-2.jpg",
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 1,
+"seg": 3
+},
+{
+"start": 320.6457499999997,
+"end": 331.11345833333297,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-0.jpg",
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 2,
+"seg": 3
+},
+{
+"start": 331.11345833333297,
+"end": 340.63395833333294,
+"img": "/home/claude/snortlo/waypoint/assets/9a7d5963df-1.jpg",
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+},
+"motion": 3,
+"seg": 3
+},
+{
+"start": 340.63395833333294,
+"end": 345.4324999999996,
+"img": "/home/claude/snortlo/waypoint/assets/a9887734e6-0.jpg",
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+},
+"motion": 0,
+"seg": 3
+},
+{
+"start": 345.4324999999996,
+"end": 354.3202499999996,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-0.jpg",
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 1,
+"seg": 4
+},
+{
+"start": 354.3202499999996,
+"end": 361.53329166666623,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-2.jpg",
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 2,
+"seg": 4
+},
+{
+"start": 361.53329166666623,
+"end": 369.5929583333329,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-0.jpg",
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 3,
+"seg": 4
+},
+{
+"start": 369.5929583333329,
+"end": 374.42912499999954,
+"img": "/home/claude/snortlo/waypoint/assets/afe9ee5e91-2.jpg",
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+},
+"motion": 0,
+"seg": 4
+},
+{
+"start": 374.42912499999954,
+"end": 381.4828333333329,
+"img": "/home/claude/snortlo/waypoint/assets/88a579679c-0.jpg",
+"credit": {
+"title": "Pyramid text utterance 276 to 273",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_276_to_273.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 381.4828333333329,
+"end": 393.0697083333329,
+"img": "/home/claude/snortlo/waypoint/assets/88a579679c-1.jpg",
+"credit": {
+"title": "Pyramid text utterance 253 to 247",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_253_to_247.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 393.0697083333329,
+"end": 404.1324166666663,
+"img": "/home/claude/snortlo/waypoint/assets/88a579679c-2.jpg",
+"credit": {
+"title": "Pyramid text utterance 302 to 312",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_302_to_312.jpg",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 404.1324166666663,
+"end": 411.2231666666663,
+"img": "/home/claude/snortlo/waypoint/assets/472d50e4ed-0.jpg",
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 411.2231666666663,
+"end": 419.00824999999963,
+"img": "/home/claude/snortlo/waypoint/assets/472d50e4ed-1.jpg",
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 419.00824999999963,
+"end": 431.2302916666663,
+"img": "/home/claude/snortlo/waypoint/assets/92fb00906d-0.jpg",
+"credit": {
+"title": "Working functional Gold-colored Compass",
+"creator": "CDEFGABpiano",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Working_functional_Gold-colored_Compass.jpg",
+"via": "Wikimedia Commons",
+"query": "compass"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 431.2302916666663,
+"end": 438.45987499999956,
+"img": "/home/claude/snortlo/waypoint/assets/dbf461869d-0.jpg",
+"credit": {
+"title": "Bathing ladder in Sl\u00e4vik harbor",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bathing_ladder_in_Sl%C3%A4vik_harbor.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+},
+"motion": 3,
+"seg": 5
+},
+{
+"start": 438.45987499999956,
+"end": 446.16916666666623,
+"img": "/home/claude/snortlo/waypoint/assets/dbf461869d-1.jpg",
+"credit": {
+"title": "Ladder stile Snowdonia",
+"creator": "No machine-readable author provided. Velela assumed (based on copyright claims).",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_stile_Snowdonia.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+},
+"motion": 0,
+"seg": 5
+},
+{
+"start": 446.16916666666623,
+"end": 453.5028749999995,
+"img": "/home/claude/snortlo/waypoint/assets/dbf461869d-2.jpg",
+"credit": {
+"title": "Ladder on the limestone rock of Mount Napulak, Igbaras, Iloilo, Philippines",
+"creator": "GOwin Lezzgo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_on_the_limestone_rock_of_Mount_Napulak,_Igbaras,_Iloilo,_Philippines.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+},
+"motion": 1,
+"seg": 5
+},
+{
+"start": 453.5028749999995,
+"end": 460.7118749999995,
+"img": "/home/claude/snortlo/waypoint/assets/88a579679c-0.jpg",
+"credit": {
+"title": "Pyramid text utterance 276 to 273",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_276_to_273.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+},
+"motion": 2,
+"seg": 5
+},
+{
+"start": 460.7118749999995,
+"end": 467.7769166666662,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 467.7769166666662,
+"end": 475.1381666666662,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 475.1381666666662,
+"end": 484.1213749999995,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 484.1213749999995,
+"end": 491.6804583333328,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 491.6804583333328,
+"end": 500.04887499999944,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 500.04887499999944,
+"end": 507.08170833333276,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 507.08170833333276,
+"end": 514.1727499999995,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 514.1727499999995,
+"end": 526.2674583333329,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 526.2674583333329,
+"end": 534.1704999999995,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 534.1704999999995,
+"end": 543.9977499999995,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 543.9977499999995,
+"end": 554.8384166666661,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 554.8384166666661,
+"end": 563.746583333333,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 563.746583333333,
+"end": 573.7873749999997,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 573.7873749999997,
+"end": 586.8999166666663,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 586.8999166666663,
+"end": 596.8619999999997,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 596.8619999999997,
+"end": 612.5611666666666,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 2,
+"seg": 6
+},
+{
+"start": 612.5611666666666,
+"end": 620.115875,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 3,
+"seg": 6
+},
+{
+"start": 620.115875,
+"end": 628.6152916666667,
+"img": "/home/claude/snortlo/waypoint/assets/f1b43d7fb7-0.jpg",
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+},
+"motion": 0,
+"seg": 6
+},
+{
+"start": 628.6152916666667,
+"end": 632.4641666666668,
+"img": "/home/claude/snortlo/waypoint/assets/2f1d391876-1.jpg",
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+},
+"motion": 1,
+"seg": 6
+},
+{
+"start": 632.4641666666668,
+"end": 641.0209583333334,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 2,
+"seg": 7
+},
+{
+"start": 641.0209583333334,
+"end": 648.444,
+"img": "/home/claude/snortlo/waypoint/assets/f3be9c4611-0.jpg",
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+},
+"motion": 3,
+"seg": 7
+},
+{
+"start": 648.444,
+"end": 655.4795,
+"img": "/home/claude/snortlo/waypoint/assets/f3be9c4611-1.jpg",
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 655.4795,
+"end": 663.231125,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 1,
+"seg": 7
+},
+{
+"start": 663.231125,
+"end": 671.0010833333336,
+"img": "/home/claude/snortlo/waypoint/assets/f3be9c4611-0.jpg",
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+},
+"motion": 2,
+"seg": 7
+},
+{
+"start": 671.0010833333336,
+"end": 679.7905833333335,
+"img": "/home/claude/snortlo/waypoint/assets/f3be9c4611-1.jpg",
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+},
+"motion": 3,
+"seg": 7
+},
+{
+"start": 679.7905833333335,
+"end": 687.2550000000002,
+"img": "/home/claude/snortlo/waypoint/assets/bf73d5d4f9-1.jpg",
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+},
+"motion": 0,
+"seg": 7
+},
+{
+"start": 687.2550000000002,
+"end": 700.1349166666669,
+"img": "/home/claude/snortlo/waypoint/assets/f3be9c4611-0.jpg",
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+},
+"motion": 1,
+"seg": 7
+}
+],
+"events": [
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "Most people think losing an employee costs a small business one job ad and a few awkward days.",
+"card": {
+"type": "point",
+"text": "Replacing one worker: about 1/5 of a year's pay"
+},
+"start": 2.6,
+"end": 7.871041666666667,
+"shot": 0,
+"credit": {
+"title": "Empty chairs..",
+"creator": "Amin",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/3756419f02/",
+"via": "Openverse / wordpress",
+"query": "empty chair"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "The opposite is true.",
+"card": {
+"type": "point",
+"text": "Replacing one worker: about 1/5 of a year's pay"
+},
+"start": 8.071041666666666,
+"end": 9.619499999999999,
+"shot": 1,
+"credit": {
+"title": "World Time Clock, AlexanderPlatz, Berlin, Germany",
+"creator": "Michael Burridge",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/29661f3cc6/",
+"via": "Openverse / wordpress",
+"query": "time clock"
+}
+},
+{
+"seg": 0,
+"line": 0,
+"who": "host",
+"text": "In one review of twenty seven case studies, the typical cost of replacing a worker was about a fifth of their yearly pay.",
+"card": {
+"type": "point",
+"text": "Replacing one worker: about 1/5 of a year's pay"
+},
+"start": 9.819499999999998,
+"end": 16.058083333333332,
+"shot": 1,
+"credit": {
+"title": "World Time Clock, AlexanderPlatz, Berlin, Germany",
+"creator": "Michael Burridge",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/29661f3cc6/",
+"via": "Openverse / wordpress",
+"query": "time clock"
+}
+},
+{
+"seg": 0,
+"line": 1,
+"who": "host",
+"text": "That matters here, because businesses with fewer than a hundred employees employ almost half of everyone in Canada's private sector.",
+"card": {
+"type": "stat",
+"big": "46.6%",
+"label": "Private-sector workers employed by small businesses (1 to 99 staff), 2024",
+"source": "ISED Canada"
+},
+"start": 16.358083333333333,
+"end": 23.817916666666665,
+"shot": 2,
+"credit": {
+"title": "Sunset over apple orchards, Sodus Point, New York, USA",
+"creator": "Michelle Frechette",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/427633303b/",
+"via": "Openverse / wordpress",
+"query": "apple orchard"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "So why do people leave small businesses, and why so fast?",
+"card": {
+"type": "stat",
+"big": "46.6%",
+"label": "Private-sector workers employed by small businesses (1 to 99 staff), 2024",
+"source": "ISED Canada"
+},
+"start": 24.117916666666666,
+"end": 27.654,
+"shot": 3,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "Pay is part of it, but only part.",
+"card": {
+"type": "stat",
+"big": "46.6%",
+"label": "Private-sector workers employed by small businesses (1 to 99 staff), 2024",
+"source": "ISED Canada"
+},
+"start": 27.854,
+"end": 29.756708333333332,
+"shot": 3,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 0,
+"line": 2,
+"who": "host",
+"text": "By the end, you'll know what one quit really costs, the stretch when people are most likely to go, what the textbooks say about motivation, and six things a tiny business can do that a big one often can't.",
+"card": null,
+"start": 29.95670833333333,
+"end": 41.004999999999995,
+"shot": 3,
+"credit": {
+"title": "Rainbow Coffee Mugs",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/6226383ad1/",
+"via": "Openverse / wordpress",
+"query": "coffee mug"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "Quick note.",
+"card": null,
+"start": 41.30499999999999,
+"end": 42.04254166666666,
+"shot": 4,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "This is general information as of December twenty twenty six.",
+"card": null,
+"start": 42.24254166666666,
+"end": 45.67887499999999,
+"shot": 4,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 0,
+"line": 3,
+"who": "host",
+"text": "It isn't legal or tax advice.",
+"card": null,
+"start": 45.878874999999994,
+"end": 47.68362499999999,
+"shot": 4,
+"credit": {
+"title": "CromartyLighthouse",
+"creator": "Renata (talk)",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:CromartyLighthouse.JPG",
+"via": "Wikimedia Commons",
+"query": "lighthouse"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "What does it actually cost when someone quits?",
+"card": {
+"type": "point",
+"text": "What does losing one person really cost?"
+},
+"start": 48.93362499999999,
+"end": 51.599124999999994,
+"shot": 5,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "Most owners count the job ad.",
+"card": {
+"type": "point",
+"text": "What does losing one person really cost?"
+},
+"start": 51.799125,
+"end": 53.545624999999994,
+"shot": 5,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 0,
+"who": "host",
+"text": "The real bill is mostly things that never show up on an invoice.",
+"card": {
+"type": "point",
+"text": "What does losing one person really cost?"
+},
+"start": 53.745625,
+"end": 57.18754166666666,
+"shot": 5,
+"credit": {
+"title": "Luckett Ledger",
+"creator": "AnonymousUnknown author",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Luckett_Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "In twenty twelve, the Center for American Progress, an American policy group, pulled together thirty case studies on the cost of replacing workers.",
+"card": {
+"type": "stat",
+"big": "21%",
+"label": "Median cost of replacing a worker, as a share of yearly pay (27 case studies; 16% for jobs under US$30k)",
+"source": "Center for American Progress, 2012"
+},
+"start": 57.48754166666666,
+"end": 65.49179166666666,
+"shot": 6,
+"credit": {
+"title": "Ledger",
+"creator": "RaphaelQS",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ledger.png",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "Leaving out executives and doctors, the middle result was twenty one per cent of a worker's yearly pay.",
+"card": {
+"type": "stat",
+"big": "21%",
+"label": "Median cost of replacing a worker, as a share of yearly pay (27 case studies; 16% for jobs under US$30k)",
+"source": "Center for American Progress, 2012"
+},
+"start": 65.69179166666666,
+"end": 71.39504166666666,
+"shot": 7,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 1,
+"who": "host",
+"text": "For jobs paying under thirty thousand dollars a year, it was about sixteen per cent.",
+"card": null,
+"start": 71.59504166666666,
+"end": 76.34208333333332,
+"shot": 7,
+"credit": {
+"title": "Tiffany Studios Lamp Department Ledger Book MET DP114246",
+"creator": "Tiffany Studios",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Tiffany_Studios_Lamp_Department_Ledger_Book_MET_DP114246.jpg",
+"via": "Wikimedia Commons",
+"query": "ledger book"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "What goes into that number?",
+"card": {
+"type": "list",
+"title": "The hidden bill",
+"items": [
+"Covering empty shifts",
+"Slow weeks before they leave",
+"New-hire mistakes while learning",
+"Lost customers and know-how"
+],
+"source": "Center for American Progress"
+},
+"start": 76.64208333333332,
+"end": 78.03429166666665,
+"shot": 8,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The obvious costs are ads, screening, interviews and training.",
+"card": {
+"type": "list",
+"title": "The hidden bill",
+"items": [
+"Covering empty shifts",
+"Slow weeks before they leave",
+"New-hire mistakes while learning",
+"Lost customers and know-how"
+],
+"source": "Center for American Progress"
+},
+"start": 78.23429166666665,
+"end": 82.00087499999998,
+"shot": 8,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "Then the hidden ones.",
+"card": {
+"type": "list",
+"title": "The hidden bill",
+"items": [
+"Covering empty shifts",
+"Slow weeks before they leave",
+"New-hire mistakes while learning",
+"Lost customers and know-how"
+],
+"source": "Center for American Progress"
+},
+"start": 82.20087499999998,
+"end": 83.29349999999998,
+"shot": 8,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "Covering the empty shifts.",
+"card": {
+"type": "list",
+"title": "The hidden bill",
+"items": [
+"Covering empty shifts",
+"Slow weeks before they leave",
+"New-hire mistakes while learning",
+"Lost customers and know-how"
+],
+"source": "Center for American Progress"
+},
+"start": 83.49349999999998,
+"end": 84.93408333333332,
+"shot": 8,
+"credit": {
+"title": "Pencil Macro",
+"creator": "Drummyfish",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_Macro.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The work that slows down before someone leaves.",
+"card": {
+"type": "list",
+"title": "The hidden bill",
+"items": [
+"Covering empty shifts",
+"Slow weeks before they leave",
+"New-hire mistakes while learning",
+"Lost customers and know-how"
+],
+"source": "Center for American Progress"
+},
+"start": 85.13408333333332,
+"end": 87.49170833333332,
+"shot": 9,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "The new person's mistakes while they learn.",
+"card": {
+"type": "list",
+"title": "The hidden bill",
+"items": [
+"Covering empty shifts",
+"Slow weeks before they leave",
+"New-hire mistakes while learning",
+"Lost customers and know-how"
+],
+"source": "Center for American Progress"
+},
+"start": 87.69170833333332,
+"end": 89.74370833333333,
+"shot": 9,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 2,
+"who": "host",
+"text": "And customers and know how that walk out the door with them.",
+"card": null,
+"start": 89.94370833333333,
+"end": 92.93729166666667,
+"shot": 9,
+"credit": {
+"title": "Pencil sharpened",
+"creator": "Thomas Wydra",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_sharpened.jpg",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "Those were mostly American studies, and most are older.",
+"card": {
+"type": "stat",
+"big": "Up to 200%",
+"label": "BDC: turnover is thought to cost as much as 200% of a departing employee's yearly salary",
+"source": "BDC"
+},
+"start": 93.23729166666666,
+"end": 95.94145833333333,
+"shot": 10,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "Canada's business bank, B D C, says estimates vary greatly, and can run as high as two hundred per cent of a departing employee's yearly salary.",
+"card": {
+"type": "stat",
+"big": "Up to 200%",
+"label": "BDC: turnover is thought to cost as much as 200% of a departing employee's yearly salary",
+"source": "BDC"
+},
+"start": 96.14145833333333,
+"end": 104.10595833333333,
+"shot": 10,
+"credit": {
+"title": "Pencil tip closeup 2",
+"creator": "Juliancolton",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup_2.JPG",
+"via": "Wikimedia Commons",
+"query": "pencil"
+}
+},
+{
+"seg": 1,
+"line": 3,
+"who": "host",
+"text": "In the American review, costs that high showed up for senior, highly paid roles.",
+"card": {
+"type": "stat",
+"big": "Up to 200%",
+"label": "BDC: turnover is thought to cost as much as 200% of a departing employee's yearly salary",
+"source": "BDC"
+},
+"start": 104.30595833333334,
+"end": 108.62933333333334,
+"shot": 11,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "Now bring it home.",
+"card": {
+"type": "stat",
+"big": "~$10,000",
+"label": "Rough cost of one quit: 20% of a year at NS small-firm average weekly earnings ($994.55 x 52)",
+"source": "Statistics Canada; Center for American Progress"
+},
+"start": 108.92933333333333,
+"end": 110.03699999999999,
+"shot": 11,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "In twenty twenty five, Stats Can's payroll data put average weekly earnings at Nova Scotia businesses with five to nineteen employees at about nine hundred and ninety five dollars.",
+"card": {
+"type": "stat",
+"big": "~$10,000",
+"label": "Rough cost of one quit: 20% of a year at NS small-firm average weekly earnings ($994.55 x 52)",
+"source": "Statistics Canada; Center for American Progress"
+},
+"start": 110.237,
+"end": 119.37625,
+"shot": 11,
+"credit": {
+"title": "Java, Majapahit Dynasty - Piggy Bank - 1980.16 - Cleveland Museum of Art",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Java,_Majapahit_Dynasty_-_Piggy_Bank_-_1980.16_-_Cleveland_Museum_of_Art.tif",
+"via": "Wikimedia Commons",
+"query": "piggy bank"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "Over a year, that's roughly fifty one thousand seven hundred dollars.",
+"card": {
+"type": "stat",
+"big": "~$10,000",
+"label": "Rough cost of one quit: 20% of a year at NS small-firm average weekly earnings ($994.55 x 52)",
+"source": "Statistics Canada; Center for American Progress"
+},
+"start": 119.57625,
+"end": 123.25150000000001,
+"shot": 12,
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 1,
+"line": 4,
+"who": "host",
+"text": "Twenty per cent, the typical figure for jobs under fifty thousand in that review, is about ten thousand dollars.",
+"card": null,
+"start": 123.45150000000001,
+"end": 129.67341666666667,
+"shot": 12,
+"credit": {
+"title": "Seiko stopwatch at Suginami Animation Museum",
+"creator": "Syced",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Seiko_stopwatch_at_Suginami_Animation_Museum.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "That's a rough estimate, not a bill.",
+"card": null,
+"start": 129.97341666666668,
+"end": 131.83370833333333,
+"shot": 13,
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "But two quits a year in a five person shop is real money, spent on standing still.",
+"card": null,
+"start": 132.03370833333332,
+"end": 137.178375,
+"shot": 13,
+"credit": {
+"title": "Stopclock in Suur-Savo museum",
+"creator": "MKFI",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Stopclock_in_Suur-Savo_museum.JPG",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 1,
+"line": 5,
+"who": "host",
+"text": "And the timing of when people leave might surprise you.",
+"card": null,
+"start": 137.37837499999998,
+"end": 140.30770833333332,
+"shot": 14,
+"credit": {
+"title": "Elektrische chronometer - INDUS V13063",
+"creator": "unknown",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Elektrische_chronometer_-_INDUS_V13063.jpg",
+"via": "Wikimedia Commons",
+"query": "stopwatch"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "So who leaves, and when?",
+"card": {
+"type": "point",
+"text": "Who leaves, and when?"
+},
+"start": 141.55770833333332,
+"end": 143.27541666666664,
+"shot": 15,
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "Here's the part nobody tells you.",
+"card": {
+"type": "point",
+"text": "Who leaves, and when?"
+},
+"start": 143.47541666666663,
+"end": 145.0762083333333,
+"shot": 15,
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "The riskiest stretch isn't year five.",
+"card": {
+"type": "point",
+"text": "Who leaves, and when?"
+},
+"start": 145.2762083333333,
+"end": 147.89012499999995,
+"shot": 15,
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 0,
+"who": "host",
+"text": "It's year one.",
+"card": {
+"type": "point",
+"text": "Who leaves, and when?"
+},
+"start": 148.09012499999994,
+"end": 149.14883333333327,
+"shot": 16,
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "Stats Can tracks how long people have been in their jobs.",
+"card": {
+"type": "compare",
+"left_title": "All workers 25+",
+"left": "13.2%",
+"right_title": "Ages 25 to 34",
+"right": "22.1%"
+},
+"start": 149.44883333333328,
+"end": 152.45249999999996,
+"shot": 16,
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "In twenty twenty three, about thirteen per cent of workers aged twenty five and up had been in their job for less than a year.",
+"card": {
+"type": "compare",
+"left_title": "All workers 25+",
+"left": "13.2%",
+"right_title": "Ages 25 to 34",
+"right": "22.1%"
+},
+"start": 152.65249999999995,
+"end": 159.85579166666662,
+"shot": 16,
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 1,
+"who": "host",
+"text": "For workers aged twenty five to thirty four, it was twenty two per cent.",
+"card": {
+"type": "compare",
+"left_title": "All workers 25+",
+"left": "13.2%",
+"right_title": "Ages 25 to 34",
+"right": "22.1%"
+},
+"start": 160.0557916666666,
+"end": 164.04249999999993,
+"shot": 17,
+"credit": {
+"title": "Hard hats as flowerpots",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "By industry, accommodation and food services had the most new faces.",
+"card": {
+"type": "list",
+"title": "Under a year in the job, 2023",
+"items": [
+"Accommodation and food: 23.2%",
+"Business and support services: 18.6%",
+"Construction: 15.7%",
+"Farming, 10+ years: 59.6%"
+],
+"source": "Statistics Canada"
+},
+"start": 164.34249999999994,
+"end": 168.69774999999996,
+"shot": 17,
+"credit": {
+"title": "Hard hats as flowerpots",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Twenty three per cent of its workers had been there under a year.",
+"card": {
+"type": "list",
+"title": "Under a year in the job, 2023",
+"items": [
+"Accommodation and food: 23.2%",
+"Business and support services: 18.6%",
+"Construction: 15.7%",
+"Farming, 10+ years: 59.6%"
+],
+"source": "Statistics Canada"
+},
+"start": 168.89774999999995,
+"end": 171.79441666666662,
+"shot": 18,
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "Construction was at almost sixteen per cent.",
+"card": {
+"type": "list",
+"title": "Under a year in the job, 2023",
+"items": [
+"Accommodation and food: 23.2%",
+"Business and support services: 18.6%",
+"Construction: 15.7%",
+"Farming, 10+ years: 59.6%"
+],
+"source": "Statistics Canada"
+},
+"start": 171.9944166666666,
+"end": 174.5964166666666,
+"shot": 18,
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 2,
+"who": "host",
+"text": "At the other end, nearly sixty per cent of workers in agriculture had been in the same job for ten years or more.",
+"card": {
+"type": "list",
+"title": "Under a year in the job, 2023",
+"items": [
+"Accommodation and food: 23.2%",
+"Business and support services: 18.6%",
+"Construction: 15.7%",
+"Farming, 10+ years: 59.6%"
+],
+"source": "Statistics Canada"
+},
+"start": 174.7964166666666,
+"end": 181.3059166666666,
+"shot": 18,
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Now the speed.",
+"card": {
+"type": "compare",
+"left_title": "A year or less",
+"left": "2.0%/month",
+"right_title": "Over a year",
+"right": "0.7%/month"
+},
+"start": 181.60591666666662,
+"end": 182.51608333333328,
+"shot": 19,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Indeed's Hiring Lab looked at Canadian workers in the year to April twenty twenty six.",
+"card": {
+"type": "compare",
+"left_title": "A year or less",
+"left": "2.0%/month",
+"right_title": "Over a year",
+"right": "0.7%/month"
+},
+"start": 182.71608333333327,
+"end": 187.33020833333327,
+"shot": 19,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "Each month, two per cent of people with a year or less on the job left it, whether they quit or were let go.",
+"card": {
+"type": "compare",
+"left_title": "A year or less",
+"left": "2.0%/month",
+"right_title": "Over a year",
+"right": "0.7%/month"
+},
+"start": 187.53020833333326,
+"end": 193.7491666666666,
+"shot": 19,
+"credit": {
+"title": "Round hay bales on a field, with hawkweed in the foreground, near Durnal, Yvoir, 2025",
+"creator": "DimiTalen",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Round_hay_bales_on_a_field,_with_hawkweed_in_the_foreground,_near_Durnal,_Yvoir,_2025.jpg",
+"via": "Wikimedia Commons",
+"query": "hay bales"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "For people with more than a year, it was point seven per cent.",
+"card": null,
+"start": 193.9491666666666,
+"end": 197.06570833333328,
+"shot": 20,
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 3,
+"who": "host",
+"text": "New hires were almost three times as likely to be gone.",
+"card": null,
+"start": 197.26570833333327,
+"end": 200.46137499999992,
+"shot": 20,
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "Most of that gap was layoffs and firings.",
+"card": null,
+"start": 200.76137499999993,
+"end": 202.9931666666666,
+"shot": 20,
+"credit": {
+"title": "Alarm clock on a chair (Unsplash)",
+"creator": "Sz\u0171cs L\u00e1szl\u00f3 szucslaszlo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_on_a_chair_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 4,
+"who": "host",
+"text": "But quits were higher too: point five per cent a month for new hires, against point two for everyone else.",
+"card": null,
+"start": 203.1931666666666,
+"end": 209.0980416666666,
+"shot": 21,
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "And here's the twist.",
+"card": {
+"type": "stat",
+"big": "-34%",
+"label": "Voluntary quits by new hires vs the 2017 to 2019 average (year to April 2026)",
+"source": "Indeed Hiring Lab, via Canadian HR Reporter"
+},
+"start": 209.39804166666661,
+"end": 210.65199999999996,
+"shot": 21,
+"credit": {
+"title": "Alarm clock mainspring",
+"creator": "Chetvorno",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_mainspring.JPG",
+"via": "Wikimedia Commons",
+"query": "alarm clock"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Quitting by new hires is down.",
+"card": {
+"type": "stat",
+"big": "-34%",
+"label": "Voluntary quits by new hires vs the 2017 to 2019 average (year to April 2026)",
+"source": "Indeed Hiring Lab, via Canadian HR Reporter"
+},
+"start": 210.85199999999995,
+"end": 212.81224999999995,
+"shot": 22,
+"credit": {
+"title": "Hard hats as flowerpots",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Their quit rate was thirty four per cent lower than the twenty seventeen to twenty nineteen average.",
+"card": {
+"type": "stat",
+"big": "-34%",
+"label": "Voluntary quits by new hires vs the 2017 to 2019 average (year to April 2026)",
+"source": "Indeed Hiring Lab, via Canadian HR Reporter"
+},
+"start": 213.01224999999994,
+"end": 218.18195833333328,
+"shot": 22,
+"credit": {
+"title": "Hard hats as flowerpots",
+"creator": "Andy Li",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "So if your new people are still walking out in a market like this one, the market isn't the whole story.",
+"card": {
+"type": "stat",
+"big": "-34%",
+"label": "Voluntary quits by new hires vs the 2017 to 2019 average (year to April 2026)",
+"source": "Indeed Hiring Lab, via Canadian HR Reporter"
+},
+"start": 218.38195833333327,
+"end": 223.4967916666666,
+"shot": 23,
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 2,
+"line": 5,
+"who": "host",
+"text": "Something in the job is.",
+"card": null,
+"start": 223.6967916666666,
+"end": 225.16708333333327,
+"shot": 23,
+"credit": {
+"title": "Hard Hats Required",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hard_Hats_Required.jpg",
+"via": "Wikimedia Commons",
+"query": "hard hat"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "So is it the pay?",
+"card": {
+"type": "point",
+"text": "Is it really the pay?"
+},
+"start": 226.41708333333327,
+"end": 227.46574999999993,
+"shot": 24,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "Partly.",
+"card": {
+"type": "point",
+"text": "Is it really the pay?"
+},
+"start": 227.66574999999992,
+"end": 228.2261249999999,
+"shot": 24,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 0,
+"who": "host",
+"text": "But pay usually travels with two other reasons.",
+"card": {
+"type": "point",
+"text": "Is it really the pay?"
+},
+"start": 228.4261249999999,
+"end": 231.2898749999999,
+"shot": 24,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Randstad's twenty twenty six employer brand research surveyed three thousand five hundred Canadians.",
+"card": {
+"type": "list",
+"title": "Why Canadians plan to leave",
+"items": [
+"Pay too low: 48%",
+"Better work-life balance: 40%",
+"No room to grow: 34%"
+],
+"source": "Randstad 2026, via Canadian HR Reporter"
+},
+"start": 231.58987499999992,
+"end": 237.17195833333327,
+"shot": 24,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Twenty three per cent of workers planned to leave their job.",
+"card": {
+"type": "list",
+"title": "Why Canadians plan to leave",
+"items": [
+"Pay too low: 48%",
+"Better work-life balance: 40%",
+"No room to grow: 34%"
+],
+"source": "Randstad 2026, via Canadian HR Reporter"
+},
+"start": 237.37195833333325,
+"end": 240.52916666666658,
+"shot": 25,
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "The top reasons: forty eight per cent said pay was too low.",
+"card": {
+"type": "list",
+"title": "Why Canadians plan to leave",
+"items": [
+"Pay too low: 48%",
+"Better work-life balance: 40%",
+"No room to grow: 34%"
+],
+"source": "Randstad 2026, via Canadian HR Reporter"
+},
+"start": 240.72916666666657,
+"end": 244.2513749999999,
+"shot": 25,
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Forty per cent wanted better work life balance.",
+"card": null,
+"start": 244.4513749999999,
+"end": 247.14166666666657,
+"shot": 26,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 1,
+"who": "host",
+"text": "Thirty four per cent saw no room to grow.",
+"card": null,
+"start": 247.34166666666655,
+"end": 250.11204166666656,
+"shot": 26,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "Pay first, because the gap is real.",
+"card": {
+"type": "compare",
+"left_title": "NS, 5 to 19 staff",
+"left": "$994.55/wk",
+"right_title": "NS, 500+ staff",
+"right": "$1,272.05/wk"
+},
+"start": 250.41204166666657,
+"end": 252.6954999999999,
+"shot": 26,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "In Stats Can's twenty twenty five payroll data, Nova Scotia businesses with five to nineteen employees paid about nine hundred and ninety five dollars a week on average.",
+"card": {
+"type": "compare",
+"left_title": "NS, 5 to 19 staff",
+"left": "$994.55/wk",
+"right_title": "NS, 500+ staff",
+"right": "$1,272.05/wk"
+},
+"start": 252.89549999999988,
+"end": 261.8431249999999,
+"shot": 27,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "Businesses with five hundred or more paid about twelve hundred and seventy two.",
+"card": {
+"type": "compare",
+"left_title": "NS, 5 to 19 staff",
+"left": "$994.55/wk",
+"right_title": "NS, 500+ staff",
+"right": "$1,272.05/wk"
+},
+"start": 262.04312499999986,
+"end": 265.8577916666665,
+"shot": 28,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 2,
+"who": "host",
+"text": "That's a gap of about two hundred and seventy seven dollars a week.",
+"card": null,
+"start": 266.0577916666665,
+"end": 269.1832499999998,
+"shot": 28,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "These are averages of weekly pay, so they include part timers, and the mix of jobs differs.",
+"card": null,
+"start": 269.4832499999998,
+"end": 274.56974999999983,
+"shot": 29,
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "Still, the direction is clear.",
+"card": null,
+"start": 274.7697499999998,
+"end": 276.6620416666665,
+"shot": 29,
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 3,
+"who": "host",
+"text": "Bigger employers pay more per week.",
+"card": null,
+"start": 276.86204166666647,
+"end": 278.8882083333331,
+"shot": 30,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "Then benefits, where the gap gets wider.",
+"card": {
+"type": "compare",
+"left_title": "Full-time",
+"left": "76.1%",
+"right_title": "Part-time",
+"right": "20.7%"
+},
+"start": 279.18820833333314,
+"end": 281.5056249999998,
+"shot": 30,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "In twenty twenty four, about two thirds of Canadian employees had medical or dental coverage through work.",
+"card": {
+"type": "compare",
+"left_title": "Full-time",
+"left": "76.1%",
+"right_title": "Part-time",
+"right": "20.7%"
+},
+"start": 281.70562499999977,
+"end": 286.96537499999977,
+"shot": 30,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "In the private sector, it was sixty two per cent.",
+"card": {
+"type": "compare",
+"left_title": "Full-time",
+"left": "76.1%",
+"right_title": "Part-time",
+"right": "20.7%"
+},
+"start": 287.16537499999976,
+"end": 289.94237499999974,
+"shot": 31,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 4,
+"who": "host",
+"text": "For part time employees, it was about one in five.",
+"card": {
+"type": "compare",
+"left_title": "Full-time",
+"left": "76.1%",
+"right_title": "Part-time",
+"right": "20.7%"
+},
+"start": 290.14237499999973,
+"end": 293.30312499999974,
+"shot": 31,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "An older Stats Can survey, from twenty oh five, looked at it by workplace size.",
+"card": {
+"type": "compare",
+"left_title": "Under 20 staff",
+"left": "Half: none",
+"right_title": "500+ staff",
+"right": "94% access"
+},
+"start": 293.60312499999975,
+"end": 298.01208333333307,
+"shot": 31,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "In workplaces with fewer than twenty people, about half of workers had no non wage benefits at all.",
+"card": {
+"type": "compare",
+"left_title": "Under 20 staff",
+"left": "Half: none",
+"right_title": "500+ staff",
+"right": "94% access"
+},
+"start": 298.21208333333306,
+"end": 304.33620833333305,
+"shot": 32,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 5,
+"who": "host",
+"text": "In workplaces with five hundred or more, around ninety four per cent had access to them.",
+"card": {
+"type": "compare",
+"left_title": "Under 20 staff",
+"left": "Half: none",
+"right_title": "500+ staff",
+"right": "94% access"
+},
+"start": 304.53620833333304,
+"end": 309.799833333333,
+"shot": 32,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "Does that matter to the people you hire?",
+"card": {
+"type": "stat",
+"big": "76%",
+"label": "Small-business employees without a health plan who'd leave for the same job and pay with one",
+"source": "Blue Cross study, 2023 (insurer survey)"
+},
+"start": 310.09983333333304,
+"end": 311.91383333333306,
+"shot": 33,
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "A twenty twenty three study for Canadian Blue Cross, an insurer, so keep that in mind, surveyed small business owners and employees.",
+"card": {
+"type": "stat",
+"big": "76%",
+"label": "Small-business employees without a health plan who'd leave for the same job and pay with one",
+"source": "Blue Cross study, 2023 (insurer survey)"
+},
+"start": 312.11383333333305,
+"end": 320.4457499999997,
+"shot": 33,
+"credit": {
+"title": "Toothbrush 20050716 004",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "Seventy six per cent of employees without a health plan said they'd leave for the same job and pay with one.",
+"card": {
+"type": "stat",
+"big": "76%",
+"label": "Small-business employees without a health plan who'd leave for the same job and pay with one",
+"source": "Blue Cross study, 2023 (insurer survey)"
+},
+"start": 320.6457499999997,
+"end": 325.7770416666663,
+"shot": 34,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 6,
+"who": "host",
+"text": "The top reason owners gave for not offering a plan was cost, at thirty nine per cent.",
+"card": null,
+"start": 325.9770416666663,
+"end": 330.81345833333296,
+"shot": 34,
+"credit": {
+"title": "Hakodate dock red brick warehouse wall",
+"creator": "Shioyama",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Hakodate_dock_red_brick_warehouse_wall.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "So the fix is a big raise and a full benefits plan?",
+"card": null,
+"start": 331.11345833333297,
+"end": 334.18574999999964,
+"shot": 35,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "Here's the problem.",
+"card": null,
+"start": 334.38574999999963,
+"end": 335.28783333333297,
+"shot": 35,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "Psychology has a well known explanation for why that alone often doesn't keep people.",
+"card": null,
+"start": 335.48783333333296,
+"end": 340.43395833333295,
+"shot": 35,
+"credit": {
+"title": "JP \u65e5\u672c Japan \u4eac\u90fd Kyoto \u4e03\u689d\u901a Shichijo Dori Street tourism red brick wall June 2026 N13P 01",
+"creator": "TKdows 2026",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E4%B8%83%E6%A2%9D%E9%80%9A_Shichijo_Dori_Street_tourism_red_brick_wall_June_2026_N13P_01.jpg",
+"via": "Wikimedia Commons",
+"query": "red brick wall"
+}
+},
+{
+"seg": 3,
+"line": 7,
+"who": "host",
+"text": "And the answer is something a five person shop can be better at than a big one.",
+"card": null,
+"start": 340.63395833333294,
+"end": 344.9324999999996,
+"shot": 36,
+"credit": {
+"title": "Toothbrush x3 20050716 002",
+"creator": "Jonas Bergsten",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Toothbrush_x3_20050716_002.jpg",
+"via": "Wikimedia Commons",
+"query": "toothbrush"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "That answer is next.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 346.1824999999996,
+"end": 347.33412499999963,
+"shot": 37,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "First, a quick word from the team behind this channel.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 347.5341249999996,
+"end": 350.38533333333294,
+"shot": 37,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 0,
+"who": "host",
+"text": "Waypoint Software is based in Kentville, Nova Scotia.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 350.5853333333329,
+"end": 354.0202499999996,
+"shot": 37,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "We build websites for small service businesses in Atlantic Canada, along with the booking, quoting and invoicing tools that run behind them.",
+"card": {
+"type": "point",
+"text": "A quick word from Waypoint (that's us)"
+},
+"start": 354.3202499999996,
+"end": 361.33329166666624,
+"shot": 38,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "When the schedule and the jobs live in one place, a new hire has less to figure out on their own.",
+"card": null,
+"start": 361.53329166666623,
+"end": 366.57329166666625,
+"shot": 39,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "The software is built around how you already work.",
+"card": null,
+"start": 366.77329166666624,
+"end": 369.3929583333329,
+"shot": 39,
+"credit": {
+"title": "Half-closed laptop (Unsplash)",
+"creator": "Luca Bravo lucabravo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Half-closed_laptop_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "You'll find us at waypointns dot ca.",
+"card": null,
+"start": 369.5929583333329,
+"end": 372.0779999999996,
+"shot": 40,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 4,
+"line": 1,
+"who": "host",
+"text": "Now, the psychology.",
+"card": null,
+"start": 372.27799999999957,
+"end": 373.92912499999954,
+"shot": 40,
+"credit": {
+"title": "Acer Aspire closed",
+"creator": "This user loves Krittaya.",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Acer_Aspire_closed.jpg",
+"via": "Wikimedia Commons",
+"query": "closed laptop"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "What does school actually teach about why people stay?",
+"card": {
+"type": "point",
+"text": "What school teaches: why people stay"
+},
+"start": 375.17912499999954,
+"end": 378.30366666666623,
+"shot": 41,
+"credit": {
+"title": "Pyramid text utterance 276 to 273",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_276_to_273.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 0,
+"who": "host",
+"text": "Two old ideas, and they fit together.",
+"card": {
+"type": "point",
+"text": "What school teaches: why people stay"
+},
+"start": 378.5036666666662,
+"end": 381.1828333333329,
+"shot": 41,
+"credit": {
+"title": "Pyramid text utterance 276 to 273",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_276_to_273.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "First, Maslow.",
+"card": {
+"type": "list",
+"title": "Maslow's levels, at work",
+"items": [
+"Basic: pay and benefits",
+"Safety: security, safe work",
+"Belonging and esteem: recognition",
+"Top: growth and learning"
+],
+"source": "OpenStax, Introduction to Business"
+},
+"start": 381.4828333333329,
+"end": 382.8118333333329,
+"shot": 42,
+"credit": {
+"title": "Pyramid text utterance 253 to 247",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_253_to_247.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "The psychologist Maslow described five levels of needs.",
+"card": {
+"type": "list",
+"title": "Maslow's levels, at work",
+"items": [
+"Basic: pay and benefits",
+"Safety: security, safe work",
+"Belonging and esteem: recognition",
+"Top: growth and learning"
+],
+"source": "OpenStax, Introduction to Business"
+},
+"start": 383.0118333333329,
+"end": 386.3607083333329,
+"shot": 42,
+"credit": {
+"title": "Pyramid text utterance 253 to 247",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_253_to_247.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Basic needs at the bottom, then safety, then belonging, then esteem, and growth at the top.",
+"card": {
+"type": "list",
+"title": "Maslow's levels, at work",
+"items": [
+"Basic: pay and benefits",
+"Safety: security, safe work",
+"Belonging and esteem: recognition",
+"Top: growth and learning"
+],
+"source": "OpenStax, Introduction to Business"
+},
+"start": 386.5607083333329,
+"end": 392.86970833333294,
+"shot": 42,
+"credit": {
+"title": "Pyramid text utterance 253 to 247",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_253_to_247.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 1,
+"who": "host",
+"text": "Once a need is met, it matters less, and the next one up is more likely to motivate.",
+"card": {
+"type": "list",
+"title": "Maslow's levels, at work",
+"items": [
+"Basic: pay and benefits",
+"Safety: security, safe work",
+"Belonging and esteem: recognition",
+"Top: growth and learning"
+],
+"source": "OpenStax, Introduction to Business"
+},
+"start": 393.0697083333329,
+"end": 398.28545833333294,
+"shot": 43,
+"credit": {
+"title": "Pyramid text utterance 302 to 312",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_302_to_312.jpg",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "Business textbooks put pay and benefits at that bottom level, and job security just above it.",
+"card": null,
+"start": 398.58545833333295,
+"end": 403.9324166666663,
+"shot": 43,
+"credit": {
+"title": "Pyramid text utterance 302 to 312",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_302_to_312.jpg",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "The same textbook adds a warning: research hasn't strictly proven Maslow's model.",
+"card": null,
+"start": 404.1324166666663,
+"end": 408.8085416666663,
+"shot": 44,
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 2,
+"who": "host",
+"text": "Treat it as a map, not a law.",
+"card": null,
+"start": 409.0085416666663,
+"end": 410.9231666666663,
+"shot": 44,
+"credit": {
+"title": "Staircase at K\u00fcppersm\u00fchle museum",
+"creator": "Duesseljan",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Staircase_at_K%C3%BCppersm%C3%BChle_museum.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Here's why a raise often isn't enough.",
+"card": {
+"type": "compare",
+"left_title": "Hygiene factors",
+"left": "Pay, supervision, security",
+"right_title": "Motivators",
+"right": "Recognition, growth"
+},
+"start": 411.2231666666663,
+"end": 413.58291666666634,
+"shot": 45,
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "The psychologist Frederick Herzberg surveyed workers and split what mattered into two piles.",
+"card": {
+"type": "compare",
+"left_title": "Hygiene factors",
+"left": "Pay, supervision, security",
+"right_title": "Motivators",
+"right": "Recognition, growth"
+},
+"start": 413.7829166666663,
+"end": 418.80824999999965,
+"shot": 45,
+"credit": {
+"title": "Restaurant staircase",
+"creator": "MarkBuckawicki",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Restaurant_staircase.jpg",
+"via": "Wikimedia Commons",
+"query": "staircase"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Hygiene factors: pay, supervision, job security, policies, relationships and working conditions.",
+"card": {
+"type": "compare",
+"left_title": "Hygiene factors",
+"left": "Pay, supervision, security",
+"right_title": "Motivators",
+"right": "Recognition, growth"
+},
+"start": 419.00824999999963,
+"end": 424.9819166666663,
+"shot": 46,
+"credit": {
+"title": "Working functional Gold-colored Compass",
+"creator": "CDEFGABpiano",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Working_functional_Gold-colored_Compass.jpg",
+"via": "Wikimedia Commons",
+"query": "compass"
+}
+},
+{
+"seg": 5,
+"line": 3,
+"who": "host",
+"text": "Motivators: achievement, recognition, responsibility, promotion and growth.",
+"card": null,
+"start": 425.18191666666627,
+"end": 430.9302916666663,
+"shot": 46,
+"credit": {
+"title": "Working functional Gold-colored Compass",
+"creator": "CDEFGABpiano",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Working_functional_Gold-colored_Compass.jpg",
+"via": "Wikimedia Commons",
+"query": "compass"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "The key idea is this.",
+"card": {
+"type": "point",
+"text": "Fixing pay stops unhappiness. It doesn't create a reason to stay."
+},
+"start": 431.2302916666663,
+"end": 432.9074166666663,
+"shot": 47,
+"credit": {
+"title": "Bathing ladder in Sl\u00e4vik harbor",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bathing_ladder_in_Sl%C3%A4vik_harbor.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "Fixing a hygiene factor can stop people being unhappy.",
+"card": {
+"type": "point",
+"text": "Fixing pay stops unhappiness. It doesn't create a reason to stay."
+},
+"start": 433.10741666666627,
+"end": 436.33816666666627,
+"shot": 47,
+"credit": {
+"title": "Bathing ladder in Sl\u00e4vik harbor",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bathing_ladder_in_Sl%C3%A4vik_harbor.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "It doesn't make them satisfied.",
+"card": {
+"type": "point",
+"text": "Fixing pay stops unhappiness. It doesn't create a reason to stay."
+},
+"start": 436.53816666666626,
+"end": 438.25987499999957,
+"shot": 47,
+"credit": {
+"title": "Bathing ladder in Sl\u00e4vik harbor",
+"creator": "W.carter",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Bathing_ladder_in_Sl%C3%A4vik_harbor.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "For that, you need the motivators too.",
+"card": {
+"type": "point",
+"text": "Fixing pay stops unhappiness. It doesn't create a reason to stay."
+},
+"start": 438.45987499999956,
+"end": 440.6524166666662,
+"shot": 48,
+"credit": {
+"title": "Ladder stile Snowdonia",
+"creator": "No machine-readable author provided. Velela assumed (based on copyright claims).",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_stile_Snowdonia.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 4,
+"who": "host",
+"text": "So a raise can fix a complaint and still not fix the job.",
+"card": {
+"type": "point",
+"text": "Fixing pay stops unhappiness. It doesn't create a reason to stay."
+},
+"start": 440.8524166666662,
+"end": 444.13012499999957,
+"shot": 48,
+"credit": {
+"title": "Ladder stile Snowdonia",
+"creator": "No machine-readable author provided. Velela assumed (based on copyright claims).",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_stile_Snowdonia.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Notice where the manager sits.",
+"card": null,
+"start": 444.4301249999996,
+"end": 445.96916666666624,
+"shot": 48,
+"credit": {
+"title": "Ladder stile Snowdonia",
+"creator": "No machine-readable author provided. Velela assumed (based on copyright claims).",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_stile_Snowdonia.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "Quality of supervision is a hygiene factor.",
+"card": null,
+"start": 446.16916666666623,
+"end": 448.9790416666662,
+"shot": 49,
+"credit": {
+"title": "Ladder on the limestone rock of Mount Napulak, Igbaras, Iloilo, Philippines",
+"creator": "GOwin Lezzgo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_on_the_limestone_rock_of_Mount_Napulak,_Igbaras,_Iloilo,_Philippines.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "In a five person shop, the owner is the supervisor, every shift.",
+"card": null,
+"start": 449.1790416666662,
+"end": 453.3028749999995,
+"shot": 49,
+"credit": {
+"title": "Ladder on the limestone rock of Mount Napulak, Igbaras, Iloilo, Philippines",
+"creator": "GOwin Lezzgo",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Ladder_on_the_limestone_rock_of_Mount_Napulak,_Igbaras,_Iloilo,_Philippines.jpg",
+"via": "Wikimedia Commons",
+"query": "wooden ladder"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "That's the risk.",
+"card": null,
+"start": 453.5028749999995,
+"end": 454.44483333333284,
+"shot": 50,
+"credit": {
+"title": "Pyramid text utterance 276 to 273",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_276_to_273.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 5,
+"line": 5,
+"who": "host",
+"text": "It's also the advantage, because recognition, responsibility and growth come from the same person.",
+"card": null,
+"start": 454.6448333333328,
+"end": 460.2118749999995,
+"shot": 50,
+"credit": {
+"title": "Pyramid text utterance 276 to 273",
+"creator": "Thoth",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Pyramid_text_utterance_276_to_273.png",
+"via": "Wikimedia Commons",
+"query": "stone pyramid"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "That's where what school doesn't teach begins.",
+"card": {
+"type": "point",
+"text": "What school doesn't teach: how a small shop keeps people"
+},
+"start": 461.4618749999995,
+"end": 463.91537499999953,
+"shot": 51,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "So how does a five person shop in Nova Scotia actually keep people?",
+"card": {
+"type": "point",
+"text": "What school doesn't teach: how a small shop keeps people"
+},
+"start": 464.1153749999995,
+"end": 467.5769166666662,
+"shot": 51,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "Not by copying a big company.",
+"card": {
+"type": "point",
+"text": "What school doesn't teach: how a small shop keeps people"
+},
+"start": 467.7769166666662,
+"end": 469.48345833333286,
+"shot": 52,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 0,
+"who": "host",
+"text": "By doing the things a big company does slowly.",
+"card": {
+"type": "point",
+"text": "What school doesn't teach: how a small shop keeps people"
+},
+"start": 469.68345833333285,
+"end": 472.34262499999954,
+"shot": 52,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Start with the schedule, because it's free.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia schedules",
+"text": "No Code rule on posting schedules. Required: 24 hours rest in 7 days; 30-min break per 5 hours",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 472.64262499999955,
+"end": 474.93816666666623,
+"shot": 52,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "Here's a rule that surprises people.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia schedules",
+"text": "No Code rule on posting schedules. Required: 24 hours rest in 7 days; 30-min break per 5 hours",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 475.1381666666662,
+"end": 476.84762499999954,
+"shot": 53,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "As of December twenty twenty six, Nova Scotia's Labour Standards Code doesn't set any requirement for posting schedules.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia schedules",
+"text": "No Code rule on posting schedules. Required: 24 hours rest in 7 days; 30-min break per 5 hours",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 477.0476249999995,
+"end": 483.9213749999995,
+"shot": 53,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 1,
+"who": "host",
+"text": "It does require at least twenty four hours in a row off in every seven days, and a half hour break so nobody works more than five hours straight.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia schedules",
+"text": "No Code rule on posting schedules. Required: 24 hours rest in 7 days; 30-min break per 5 hours",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 484.1213749999995,
+"end": 491.3804583333328,
+"shot": 54,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "So a schedule that changes the night before is legal.",
+"card": null,
+"start": 491.6804583333328,
+"end": 494.6330833333328,
+"shot": 55,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "It's also an easy way to lose someone with a kid, a second job or a long drive.",
+"card": null,
+"start": 494.8330833333328,
+"end": 499.84887499999945,
+"shot": 55,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "In Randstad's twenty twenty six research, forty per cent of Canadians planning to leave wanted better work life balance.",
+"card": null,
+"start": 500.04887499999944,
+"end": 506.88170833333277,
+"shot": 56,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 2,
+"who": "host",
+"text": "A schedule posted well ahead, that stays put, costs nothing.",
+"card": null,
+"start": 507.08170833333276,
+"end": 511.04029166666606,
+"shot": 57,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Next, benefits sized for a small shop.",
+"card": {
+"type": "rule",
+"title": "CRA: health plans",
+"text": "Medical costs paid through a qualifying private health services plan aren't taxable to the employee; direct reimbursement is",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 511.3402916666661,
+"end": 513.9727499999995,
+"shot": 57,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "One option is a health spending account.",
+"card": {
+"type": "rule",
+"title": "CRA: health plans",
+"text": "Medical costs paid through a qualifying private health services plan aren't taxable to the employee; direct reimbursement is",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 514.1727499999995,
+"end": 516.4020833333328,
+"shot": 58,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "Under C R A rules, medical expenses paid through a qualifying private health services plan aren't taxable for the employee, while money you hand an employee directly for medical costs is.",
+"card": {
+"type": "rule",
+"title": "CRA: health plans",
+"text": "Medical costs paid through a qualifying private health services plan aren't taxable to the employee; direct reimbursement is",
+"source": "Canada Revenue Agency",
+"as_of": "Dec 2026"
+},
+"start": 516.6020833333329,
+"end": 526.0674583333329,
+"shot": 58,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 3,
+"who": "host",
+"text": "A health spending account can qualify, but only if it's set up to meet the rules, so have a plan provider or your accountant set it up.",
+"card": null,
+"start": 526.2674583333329,
+"end": 533.8704999999995,
+"shot": 59,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Third, stay conversations.",
+"card": {
+"type": "list",
+"title": "Stay conversation questions",
+"items": [
+"What keeps you here?",
+"What's bugging you lately?",
+"What would make you leave?",
+"What should we fix first?"
+]
+},
+"start": 534.1704999999995,
+"end": 536.0962916666662,
+"shot": 60,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "B D C recommends stay interviews: a manager and a current employee talking about what keeps them there and what would make the job better.",
+"card": {
+"type": "list",
+"title": "Stay conversation questions",
+"items": [
+"What keeps you here?",
+"What's bugging you lately?",
+"What would make you leave?",
+"What should we fix first?"
+]
+},
+"start": 536.2962916666662,
+"end": 543.7977499999995,
+"shot": 60,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "In a small shop, that's ten minutes over coffee a couple of times a year.",
+"card": {
+"type": "list",
+"title": "Stay conversation questions",
+"items": [
+"What keeps you here?",
+"What's bugging you lately?",
+"What would make you leave?",
+"What should we fix first?"
+]
+},
+"start": 543.9977499999995,
+"end": 547.9578749999995,
+"shot": 61,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 4,
+"who": "host",
+"text": "Then fix one thing they said.",
+"card": null,
+"start": 548.1578749999995,
+"end": 549.9195416666662,
+"shot": 61,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Fourth, the first ninety days, because that's when people go fastest.",
+"card": {
+"type": "list",
+"title": "BDC: the first 90 days",
+"items": [
+"Plan before day one",
+"Assign a buddy",
+"Daily check-ins, week one",
+"Formal review at 90 days"
+],
+"source": "BDC"
+},
+"start": 550.2195416666661,
+"end": 554.6384166666661,
+"shot": 61,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "B D C's onboarding advice is concrete.",
+"card": {
+"type": "list",
+"title": "BDC: the first 90 days",
+"items": [
+"Plan before day one",
+"Assign a buddy",
+"Daily check-ins, week one",
+"Formal review at 90 days"
+],
+"source": "BDC"
+},
+"start": 554.8384166666661,
+"end": 557.6796666666661,
+"shot": 62,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Have a plan for the first weeks and months before day one.",
+"card": {
+"type": "list",
+"title": "BDC: the first 90 days",
+"items": [
+"Plan before day one",
+"Assign a buddy",
+"Daily check-ins, week one",
+"Formal review at 90 days"
+],
+"source": "BDC"
+},
+"start": 557.8796666666661,
+"end": 561.2889583333329,
+"shot": 62,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Give the new person a buddy for questions.",
+"card": {
+"type": "list",
+"title": "BDC: the first 90 days",
+"items": [
+"Plan before day one",
+"Assign a buddy",
+"Daily check-ins, week one",
+"Formal review at 90 days"
+],
+"source": "BDC"
+},
+"start": 561.4889583333329,
+"end": 563.5465833333329,
+"shot": 62,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Have their workspace ready.",
+"card": null,
+"start": 563.746583333333,
+"end": 565.1928749999996,
+"shot": 63,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Check in every day the first week, do a deeper review in week two, then follow up at one, three, six and twelve months.",
+"card": null,
+"start": 565.3928749999997,
+"end": 573.5873749999996,
+"shot": 63,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 5,
+"who": "host",
+"text": "Hold a formal review at ninety days.",
+"card": null,
+"start": 573.7873749999997,
+"end": 576.1299166666663,
+"shot": 64,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "There's a Nova Scotia reason that mark matters too.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia notice",
+"text": "Employer notice to end a job: 1 week after 3 months, 2 after 2 years, 4 after 5, 8 after 10",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 576.4299166666663,
+"end": 578.8221249999996,
+"shot": 64,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "Once someone has worked for you three months or more, ending the job generally takes at least one week's notice or pay instead, rising with years of service.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia notice",
+"text": "Employer notice to end a job: 1 week after 3 months, 2 after 2 years, 4 after 5, 8 after 10",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 579.0221249999996,
+"end": 586.6999166666662,
+"shot": 64,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "So ninety days is a natural point to decide, together, whether it's working.",
+"card": {
+"type": "rule",
+"title": "Nova Scotia notice",
+"text": "Employer notice to end a job: 1 week after 3 months, 2 after 2 years, 4 after 5, 8 after 10",
+"source": "NS Labour Standards",
+"as_of": "Dec 2026"
+},
+"start": 586.8999166666663,
+"end": 591.172333333333,
+"shot": 65,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 6,
+"who": "host",
+"text": "This isn't legal or tax advice.",
+"card": null,
+"start": 591.372333333333,
+"end": 593.305958333333,
+"shot": 65,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Fifth, a path, even in a tiny business.",
+"card": null,
+"start": 593.605958333333,
+"end": 596.6619999999997,
+"shot": 65,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Thirty four per cent of would be leavers saw no room to grow.",
+"card": null,
+"start": 596.8619999999997,
+"end": 600.7299583333331,
+"shot": 66,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "A five person shop can't make everyone a manager.",
+"card": null,
+"start": 600.9299583333332,
+"end": 603.6582499999998,
+"shot": 66,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "But it can offer what B D C calls the small firm's edge: more responsibility sooner, more independence and real chances to learn.",
+"card": null,
+"start": 603.8582499999999,
+"end": 612.3611666666666,
+"shot": 66,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 7,
+"who": "host",
+"text": "Write down what someone could be doing in a year, and the training that gets them there.",
+"card": null,
+"start": 612.5611666666666,
+"end": 616.689625,
+"shot": 67,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "And sixth, when someone does leave, ask why.",
+"card": {
+"type": "stat",
+"big": "1 quit = 20%",
+"label": "Turnover in a five-person shop when one person leaves in a year",
+"source": "BDC turnover formula"
+},
+"start": 616.9896249999999,
+"end": 619.9158749999999,
+"shot": 67,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "B D C suggests tracking turnover and doing exit interviews.",
+"card": {
+"type": "stat",
+"big": "1 quit = 20%",
+"label": "Turnover in a five-person shop when one person leaves in a year",
+"source": "BDC turnover formula"
+},
+"start": 620.115875,
+"end": 623.697875,
+"shot": 68,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "Turnover is simply how many people left in the past year, as a share of your team.",
+"card": {
+"type": "stat",
+"big": "1 quit = 20%",
+"label": "Turnover in a five-person shop when one person leaves in a year",
+"source": "BDC turnover formula"
+},
+"start": 623.897875,
+"end": 628.4152916666667,
+"shot": 68,
+"credit": {
+"title": "Herekino harbour 2020",
+"creator": "Gadfium",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Herekino_harbour_2020.jpg",
+"via": "Wikimedia Commons",
+"query": "harbour"
+}
+},
+{
+"seg": 6,
+"line": 8,
+"who": "host",
+"text": "In a five person shop, one quit is twenty per cent.",
+"card": {
+"type": "stat",
+"big": "1 quit = 20%",
+"label": "Turnover in a five-person shop when one person leaves in a year",
+"source": "BDC turnover formula"
+},
+"start": 628.6152916666667,
+"end": 631.9641666666668,
+"shot": 69,
+"credit": {
+"title": "Train Mechanic Wrenches And Tools",
+"creator": "Jennifer Bourn",
+"license": "CC0",
+"source": "https://wordpress.org/photos/photo/395634db9b/",
+"via": "Openverse / wordpress",
+"query": "toolbox"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "So here's what to actually do.",
+"card": {
+"type": "list",
+"title": "Steps 1 to 3",
+"items": [
+"Post schedules well ahead",
+"Price a small health plan",
+"Have stay conversations"
+]
+},
+"start": 633.2141666666668,
+"end": 634.8762916666667,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 0,
+"who": "host",
+"text": "Six steps.",
+"card": {
+"type": "list",
+"title": "Steps 1 to 3",
+"items": [
+"Post schedules well ahead",
+"Price a small health plan",
+"Have stay conversations"
+]
+},
+"start": 635.0762916666667,
+"end": 635.9616666666667,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "One.",
+"card": {
+"type": "list",
+"title": "Steps 1 to 3",
+"items": [
+"Post schedules well ahead",
+"Price a small health plan",
+"Have stay conversations"
+]
+},
+"start": 636.2616666666667,
+"end": 636.783,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 1,
+"who": "host",
+"text": "Post the schedule at least two weeks ahead, and keep changes rare.",
+"card": {
+"type": "list",
+"title": "Steps 1 to 3",
+"items": [
+"Post schedules well ahead",
+"Price a small health plan",
+"Have stay conversations"
+]
+},
+"start": 636.9830000000001,
+"end": 640.7209583333334,
+"shot": 70,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Two.",
+"card": {
+"type": "list",
+"title": "Steps 1 to 3",
+"items": [
+"Post schedules well ahead",
+"Price a small health plan",
+"Have stay conversations"
+]
+},
+"start": 641.0209583333334,
+"end": 641.8153333333333,
+"shot": 71,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 2,
+"who": "host",
+"text": "Price out a small group plan or a health spending account with a provider, and ask your accountant how it fits.",
+"card": {
+"type": "list",
+"title": "Steps 1 to 3",
+"items": [
+"Post schedules well ahead",
+"Price a small health plan",
+"Have stay conversations"
+]
+},
+"start": 642.0153333333334,
+"end": 648.144,
+"shot": 71,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Three.",
+"card": null,
+"start": 648.444,
+"end": 649.1182916666667,
+"shot": 72,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Have a ten minute stay conversation with each person this month.",
+"card": null,
+"start": 649.3182916666667,
+"end": 652.51675,
+"shot": 72,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 3,
+"who": "host",
+"text": "Fix one thing they tell you.",
+"card": null,
+"start": 652.71675,
+"end": 654.2742083333334,
+"shot": 72,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Four.",
+"card": {
+"type": "list",
+"title": "Steps 4 to 6",
+"items": [
+"Write a 90-day plan",
+"Give a one-year path",
+"Ask why people leave"
+]
+},
+"start": 654.5742083333333,
+"end": 655.2795,
+"shot": 72,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "Write a first ninety days plan before your next hire starts.",
+"card": {
+"type": "list",
+"title": "Steps 4 to 6",
+"items": [
+"Write a 90-day plan",
+"Give a one-year path",
+"Ask why people leave"
+]
+},
+"start": 655.4795,
+"end": 658.7779166666667,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 4,
+"who": "host",
+"text": "A buddy, daily check ins in week one, and a real review at ninety days.",
+"card": {
+"type": "list",
+"title": "Steps 4 to 6",
+"items": [
+"Write a 90-day plan",
+"Give a one-year path",
+"Ask why people leave"
+]
+},
+"start": 658.9779166666667,
+"end": 662.9311250000001,
+"shot": 73,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Five.",
+"card": {
+"type": "list",
+"title": "Steps 4 to 6",
+"items": [
+"Write a 90-day plan",
+"Give a one-year path",
+"Ask why people leave"
+]
+},
+"start": 663.231125,
+"end": 663.95325,
+"shot": 74,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "Give each person a one year path.",
+"card": {
+"type": "list",
+"title": "Steps 4 to 6",
+"items": [
+"Write a 90-day plan",
+"Give a one-year path",
+"Ask why people leave"
+]
+},
+"start": 664.1532500000001,
+"end": 666.5243750000001,
+"shot": 74,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 5,
+"who": "host",
+"text": "What they could be doing, and the training that gets them there.",
+"card": null,
+"start": 666.7243750000001,
+"end": 669.8407083333335,
+"shot": 74,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "Six.",
+"card": null,
+"start": 670.1407083333335,
+"end": 670.8010833333335,
+"shot": 74,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "When someone leaves, ask why, and write it down.",
+"card": null,
+"start": 671.0010833333336,
+"end": 674.1669166666669,
+"shot": 75,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 6,
+"who": "host",
+"text": "Work out your turnover once a year.",
+"card": null,
+"start": 674.366916666667,
+"end": 676.1820000000002,
+"shot": 75,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "The reasons people give for leaving usually come as a bundle.",
+"card": {
+"type": "point",
+"text": "The pay. The schedule. Nothing changing."
+},
+"start": 676.4820000000002,
+"end": 679.5905833333335,
+"shot": 75,
+"credit": {
+"title": "Wikipedia notebook pencil puzzles",
+"creator": "Anntinomy",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Wikipedia_notebook_pencil_puzzles.jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "The pay, plus the schedule, plus the feeling that nothing will change.",
+"card": {
+"type": "point",
+"text": "The pay. The schedule. Nothing changing."
+},
+"start": 679.7905833333335,
+"end": 684.1513750000001,
+"shot": 76,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "A big company often wins on the first one.",
+"card": {
+"type": "point",
+"text": "The pay. The schedule. Nothing changing."
+},
+"start": 684.3513750000002,
+"end": 687.0550000000002,
+"shot": 76,
+"credit": {
+"title": "Algoma Progress, Algoma Navigator, and Algoma Equinox, moored in Toronto harbour at sunrise, 2014 01 04 (1)",
+"creator": "OldYorkGuy",
+"license": "Public domain",
+"source": "https://commons.wikimedia.org/wiki/File:Algoma_Progress,_Algoma_Navigator,_and_Algoma_Equinox,_moored_in_Toronto_harbour_at_sunrise,_2014_01_04_(1).jpg",
+"via": "Wikimedia Commons",
+"query": "sunrise harbour"
+}
+},
+{
+"seg": 7,
+"line": 7,
+"who": "host",
+"text": "A small owner can win on the other two.",
+"card": {
+"type": "point",
+"text": "The pay. The schedule. Nothing changing."
+},
+"start": 687.2550000000002,
+"end": 689.5357500000002,
+"shot": 77,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 8,
+"who": "host",
+"text": "This has been Waypoint Software.",
+"card": null,
+"start": 689.8357500000002,
+"end": 691.7490000000001,
+"shot": 77,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+},
+{
+"seg": 7,
+"line": 8,
+"who": "host",
+"text": "Find us at waypointns dot ca.",
+"card": null,
+"start": 691.9490000000002,
+"end": 694.2349166666669,
+"shot": 77,
+"credit": {
+"title": "Camera keys notebook coffee (Unsplash)",
+"creator": "Melinda Pack melindapack",
+"license": "CC0",
+"source": "https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg",
+"via": "Wikimedia Commons",
+"query": "notebook"
+}
+}
+]
+}

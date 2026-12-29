@@ -228,6 +228,8 @@ def render(clip_path, out):
     band_png(clip.get("top_text", ""), f"{work}/band.png"); ass_from_words(local, f"{work}/cap.ass")
     fx = np.zeros(int((dur + 4) * sfx.SR)); rng = np.random.default_rng(len(clip.get("top_text", "")))
     for hit in clip.get("sfx", []):
+        bad = set(hit) - {"t", "at_word", "last", "name", "delay", "gain"}
+        if bad: print(f"warning: unknown sfx key(s) {sorted(bad)} in {hit} (did you mean \"last\"?)")  # Dec 29: 'last_word' was silently ignored
         t0 = hit.get("t")
         if "at_word" in hit:
             ws = [w for w in local if norm(w["w"]) == norm(hit["at_word"])]
