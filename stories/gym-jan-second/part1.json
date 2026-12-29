@@ -92,7 +92,7 @@
   {
    "set": "office",
    "state": {
-    "whiteboard": "NEW YEAR|NEW YOU",
+    "whiteboard": "",
     "cooler": false,
     "table": true
    },
@@ -306,7 +306,7 @@
   {
    "set": "office",
    "state": {
-    "whiteboard": "NEW YEAR|NEW YOU",
+    "whiteboard": "",
     "cooler": false,
     "table": true
    },

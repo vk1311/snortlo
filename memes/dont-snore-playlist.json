@@ -53,7 +53,7 @@
    "cast": [
     {
      "who": "co3",
-     "x": 420,
+     "x": 230,
      "facing": 1,
      "pose": "hold",
      "face": {
@@ -63,7 +63,7 @@
     },
     {
      "who": "me",
-     "x": 800,
+     "x": 560,
      "facing": -1,
      "pose": "shocked",
      "face": {

@@ -71,9 +71,9 @@
     "labels": [
      {
       "text": "11 PM:|'SLEEPING NOW'",
-      "x": 0.25,
+      "x": 0.29,
       "y": 0.43,
-      "size": 40,
+      "size": 36,
       "color": "#FFFFFF"
      },
      {
@@ -85,9 +85,9 @@
      },
      {
       "text": "3 AM:|VIDEO #212",
-      "x": 0.25,
+      "x": 0.29,
       "y": 0.93,
-      "size": 40,
+      "size": 36,
       "color": "#FFFFFF"
      }
     ]
@@ -113,9 +113,9 @@
     "labels": [
      {
       "text": "11 PM:|'SLEEPING NOW'",
-      "x": 0.25,
+      "x": 0.29,
       "y": 0.43,
-      "size": 40,
+      "size": 36,
       "color": "#FFFFFF"
      },
      {
@@ -127,9 +127,9 @@
      },
      {
       "text": "3 AM:|VIDEO #212",
-      "x": 0.25,
+      "x": 0.29,
       "y": 0.93,
-      "size": 40,
+      "size": 36,
       "color": "#FFFFFF"
      },
      {
